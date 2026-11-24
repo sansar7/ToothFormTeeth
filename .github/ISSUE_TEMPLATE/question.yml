@@ -1,0 +1,24 @@
+name: Question
+description: Ask a question about the teeth, the data or the generator.
+title: "Question: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Many questions are answered in the documents. Please look there first:
+
+        - **What the teeth are, and their limits:** the README sections "What these teeth are" and "Disclaimer".
+        - **Downloading, checking and opening the files:** the README sections "Getting the files" and "Opening the files".
+        - **How the teeth were made and checked, and the forms chosen where teeth vary:** `docs/METHODS.md`.
+        - **Units, frame, files and fields:** `docs/DATA.md`.
+        - **Rebuilding the teeth:** the README section "Rebuilding with the generator", and `generator/README.md`.
+        - **Licences and citing:** the README sections "Licences", "Commercial licences" and "How to cite".
+
+        These are educational models. Questions about a real patient cannot be answered here, and please do not post patient data of any kind.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: If it is about a particular tooth or file, name it.
+    validations:
+      required: true

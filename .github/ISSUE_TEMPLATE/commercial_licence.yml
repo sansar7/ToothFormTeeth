@@ -1,0 +1,36 @@
+name: Commercial licence
+description: Ask about using the models, data or generator code commercially.
+title: "Commercial licence: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ToothForm Designed Teeth is source-available and free for noncommercial use. The models, data, images and documents are under CC BY-NC 4.0, and the code under the PolyForm Noncommercial License 1.0.0. Commercial use of any part of this repository is not licensed. The owner keeps all commercial rights.
+
+        **Issues are public.** Anyone can read what you write here. Say briefly what you would like to do; do not include anything confidential, and do not give an email address, phone number or other personal contact details. The owner will reply in this issue to arrange a private channel.
+
+        **Published values are not the owner's to license.** The published values recorded in `literature/`, `anatomy/` and elsewhere are the findings of their authors, credited by citation. A licence from the owner covers the designs, the measurements of the models and the compilation, not the cited works.
+
+        The teeth are designed educational models. They are not validated and not a medical device, and a licence does not change that.
+  - type: input
+    id: organisation
+    attributes:
+      label: Which organisation is asking?
+      description: The name of the company, school or other organisation. No personal contact details, please.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Intended use
+      description: Briefly, what you would like to do with the material.
+    validations:
+      required: true
+  - type: checkboxes
+    id: parts
+    attributes:
+      label: Which parts does this concern?
+      options:
+        - label: Models (the `.glb` and `.stl` files)
+        - label: Data, images and documents (the `.json` and `.csv` files, the pictures and the written documents)
+        - label: Generator code (the Python files)

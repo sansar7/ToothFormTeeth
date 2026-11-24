@@ -1,0 +1,54 @@
+name: File or script problem
+description: A file that will not open, a checksum that does not match, or a script that fails.
+title: "Problem: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting this. The sections "Getting the files" and "Opening the files" in the README cover most questions about downloading, checking and opening the models.
+
+        Please do not attach patient data of any kind, and do not attach files that are not from this repository.
+  - type: input
+    id: file_or_command
+    attributes:
+      label: Which file or command?
+      description: The file name, or the exact command you ran.
+      placeholder: "teeth/30_.../tooth_30_display.glb, or python3 -B tools/export_stl.py --tissues 30"
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: Software used to open the file
+      description: The program and its version, for example Blender, MeshLab, 3D Slicer or a print slicer. Leave blank if the problem is with a script.
+    validations:
+      required: false
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: For example macOS, Windows or Linux, with its version.
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version and how the packages were installed
+      description: Only if a script is involved. For example the output of `python3 --version`, and whether you used the README's virtual environment with `requirements.txt`.
+    validations:
+      required: false
+  - type: textarea
+    id: error
+    attributes:
+      label: Exact error text
+      description: Copy and paste the full error message or output. For a checksum problem, paste the line the check printed.
+      render: text
+    validations:
+      required: false

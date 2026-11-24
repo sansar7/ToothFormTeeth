@@ -1,0 +1,69 @@
+name: Anatomy or data correction
+description: A tooth's form, a dimension, an anatomy note or a recorded published value looks wrong or doubtful.
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for checking the teeth. Corrections from dental anatomists, endodontists and teachers of dental anatomy are especially welcome, and so are corrections from students.
+
+        These teeth were designed by a computer program from textbook descriptions and published average dimensions. They are idealised forms, not scans of real teeth, and no dental anatomist has reviewed them yet. Where real teeth vary, one common form was chosen; `docs/METHODS.md` says which, and why. Please check it before reporting a chosen form as an error.
+
+        Please cite a published source for what you report. Do not paste text copied from a textbook, and do not attach scanned pages, tables, figures or lecture slides. A citation is enough.
+
+        Never post patient data of any kind: no scans, photographs or radiographs of real patients' teeth, and no case details.
+  - type: input
+    id: tooth
+    attributes:
+      label: Which tooth?
+      description: Universal number (1 to 32), FDI number or name. If the problem affects a whole tooth type, say so.
+      placeholder: "#8, maxillary right central incisor (FDI 11)"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Which file or field?
+      description: The file and, if you know it, the field, row or structure. Leave blank if the problem is in the shape of the model itself.
+      placeholder: "teeth/08_.../tooth_08.json, field ...; or literature/recorded_values.csv, row ..."
+    validations:
+      required: false
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: Describe what you see in the model or the data, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it be?
+      description: The form, value or note you expected, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Published source
+      description: |
+        Cite it in full: authors, title, journal or book, edition, year, and page or table, with a DOI or PubMed link if there is one. Do not link to sites that republish textbook chapters.
+      placeholder: "Authors. Title. Journal or book, edition. Year; volume: pages. DOI or PubMed link."
+    validations:
+      required: true
+  - type: input
+    id: background
+    attributes:
+      label: Your background (optional)
+      description: For example "dental anatomy instructor", "endodontist" or "second-year dental student". Please do not give an email address, phone number or other contact details.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: This issue contains no patient data (no scans, photographs or radiographs of real patients' teeth, and no case details).
+          required: true
+        - label: This issue contains no copied textbook text, scanned pages, tables or figures. I have cited the source instead.
+          required: true
