@@ -541,14 +541,12 @@ class FieldsAreDocumented(unittest.TestCase):
             documented = self.codes(self.row(lit, name)) - values
             self.assertEqual(documented, set(header(path)), name)
 
-    @unittest.expectedFailure        # docs/DATA.md describes the summary as it was before 2026-11-23; see the report of that change
     def test_summary(self):
         s = load(os.path.join(REPO, 'literature', 'comparison', 'summary.json'))
         fields = set(s) | set(s['types'][0]) | set(s['outside_published_spread'][0]) | set(s['totals']) | set(s['repeated_rows'])
         fields |= set(s['repeated_rows']['each_value_counted_once']) | set(s['verdicts'][0])
         self.assertEqual(self.codes(self.row(self.section('`literature/`'), 'comparison/summary.json')), fields)
 
-    @unittest.expectedFailure        # docs/DATA.md still describes the `library` check and lacks build_date and generator_sha256
     def test_verification(self):
         v = load(os.path.join(REPO, 'literature', 'comparison', 'verification.json'))
         fields = set(v) | {k for t in v['teeth'] for k in t} | set(v['checks'])

@@ -3,15 +3,16 @@ message: "If you use these models or data, please cite them as below."
 type: dataset
 title: "ToothForm Designed Teeth"
 abstract: >-
-  Thirty-two permanent teeth in glTF (and STL) form: sixteen tooth types, each designed by a generator as a
+  Pre-release: the tooth designs are still being revised, and nothing has been released. Thirty-two
+  permanent teeth in glTF (and STL) form: sixteen tooth types, each designed by the project's generator as a
   right tooth with enamel, dentin and pulp from textbook descriptions and published average dimensions, and
-  each mirrored for the left. With the measurements of every model, its comparison with the published values
-  and the sources. Idealised forms for education: not scans, not measured from any real tooth, not reviewed
-  by a dental anatomist and not validated.
+  each mirrored for the left. Where real teeth vary, one common form was chosen. An AI assistant wrote the
+  generator and read the sources under the owner's direction. With the measurements of every model, its
+  comparison with the published values and the sources. Idealised forms for education: not scans, not
+  measured from any real tooth, not reviewed by a dental anatomist, not validated and not a medical device.
 authors:
   - family-names: "Gupta"
     given-names: "Sansar"
-version: "1.0.0"
 license:
   - CC-BY-NC-4.0
   - PolyForm-Noncommercial-1.0.0
