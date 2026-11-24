@@ -1,6 +1,6 @@
 """Sets every recorded value beside the value measured on the built tooth, for all sixteen tooth types.
 
-    python3 -B generator/report_table.py --src BUILD_DIR [--types KEY ...] [--date YYYY-MM-DD] [--doc docs/METHODS.md]
+    python3 -B generator/report_table.py --src BUILD_DIR [--types KEY ...] [--doc docs/METHODS.md]
 
 Reads the built <key>_design.json files and writes, next to them in BUILD_DIR/comparison/:
   <key>.md                one table per tooth type: designed, recorded, published spread, source, verdict
@@ -10,8 +10,9 @@ Reads the built <key>_design.json files and writes, next to them in BUILD_DIR/co
                           published work already supplies, and the rows that fall outside a published spread
 All sixteen design records must be present; --types writes the tables of the named types only (for a look while
 designing), and the result is then refused by make_library.py and --doc. The date printed in the tables is the
-build date recorded in the design records (2026-11-18 for records built before it was recorded); --date overrides
-it. --doc rewrites the generated `results` block of that document (generator/update_docs.py rewrites them all).
+build date recorded in the design records (2026-11-18 for records built before it was recorded), so that
+make_library.py can check the tables against them. --doc rewrites the generated `results` block of that
+document (generator/update_docs.py rewrites them all).
 """
 import os, sys, re, argparse
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -165,13 +166,13 @@ def load_records(src, types=None):
     return {k: C.upgrade(C.read_json(os.path.join(src, k, '%s_design.json' % k))) for k in keys}
 
 
-def generate(records, date=None):
+def generate(records):
     """The comparison files of the design records {type key: record}: ({file name: bytes}, summary dict)."""
     files = {}
     rows_all, meas_all, per_type, outside = [], [], [], []
     for key in [k for k in TEETH.ORDER if k in records]:
         d = records[key]; m = d['measurements_mm']
-        built = date or C.build_date(d)
+        built = C.build_date(d)
         name = '%s (#%d right, #%d left)' % (d['type_name'], d['universal'], d['universal_left'])
         out = ['# %s: designed against recorded dimensions' % name, '',
                'Built %s at %.2f mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source\'s own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5%% of the recorded value, whichever is larger.' % (built, d['detail']['voxel_mm']), '',
@@ -224,7 +225,7 @@ def generate(records, date=None):
     once = dict(comparisons=len(kept), with_published_spread=sum(k in ('inside', 'outside') for k in kinds),
                 inside=kinds.count('inside'), outside=kinds.count('outside'), matches=kinds.count('match'), differs=kinds.count('differ'))
     hashes = sorted({(r.get('provenance') or {}).get('generator_sha256') or C.NO_PROVENANCE for r in records.values()})
-    summary = dict(build_date=date or C.build_dates_text(records.values()), generator_sha256=hashes[0] if len(hashes) == 1 else hashes,
+    summary = dict(build_date=C.build_dates_text(records.values()), generator_sha256=hashes[0] if len(hashes) == 1 else hashes,
                    types_compared=len(per_type), totals=tot,
                    repeated_rows=dict(rule='a row repeats an earlier one of the same tooth type and measurement with the same value from the same '
                                            'published work (same link, or the same citation up to its publication statement when there is no link)',
@@ -237,11 +238,11 @@ def generate(records, date=None):
     return files, summary
 
 
-def run(src, types=None, date=None, doc=None):
+def run(src, types=None, doc=None):
     if types and doc:
         raise SystemExit('--doc needs the tables of all %d types; leave out --types' % C.N_TYPES)
     records = load_records(src, types)
-    files, summary = generate(records, date)
+    files, summary = generate(records)
     out_dir = os.path.join(src, 'comparison')
     if not types:                       # a complete set: drop tables of types that no longer exist
         for f in os.listdir(out_dir) if os.path.isdir(out_dir) else ():
@@ -266,7 +267,6 @@ def main():
                                  'BUILD_DIR/comparison/. Nothing is written unless every design record is present.')
     ap.add_argument('--src', required=True, help='build folder written by build_designed.py')
     ap.add_argument('--types', nargs='+', metavar='KEY', help='only these types (a partial set, for a look while designing)')
-    ap.add_argument('--date', help='build date to print instead of the one recorded in the design records (YYYY-MM-DD)')
     ap.add_argument('--doc', help='also rewrite the generated results block of this document')
     a = ap.parse_args()
     if a.types:
@@ -275,7 +275,7 @@ def main():
             ap.error('unknown tooth key(s): %s' % ', '.join(unknown))
     if not os.path.isdir(a.src):
         ap.error('no such build folder: %s' % a.src)
-    run(a.src, a.types, C.resolve_date(a.date) if a.date else None, a.doc)
+    run(a.src, a.types, a.doc)
 
 
 if __name__ == '__main__':

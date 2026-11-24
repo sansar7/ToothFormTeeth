@@ -10,23 +10,42 @@ A generated block sits between two markers that name it:
 When the opening marker ends its line the block is written as lines of its own (a table, a heading); otherwise it
 is written inline, as a fragment of a sentence. Everything outside the markers is left exactly as it is. A marker
 that names an unknown block, an opening marker without its closing one, or a closing marker without an opening one
-stops the command before anything is written. With no FILE, the documents are README.md, docs/METHODS.md,
-docs/DATA.md and generator/README.md of the dataset. --check writes nothing and exits 1 if any block is out of
-date; --list prints the block names with what each holds.
+stops the command before anything is written, and so does anything that looks like a marker but is not written
+exactly so (other spacing or capitals, such as <!--generated:type-count-->); a marker quoted in inline code, between
+backticks, is prose and is skipped. A block keeps the line endings of its file (LF or CRLF). With no FILE, the
+documents are every Markdown file of the dataset that Git tracks (every one found, outside a Git checkout), except
+those in docs/history/. --check writes nothing and exits 1 if any block is out of date; --list prints the block
+names with what each holds.
 
 The blocks are drawn from the dataset as make_library.py writes it: literature/comparison/summary.json and
 verification.json, teeth/index.csv, and the generator's teeth.py, forms.py and common.py. Only the standard
 library is needed.
 """
-import os, re, sys, csv, argparse
+import os, re, sys, csv, argparse, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import teeth as TEETH
 import forms as FORMS
 import common as C
 
-DOCS = ('README.md', 'docs/METHODS.md', 'docs/DATA.md', 'generator/README.md')
 MARK = re.compile(r'<!-- (/?)generated:([a-z0-9-]+) -->')
+LOOSE = re.compile(r'<!--\s*/?\s*generated\b[^>]*?-->', re.I)     # anything that looks like a marker
+HISTORY = 'docs/history/'
+
+
+def documents(dataset):
+    """The Markdown files whose blocks are kept current: every .md file Git tracks in the dataset (every one found
+    when it is not a Git checkout), except the dated snapshots in docs/history/; absolute paths, sorted."""
+    try:
+        out = subprocess.run(['git', '-C', dataset, 'ls-files', '-z', '--', '*.md'], stdout=subprocess.PIPE,
+                             stderr=subprocess.DEVNULL, check=True).stdout.decode('utf-8')
+        rels = [r for r in out.split('\0') if r]
+    except (OSError, subprocess.CalledProcessError):
+        rels = []
+        for root, dirs, files in os.walk(dataset):
+            dirs[:] = sorted(d for d in dirs if not d.startswith('.'))
+            rels += [os.path.relpath(os.path.join(root, f), dataset).replace(os.sep, '/') for f in files if f.endswith('.md')]
+    return sorted(C.local(dataset, r) for r in rels if not r.startswith(HISTORY))
 
 
 def n(x):
@@ -100,6 +119,19 @@ def b_tooth_types(d):
     return '\n'.join(out)
 
 
+def merge_forms(wa, wb, i, j):
+    """The words of two forms that share i leading and j trailing words, written once: the shared start, the upper
+    form's own words, (upper) or the lower form's own words (lower), then the shared end. The shared end's words up to
+    the first that ends a clause (comma or semicolon) name what differs ("three canals (upper) or two (lower)") and
+    stay with the upper form; the rest follow both, after that punctuation."""
+    suffix = wa[len(wa) - j:] if j else []
+    k = next((n + 1 for n, w in enumerate(suffix) if w[-1:] in (',', ';')), len(suffix))
+    head, tail, punct = suffix[:k], suffix[k:], ''
+    if head and head[-1][-1:] in (',', ';'):
+        punct, head = head[-1][-1], head[:-1] + [head[-1][:-1]]
+    return wa[:i] + wa[i:len(wa) - j] + head + ['(upper)', 'or'] + wb[i:len(wb) - j] + ['(lower)' + punct] + tail
+
+
 def b_forms_chosen(d):
     out = ['| Tooth | Form designed | Why |', '|---|---|---|']
     keys = list(FORMS.CHOSEN)
@@ -118,7 +150,7 @@ def b_forms_chosen(d):
             j = 0
             while j < min(len(wa), len(wb)) - i and wa[-1 - j] == wb[-1 - j]:
                 j += 1
-            form = ' '.join(wa[:i] + wa[i:] + ['(upper)', 'or'] + wb[i:len(wb) - j] + ['(lower)'])
+            form = ' '.join(merge_forms(wa, wb, i, j))
             name = 'Third molars (all four)'
         out.append('| %s | %s | %s |' % (name, form, why))
     return '\n'.join(out)
@@ -246,26 +278,34 @@ BLOCKS = {
 def update_text(text, data, only=None, where='text'):
     """The text with every generated block rewritten (only those named in `only`, if given)."""
     out, pos, stack = [], 0, None
-    for m in MARK.finditer(text):
+    for loose in LOOSE.finditer(text):
+        line = text.count('\n', 0, loose.start()) + 1
+        if text[loose.start() - 1:loose.start()] == '`' and text[loose.end():loose.end() + 1] == '`':
+            continue                                     # quoted in inline code: prose about the markers
+        m = MARK.fullmatch(loose.group(0))
+        if not m:
+            raise SystemExit('%s:%d: %r looks like a generated-block marker but is not written as <!-- generated:NAME --> '
+                             'or <!-- /generated:NAME --> (lower case, one space each side)' % (where, line, loose.group(0)))
+        m_start, m_end = loose.start(), loose.end()
         closing, name = m.group(1) == '/', m.group(2)
-        line = text.count('\n', 0, m.start()) + 1
         if name not in BLOCKS:
             raise SystemExit('%s:%d: unknown generated block %r (known: %s)' % (where, line, name, ', '.join(sorted(BLOCKS))))
         if not closing:
             if stack:
                 raise SystemExit('%s:%d: block %r opens inside block %r' % (where, line, name, stack[0]))
-            stack = (name, m.end(), line)
-            out.append(text[pos:m.end()])
+            stack = (name, m_end, line)
+            out.append(text[pos:m_end])
         else:
             if not stack or stack[0] != name:
                 raise SystemExit('%s:%d: closing marker of %r without its opening marker' % (where, line, name))
-            old = text[stack[1]:m.start()]
+            old = text[stack[1]:m_start]
             if only is not None and name not in only:
                 out.append(old)
             else:
                 body = BLOCKS[name][0](data)
-                out.append('\n%s\n' % body if old.startswith('\n') or text[stack[1]:stack[1] + 1] == '\n' else body)
-            pos = m.start(); stack = None
+                nl = '\r\n' if old.startswith('\r\n') else '\n' if old.startswith('\n') else None
+                out.append('%s%s%s' % (nl, body.replace('\n', nl), nl) if nl else body)
+            pos = m_start; stack = None
     if stack:
         raise SystemExit('%s:%d: block %r is not closed' % (where, stack[2], stack[0]))
     out.append(text[pos:])
@@ -293,7 +333,8 @@ def main():
                                  'of the documents from the dataset\'s data: the results table, the tables of types and forms, '
                                  'the comparison counts, the verification ranges, the glTF material constants and the model sizes. '
                                  'Fails on an unknown or unbalanced marker; --check exits 1 if a block is out of date.')
-    ap.add_argument('files', nargs='*', metavar='FILE', help='documents to update (default: %s of the dataset)' % ', '.join(DOCS))
+    ap.add_argument('files', nargs='*', metavar='FILE', help='documents to update (default: every Markdown file of the dataset '
+                    'that Git tracks, except docs/history/)')
     ap.add_argument('--dataset', required=True, help='the dataset folder (the repository root) whose data the blocks show')
     ap.add_argument('--check', action='store_true', help='write nothing; exit 1 if any block is out of date')
     ap.add_argument('--list', action='store_true', help='print the block names and what each holds, and stop')
@@ -302,7 +343,7 @@ def main():
         for name, (_, what) in BLOCKS.items():
             print('%-24s %s' % (name, what))
         return
-    paths = a.files or [C.local(a.dataset, p) for p in DOCS]
+    paths = a.files or documents(a.dataset)
     missing = [p for p in paths if not os.path.exists(p)]
     if missing:
         ap.error('no such file: %s' % ', '.join(missing))

@@ -28,6 +28,7 @@ REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import export_stl as STL
 import common as C                         # (export_stl puts generator/ on the path)
+VERSION = re.compile(r'^\d+\.\d+\.\d+([-.][0-9A-Za-z.]+)?$')
 
 LIMIT = 2 * 1024 ** 3
 README = """ToothForm Designed Teeth {version}: {what}
@@ -163,6 +164,8 @@ def main():
     version = a.version or version_from_citation()
     if not version and not a.write_checksums:
         ap.error('no version: give --version, or a version line in CITATION.cff')
+    if version and not VERSION.fullmatch(version):
+        ap.error('version %r is not of the form 1.2.3 (optionally -suffix of letters, digits and dots)' % version)
     sums_path = os.path.join(REPO, 'SHA256SUMS')
     sums = {} if a.write_checksums else read_sums(sums_path)
     if a.out:

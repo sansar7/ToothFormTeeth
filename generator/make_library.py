@@ -14,14 +14,16 @@ The dataset folder is the repository root. Written there:
   anatomy/dimensions.json its `model` column only, from the design records; the rest of anatomy/ is read, not
                           written (development ages and anatomy notes, which each tooth_NN.json repeats)
 
-The build must be complete: all sixteen design records, plates and model files; comparison tables that
-report_table.py would write from those records today; and a verification.json from verify_designed.py whose
-checks all pass and whose volumes are those of the design records. Files this script manages that the build no
-longer produces (a renamed tooth folder or comparison table) are removed; detail models and STL files unpacked
-from the release archives, and anything else it does not manage, are left alone. Files are compared by content
-and written only when they change. Nothing here is a scan; see the README.
+The build must be complete: all sixteen design records, plates and model files, each record's recorded values
+and material block those that references.py and materials.py give today; comparison tables that report_table.py
+would write from those records today; and a verification.json from verify_designed.py whose checks all pass and
+whose volumes are those of the design records. Files this script copies that the build no longer produces are
+removed by their exact current paths, never through a symbolic link, and a folder only once it is empty; detail
+models and STL files unpacked from the release archives are left alone, and anything else it does not write is
+left in place and listed. Files are compared by content and written only when they change. Nothing here is a
+scan; see the README.
 """
-import os, re, sys, argparse
+import os, re, sys, json, argparse
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import references as REFS
@@ -37,9 +39,6 @@ ROOTS = ('mesial_root_length', 'distal_root_length', 'mb_root_length', 'db_root_
 MATERIALS_NOTE = ('Attached to every model (glTF extras and each design record). Each source is given briefly; materials/material_sources.csv '
                   'gives the full citation of every work and how it was read. The pulp has no measured optical properties and its entries are assumptions.')
 COMPARISON_FILES = tuple('%s.md' % k for k in C.TYPES) + ('comparison_all.csv', 'measurements_all.csv', 'summary.json')
-MANAGED_TOOTH_FILE = re.compile(r'^tooth_\d\d(\.json|_display\.glb)$')      # never the detail models or STL files
-MANAGED_DESIGN_FILE = re.compile(r'^\w+_(design\.json|plate\.png)$')
-MANAGED_COMPARISON_FILE = re.compile(r'^[\w-]+\.(md|csv|json)$')
 
 
 def palmer(key, side, arch):
@@ -181,6 +180,11 @@ def generate(records, sizes_mb, notes, dims, with_detail=False):
 # ---- the build ------------------------------------------------------------------------------------------------------
 
 
+def canonical(obj):
+    """obj as it reads back from JSON, for comparing a record's block with the generator's."""
+    return json.loads(json.dumps(obj))
+
+
 def check_build(src, records):
     """Refuses an incomplete or inconsistent build (SystemExit with every problem found)."""
     problems = []
@@ -221,43 +225,70 @@ def check_build(src, records):
                 problems.append('verification.json: %s fails %s' % (key, ', '.join(failed)))
             if 'relief_mm' not in t:
                 problems.append('verification.json: %s has no relief_mm (run verify_designed.py with --relief)' % key)
+    for key in C.TYPES:
+        if key not in records:
+            continue
+        r = C.upgrade(records[key])
+        want = [dict(measurement=k, value=v, published_spread=sp, source=s_, note=nt) for k, v, sp, s_, nt in REFS.R.get(key, [])]
+        if canonical(r.get('recorded')) != canonical(want):
+            problems.append('%s/%s_design.json: its recorded values are not those references.py gives today (run build_designed.py '
+                            '--records-only, then report_table.py and verify_designed.py)' % (key, key))
+        if canonical(r.get('materials')) != canonical(MATS.MATERIALS):
+            problems.append('%s/%s_design.json: its material block is not materials.py\'s (run build_designed.py --records-only)' % (key, key))
     if problems:
         raise SystemExit('%s is not a complete, consistent build; nothing written:\n  %s' % (src, '\n  '.join(problems)))
 
 
-def remove_stale(dest, keep):
-    """Removes files this script manages that are not in keep (paths relative to dest with forward slashes), and
-    folders left empty by that. Never touches the detail models, STL files or anything it does not manage."""
-    removed = []
+def managed_paths():
+    """The exact paths (relative, forward slashes) of the copied files this script manages and may remove: the tooth
+    record and display model of each tooth folder, the design record and plate of each type, and the comparison files.
+    Never the detail models or STL files, and nothing found by a name pattern."""
+    out = set()
+    for num, folder in C.tooth_folders().items():
+        out |= {'%s/tooth_%02d.json' % (folder, num), '%s/tooth_%02d_display.glb' % (folder, num)}
+    for key in C.TYPES:
+        out |= {'designs/%s/%s_design.json' % (key, key), 'designs/%s/%s_plate.png' % (key, key)}
+    return out | {'literature/comparison/' + f for f in COMPARISON_FILES + ('verification.json',)}
 
-    def drop(rel):
-        os.remove(C.local(dest, rel)); removed.append(rel)
-    teeth = os.path.join(dest, 'teeth')
-    for name in sorted(os.listdir(teeth)) if os.path.isdir(teeth) else ():
-        folder = 'teeth/' + name
-        if not (re.match(r'^\d\d_', name) and os.path.isdir(C.local(dest, folder))):
+
+def through_link(dest, rel):
+    """True if rel, or any folder on the way to it from dest, is a symbolic link."""
+    parts = rel.split('/')
+    return any(os.path.islink(C.local(dest, '/'.join(parts[:i]))) for i in range(1, len(parts) + 1))
+
+
+def remove_stale(dest, keep):
+    """Removes the managed files (managed_paths) that are not in keep (paths relative to dest with forward slashes),
+    and the folders that removal leaves empty. Never removes through a symbolic link or a folder that still holds
+    anything; prints every other file found in teeth/, designs/ and literature/comparison/ as left in place (the
+    detail models and STL files of the tooth folders excepted)."""
+    keep, managed, removed = set(keep), managed_paths(), []
+    for rel in sorted(managed - keep):
+        path = C.local(dest, rel)
+        if through_link(dest, rel):
+            print('left in place (a symbolic link is on its path): %s' % rel)
+        elif os.path.isfile(path):
+            os.remove(path); removed.append(rel)
+    for folder in sorted({r.rsplit('/', 1)[0] for r in removed}, reverse=True):
+        path = C.local(dest, folder)
+        if os.path.isdir(path) and not through_link(dest, folder) and not os.listdir(path):
+            os.rmdir(path); removed.append(folder + '/')
+    tooth = {f: num for num, f in C.tooth_folders().items()}
+    for top in ('teeth', 'designs', 'literature/comparison'):
+        base = C.local(dest, top)
+        if not os.path.isdir(base) or through_link(dest, top):
             continue
-        for f in sorted(os.listdir(C.local(dest, folder))):
-            if MANAGED_TOOTH_FILE.match(f) and folder + '/' + f not in keep:
-                drop(folder + '/' + f)
-        if not os.listdir(C.local(dest, folder)):
-            os.rmdir(C.local(dest, folder)); removed.append(folder + '/')
-        elif not any(k.startswith(folder + '/') for k in keep):
-            print('left in place (holds files this script does not manage): %s' % folder)
-    designs = os.path.join(dest, 'designs')
-    for name in sorted(os.listdir(designs)) if os.path.isdir(designs) else ():
-        folder = 'designs/' + name
-        if not os.path.isdir(C.local(dest, folder)):
-            continue
-        for f in sorted(os.listdir(C.local(dest, folder))):
-            if MANAGED_DESIGN_FILE.match(f) and folder + '/' + f not in keep:
-                drop(folder + '/' + f)
-        if not os.listdir(C.local(dest, folder)):
-            os.rmdir(C.local(dest, folder)); removed.append(folder + '/')
-    comp = os.path.join(dest, 'literature', 'comparison')
-    for f in sorted(os.listdir(comp)) if os.path.isdir(comp) else ():
-        if MANAGED_COMPARISON_FILE.match(f) and 'literature/comparison/' + f not in keep:
-            drop('literature/comparison/' + f)
+        for root, dirs, files in os.walk(base):
+            dirs.sort()
+            reldir = top + '/' + os.path.relpath(root, base).replace(os.sep, '/') if root != base else top
+            for f in sorted(files) + sorted(d for d in dirs if os.path.islink(os.path.join(root, d))):
+                rel = reldir + '/' + f
+                if rel in keep or rel in managed:
+                    continue
+                num = tooth.get(reldir)
+                if num is not None and (f == 'tooth_%02d_detail.glb' % num or (f.startswith('tooth_%02d_' % num) and f.endswith('.stl'))):
+                    continue                     # unpacked from the release archives
+                print('left in place (not written by this script): %s' % rel)
     return removed
 
 

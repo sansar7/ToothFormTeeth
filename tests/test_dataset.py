@@ -359,16 +359,28 @@ class RecordsAgree(unittest.TestCase):
             for row in t['rows']:
                 self.assertEqual(row['model'], round(m[row['id']], 1), (t['type_key'], row['id']))
 
-    def test_design_records_share_one_provenance(self):
+    def test_design_records_share_one_generator(self):
+        # Only the generator hash must agree: a type rebuilt later from the same sources has its own build date and
+        # may record another Python or package version.
         records = {k: load(os.path.join(REPO, 'designs', k, '%s_design.json' % k)) for k in TYPES}
         state, text = C.provenance_report(records)
         self.assertNotEqual(state, 'mixed', text)
         if state == 'none':
             self.skipTest(text)
-        self.assertEqual(len({json.dumps(r['provenance'], sort_keys=True) for r in records.values()}), 1, 'the types were built in different environments')
+        self.assertEqual(len({r['provenance']['generator_sha256'] for r in records.values()}), 1, text)
         for r in records.values():
             self.assertEqual(r['generator'], 'generator/')
             self.assertEqual(r['build_date'], r['provenance']['build_date'])
+
+    def test_design_record_provenance_matches_the_current_sources(self):
+        records = {k: load(os.path.join(REPO, 'designs', k, '%s_design.json' % k)) for k in TYPES}
+        state, text = C.provenance_report(records)
+        if state == 'none':
+            self.skipTest(text)
+        self.assertEqual(state, 'current', text)
+        for k, r in records.items():
+            self.assertEqual(r['provenance']['generator_sha256'], C.source_hash(), k)
+            self.assertEqual(r['provenance']['generator_files'], sorted(C.GEOMETRY_SOURCES), k)
 
 
 class Sources(unittest.TestCase):
@@ -466,7 +478,7 @@ class GeneratedFilesAreCurrent(unittest.TestCase):
             self.assertEqual(read(C.local(REPO, rel), 'rb'), data, rel)
 
     def test_document_blocks(self):
-        self.assertEqual([os.path.relpath(p, REPO) for p in UD.update_files([C.local(REPO, p) for p in UD.DOCS], REPO, check=True)], [])
+        self.assertEqual([os.path.relpath(p, REPO) for p in UD.update_files(UD.documents(REPO), REPO, check=True)], [])
 
     def test_overview_picture(self):
         try:
@@ -481,6 +493,109 @@ class GeneratedFilesAreCurrent(unittest.TestCase):
             self.assertEqual(read(os.path.join(tmp, overview.NAME), 'rb'), read(os.path.join(REPO, overview.NAME), 'rb'))
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
+
+
+class Tooling(unittest.TestCase):
+    """The scripts start, make_library.py removes only what it writes, and update_docs.py reads its markers strictly."""
+
+    def test_every_script_compiles(self):
+        bad = []
+        for top in ('generator', 'tools', 'tests'):
+            for root, dirs, files in os.walk(os.path.join(REPO, top)):
+                dirs[:] = [d for d in dirs if d != '__pycache__']
+                for f in sorted(files):
+                    if f.endswith('.py'):
+                        path = os.path.join(root, f)
+                        try:
+                            compile(read(path, 'rb'), path, 'exec', dont_inherit=True)      # in memory: no .pyc written
+                        except SyntaxError as e:
+                            bad.append('%s: %s' % (os.path.relpath(path, REPO), e))
+        self.assertEqual(bad, [])
+
+    def dataset_copy(self):
+        """A temporary copy of the folders make_library.py manages (the models as empty stand-ins)."""
+        tmp = tempfile.mkdtemp(prefix='toothform-stale-')
+        self.addCleanup(shutil.rmtree, tmp, True)
+        for rel in sorted(ML.managed_paths()):
+            dst = C.local(tmp, rel)
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            if rel.endswith('.glb'):
+                open(dst, 'wb').close()
+            else:
+                shutil.copyfile(C.local(REPO, rel), dst)
+        return tmp
+
+    STRAYS = ('literature/comparison/README.md', 'literature/comparison/notes-2026.csv', 'designs/experiment/my_design.json',
+              'designs/max_central/old_plate.png', 'teeth/99_scratch/tooth_99.json')
+
+    def test_files_it_does_not_write_survive(self):
+        tmp = self.dataset_copy()
+        for rel in self.STRAYS:
+            os.makedirs(os.path.dirname(C.local(tmp, rel)), exist_ok=True)
+            with open(C.local(tmp, rel), 'w') as fh:
+                fh.write('kept\n')
+        import io, contextlib
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            removed = ML.remove_stale(tmp, ML.managed_paths())
+        self.assertEqual(removed, [])
+        for rel in self.STRAYS:
+            self.assertTrue(os.path.isfile(C.local(tmp, rel)), rel)
+            self.assertIn('left in place (not written by this script): %s' % rel, buf.getvalue())
+
+    def test_a_stale_managed_file_is_still_removed(self):
+        tmp = self.dataset_copy()
+        stale, linked = 'literature/comparison/max_m1.md', 'designs/man_m1/man_m1_plate.png'
+        target = os.path.join(tmp, 'elsewhere.png')
+        shutil.move(C.local(tmp, linked), target); os.symlink(target, C.local(tmp, linked))
+        import io, contextlib
+        with contextlib.redirect_stdout(io.StringIO()):
+            removed = ML.remove_stale(tmp, ML.managed_paths() - {stale, linked})
+        self.assertEqual(removed, [stale])
+        self.assertFalse(os.path.exists(C.local(tmp, stale)))
+        self.assertTrue(os.path.islink(C.local(tmp, linked)) and os.path.isfile(target))      # never through a link
+        # a whole tooth folder: removed with its files only once nothing else is in it
+        folder, num = C.tooth_folder(5), 5
+        mine = {'%s/tooth_%02d.json' % (folder, num), '%s/tooth_%02d_display.glb' % (folder, num)}
+        open(C.local(tmp, folder + '/notes.txt'), 'w').close()
+        with contextlib.redirect_stdout(io.StringIO()):
+            removed = ML.remove_stale(tmp, ML.managed_paths() - mine)
+        self.assertEqual(sorted(removed), sorted(mine))
+        self.assertTrue(os.path.isfile(C.local(tmp, folder + '/notes.txt')))
+
+    def test_markers_written_any_other_way_stop_the_command(self):
+        for text in ('n = <!--generated:type-count-->16<!--/generated:type-count-->',
+                     'n = <!-- generated:Type-Count -->16<!-- /generated:Type-Count -->',
+                     'n = <!-- generated:type-count -->16<!-- / generated:type-count -->'):
+            with self.assertRaises(SystemExit, msg=text):
+                UD.update_text(text, None)
+        quoted = 'blocks sit between `<!-- generated:NAME -->` and `<!-- /generated:NAME -->`'
+        self.assertEqual(UD.update_text(quoted, None), quoted)
+
+    def test_a_crlf_document_keeps_its_block_layout(self):
+        text = 'Types:\r\n<!-- generated:type-count -->\r\nold\r\n<!-- /generated:type-count -->\r\nend\r\n'
+        want = 'Types:\r\n<!-- generated:type-count -->\r\n%d\r\n<!-- /generated:type-count -->\r\nend\r\n' % C.N_TYPES
+        self.assertEqual(UD.update_text(text, None), want)
+        lf = 'Types: <!-- generated:type-count -->x<!-- /generated:type-count -->.\n'
+        self.assertEqual(UD.update_text(lf, None), 'Types: <!-- generated:type-count -->%d<!-- /generated:type-count -->.\n' % C.N_TYPES)
+
+    def test_every_markdown_document_is_checked(self):
+        docs = [os.path.relpath(p, REPO).replace(os.sep, '/') for p in UD.documents(REPO)]
+        for rel in ('README.md', 'CONTRIBUTING.md', 'docs/METHODS.md', 'docs/DATA.md', 'generator/README.md', 'literature/form_facts.md'):
+            self.assertIn(rel, docs)
+        self.assertEqual([d for d in docs if d.startswith('docs/history/') or not d.endswith('.md')], [])
+
+    def test_third_molar_forms_are_merged_word_by_word(self):
+        saved = dict(FORMS.CHOSEN)
+        self.addCleanup(lambda: (FORMS.CHOSEN.clear(), FORMS.CHOSEN.update(saved)))
+        cases = [('Crown, one body, three canals, fused roots', 'Crown, one body, two canals, fused roots',
+                  'Crown, one body, three canals (upper) or two (lower), fused roots'),
+                 ('Crown, three canals', 'Crown, two canals', 'Crown, three canals (upper) or two (lower)'),
+                 ('Crown, three roots', 'Crown, two', 'Crown, three roots (upper) or two (lower)')]
+        for upper, lower, want in cases:
+            FORMS.CHOSEN.clear()
+            FORMS.CHOSEN.update({'max_m3': (upper, 'why'), 'man_m3': (lower, 'why')})
+            self.assertEqual(UD.b_forms_chosen(None).splitlines()[2], '| Third molars (all four) | %s | why |' % want)
 
 
 class FieldsAreDocumented(unittest.TestCase):

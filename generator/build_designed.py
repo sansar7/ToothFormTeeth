@@ -163,6 +163,21 @@ def guard_provenance(rep, key, force, what, warn_only=False):
     print('WARNING (%s%s): %s' % (what, ', --force' if force else '', why), file=sys.stderr, flush=True)
 
 
+def inside_repo(path):
+    """True if path (existing or not) is the repository or lies inside it: compared by real path, and by file identity
+    for the folders that exist, so that a symbolic link or a different case on a case-insensitive disk is no way in."""
+    out, repo = os.path.realpath(path), os.path.realpath(C.REPO)
+    if os.path.commonpath([os.path.normcase(out), os.path.normcase(repo)]) == os.path.normcase(repo):
+        return True
+    while True:
+        if os.path.exists(out) and os.path.samefile(out, repo):
+            return True
+        parent = os.path.dirname(out)
+        if parent == out:
+            return False
+        out = parent
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n\n')[0] + ' Every type is designed as a right tooth and '
                                  'mirrored for the left; the design record, plate and both levels of detail are written '
@@ -185,7 +200,7 @@ def main():
     unknown = [k for k in a.teeth if k not in TEETH.TYPES]
     if unknown:
         ap.error('unknown tooth key(s): %s (known: %s)' % (', '.join(unknown), ', '.join(TEETH.ORDER)))
-    if os.path.abspath(a.out).startswith(os.path.join(C.REPO, '')) or os.path.abspath(a.out) == C.REPO:
+    if inside_repo(a.out):
         ap.error('--out must be outside the repository (%s)' % C.REPO)
     keys = a.teeth or list(TEETH.ORDER)
     if a.records_only:

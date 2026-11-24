@@ -4,9 +4,9 @@
     python3 -B generator/verify_designed.py --dataset REPO_DIR [--detail DIR] [--relief] [--json OUT]
 
 --src reads a build folder as build_designed.py writes it (<key>/<key>_design.json, tooth_NN_<level>.glb).
---dataset reads the dataset's layout instead (designs/<key>/ and teeth/NN_<name>/); the detail files may sit in
-the tooth folders or, with --detail, in another folder with the same teeth/ layout, such as an unpacked release
-archive.
+--dataset reads the dataset's layout instead (designs/<key>/ and teeth/NN_<name>/). It needs every model, display
+and detail, and stops before any check if one is missing: the detail models are not in the repository, so unpack
+the detail release archive into the tooth folders or give the folder it was unpacked into with --detail.
 
 Checks, for each tooth type (the mesh, thickness, mirror and relief checks read the model files themselves; the
 dimension, form and canal checks use the measurements that measure.py recorded in each design record, and the
@@ -29,8 +29,7 @@ open-edge count is the builder's closure report):
   materials    the material block is attached to the model file
   occlusal     premolars and molars: the fine relief of the occlusal table (grooves, pits, wrinkling) is
                between 0.75 and 1.6 times that of the mandibular first molar, the approved reference
-  checksums    with --dataset only: every model file present (the display models, and the detail models where
-               they are found) matches SHA256SUMS
+  checksums    with --dataset only: every model file (display and detail) matches SHA256SUMS
 With --relief each type is also built twice at 0.1 mm, with and without its seeded irregularity, and the
 difference is measured on each layer. Prints a table and writes verification.json: to --json, or by default to
 <src>/comparison/verification.json for a build (make_library.py copies it from there) and nowhere for a
@@ -365,7 +364,7 @@ def main():
     where = ap.add_mutually_exclusive_group(required=True)
     where.add_argument('--src', help='build folder written by build_designed.py')
     where.add_argument('--dataset', help='the dataset (the repository folder)')
-    ap.add_argument('--detail', help='with --dataset: folder the detail release archive was unpacked into, if not the dataset')
+    ap.add_argument('--detail', help='with --dataset: folder the detail release archive was unpacked into, if not the dataset (the full check needs the detail models)')
     ap.add_argument('--relief', action='store_true', help='also measure the seeded irregularity of each layer (builds every type twice at 0.1 mm; minutes)')
     ap.add_argument('--json', help='write the result here (default: BUILD_DIR/comparison/verification.json with --src; not written with --dataset)')
     a = ap.parse_args()
