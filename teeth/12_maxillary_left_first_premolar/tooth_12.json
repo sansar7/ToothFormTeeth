@@ -1,0 +1,169 @@
+{
+ "name": "Maxillary left first premolar",
+ "tooth_type": "Maxillary first premolar",
+ "type_key": "max_pm1",
+ "universal": 12,
+ "fdi": 24,
+ "palmer": "UL4",
+ "arch": "upper",
+ "side": "left",
+ "designed_as": "mirror image of the right tooth of the same type (#5)",
+ "mirror_of": 5,
+ "mesial_axis": "-X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_12_display.glb",
+  "detail": "tooth_12_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 385000,
+   "dentin": 510248,
+   "pulp": 86392,
+   "surface": 529196
+  },
+  "display": {
+   "enamel": 95908,
+   "dentin": 127464,
+   "pulp": 21608,
+   "surface": 132184
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 8.619,
+  "root_length": 13.669,
+  "buccal_root_length": 13.669,
+  "palatal_root_length": 12.871,
+  "overall_length": 22.288,
+  "crown_md": 7.047,
+  "crown_fl": 9.104,
+  "cervix_md": 4.813,
+  "cervix_fl": 8.216,
+  "cej_curve_mesial": 1.041,
+  "cej_curve_distal": 0.339
+ },
+ "volumes_mm3": {
+  "enamel": 159.463,
+  "dentin": 405.887,
+  "pulp": 18.327,
+  "tooth": 583.677
+ },
+ "areas_mm2": {
+  "enamel_surface": 213.276,
+  "enamel_dentin_junction": 126.037,
+  "root_surface": 265.752,
+  "pulp_surface": 79.231
+ },
+ "form_designed": "Two cusps, mesial developmental depression, two roots dividing in the middle third, two canals",
+ "form_chosen_where_teeth_vary": {
+  "form": "Two roots (buccal and palatal) dividing in the middle third, two canals",
+  "why": "The commonest form in most samples (53–66% two-rooted outside East Asian samples) and the textbook form"
+ },
+ "development_ages": {
+  "first_calcification": "1½–1¾ years",
+  "crown_completed": "5–6 years",
+  "eruption": "10–11 years",
+  "root_completed": "12–13 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "An angular two-cusp crown: a taller buccal cusp, a mesial marginal groove and a characteristic mesial crown-root concavity.",
+  "summary_source_ids": [
+   "unmc-tooth-identification",
+   "Wheeler9_MaxPM",
+   "Woelfel_MaxTypeTraits",
+   "Woelfel_MandTypeTraits",
+   "magne-posterior"
+  ],
+  "morphology": [
+   {
+    "title": "Cusp asymmetry",
+    "text": "The buccal cusp is usually taller and bulkier than the palatal cusp. Its mesial cusp ridge is often longer than its distal ridge, placing the buccal tip distally—a useful contrast with the canine.",
+    "source_ids": [
+     "Wheeler9_MaxPM",
+     "Woelfel_MaxTypeTraits",
+     "unmc-tooth-identification"
+    ]
+   },
+   {
+    "title": "Occlusal architecture",
+    "text": "The outline is broadly hexagonal and wider buccolingually than mesiodistally. A long central groove links mesial and distal fossae; opposing triangular ridges form a transverse ridge.",
+    "source_ids": [
+     "Woelfel_MaxTypeTraits",
+     "AnatOrofacial7_Premolars",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Mesial signature",
+    "text": "A developmental groove crosses the mesial marginal ridge. A mesial concavity continues toward the cervical region and root, an important feature when understanding proximal contour.",
+    "source_ids": [
+     "unmc-tooth-identification",
+     "Woelfel_MandTypeTraits",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Roots",
+    "text": "One-rooted and two-rooted forms are both common; a third root is uncommon. Two main canals can occur within either a single root or two roots.",
+    "source_ids": [
+     "ahmad-premolar-2016",
+     "Kfir2020",
+     "AhmedDummer_ToothRootCanal"
+    ]
+   }
+  ],
+  "source_ids": [
+   "AhmedDummer_ToothRootCanal",
+   "AnatOrofacial7_Premolars",
+   "Kfir2020",
+   "Wheeler9_MaxPM",
+   "Woelfel_MandTypeTraits",
+   "Woelfel_MaxTypeTraits",
+   "ahmad-premolar-2016",
+   "magne-posterior",
+   "unmc-tooth-identification"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "Two principal canals, buccal and palatal, are common. They may stay separate or merge. Root number alone does not establish canal number.",
+  "typical_canals": "Usually 2 main canals",
+  "configurations": [
+   {
+    "label": "Two root canals",
+    "percentage": "86.6%",
+    "detail": "Weighted average in the 2016 review (11,299 teeth across the reviewed anatomic material). Methods and populations varied.",
+    "source_ids": [
+     "ahmad-premolar-2016"
+    ]
+   },
+   {
+    "label": "Type IV: two separate canals, two exits",
+    "percentage": "64.8%",
+    "detail": "Configuration estimate from the same review. This overlaps the two-canal category above and must not be added to it.",
+    "source_ids": [
+     "ahmad-premolar-2016"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "One- and three-canal variants occur. An apparently single root must not be used to exclude a palatal canal."
+  ],
+  "source_ids": [
+   "ahmad-premolar-2016"
+  ]
+ },
+ "design_record": "../../designs/max_pm1/max_pm1_design.json",
+ "plate": "../../designs/max_pm1/max_pm1_plate.png",
+ "comparison": "../../literature/comparison/max_pm1.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

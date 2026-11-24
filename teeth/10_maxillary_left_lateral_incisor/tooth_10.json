@@ -1,0 +1,144 @@
+{
+ "name": "Maxillary left lateral incisor",
+ "tooth_type": "Maxillary lateral incisor",
+ "type_key": "max_lateral",
+ "universal": 10,
+ "fdi": 22,
+ "palmer": "UL2",
+ "arch": "upper",
+ "side": "left",
+ "designed_as": "mirror image of the right tooth of the same type (#7)",
+ "mirror_of": 7,
+ "mesial_axis": "-X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_10_display.glb",
+  "detail": "tooth_10_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 270152,
+   "dentin": 353812,
+   "pulp": 49900,
+   "surface": 358212
+  },
+  "display": {
+   "enamel": 67064,
+   "dentin": 88268,
+   "pulp": 12408,
+   "surface": 89464
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 9.479,
+  "root_length": 13.211,
+  "overall_length": 22.691,
+  "crown_md": 6.623,
+  "crown_fl": 6.194,
+  "cervix_md": 4.968,
+  "cervix_fl": 5.406,
+  "cej_curve_mesial": 2.853,
+  "cej_curve_distal": 1.894
+ },
+ "volumes_mm3": {
+  "enamel": 70.658,
+  "dentin": 258.714,
+  "pulp": 10.319,
+  "tooth": 339.69
+ },
+ "areas_mm2": {
+  "enamel_surface": 142.551,
+  "enamel_dentin_junction": 93.977,
+  "root_surface": 176.772,
+  "pulp_surface": 46.783
+ },
+ "form_designed": "Rounder incisal angles, deeper lingual fossa with a small pit, slender root that leans distally",
+ "form_chosen_where_teeth_vary": null,
+ "development_ages": {
+  "first_calcification": "10–12 months",
+  "crown_completed": "4–5 years",
+  "eruption": "8–9 years",
+  "root_completed": "11 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A smaller, rounder companion to the central incisor, with more pronounced palatal relief and considerable natural variation.",
+  "summary_source_ids": [
+   "Grawish2017",
+   "fekonja-2022",
+   "magne-anterior",
+   "unmc-tooth-identification"
+  ],
+  "morphology": [
+   {
+    "title": "Facial silhouette",
+    "text": "Usually narrower and more rounded than the central incisor. Both incisal angles are softer, especially the distal corner; the distal contact lies more cervically than the mesial contact.",
+    "source_ids": [
+     "Grawish2017",
+     "magne-anterior"
+    ]
+   },
+   {
+    "title": "Palatal anatomy",
+    "text": "The cingulum and marginal ridges may be prominent around a deeper palatal fossa. A palatal pit or developmental groove may occur near the cingulum.",
+    "source_ids": [
+     "Grawish2017",
+     "unmc-tooth-identification",
+     "fekonja-2022",
+     "LozanoGonzalez2025"
+    ]
+   },
+   {
+    "title": "Variation",
+    "text": "Peg-shaped forms, small crowns and congenital absence occur. Dens invaginatus and a groove extending from the palatal crown onto the root can change the internal or periodontal anatomy.",
+    "source_ids": [
+     "fekonja-2022",
+     "Li2025_DensInvaginatus",
+     "LozanoGonzalez2025",
+     "magne-anterior"
+    ]
+   }
+  ],
+  "source_ids": [
+   "Grawish2017",
+   "Li2025_DensInvaginatus",
+   "LozanoGonzalez2025",
+   "fekonja-2022",
+   "magne-anterior",
+   "unmc-tooth-identification"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "The usual pattern is one root and one main canal. Developmental anomalies deserve separate evaluation because their spaces may not follow this pattern.",
+  "typical_canals": "Usually 1 main canal",
+  "configurations": [
+   {
+    "label": "Type I: one continuous main canal",
+    "percentage": ">97%",
+    "detail": "Pooled result for this maxillary anterior tooth class in the Asian-population review; normal-anatomy prevalence does not characterize teeth with dens invaginatus.",
+    "source_ids": [
+     "usha-2021"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "A palatal invagination or radicular groove should not be interpreted as a routine extra canal. The 3D teaching form does not depict every developmental anomaly."
+  ],
+  "source_ids": [
+   "usha-2021"
+  ]
+ },
+ "design_record": "../../designs/max_lateral/max_lateral_design.json",
+ "plate": "../../designs/max_lateral/max_lateral_plate.png",
+ "comparison": "../../literature/comparison/max_lateral.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

@@ -1,0 +1,2099 @@
+{
+ "meta": {
+  "compiled": "2026-11-18",
+  "scope": "Recorded dimensions and morphology of four permanent anterior teeth for comparison with procedurally designed (typodont-like) models. Values are copied as reported; 'read': false sources were seen only as quotations in search results or other secondary text and are not verified.",
+  "conventions": "Lengths mm, volumes mm3, areas mm2, angles degrees (_deg), prevalences percent (_pct). 'spread' gives SD, range or CI as reported. Textbook tables (Wheeler) are idealised averages; cast and CBCT values are clinical or radiographic and are not directly comparable with anatomic crown measures."
+ },
+ "sources": {
+  "Grawish2017": {
+   "citation": "Grawish ME, Grawish LM, Grawish HM. Permanent maxillary and mandibular incisors. In: Helvacioglu Kivanc B, editor. Dental Anatomy. IntechOpen; 2018.",
+   "link": "https://doi.org/10.5772/intechopen.69542",
+   "how": "open-access book chapter, read (uncited measurement tables carrying the standard Wheeler's values)",
+   "read": true,
+   "kind": "book chapter"
+  },
+  "Wheeler9_MandIncisors": {
+   "citation": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. Chapter 7, The Permanent Mandibular Incisors.",
+   "link": "",
+   "how": "textbook chapter as reproduced in a secondary online copy, read in part (introductory text only)",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Versiani2018_RootCanalAnatomy": {
+   "citation": "Endodontics: Principles and Practice (edition, editors and year not recorded). Chapter 12, Root Canal Anatomy; Tables 12.1 and 12.2, adapted from Versiani MA et al. 2018.",
+   "link": "",
+   "how": "textbook chapter as reproduced in a secondary online copy, read (Tables 12.1 and 12.2)",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Aldawla2019": {
+   "citation": "Aldawla MA, Mufadhal AA, Madfa AA. External and internal anatomy of mandibular permanent incisors. In: Akarslan Z, Bourzgui F, editors. Human Teeth - Key Skills and Clinical Illustrations. IntechOpen; 2020.",
+   "link": "https://doi.org/10.5772/intechopen.84636",
+   "how": "open-access book chapter (review), read; several values are secondary citations of original studies",
+   "read": true,
+   "kind": "book chapter"
+  },
+  "Canines_StudySite": {
+   "citation": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. And: Scheid RC, Weiss G. Woelfel's Dental Anatomy. 8th ed. Lippincott Williams & Wilkins; 2012. Chapters on the canines.",
+   "link": "",
+   "how": "textbook content as summarised on a secondary study website, read",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Magne2003_ante": {
+   "citation": "Magne P, Gallucci GO, Belser UC. Anatomic crown width/length ratios of unworn and worn maxillary teeth in white subjects. J Prosthet Dent. 2003;89(5):453-461.",
+   "link": "https://doi.org/10.1016/S0022-3913(03)00125-2",
+   "how": "abstract and full text, read (Table I unreadable; only ranges in the text used)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "ZylfiuLatifi2026": {
+   "citation": "Zylfiu-Latifi B, Meštrović S, Dumančić J, Sejdiu-Abazi M, Mustafa F. Tooth crown dimensions among Angle occlusion classes in Kosovar adolescents. Acta Stomatol Croat. 2026;60(3):289-301.",
+   "link": "https://doi.org/10.15644/asc60/3/3",
+   "how": "full text, read (Tables 2-4, Class I group)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Cho2010": {
+   "citation": "Cho YW, Cho JH, Lee KB. A study on enamel thickness of maxillary incisors using X-ray micro computed tomography. J Korean Acad Prosthodont. 2010;48(4):301-307.",
+   "link": "https://doi.org/10.4047/jkap.2010.48.4.301",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Pahlevan2014": {
+   "citation": "Pahlevan A, Mirzaee M, Yassine E, Ranjbar Omrany L, Hasani Tabatabaee M, Kermanshah H, et al. Enamel thickness after preparation of tooth for porcelain laminate. J Dent (Tehran). 2014;11(4):428-432.",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4283744/",
+   "how": "full text, read (results list; tooth attribution inferred from list order)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Pei2025": {
+   "citation": "Pei Y, Jia L, Gao J. Three-dimensional mapping of the enamel thickness on the labial surface of maxillary and mandibular incisors. J Prosthet Dent. 2026;135(2):363-370.",
+   "link": "https://doi.org/10.1016/j.prosdent.2025.04.001",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Konstantinidou2023": {
+   "citation": "Konstantinidou E, Araujo E, McCray J, Ueno H, Schneider PP, Foley PF. Evaluation of enamel thickness of mandibular incisors. Dental Press J Orthod. 2023;28(2):e2321149.",
+   "link": "https://doi.org/10.1590/2177-6709.28.2.e2321149.oar",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Iplinsky2024": {
+   "citation": "Iplinsky NT, Gandini LG Jr, Gandini AS, Bagatini AT, Oliveira PHJ, Silva PCHD, et al. Radiographic evaluation of enamel thickness of permanent teeth: relevance and applicability. Dental Press J Orthod. 2024;29(3):e242422.",
+   "link": "https://doi.org/10.1590/2177-6709.29.3.e242422.oar",
+   "how": "full text, read (Table 1)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "GonzalezGarcia2025": {
+   "citation": "González-García E, Balut-Chahin N, Rojo-Arce CD, Corona MEJ, Cruz-Hervert LP, Retrouvey JM. Assessing enamel thickness to estimate interproximal reduction: a CBCT-based study. Clin Exp Dent Res. 2025;11(1):e70083.",
+   "link": "https://doi.org/10.1002/cre2.70083",
+   "how": "full text, read (Table 1)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Kailasam2021": {
+   "citation": "Kailasam V, Rangarajan H, Easwaran HN, Muthu MS. Proximal enamel thickness of the permanent teeth: a systematic review and meta-analysis. Am J Orthod Dentofacial Orthop. 2021;160(6):793-804.e3.",
+   "link": "https://doi.org/10.1016/j.ajodo.2021.05.007",
+   "how": "abstract, read; per-tooth pooled values only as quoted in another publication (GonzalezGarcia2025)",
+   "read": true,
+   "kind": "review article"
+  },
+  "Buti2017": {
+   "citation": "Buti L, Le Cabec A, Panetta D, Tripodi M, Salvadori PA, Hublin JJ, et al. 3D enamel thickness in Neandertal and modern human permanent canines. J Hum Evol. 2017;113:162-172.",
+   "link": "https://doi.org/10.1016/j.jhevol.2017.08.009",
+   "how": "full text, read (Tables 2-3, recent modern human group)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Wu2000_ante": {
+   "citation": "Wu MK, R'oris A, Barkis D, Wesselink PR. Prevalence and extent of long oval canals in the apical third. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2000;89(6):739-743.",
+   "link": "https://doi.org/10.1067/moe.2000.106344",
+   "how": "abstract, read; per-tooth diameter table not available (values only where quoted by another source)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Leoni2014": {
+   "citation": "Leoni GB, Versiani MA, Pécora JD, Damião de Sousa-Neto M. Micro-computed tomographic analysis of the root canal morphology of mandibular incisors. J Endod. 2014;40(5):710-716.",
+   "link": "https://doi.org/10.1016/j.joen.2013.09.003",
+   "how": "abstract and a secondary online summary, read (tables were images)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Lima2020": {
+   "citation": "Lima CO, Magalhães LTA, Marceliano-Alves MF, de Oliveira PY, Lacerda MFLS. Internal lower incisor morphology revealed by computerized microtomography. Acta Odontol Latinoam. 2020;33(1):33-37.",
+   "link": "https://doi.org/10.54589/aol.33/1/033",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Krishnan2024": {
+   "citation": "Krishnan G, E SM, Rangappa A, Rangaswamy V, Murthy CS, Kumar N N. Radicular dentin thickness and root canal morphology of mandibular incisors in Indian subpopulation using cone beam computed tomography. Cureus. 2024;16(11):e73355.",
+   "link": "https://doi.org/10.7759/cureus.73355",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "MarcelianoAlves2018": {
+   "citation": "Marceliano-Alves MF, de Lima CO, Augusto CM, Almeida Barbosa AF, Vieira Bruno AM, Rosa AM, et al. The internal root canal morphology of single-rooted mandibular canines revealed by micro-computed tomography. J Conserv Dent. 2018;21(6):588-591.",
+   "link": "https://doi.org/10.4103/JCD.JCD_313_18",
+   "how": "full text, read (Table 1 was an image)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Versiani2013_Canines": {
+   "citation": "Versiani MA, Pécora JD, Sousa-Neto MD. Microcomputed tomography analysis of the root canal morphology of single-rooted mandibular canines. Int Endod J. 2013;46(9):800-807.",
+   "link": "https://doi.org/10.1111/iej.12061",
+   "how": "secondary online summary of the paper, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Versiani2011_TwoRootedCanines": {
+   "citation": "Versiani MA, Pécora JD, Sousa-Neto MD. The anatomy of two-rooted mandibular canines determined using micro-computed tomography. Int Endod J. 2011;44(7):682-687.",
+   "link": "https://doi.org/10.1111/j.1365-2591.2011.01879.x",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Amardeep2014_ante": {
+   "citation": "Somalinga Amardeep N, Raghu S, Natanasabapathy V. Root canal morphology of permanent maxillary and mandibular canines in Indian population using cone beam computed tomography. Anat Res Int. 2014;2014:731859.",
+   "link": "https://doi.org/10.1155/2014/731859",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "AriliOzturk2024": {
+   "citation": "Arılı-Öztürk E, Büyükgöze-Dindar M. Evaluation of radicular dentin thickness in maxillary and mandibular central incisor, canine, and premolar teeth. Cureus. 2024;16(3):e56974.",
+   "link": "https://doi.org/10.7759/cureus.56974",
+   "how": "full text, read (Table 1)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Kumar2024": {
+   "citation": "Kumar SM, Pandiar D, Poothakulath Krishnan R, Ramadoss R. Estimation of tooth dimensions and golden divine ratio in extracted human permanent maxillary and mandibular canines in a cohort of Tamil ethnicity. Cureus. 2024;16(2):e54854.",
+   "link": "https://doi.org/10.7759/cureus.54854",
+   "how": "full text, read (Table 1)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Lee2007": {
+   "citation": "Lee MM, Rasimick BJ, Turner AM, Shah RP, Musikant BL, Deutsch AS. Morphological measurements of anatomic landmarks in pulp chambers of human anterior teeth. J Endod. 2007;33(2):129-131.",
+   "link": "https://doi.org/10.1016/j.joen.2006.08.016",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Kohok2025_ante": {
+   "citation": "Kohok MA, Mandwe A, Bhardwaj A, Wahjuningrum DA, Arora S, Diah D, et al. CBCT based three dimensional odontometric mapping of maxillary anterior teeth in an Indian cohort to guide precision endodontic access cavity preparation. Sci Rep. 2025;15(1):38678.",
+   "link": "https://doi.org/10.1038/s41598-025-21978-4",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Wang2022_ante": {
+   "citation": "Wang XM, Ma LZ, Yan MF, Zheng J, Wang M, Hui X. The variation in crown-root morphology of anterior teeth assessed with cone-beam computed tomography. Dental Press J Orthod. 2022;27(1):e222079.",
+   "link": "https://doi.org/10.1590/2177-6709.27.1.e222079.oar",
+   "how": "full text, read (Table 3)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Sen2024": {
+   "citation": "Sen S, Singh R, Majumder S, Tzudir N, Chakraborty S, Sharma M, et al. Three-dimensional assessment of collum angle in different sagittal malocclusions: a cross-sectional study. Cureus. 2024;16(9):e70418.",
+   "link": "https://doi.org/10.7759/cureus.70418",
+   "how": "full text, read (Table 2, Class I group)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Jepsen1963_ante": {
+   "citation": "Jepsen A. Root surface measurement and a method for X-ray determination of root surface area. Acta Odontol Scand. 1963;21(1):35-46.",
+   "link": "https://doi.org/10.3109/00016356309019777",
+   "how": "scanned full text, read (Table II via OCR; only means and consistent SDs used)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Limsiriwong2024": {
+   "citation": "Limsiriwong S, Kamoltham K, Charoenpong H, Insawak R, Veerawattanatigul A. Comparison of anterior maxillary root surface areas in patients with normal overjet and large overjet using cone beam computed tomography. Thai J Orthod. 2024;14(1):13-20.",
+   "link": "https://he01.tci-thaijo.org/index.php/THAIORTHO/article/view/264604",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Kazmi2019": {
+   "citation": "Kazmi S, Mânica S, Revie G, Shepherd S, Hector M. Age estimation using canine pulp volumes in adults: a CBCT image analysis. Int J Legal Med. 2019;133(6):1967-1976.",
+   "link": "https://doi.org/10.1007/s00414-019-02147-5",
+   "how": "full text, read (Tables 3-4)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Wolf2024": {
+   "citation": "Wolf TG, Rempapi T, Schumann S, Campus G, Spagnuolo G, Armogida NG, et al. Micro-computed tomographic analysis of the morphology of maxillary lateral incisors. Clin Oral Investig. 2024;28(6):335.",
+   "link": "https://doi.org/10.1007/s00784-024-05727-x",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "LozanoGonzalez2025": {
+   "citation": "González OL, Salas Orozco MF, Marín NP, Abbott PV, Garcia-Font M, Sans FA. Prevalence of palatal grooves on maxillary anterior teeth using cone-beam computed tomography: a systematic review and meta-analysis. J Endod. 2026;52(1):14-23.e3.",
+   "link": "https://doi.org/10.1016/j.joen.2025.07.002",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "review article"
+  },
+  "Aljuailan2023": {
+   "citation": "Aljuailan AI, Aljuailan R, Gaikwad RN, Kolarkodi SH, Alamri NR. Prevalence of palatogingival groove affecting maxillary anterior teeth in Saudi subpopulation: a cone-beam computed tomographic study with literature review. Saudi Dent J. 2023;35(8):1039-1047.",
+   "link": "https://doi.org/10.1016/j.sdentj.2023.09.002",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Lekshmi2022": {
+   "citation": "Lekshmi MS, Sharma S, Gupta SR, Sharma S, Kumar V, Chawla A, et al. Prevalence and radiological characteristics of palatogingival groove: a retrospective cone-beam computed tomography study in an Indian cohort. J Conserv Dent. 2021;24(4):359-363.",
+   "link": "https://doi.org/10.4103/jcd.jcd_36_21",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "MLIA_CBCT2016": {
+   "citation": "AlRushaid S, Chandhoke T, Utreja A, Tadinada A, Allareddy V, Uribe F. Three-dimensional evaluation of root dimensions and alveolar ridge width of maxillary lateral incisors in patients with unilateral agenesis. Prog Orthod. 2016;17(1):30.",
+   "link": "https://doi.org/10.1186/s40510-016-0144-y",
+   "how": "full text, read (tables not in the extracted text; only values stated in the discussion used)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "MazziChaves2020": {
+   "citation": "Mazzi-Chaves JF, Silva-Sousa YTC, Leoni GB, Silva-Sousa AC, Estrela L, Estrela C, et al. Micro-computed tomographic assessment of the variability and morphological features of root canal system and their ramifications. J Appl Oral Sci. 2020;28:e20190393.",
+   "link": "https://doi.org/10.1590/1678-7757-2019-0393",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Li2025_DensInvaginatus": {
+   "citation": "Li M, Wu Z, Duan S, Zuo Y. Type IIIb dens invaginatus in a maxillary second molar and its microscopic anatomical features: a case report. BMC Oral Health. 2025;26(1):18.",
+   "link": "https://doi.org/10.1186/s12903-025-07390-4",
+   "how": "abstract, read (background statement only)",
+   "read": true,
+   "kind": "journal article"
+  }
+ },
+ "teeth": {
+  "max_lateral": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 9.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook average table (Table 4; Wheeler's values), cervicoincisal crown length."
+    },
+    {
+     "key": "root_length",
+     "value": 13.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook average table (Wheeler's values)."
+    },
+    {
+     "key": "crown_md",
+     "value": 6.5,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "MD diameter at contact areas, textbook table."
+    },
+    {
+     "key": "cervix_md",
+     "value": 5.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "MD diameter at cervical line, textbook table."
+    },
+    {
+     "key": "crown_fl",
+     "value": 6.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Labiopalatal diameter at crest of curvature, textbook table."
+    },
+    {
+     "key": "cervix_fl",
+     "value": 5.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Labiopalatal diameter at cervical line, textbook table."
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 3.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Curvature of cervical line, mesial, textbook table."
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 2.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Curvature of cervical line, distal, textbook table."
+    },
+    {
+     "key": "crown_to_root_ratio",
+     "value": 1.44,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Derived here: 13.0 / 9.0 from the textbook table (not stated in the source)."
+    },
+    {
+     "key": "overall_length",
+     "value": 22.5,
+     "spread": "17.7-28.9",
+     "source": "Versiani2018_RootCanalAnatomy",
+     "note": "Table 12.1 (adapted from Versiani 2018); these lengths match values usually attributed to Woelfel's measured teeth, but the chapter credits Versiani."
+    },
+    {
+     "key": "root_length",
+     "value": 13.4,
+     "spread": "9.6-19.4",
+     "source": "Versiani2018_RootCanalAnatomy",
+     "note": "Table 12.1."
+    },
+    {
+     "key": "crown_md",
+     "value": 7.2,
+     "spread": "7.07-7.38 (range of unworn and worn subgroup means)",
+     "source": "Magne2003_ante",
+     "note": "Widest MD crown width on standardized photos of 41 extracted maxillary laterals, white subjects; value 7.2 is the midpoint of the two subgroup means given in the abstract."
+    },
+    {
+     "key": "crown_length",
+     "value": 9.45,
+     "spread": "9.34-9.55 (range of worn and unworn subgroup means)",
+     "source": "Magne2003_ante",
+     "note": "Anatomic crown length (longest incisocervical distance) on extracted teeth; 9.45 is the midpoint of the reported subgroup range; wear did not change L for laterals."
+    },
+    {
+     "key": "crown_width_length_ratio_unworn_pct",
+     "value": 73,
+     "spread": "",
+     "source": "Magne2003_ante",
+     "note": "Anatomic crown width/length ratio, unworn laterals (lowest group together with unworn canines)."
+    },
+    {
+     "key": "crown_width_length_ratio_worn_pct",
+     "value": 79,
+     "spread": "",
+     "source": "Magne2003_ante",
+     "note": "Worn laterals."
+    },
+    {
+     "key": "crown_md",
+     "value": 7.0,
+     "spread": "SD 0.62",
+     "source": "ZylfiuLatifi2026",
+     "note": "Dental casts, digital caliper, Kosovar adolescents 13-19 y, Angle Class I group n=212 (tooth 12)."
+    },
+    {
+     "key": "crown_fl",
+     "value": 6.56,
+     "spread": "SD 0.54",
+     "source": "ZylfiuLatifi2026",
+     "note": "Buccolingual on casts, Class I n=212."
+    },
+    {
+     "key": "clinical_crown_height_casts",
+     "value": 7.35,
+     "spread": "SD 0.77",
+     "source": "ZylfiuLatifi2026",
+     "note": "Cervico-incisal dimension on casts (to gingival margin), so a clinical, not anatomic, crown height."
+    },
+    {
+     "key": "enamel_labial_1mm",
+     "value": 0.3,
+     "spread": "SD 0.01",
+     "source": "Cho2010",
+     "note": "Labial enamel 1 mm above CEJ, micro-CT, 11 maxillary laterals, Korean."
+    },
+    {
+     "key": "enamel_labial_3mm",
+     "value": 0.55,
+     "spread": "SD 0.03",
+     "source": "Cho2010",
+     "note": "3 mm above CEJ, micro-CT, n=11."
+    },
+    {
+     "key": "enamel_labial_5mm",
+     "value": 0.8,
+     "spread": "SD 0.02",
+     "source": "Cho2010",
+     "note": "5 mm above CEJ, micro-CT, n=11."
+    },
+    {
+     "key": "enamel_labial_cervical_third",
+     "value": 0.367,
+     "spread": "SD 0.1325",
+     "source": "Pahlevan2014",
+     "note": "Midline cross-section, stereomicroscope, 10 extracted laterals (Iran); value assigned to laterals by list order. Minimum recorded 0.235 mm in the cervical third."
+    },
+    {
+     "key": "enamel_labial_middle_third",
+     "value": 0.63,
+     "spread": "SD 0.160",
+     "source": "Pahlevan2014",
+     "note": "As above."
+    },
+    {
+     "key": "enamel_labial_incisal_third",
+     "value": 0.925,
+     "spread": "SD 0.205",
+     "source": "Pahlevan2014",
+     "note": "As above; maximum recorded 1.22 mm."
+    },
+    {
+     "key": "enamel_labial_range",
+     "value": 0.665,
+     "spread": "0.346-0.984",
+     "source": "Pei2025",
+     "note": "Range over 9 labial segments, micro-CT, 20 maxillary laterals; value is the midpoint of the range, not a reported mean."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 0.7,
+     "spread": "SD 0.07",
+     "source": "Iplinsky2024",
+     "note": "Periapical and bitewing radiographs, 34 Brazilian subjects 13-24 y, magnification-corrected."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 0.79,
+     "spread": "SD 0.07",
+     "source": "Iplinsky2024",
+     "note": "As above."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 1.07,
+     "spread": "SD 0.24",
+     "source": "GonzalezGarcia2025",
+     "note": "CBCT 0.3 mm voxel, middle third, upper right lateral, n=95, Mexican adults 18-35 y. Thicker than micro-CT and radiographic values; resolution likely inflates it."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 1.05,
+     "spread": "SD 0.25",
+     "source": "GonzalezGarcia2025",
+     "note": "As above, upper right lateral."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 1.06,
+     "spread": "SD 0.21",
+     "source": "GonzalezGarcia2025",
+     "note": "Upper left lateral, n=93."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 1.01,
+     "spread": "SD 0.30",
+     "source": "GonzalezGarcia2025",
+     "note": "Upper left lateral."
+    },
+    {
+     "key": "edge_to_pulp_roof",
+     "value": 4.52,
+     "spread": "SD 1.399",
+     "source": "Kohok2025_ante",
+     "note": "Incisal edge to pulp chamber roof, sagittal CBCT 0.4 mm voxel, 200 laterals, Indian adults 18-25 y."
+    },
+    {
+     "key": "central_fossa_to_pulp_roof",
+     "value": 2.86,
+     "spread": "SD 0.597",
+     "source": "Kohok2025_ante",
+     "note": "Lingual central fossa to pulp chamber roof, same sample."
+    },
+    {
+     "key": "central_fossa_to_cingulum",
+     "value": 3.41,
+     "spread": "SD 0.807",
+     "source": "Kohok2025_ante",
+     "note": "Same sample."
+    },
+    {
+     "key": "lingual_surface_to_pulp_chamber",
+     "value": 5.0,
+     "spread": "SD 0.4",
+     "source": "Lee2007",
+     "note": "Distance C: lingual surface (midpoint cusp tip to lingual CEJ) to pulp chamber (midpoint of labial-lingual CEJ), radiographs of 100 extracted laterals."
+    },
+    {
+     "key": "collum_angle_deg",
+     "value": -5.67,
+     "spread": "SD 5.74",
+     "source": "Wang2022_ante",
+     "note": "CBCT, 200 Han Chinese adults 18-40 y, skeletal Class I; negative means root apex labial to the crown-axis extension."
+    },
+    {
+     "key": "labial_surface_angle_deg",
+     "value": 15.92,
+     "spread": "SD 3.50",
+     "source": "Wang2022_ante",
+     "note": "Angle between labial tangent at bracket site and crown long axis."
+    },
+    {
+     "key": "collum_angle_deg",
+     "value": 4.8,
+     "spread": "SD 1.4",
+     "source": "Sen2024",
+     "note": "CBCT, Indian Class I group n=20, 180 minus angle between crown and root axes; no sign convention given, so it disagrees in sign with Wang2022."
+    },
+    {
+     "key": "root_surface_area_mm2",
+     "value": 179,
+     "spread": "",
+     "source": "Jepsen1963_ante",
+     "note": "Membrane technique on extracted teeth (Denmark); smallest maxillary value. SD unreadable in the scan."
+    },
+    {
+     "key": "root_surface_area_mm2",
+     "value": 181,
+     "spread": "",
+     "source": "Limsiriwong2024",
+     "note": "CBCT 3D models (Mimics/3-Matic), normal-overjet group n=12, Thai."
+    },
+    {
+     "key": "vertucci_type1_pct",
+     "value": 80.0,
+     "spread": "",
+     "source": "Wolf2024",
+     "note": "Micro-CT, 110 laterals, Swiss-German; 1-1-2/2 (Ve V) 7.3%, 1-2-1/1 (Ve III) 6.4%, 2-1-1/1 (Ve II) 1.8%, 1-1-1/2 1.8%."
+    },
+    {
+     "key": "two_foramina_pct",
+     "value": 9.1,
+     "spread": "",
+     "source": "Wolf2024",
+     "note": "One physiological foramen 89.1%, two 9.1%, three 1.8%; no accessory canals in 72.7%."
+    },
+    {
+     "key": "palatogingival_groove_pct",
+     "value": 4.2,
+     "spread": "",
+     "source": "Lekshmi2022",
+     "note": "CBCT, Indian cohort, 9 of 212 laterals."
+    },
+    {
+     "key": "palatogingival_groove_pct",
+     "value": 2.77,
+     "spread": "",
+     "source": "Aljuailan2023",
+     "note": "CBCT, Saudi, 509 scans; 25 laterals affected."
+    },
+    {
+     "key": "palatogingival_groove_pct",
+     "value": 16.92,
+     "spread": "",
+     "source": "LozanoGonzalez2025",
+     "note": "Meta-analysis of 8 CBCT studies; abstract gives 16.92% for laterals versus pooled 1.5% for all anterior teeth; the denominator for the lateral figure is unclear and it is far above single-study values."
+    },
+    {
+     "key": "crown_md_incisal_edge_cbct",
+     "value": 6.2,
+     "spread": "",
+     "source": "MLIA_CBCT2016",
+     "note": "Control (non-agenesis) group, n=15, CBCT axial section at incisal edge level; mid-crown control width about 7.0 (MLIA mean 5.5 stated as 1.5 mm less)."
+    }
+   ],
+   "morphology": [
+    {
+     "fact": "A palatal (lingual) pit often occurs near the palatocervical groove and is a potential caries site.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The cingulum and marginal ridges are more prominent than on the maxillary central incisor.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The mesial contact lies at the junction of the middle and incisal thirds; the distal contact lies in the middle third.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "Both incisal angles are rounded, the distoincisal more than the mesioincisal.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The root distal surface is slightly more convex than the mesial; no developmental depression is described on the root.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The canal often curves near the apex and apical foramina frequently exit labially or palatally.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The pulp chamber is narrow incisally and may become very wide at the cervical level; pulp horns are usually prominent.",
+     "source": "Versiani2018_RootCanalAnatomy"
+    },
+    {
+     "fact": "The most common apical curvature is distal; fewer roots are straight.",
+     "source": "Versiani2018_RootCanalAnatomy"
+    },
+    {
+     "fact": "Accessory canals are mostly in the apical third.",
+     "source": "Versiani2018_RootCanalAnatomy"
+    },
+    {
+     "fact": "Labial enamel is thickest incisally and significantly thinner cervically.",
+     "source": "Pei2025"
+    },
+    {
+     "fact": "Unworn laterals share the lowest width/length crown ratio (73%) with unworn canines, and incisal wear does not significantly shorten lateral crowns.",
+     "source": "Magne2003_ante"
+    },
+    {
+     "fact": "Palatogingival grooves are mostly unilateral (85.3% of cases) and Gu type I is most common.",
+     "source": "LozanoGonzalez2025"
+    },
+    {
+     "fact": "Dens invaginatus most commonly affects maxillary lateral incisors, usually Oehlers type I or II.",
+     "source": "Li2025_DensInvaginatus"
+    },
+    {
+     "fact": "The collum angle is significantly negative (root apex labial to the crown-axis extension) in lateral incisors, unlike the near-zero central incisor.",
+     "source": "Wang2022_ante"
+    }
+   ]
+  },
+  "man_central": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 9.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook average table (Table 6; Wheeler's values)."
+    },
+    {
+     "key": "root_length",
+     "value": 12.5,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "crown_md",
+     "value": 5.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "MD at contact area, textbook table."
+    },
+    {
+     "key": "cervix_md",
+     "value": 3.5,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "crown_fl",
+     "value": 6.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Labiolingual at crest of curvature, textbook table."
+    },
+    {
+     "key": "cervix_fl",
+     "value": 5.3,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 3.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 2.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "crown_to_root_ratio",
+     "value": 1.39,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Derived here: 12.5 / 9.0."
+    },
+    {
+     "key": "crown_to_root_ratio",
+     "value": 1.3,
+     "spread": "SD 0.1",
+     "source": "Aldawla2019",
+     "note": "Root/crown ratio attributed to Choi et al. 2017 (secondary)."
+    },
+    {
+     "key": "overall_length",
+     "value": 20.8,
+     "spread": "16.9-26.7",
+     "source": "Versiani2018_RootCanalAnatomy",
+     "note": "Table 12.1."
+    },
+    {
+     "key": "root_length",
+     "value": 12.6,
+     "spread": "7.7-17.9",
+     "source": "Versiani2018_RootCanalAnatomy",
+     "note": "Table 12.1; the same 12.6 (7.7-17.9) is attributed to Scheid & Weiss 2012 (Woelfel's) by Aldawla2019."
+    },
+    {
+     "key": "root_length",
+     "value": 12.769,
+     "spread": "SD 1.128",
+     "source": "Krishnan2024",
+     "note": "CBCT 0.18 mm voxel, 200 centrals, Indian adults over 20 y; CEJ to apex."
+    },
+    {
+     "key": "two_canals_pct",
+     "value": 36.0,
+     "spread": "",
+     "source": "Krishnan2024",
+     "note": "CBCT, n=200; 3 canals 0.5%; Vertucci I 63.5, III 33, V 2, II 1%. Division mostly in the middle third (24.5%), then coronal (11.5%)."
+    },
+    {
+     "key": "root_straight_pct",
+     "value": 96,
+     "spread": "",
+     "source": "Krishnan2024",
+     "note": "Schneider <5 deg; curved roots: distal 3.5%, buccal 0.5%."
+    },
+    {
+     "key": "radicular_ll_3mm_from_apex",
+     "value": 3.182,
+     "spread": "SD 0.639",
+     "source": "Krishnan2024",
+     "note": "Reported as labiolingual 'dentin thickness' at 3 mm from apex; magnitude suggests a whole-section labiolingual measure (dentin both sides plus canal or root width), not one wall. Use with caution."
+    },
+    {
+     "key": "radicular_md_3mm_from_apex",
+     "value": 1.578,
+     "spread": "SD 0.342",
+     "source": "Krishnan2024",
+     "note": "Mesiodistal counterpart, same caveat."
+    },
+    {
+     "key": "radicular_ll_6mm_from_apex",
+     "value": 3.72,
+     "spread": "SD 0.671",
+     "source": "Krishnan2024",
+     "note": "Same caveat."
+    },
+    {
+     "key": "radicular_md_6mm_from_apex",
+     "value": 1.881,
+     "spread": "SD 0.374",
+     "source": "Krishnan2024",
+     "note": "Same caveat."
+    },
+    {
+     "key": "radicular_ll_9mm_from_apex",
+     "value": 4.43,
+     "spread": "SD 0.754",
+     "source": "Krishnan2024",
+     "note": "Same caveat."
+    },
+    {
+     "key": "radicular_md_9mm_from_apex",
+     "value": 2.283,
+     "spread": "SD 0.465",
+     "source": "Krishnan2024",
+     "note": "Same caveat; canal shape oval in 58.5% at 3 mm, 59% at 6 mm, 44% at 9 mm."
+    },
+    {
+     "key": "overall_length",
+     "value": 20.71,
+     "spread": "SD 1.69; 16.01-27.18",
+     "source": "Leoni2014",
+     "note": "Micro-CT 22.9 um, 50 centrals, Brazil; apex to incisal edge."
+    },
+    {
+     "key": "canal_volume_mm3",
+     "value": 4.38,
+     "spread": "SD 1.97",
+     "source": "Leoni2014",
+     "note": "Root canal volume as reported in the secondary summary; far below Lima2020 (27.3), possibly a partial (apical) region; treat as disputed."
+    },
+    {
+     "key": "canal_surface_area_mm2",
+     "value": 36.17,
+     "spread": "SD 10.55",
+     "source": "Leoni2014",
+     "note": "As above."
+    },
+    {
+     "key": "vertucci_type1_pct",
+     "value": 50,
+     "spread": "",
+     "source": "Leoni2014",
+     "note": "Micro-CT; type III 28% (group attribution unclear); 8 new configuration types described."
+    },
+    {
+     "key": "accessory_canals_pct",
+     "value": 40,
+     "spread": "",
+     "source": "Leoni2014",
+     "note": "60% of centrals had no accessory canals."
+    },
+    {
+     "key": "pulp_volume_mm3",
+     "value": 27.31,
+     "spread": "SD 7.68",
+     "source": "Lima2020",
+     "note": "Root canal system volume, micro-CT 12.1 um, 40 lower centrals (Brazilian biobank)."
+    },
+    {
+     "key": "pulp_surface_area_mm2",
+     "value": 82.81,
+     "spread": "SD 15.04",
+     "source": "Lima2020",
+     "note": "As above."
+    },
+    {
+     "key": "canal_major_diameter_apical_third",
+     "value": 0.38,
+     "spread": "SD 0.19",
+     "source": "Lima2020",
+     "note": "Apical third, units not printed (mm assumed); 73% of all incisors oval 1 mm from apex."
+    },
+    {
+     "key": "canal_minor_diameter_apical_third",
+     "value": 0.21,
+     "spread": "SD 0.04",
+     "source": "Lima2020",
+     "note": "As above."
+    },
+    {
+     "key": "enamel_proximal_mean",
+     "value": 0.56,
+     "spread": "SD 0.08",
+     "source": "Konstantinidou2023",
+     "note": "Micro-CT 10 um, 18 extracted centrals (Brazil), mesial and distal pooled, incisal third of crown at the contact area."
+    },
+    {
+     "key": "crown_md",
+     "value": 5.236,
+     "spread": "SD 0.322",
+     "source": "Konstantinidou2023",
+     "note": "Maximum interproximal width by caliper, n=18."
+    },
+    {
+     "key": "enamel_proximal_lower_zone",
+     "value": 0.569,
+     "spread": "SD 0.075",
+     "source": "Konstantinidou2023",
+     "note": "Gingival part of the incisal third."
+    },
+    {
+     "key": "enamel_proximal_middle_zone",
+     "value": 0.592,
+     "spread": "SD 0.08",
+     "source": "Konstantinidou2023",
+     "note": "Middle part of the incisal third."
+    },
+    {
+     "key": "enamel_proximal_upper_zone",
+     "value": 0.522,
+     "spread": "SD 0.114",
+     "source": "Konstantinidou2023",
+     "note": "Incisal part of the incisal third, thinnest."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 0.6,
+     "spread": "SD 0.06",
+     "source": "Iplinsky2024",
+     "note": "Radiographs, 34 subjects 13-24 y."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 0.68,
+     "spread": "SD 0.06",
+     "source": "Iplinsky2024",
+     "note": "As above."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 0.98,
+     "spread": "SD 0.14",
+     "source": "GonzalezGarcia2025",
+     "note": "CBCT 0.3 mm voxel, middle third, lower left central n=96, Mexican 18-35 y; lower right central 1.05 (SD 0.23)."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 1.04,
+     "spread": "SD 0.21",
+     "source": "GonzalezGarcia2025",
+     "note": "Lower left central; lower right central 0.99 (SD 0.24)."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 0.7,
+     "spread": "",
+     "source": "Kailasam2021",
+     "note": "Pooled meta-analysis value for mesial surfaces of lower central and lateral incisors, the lowest of all teeth, as quoted by GonzalezGarcia2025."
+    },
+    {
+     "key": "enamel_labial_range",
+     "value": 0.568,
+     "spread": "0.343-0.792",
+     "source": "Pei2025",
+     "note": "Range over 9 labial segments, micro-CT, 20 mandibular incisors (central and lateral pooled); midpoint, not a mean."
+    },
+    {
+     "key": "crown_md",
+     "value": 5.86,
+     "spread": "SD 0.44",
+     "source": "ZylfiuLatifi2026",
+     "note": "Casts, Kosovar adolescents, Class I n=212 (tooth 31)."
+    },
+    {
+     "key": "crown_fl",
+     "value": 6.24,
+     "spread": "SD 0.48",
+     "source": "ZylfiuLatifi2026",
+     "note": "As above."
+    },
+    {
+     "key": "clinical_crown_height_casts",
+     "value": 7.75,
+     "spread": "SD 0.82",
+     "source": "ZylfiuLatifi2026",
+     "note": "Cervico-incisal on casts (clinical crown)."
+    },
+    {
+     "key": "lingual_surface_to_pulp_chamber",
+     "value": 4.4,
+     "spread": "SD 0.4",
+     "source": "Lee2007",
+     "note": "Distance C, radiographs of 100 extracted lower centrals; smallest of the anterior teeth."
+    },
+    {
+     "key": "collum_angle_deg",
+     "value": -3.97,
+     "spread": "SD 4.49",
+     "source": "Wang2022_ante",
+     "note": "CBCT, Han Chinese Class I adults n=200; negative = apex labial to crown-axis extension."
+    },
+    {
+     "key": "labial_surface_angle_deg",
+     "value": 14.4,
+     "spread": "SD 3.20",
+     "source": "Wang2022_ante",
+     "note": "As above."
+    },
+    {
+     "key": "collum_angle_deg",
+     "value": 1.4,
+     "spread": "SD 0.56",
+     "source": "Sen2024",
+     "note": "Indian Class I n=20; unsigned convention."
+    },
+    {
+     "key": "root_surface_area_mm2",
+     "value": 154,
+     "spread": "SD 26.5",
+     "source": "Jepsen1963_ante",
+     "note": "Membrane technique, n=10 extracted teeth; smallest mandibular value."
+    },
+    {
+     "key": "wall_mesial_cej",
+     "value": 1.5,
+     "spread": "SD 0.2",
+     "source": "AriliOzturk2024",
+     "note": "Sectioned extracted mandibular incisors (central and lateral pooled, n=25, Turkey), caliper; CEJ level."
+    },
+    {
+     "key": "wall_distal_cej",
+     "value": 1.6,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "As above."
+    },
+    {
+     "key": "wall_facial_cej",
+     "value": 2.33,
+     "spread": "SD 0.2",
+     "source": "AriliOzturk2024",
+     "note": "Buccal wall."
+    },
+    {
+     "key": "wall_lingual_cej",
+     "value": 2.4,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "As above."
+    },
+    {
+     "key": "wall_mesial_mid_root",
+     "value": 1.2,
+     "spread": "SD 0.2",
+     "source": "AriliOzturk2024",
+     "note": "Midway between CEJ and 4 mm from apex."
+    },
+    {
+     "key": "wall_distal_mid_root",
+     "value": 1.28,
+     "spread": "SD 0.2",
+     "source": "AriliOzturk2024",
+     "note": "As above."
+    },
+    {
+     "key": "wall_facial_mid_root",
+     "value": 2.24,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "As above."
+    },
+    {
+     "key": "wall_lingual_mid_root",
+     "value": 2.31,
+     "spread": "SD 0.2",
+     "source": "AriliOzturk2024",
+     "note": "As above."
+    },
+    {
+     "key": "wall_mesial_apical_third",
+     "value": 0.89,
+     "spread": "SD 0.2",
+     "source": "AriliOzturk2024",
+     "note": "4 mm from apex."
+    },
+    {
+     "key": "wall_distal_apical_third",
+     "value": 0.91,
+     "spread": "SD 0.2",
+     "source": "AriliOzturk2024",
+     "note": "4 mm from apex."
+    },
+    {
+     "key": "wall_facial_apical_third",
+     "value": 1.75,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "4 mm from apex."
+    },
+    {
+     "key": "wall_lingual_apical_third",
+     "value": 1.75,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "4 mm from apex."
+    }
+   ],
+   "morphology": [
+    {
+     "fact": "Mandibular incisors have the smallest mesiodistal dimensions of any teeth, and the central is slightly smaller than the lateral.",
+     "source": "Wheeler9_MandIncisors"
+    },
+    {
+     "fact": "Contact areas lie near the incisal ridges mesially and distally, at about the same level on centrals and laterals.",
+     "source": "Wheeler9_MandIncisors"
+    },
+    {
+     "fact": "The labial faces incline lingually so that the incisal ridges lie lingual to a line bisecting the root.",
+     "source": "Wheeler9_MandIncisors"
+    },
+    {
+     "fact": "Mamelons wear off soon after eruption in normal occlusion, leaving a straight incisal ridge; worn incisal surfaces slope labially.",
+     "source": "Wheeler9_MandIncisors"
+    },
+    {
+     "fact": "The root is very narrow mesiodistally and wide labiolingually, and about as long as or longer than the maxillary central root.",
+     "source": "Wheeler9_MandIncisors"
+    },
+    {
+     "fact": "The incisal angles are the sharpest of any tooth, and the cingulum is the least developed of any tooth, very slightly distal.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The lingual surface normally has no grooves, fissures or pits.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The mesial root surface is flat with a longitudinal depression and the distal surface has a deeper groove.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The pulp horns are well developed.",
+     "source": "Versiani2018_RootCanalAnatomy"
+    },
+    {
+     "fact": "When two canals occur they most often divide in the middle third, then the coronal third, rarely the apical third.",
+     "source": "Krishnan2024"
+    },
+    {
+     "fact": "Canal cross-sections are mostly oval near the apex and become rounder coronally.",
+     "source": "Krishnan2024"
+    },
+    {
+     "fact": "Proximal enamel is similar on mesial and distal surfaces and thinnest in the most incisal part of the incisal third.",
+     "source": "Konstantinidou2023"
+    },
+    {
+     "fact": "Labial enamel of mandibular incisors is thinner than that of maxillary incisors and thicker centrally than mesially.",
+     "source": "Pei2025"
+    },
+    {
+     "fact": "Apical deltas are rare (one specimen of 100 in micro-CT).",
+     "source": "Leoni2014"
+    },
+    {
+     "fact": "Long oval canals (long diameter at least twice the short) occurred in 25% of apical cross-sections across all tooth groups and in over 50% in some groups; the long diameter usually decreases toward the apex.",
+     "source": "Wu2000_ante"
+    }
+   ]
+  },
+  "man_lateral": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 9.5,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook average table (Table 8; Wheeler's values)."
+    },
+    {
+     "key": "root_length",
+     "value": 14.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "crown_md",
+     "value": 5.5,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "cervix_md",
+     "value": 4.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "crown_fl",
+     "value": 6.5,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "cervix_fl",
+     "value": 5.3,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 3.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 2.0,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Textbook table."
+    },
+    {
+     "key": "crown_to_root_ratio",
+     "value": 1.47,
+     "spread": "",
+     "source": "Grawish2017",
+     "note": "Derived here: 14.0 / 9.5."
+    },
+    {
+     "key": "crown_to_root_ratio",
+     "value": 1.4,
+     "spread": "SD 0.1",
+     "source": "Aldawla2019",
+     "note": "Attributed to Choi et al. 2017 (secondary)."
+    },
+    {
+     "key": "overall_length",
+     "value": 22.1,
+     "spread": "18.5-26.6",
+     "source": "Versiani2018_RootCanalAnatomy",
+     "note": "Table 12.1."
+    },
+    {
+     "key": "root_length",
+     "value": 13.5,
+     "spread": "9.4-18.1",
+     "source": "Versiani2018_RootCanalAnatomy",
+     "note": "Table 12.1; same figures attributed to Scheid & Weiss 2012 by Aldawla2019."
+    },
+    {
+     "key": "root_length",
+     "value": 13.044,
+     "spread": "SD 1.235",
+     "source": "Krishnan2024",
+     "note": "CBCT, 200 laterals, Indian adults."
+    },
+    {
+     "key": "two_canals_pct",
+     "value": 39.5,
+     "spread": "",
+     "source": "Krishnan2024",
+     "note": "CBCT n=200; Vertucci I 60.5, III 36, V 2, II 1, VII 0.5%; division middle third 26.5%, coronal 13%."
+    },
+    {
+     "key": "radicular_ll_3mm_from_apex",
+     "value": 3.41,
+     "spread": "SD 0.916",
+     "source": "Krishnan2024",
+     "note": "Reported as labiolingual dentin thickness; whole-section measure likely; see man_central caveat."
+    },
+    {
+     "key": "radicular_md_3mm_from_apex",
+     "value": 1.63,
+     "spread": "SD 0.322",
+     "source": "Krishnan2024",
+     "note": "Same caveat."
+    },
+    {
+     "key": "radicular_ll_6mm_from_apex",
+     "value": 3.9,
+     "spread": "SD 0.702",
+     "source": "Krishnan2024",
+     "note": "Same caveat."
+    },
+    {
+     "key": "radicular_md_6mm_from_apex",
+     "value": 1.981,
+     "spread": "SD 0.485",
+     "source": "Krishnan2024",
+     "note": "Same caveat."
+    },
+    {
+     "key": "radicular_ll_9mm_from_apex",
+     "value": 4.55,
+     "spread": "SD 0.746",
+     "source": "Krishnan2024",
+     "note": "Same caveat."
+    },
+    {
+     "key": "radicular_md_9mm_from_apex",
+     "value": 2.55,
+     "spread": "SD 0.470",
+     "source": "Krishnan2024",
+     "note": "Same caveat."
+    },
+    {
+     "key": "overall_length",
+     "value": 21.56,
+     "spread": "SD 1.82; 17.45-28.38",
+     "source": "Leoni2014",
+     "note": "Micro-CT, 50 laterals."
+    },
+    {
+     "key": "canal_volume_mm3",
+     "value": 4.74,
+     "spread": "SD 1.33",
+     "source": "Leoni2014",
+     "note": "Disputed against Lima2020 (35.9), see man_central note."
+    },
+    {
+     "key": "canal_surface_area_mm2",
+     "value": 39.76,
+     "spread": "SD 7.38",
+     "source": "Leoni2014",
+     "note": "As above."
+    },
+    {
+     "key": "vertucci_type1_pct",
+     "value": 62,
+     "spread": "",
+     "source": "Leoni2014",
+     "note": "Micro-CT n=50."
+    },
+    {
+     "key": "accessory_canals_pct",
+     "value": 26,
+     "spread": "",
+     "source": "Leoni2014",
+     "note": "74% without accessory canals."
+    },
+    {
+     "key": "pulp_volume_mm3",
+     "value": 35.88,
+     "spread": "SD 11.11",
+     "source": "Lima2020",
+     "note": "Root canal system volume, micro-CT, 49 lower laterals."
+    },
+    {
+     "key": "pulp_surface_area_mm2",
+     "value": 97.64,
+     "spread": "SD 18.83",
+     "source": "Lima2020",
+     "note": "As above."
+    },
+    {
+     "key": "canal_major_diameter_apical_third",
+     "value": 0.52,
+     "spread": "SD 0.18",
+     "source": "Lima2020",
+     "note": "Apical third (mm assumed)."
+    },
+    {
+     "key": "canal_minor_diameter_apical_third",
+     "value": 0.22,
+     "spread": "SD 0.08",
+     "source": "Lima2020",
+     "note": "As above."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 0.58,
+     "spread": "SD 0.09",
+     "source": "Konstantinidou2023",
+     "note": "Micro-CT, 23 laterals pooled (right 0.59, left 0.57)."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 0.56,
+     "spread": "SD 0.08",
+     "source": "Konstantinidou2023",
+     "note": "Right 0.55, left 0.58."
+    },
+    {
+     "key": "enamel_proximal_upper_zone",
+     "value": 0.509,
+     "spread": "SD 0.089",
+     "source": "Konstantinidou2023",
+     "note": "Incisal part of incisal third; lower zone 0.599 (SD 0.082), middle 0.603 (SD 0.088)."
+    },
+    {
+     "key": "crown_md",
+     "value": 5.76,
+     "spread": "right 5.824 (SD 0.39), left 5.705 (SD 0.437)",
+     "source": "Konstantinidou2023",
+     "note": "Caliper width of the micro-CT sample; value is the mean of the two side means."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 0.68,
+     "spread": "SD 0.07",
+     "source": "Iplinsky2024",
+     "note": "Radiographs, 34 subjects 13-24 y."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 0.77,
+     "spread": "SD 0.05",
+     "source": "Iplinsky2024",
+     "note": "As above."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 0.99,
+     "spread": "SD 0.16",
+     "source": "GonzalezGarcia2025",
+     "note": "CBCT 0.3 mm voxel, lower left lateral n=96; lower right lateral 1.04 (SD 0.21)."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 1.01,
+     "spread": "SD 0.23",
+     "source": "GonzalezGarcia2025",
+     "note": "Lower left lateral; lower right 0.96 (SD 0.21)."
+    },
+    {
+     "key": "crown_md",
+     "value": 6.38,
+     "spread": "SD 0.42",
+     "source": "ZylfiuLatifi2026",
+     "note": "Casts, Class I n=212 (tooth 32)."
+    },
+    {
+     "key": "crown_fl",
+     "value": 6.54,
+     "spread": "SD 0.46",
+     "source": "ZylfiuLatifi2026",
+     "note": "As above."
+    },
+    {
+     "key": "clinical_crown_height_casts",
+     "value": 7.77,
+     "spread": "SD 0.76",
+     "source": "ZylfiuLatifi2026",
+     "note": "Clinical crown on casts."
+    },
+    {
+     "key": "lingual_surface_to_pulp_chamber",
+     "value": 4.8,
+     "spread": "SD 0.5",
+     "source": "Lee2007",
+     "note": "Distance C, 100 extracted lower laterals."
+    },
+    {
+     "key": "collum_angle_deg",
+     "value": -6.5,
+     "spread": "SD 4.03",
+     "source": "Wang2022_ante",
+     "note": "CBCT, Han Chinese Class I n=200."
+    },
+    {
+     "key": "labial_surface_angle_deg",
+     "value": 14.76,
+     "spread": "SD 3.25",
+     "source": "Wang2022_ante",
+     "note": "As above."
+    },
+    {
+     "key": "collum_angle_deg",
+     "value": 1.5,
+     "spread": "SD 0.67",
+     "source": "Sen2024",
+     "note": "Indian Class I n=20; unsigned."
+    },
+    {
+     "key": "root_surface_area_mm2",
+     "value": 168,
+     "spread": "SD 21.3",
+     "source": "Jepsen1963_ante",
+     "note": "Membrane technique, n=10."
+    },
+    {
+     "key": "wall_mesial_cej",
+     "value": 1.5,
+     "spread": "SD 0.2",
+     "source": "AriliOzturk2024",
+     "note": "Mandibular incisors pooled (central and lateral not separated), n=25; same values as man_central."
+    },
+    {
+     "key": "wall_lingual_mid_root",
+     "value": 2.31,
+     "spread": "SD 0.2",
+     "source": "AriliOzturk2024",
+     "note": "Pooled incisors; full set listed under man_central."
+    },
+    {
+     "key": "wall_mesial_apical_third",
+     "value": 0.89,
+     "spread": "SD 0.2",
+     "source": "AriliOzturk2024",
+     "note": "Pooled incisors, 4 mm from apex."
+    }
+   ],
+   "morphology": [
+    {
+     "fact": "The crown is twisted distolingually on the root, and the incisal ridge slopes downward distally.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The cingulum is shifted distally, and the mesial crown side is often longer than the distal.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The mesial contact lies in the incisal third and the distal contact is more cervical.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The distoincisal angle is more rounded and obtuse than the mesioincisal angle.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The root has mesial and distal developmental depressions; the distal concavity above the cervical line is deeper than on the central.",
+     "source": "Grawish2017"
+    },
+    {
+     "fact": "The lateral incisor tends to be a little larger than the central in all dimensions, including the pulp cavity.",
+     "source": "Versiani2018_RootCanalAnatomy"
+    },
+    {
+     "fact": "Contact areas of centrals and laterals lie at about the same level near the incisal ridges (this textbook statement conflicts with the more cervical distal contact described in Grawish2017).",
+     "source": "Wheeler9_MandIncisors"
+    },
+    {
+     "fact": "Laterals are more often reported with a second canal than centrals, although some populations show the reverse.",
+     "source": "Krishnan2024"
+    },
+    {
+     "fact": "After straight roots, distal apical curvature is the most frequent (about one third).",
+     "source": "Versiani2018_RootCanalAnatomy"
+    },
+    {
+     "fact": "Mandibular lateral incisors showed accessory canals (AAE definition) in 71% of a 50-tooth micro-CT sample.",
+     "source": "MazziChaves2020"
+    },
+    {
+     "fact": "Proximal enamel does not differ significantly between mesial and distal surfaces or between right and left laterals.",
+     "source": "Konstantinidou2023"
+    },
+    {
+     "fact": "Canal orifice shape at the CEJ is most often oval (35%) then circular (27%) in laterals.",
+     "source": "Lima2020"
+    }
+   ]
+  },
+  "man_canine": {
+   "dimensions": [
+    {
+     "key": "root_length",
+     "value": 16.0,
+     "spread": "",
+     "source": "Canines_StudySite",
+     "note": "A quiz explanation citing Woelfel or Wheeler gives the mandibular canine a 16 mm root."
+    },
+    {
+     "key": "overall_length",
+     "value": 25.9,
+     "spread": "16.1-34.5",
+     "source": "Versiani2018_RootCanalAnatomy",
+     "note": "Table 12.2."
+    },
+    {
+     "key": "root_length",
+     "value": 15.9,
+     "spread": "9.5-22.2",
+     "source": "Versiani2018_RootCanalAnatomy",
+     "note": "Table 12.2."
+    },
+    {
+     "key": "crown_length",
+     "value": 9.76,
+     "spread": "SD 0.93",
+     "source": "Kumar2024",
+     "note": "Digital caliper on 32 extracted mandibular canines, Tamil (South India); cusp tip to deepest CEJ point on facial."
+    },
+    {
+     "key": "root_length",
+     "value": 15.54,
+     "spread": "SD 1.68",
+     "source": "Kumar2024",
+     "note": "Deepest CEJ point to apex."
+    },
+    {
+     "key": "overall_length",
+     "value": 25.46,
+     "spread": "SD 1.87",
+     "source": "Kumar2024",
+     "note": "As above."
+    },
+    {
+     "key": "crown_md",
+     "value": 7.2,
+     "spread": "SD 0.14",
+     "source": "Kumar2024",
+     "note": "Maximum width."
+    },
+    {
+     "key": "crown_fl",
+     "value": 7.4,
+     "spread": "SD 0.32",
+     "source": "Kumar2024",
+     "note": "Maximum labiolingual."
+    },
+    {
+     "key": "crown_to_root_ratio",
+     "value": 1.607,
+     "spread": "SD 0.25",
+     "source": "Kumar2024",
+     "note": "Root/crown length."
+    },
+    {
+     "key": "crown_length",
+     "value": 8.7,
+     "spread": "",
+     "source": "Amardeep2014_ante",
+     "note": "CBCT 0.3 mm voxel of 250 extracted mandibular canines, India; anatomic crown length."
+    },
+    {
+     "key": "root_length",
+     "value": 15.51,
+     "spread": "",
+     "source": "Amardeep2014_ante",
+     "note": "As above."
+    },
+    {
+     "key": "two_canals_pct",
+     "value": 20.4,
+     "spread": "",
+     "source": "Amardeep2014_ante",
+     "note": "Derived here from reported types: II 3.2 + III 13.6 + V 2 + Sert-Bayirli XIX 1.6 = 20.4%; type I 79.6%."
+    },
+    {
+     "key": "root_fl_cej",
+     "value": 7.08,
+     "spread": "SD 0.641; 5.32-8.22",
+     "source": "Amardeep2014_ante",
+     "note": "Buccolingual root diameter at CEJ, CBCT cross-section."
+    },
+    {
+     "key": "root_md_cej",
+     "value": 4.74,
+     "spread": "SD 0.610; 3.93-5.57",
+     "source": "Amardeep2014_ante",
+     "note": "Mesiodistal at CEJ."
+    },
+    {
+     "key": "root_fl_5mm",
+     "value": 6.21,
+     "spread": "SD 0.696; 3.25-6.98",
+     "source": "Amardeep2014_ante",
+     "note": "5 mm below CEJ."
+    },
+    {
+     "key": "root_md_5mm",
+     "value": 3.79,
+     "spread": "SD 0.586; 3.10-4.83",
+     "source": "Amardeep2014_ante",
+     "note": "5 mm below CEJ."
+    },
+    {
+     "key": "root_fl_10mm",
+     "value": 5.51,
+     "spread": "SD 0.719; 3.24-6.11",
+     "source": "Amardeep2014_ante",
+     "note": "10 mm below CEJ."
+    },
+    {
+     "key": "root_md_10mm",
+     "value": 3.13,
+     "spread": "SD 0.507; 2.19-3.83",
+     "source": "Amardeep2014_ante",
+     "note": "10 mm below CEJ."
+    },
+    {
+     "key": "wall_facial_cej",
+     "value": 2.02,
+     "spread": "SD 0.327; 1.31-2.42",
+     "source": "Amardeep2014_ante",
+     "note": "CBCT dentin thickness, buccal wall at CEJ."
+    },
+    {
+     "key": "wall_lingual_cej",
+     "value": 2.18,
+     "spread": "SD 0.347; 1.71-2.76",
+     "source": "Amardeep2014_ante",
+     "note": "Lingual wall at CEJ."
+    },
+    {
+     "key": "wall_mesial_cej",
+     "value": 1.54,
+     "spread": "SD 0.321; 1.11-1.92",
+     "source": "Amardeep2014_ante",
+     "note": "Mesial wall at CEJ (thinnest wall)."
+    },
+    {
+     "key": "wall_distal_cej",
+     "value": 1.75,
+     "spread": "SD 0.314; 1.28-2.37",
+     "source": "Amardeep2014_ante",
+     "note": "Distal wall at CEJ."
+    },
+    {
+     "key": "wall_mesial_mid_root",
+     "value": 1.31,
+     "spread": "SD 0.312; 0.79-1.77",
+     "source": "Amardeep2014_ante",
+     "note": "5 mm below CEJ."
+    },
+    {
+     "key": "wall_mesial_apical_third",
+     "value": 0.92,
+     "spread": "SD 0.306; 0.54-1.89",
+     "source": "Amardeep2014_ante",
+     "note": "10 mm below CEJ. Several other middle/apical means in this table exceed their stated maxima (e.g. distal mid 2.72 with max 1.70), so those are omitted as unreliable."
+    },
+    {
+     "key": "wall_mesial_cej",
+     "value": 2.31,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "Sectioned extracted canines n=25, Turkey, caliper."
+    },
+    {
+     "key": "wall_distal_cej",
+     "value": 2.33,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "As above."
+    },
+    {
+     "key": "wall_facial_cej",
+     "value": 2.9,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "Buccal wall."
+    },
+    {
+     "key": "wall_lingual_cej",
+     "value": 3.17,
+     "spread": "SD 0.7",
+     "source": "AriliOzturk2024",
+     "note": "As above."
+    },
+    {
+     "key": "wall_mesial_mid_root",
+     "value": 1.89,
+     "spread": "SD 0.4",
+     "source": "AriliOzturk2024",
+     "note": "Midway between CEJ and 4 mm from apex."
+    },
+    {
+     "key": "wall_distal_mid_root",
+     "value": 1.84,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "As above."
+    },
+    {
+     "key": "wall_facial_mid_root",
+     "value": 2.76,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "As above."
+    },
+    {
+     "key": "wall_lingual_mid_root",
+     "value": 2.97,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "As above."
+    },
+    {
+     "key": "wall_mesial_apical_third",
+     "value": 1.38,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "4 mm from apex."
+    },
+    {
+     "key": "wall_distal_apical_third",
+     "value": 1.31,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "4 mm from apex."
+    },
+    {
+     "key": "wall_facial_apical_third",
+     "value": 2.04,
+     "spread": "SD 0.3",
+     "source": "AriliOzturk2024",
+     "note": "4 mm from apex."
+    },
+    {
+     "key": "wall_lingual_apical_third",
+     "value": 2.11,
+     "spread": "SD 0.2",
+     "source": "AriliOzturk2024",
+     "note": "4 mm from apex."
+    },
+    {
+     "key": "enamel_volume_mm3",
+     "value": 89.02,
+     "spread": "SD 18.3",
+     "source": "Buti2017",
+     "note": "Micro-CT, recent modern human lower canines, wear stage 1-2, n=21; crown isolated by a non-planar surface fitted to the cervical line."
+    },
+    {
+     "key": "crown_dentin_pulp_volume_mm3",
+     "value": 116.6,
+     "spread": "SD 25.3",
+     "source": "Buti2017",
+     "note": "Coronal dentine plus pulp volume, same sample."
+    },
+    {
+     "key": "dej_area_mm2",
+     "value": 119.5,
+     "spread": "SD 21.1",
+     "source": "Buti2017",
+     "note": "EDJ surface area."
+    },
+    {
+     "key": "enamel_average_thickness",
+     "value": 0.75,
+     "spread": "SD 0.12",
+     "source": "Buti2017",
+     "note": "3D AET = enamel volume / EDJ area."
+    },
+    {
+     "key": "relative_enamel_thickness_3d",
+     "value": 15.5,
+     "spread": "SD 2.6",
+     "source": "Buti2017",
+     "note": "3D RET, scale-free index."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 0.9,
+     "spread": "SD 0.08",
+     "source": "Iplinsky2024",
+     "note": "Radiographs, 34 subjects 13-24 y."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 1.08,
+     "spread": "SD 0.09",
+     "source": "Iplinsky2024",
+     "note": "As above."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 1.22,
+     "spread": "SD 0.26",
+     "source": "GonzalezGarcia2025",
+     "note": "CBCT 0.3 mm voxel, tooth 33, n=96; mesial thicker than distal here, opposite to Iplinsky2024."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 1.1,
+     "spread": "SD 0.23",
+     "source": "GonzalezGarcia2025",
+     "note": "Tooth 33."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 1.29,
+     "spread": "SD 0.24",
+     "source": "GonzalezGarcia2025",
+     "note": "Tooth 43."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 1.13,
+     "spread": "SD 0.20",
+     "source": "GonzalezGarcia2025",
+     "note": "Tooth 43."
+    },
+    {
+     "key": "crown_md",
+     "value": 7.28,
+     "spread": "SD 0.54",
+     "source": "ZylfiuLatifi2026",
+     "note": "Casts, Class I n=212 (tooth 33)."
+    },
+    {
+     "key": "crown_fl",
+     "value": 7.52,
+     "spread": "SD 0.66",
+     "source": "ZylfiuLatifi2026",
+     "note": "As above."
+    },
+    {
+     "key": "clinical_crown_height_casts",
+     "value": 8.76,
+     "spread": "SD 1.00",
+     "source": "ZylfiuLatifi2026",
+     "note": "Clinical crown on casts."
+    },
+    {
+     "key": "root_length",
+     "value": 15.57,
+     "spread": "SD 1.20; 12.53-18.08",
+     "source": "Versiani2013_Canines",
+     "note": "Micro-CT, 100 single-rooted canines (Brazil)."
+    },
+    {
+     "key": "canal_fl_1mm",
+     "value": 0.43,
+     "spread": "0.26-0.52",
+     "source": "Versiani2013_Canines",
+     "note": "Buccolingual canal diameter 1 mm short of the major foramen."
+    },
+    {
+     "key": "canal_md_1mm",
+     "value": 0.31,
+     "spread": "0.19-0.41",
+     "source": "Versiani2013_Canines",
+     "note": "Mesiodistal, 1 mm short of foramen."
+    },
+    {
+     "key": "canal_end_to_apex",
+     "value": 0.27,
+     "spread": "SD 0.25; 0-1.06",
+     "source": "Versiani2013_Canines",
+     "note": "Major foramen to anatomic apex; foramen at the apex in only 5%."
+    },
+    {
+     "key": "foramen_diameter",
+     "value": 0.42,
+     "spread": "SD 0.13; 0.16-0.72",
+     "source": "Versiani2013_Canines",
+     "note": "Major apical foramen diameter."
+    },
+    {
+     "key": "pulp_volume_mm3",
+     "value": 13.33,
+     "spread": "SD 4.98",
+     "source": "Versiani2013_Canines",
+     "note": "Root canal volume (micro-CT)."
+    },
+    {
+     "key": "pulp_surface_area_mm2",
+     "value": 63.5,
+     "spread": "SD 16.4",
+     "source": "Versiani2013_Canines",
+     "note": "Root canal surface area."
+    },
+    {
+     "key": "canal_major_diameter_mean",
+     "value": 1.36,
+     "spread": "SD 0.36",
+     "source": "Versiani2013_Canines",
+     "note": "Overall 2D major diameter averaged along the canal; minor 0.72 (SD 0.14); roundness 0.59."
+    },
+    {
+     "key": "accessory_canals_pct",
+     "value": 69,
+     "spread": "",
+     "source": "Versiani2013_Canines",
+     "note": "Micro-CT; middle third 4, apical third 65 teeth; apical delta 6%."
+    },
+    {
+     "key": "canal_fl_1mm",
+     "value": 0.47,
+     "spread": "",
+     "source": "Versiani2013_Canines",
+     "note": "Wu et al. 2000 value as quoted in this paper (buccolingual 1 mm short of the foramen); Wu2000 table itself not read."
+    },
+    {
+     "key": "canal_md_1mm",
+     "value": 0.36,
+     "spread": "",
+     "source": "Versiani2013_Canines",
+     "note": "Wu et al. 2000 value as quoted (mesiodistal)."
+    },
+    {
+     "key": "pulp_volume_mm3",
+     "value": 11.48,
+     "spread": "SD 4.41",
+     "source": "MarcelianoAlves2018",
+     "note": "Canal volume CEJ to apex, micro-CT 12.1 um, Brazilian canines (80 or 130 teeth; paper inconsistent)."
+    },
+    {
+     "key": "pulp_surface_area_mm2",
+     "value": 67.29,
+     "spread": "SD 19.18",
+     "source": "MarcelianoAlves2018",
+     "note": "As above."
+    },
+    {
+     "key": "root_length",
+     "value": 15.89,
+     "spread": "SD 1.96; 11.76-20.84",
+     "source": "MarcelianoAlves2018",
+     "note": "Pulp chamber to apical foramen as defined by the paper."
+    },
+    {
+     "key": "lateral_canals_pct",
+     "value": 42.4,
+     "spread": "",
+     "source": "MarcelianoAlves2018",
+     "note": "All in apical third; conclusions say 42.2%; apical delta 19%; 100% Vertucci type I."
+    },
+    {
+     "key": "pulp_volume_mm3",
+     "value": 50,
+     "spread": "SD 11",
+     "source": "Kazmi2019",
+     "note": "CBCT 0.2 mm voxel, Pakistani males aged 20-24 y, n=32 (0.050 cm3); whole pulp manually segmented."
+    },
+    {
+     "key": "pulp_volume_mm3",
+     "value": 35,
+     "spread": "SD 9",
+     "source": "Kazmi2019",
+     "note": "Females aged 20-24 y, n=31 (0.035 cm3)."
+    },
+    {
+     "key": "pulp_volume_mm3",
+     "value": 58,
+     "spread": "SD 14",
+     "source": "Kazmi2019",
+     "note": "Males 15-19 y, n=27; females 15-19 y 43 (SD 11)."
+    },
+    {
+     "key": "lingual_surface_to_pulp_chamber",
+     "value": 5.9,
+     "spread": "SD 0.5",
+     "source": "Lee2007",
+     "note": "Distance C, 100 extracted lower canines; largest of all anterior teeth."
+    },
+    {
+     "key": "collum_angle_deg",
+     "value": 3.7,
+     "spread": "SD 4.91",
+     "source": "Wang2022_ante",
+     "note": "CBCT, Han Chinese Class I n=200; positive = apex lingual to crown-axis extension."
+    },
+    {
+     "key": "labial_surface_angle_deg",
+     "value": 18.27,
+     "spread": "SD 3.07",
+     "source": "Wang2022_ante",
+     "note": "Greater than incisors."
+    },
+    {
+     "key": "collum_angle_deg",
+     "value": 3.5,
+     "spread": "SD 1.3",
+     "source": "Sen2024",
+     "note": "Indian Class I n=20."
+    },
+    {
+     "key": "root_surface_area_mm2",
+     "value": 268,
+     "spread": "CV 15.7%",
+     "source": "Jepsen1963_ante",
+     "note": "Membrane technique; SD not legible in the scan, coefficient of variation shown."
+    },
+    {
+     "key": "pulp_volume_mm3",
+     "value": 11.52,
+     "spread": "SD 3.44",
+     "source": "Versiani2011_TwoRootedCanines",
+     "note": "Two-rooted canines only, n=14; canal surface area 71.16 (SD 11.83)."
+    }
+   ],
+   "morphology": [
+    {
+     "fact": "In two-rooted canines the bifurcation lies in the apical or middle third and S-shaped roots occur in 21%.",
+     "source": "Versiani2011_TwoRootedCanines"
+    },
+    {
+     "fact": "Labial enamel is thicker on the cuspal half, and lingual enamel is thicker distally than mesially; marginal ridges are not associated with enamel thickening.",
+     "source": "Buti2017"
+    },
+    {
+     "fact": "The canal orifice at the CEJ is most often oval (38.3%) or hourglass (30.1%); 1 mm from the apex the canal is oval in 79.4% and long oval in 19.2%.",
+     "source": "MarcelianoAlves2018"
+    },
+    {
+     "fact": "The major apical foramen is eccentric in 95% of canines, most often distobuccal, distal or buccal.",
+     "source": "Versiani2013_Canines"
+    },
+    {
+     "fact": "The mesial dentin wall is the thinnest of the four root walls; lingual and buccal walls are the thickest.",
+     "source": "AriliOzturk2024"
+    },
+    {
+     "fact": "A flattened access shape at the CEJ (24.4% of canines) is associated with more than one canal in 60.6% of such teeth.",
+     "source": "Amardeep2014_ante"
+    }
+   ]
+  }
+ }
+}

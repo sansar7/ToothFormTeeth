@@ -1,0 +1,13 @@
+# Python packages for the generator (generator/) and the tools (tools/), pinned to the versions that built the
+# published teeth: CPython 3.9.6 on macOS (Apple silicon). The STL exporter, the release script and the tests need
+# only NumPy. None of these packages is bundled with this repository; see THIRD_PARTY_NOTICES.md.
+numpy==1.26.4
+scipy==1.13.1
+scikit-image==0.24.0
+pillow==11.3.0
+# scikit-image's own dependencies, pinned so that a fresh environment matches
+imageio==2.35.1
+lazy_loader==0.4
+networkx==3.2.1
+packaging==26.3
+tifffile==2024.8.30

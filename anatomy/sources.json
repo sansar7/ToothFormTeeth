@@ -1,0 +1,669 @@
+{
+ "note": "Sources of the anatomy notes, development ages, glossary and dimension tables. Textbooks are cited without links. Entries also used by the literature records (generator/research) give the full citation in title and say how they were read in how_read.",
+ "sources": [
+  {
+   "id": "unmc-tooth-identification",
+   "title": "Tooth Identification",
+   "authors": "Amanda Ribeiro Wobido; Samantha Leyden; Madison Sox; Shayla D. Yoachim",
+   "year": "2022",
+   "locator": "University of Nebraska Medical Center e-learning module; updated 2026. Module transcript pp. 2–4: crown-landmark comparisons for permanent incisors, canines, premolars and first/second molars. Used for external form only; third molars and canal prevalence require other references.",
+   "kind": "University teaching resource",
+   "link": "https://www.unmc.edu/elearning/egallery/tooth-identification/"
+  },
+  {
+   "id": "fekonja-2022",
+   "title": "Morphological Diversity of Permanent Maxillary Lateral Incisors and Their Impact on Aesthetics and Function in Orthodontically Treated Patients",
+   "authors": "Anita Fekonja",
+   "year": "2022",
+   "locator": "Diagnostics 12(11):2759. DOI 10.3390/diagnostics12112759. Sections 2–3: crown forms and developmental anomalies in records from 372 orthodontic patients in Slovenia. Supports variation, not worldwide prevalence.",
+   "kind": "Observational morphology study",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9689735/"
+  },
+  {
+   "id": "yoo-premolars-2015",
+   "title": "Occlusal Surface Analysis of Mandibular Premolars in Koreans",
+   "authors": "Hong-Il Yoo; Ha-Yeon Park; Sun-Hun Kim",
+   "year": "2015",
+   "locator": "Korean Journal of Physical Anthropology 28(3):145–153. DOI 10.11637/kjpa.2015.28.3.145. Dental casts from 66 Korean dental students: cusp proportions, mesiolingual grooves and H/U/Y occlusal patterns. Discussion, p. 151. Qualitative comparison; sample frequencies are not global norms.",
+   "kind": "Dental-cast morphology study",
+   "link": "https://journal.kci.go.kr/aba/archive/articleView?artiId=ART002032360"
+  },
+  {
+   "id": "hunter-carabelli-2010",
+   "title": "Model of Tooth Morphogenesis Predicts Carabelli Cusp Expression, Size, and Symmetry in Humans",
+   "authors": "John P. Hunter; Debbie Guatelli-Steinberg; Theresia C. Weston; Ryan Durner; Tracy K. Betsinger",
+   "year": "2010",
+   "locator": "PLOS ONE 5(7):e11844. DOI 10.1371/journal.pone.0011844. Maxillary first-molar casts: Carabelli expression from a groove to a cusp, and right–left differences. Supports a variable trait, not an obligatory extra cusp.",
+   "kind": "Dental morphology study",
+   "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0011844"
+  },
+  {
+   "id": "magne-core",
+   "title": "Biomimetic Restorative Dentistry, Volume 1: Fundamentals and Basic Clinical Procedures",
+   "authors": "Pascal Magne; Urs C. Belser",
+   "year": "2022",
+   "locator": "2nd edition. Quintessence Publishing. Volume 1, Chapter 1, pp. 2–9: natural tissue relationships and anterior/posterior shape.",
+   "kind": "Textbook reference"
+  },
+  {
+   "id": "magne-anterior",
+   "title": "Biomimetic Restorative Dentistry — anterior form",
+   "authors": "Pascal Magne; Urs C. Belser",
+   "year": "2022",
+   "locator": "2nd edition. Quintessence Publishing. Volume 1, Chapter 2, pp. 88–95: facial planes, lobes, incisal wear, lateral-incisor individuality.",
+   "kind": "Textbook reference"
+  },
+  {
+   "id": "magne-posterior",
+   "title": "Biomimetic Restorative Dentistry — posterior form and function",
+   "authors": "Pascal Magne; Urs C. Belser",
+   "year": "2022",
+   "locator": "2nd edition. Quintessence Publishing. Volume 1, Chapter 2, pp. 144–177: premolars, molars, ridges and individual occlusal variation.",
+   "kind": "Textbook reference"
+  },
+  {
+   "id": "usha-2021",
+   "title": "Variations in root canal morphology of permanent incisors and canines among Asian population: A systematic review and meta-analysis",
+   "authors": "Gayathri Usha et al.",
+   "year": "2021",
+   "locator": "Journal of Oral Biosciences 63(4):337–350. DOI 10.1016/j.job.2021.09.004. Results: 60 included articles; Asian adult populations.",
+   "kind": "Systematic review and meta-analysis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/34547454/"
+  },
+  {
+   "id": "martins-anterior-2020",
+   "title": "Influence of Demographic Factors on the Prevalence of a Second Root Canal in Mandibular Anterior Teeth — A Systematic Review and Meta-Analysis of Cross-Sectional Studies Using Cone Beam Computed Tomography",
+   "authors": "Jorge N. R. Martins et al.",
+   "year": "2020",
+   "locator": "Archives of Oral Biology 116:104749. DOI 10.1016/j.archoralbio.2020.104749. CBCT cross-sectional studies. Sixteen studies; 40,784 teeth. Results report tooth-specific samples and 95% confidence intervals.",
+   "kind": "Systematic review and meta-analysis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/32445973/"
+  },
+  {
+   "id": "ahmad-premolar-2016",
+   "title": "Root and Root Canal Morphology of Maxillary First Premolars: A Literature Review and Clinical Considerations",
+   "authors": "Ibrahim Ali Ahmad; Mohammad Ahmad Alenezi",
+   "year": "2016",
+   "locator": "Journal of Endodontics 42(6):861–872. DOI 10.1016/j.joen.2016.02.017. Review: 45 anatomic studies and 47 case reports; 11,299 teeth. Weighted averages, mixed methods.",
+   "kind": "Literature review",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/27106718/"
+  },
+  {
+   "id": "kartal-1998",
+   "title": "Root canal morphology of maxillary premolars",
+   "authors": "N. Kartal; B. Özçelik; H. Cimilli",
+   "year": "1998",
+   "locator": "Journal of Endodontics 24(6):417–419. DOI 10.1016/S0099-2399(98)80024-1. PMID 9693586. Dye clearing and dissecting microscopy; 300 first and 300 second premolars.",
+   "kind": "Ex vivo anatomic study",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/9693586/"
+  },
+  {
+   "id": "wolf-premolar-2020",
+   "title": "Root Canal Morphology of 116 Maxillary Second Premolars by Micro-Computed Tomography in a Mixed Swiss-German Population with Systematic Review",
+   "authors": "Thomas G. Wolf et al.",
+   "year": "2020",
+   "locator": "Journal of Endodontics 46(11):1639–1647. DOI 10.1016/j.joen.2020.08.012. Original micro-CT sample: 116 teeth.",
+   "kind": "Micro-CT study and systematic review",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/32822696/"
+  },
+  {
+   "id": "cleghorn-first-2007",
+   "title": "The root and root canal morphology of the human mandibular first premolar: a literature review",
+   "authors": "Blaine M. Cleghorn; William H. Christie; Cecilia C. S. Dong",
+   "year": "2007",
+   "locator": "Journal of Endodontics 33(5):509–516. DOI 10.1016/j.joen.2006.12.004. Reviewed studies covered more than 6,700 teeth; outcome denominators and methods differ.",
+   "kind": "Literature review",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/17437863/"
+  },
+  {
+   "id": "cleghorn-second-2007",
+   "title": "The root and root canal morphology of the human mandibular second premolar: a literature review",
+   "authors": "Blaine M. Cleghorn; William H. Christie; Cecilia C. S. Dong",
+   "year": "2007",
+   "locator": "Journal of Endodontics 33(9):1031–1037. DOI 10.1016/j.joen.2007.03.020. Reviewed studies covered more than 7,700 teeth; mixed methods.",
+   "kind": "Literature review",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/17931927/"
+  },
+  {
+   "id": "martins-premolar-2021",
+   "title": "Worldwide Prevalence of a Lingual Canal in Mandibular Premolars: A Multicenter Cross-sectional Study with Meta-analysis",
+   "authors": "Jorge N. R. Martins et al.",
+   "year": "2021",
+   "locator": "Journal of Endodontics 47(8):1253–1264. DOI 10.1016/j.joen.2021.04.021. CBCT: 6,900 teeth per premolar class across 23 countries.",
+   "kind": "Multicenter CBCT study",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/33901542/"
+  },
+  {
+   "id": "martins-mb2-2020",
+   "title": "Second mesiobuccal root canal in maxillary molars: A systematic review and meta-analysis of prevalence studies using cone beam computed tomography",
+   "authors": "Jorge N. R. Martins et al.",
+   "year": "2020",
+   "locator": "Archives of Oral Biology 113:104589. DOI 10.1016/j.archoralbio.2019.104589. Twenty-six CBCT studies; 15,285 first and 8,641 second molars.",
+   "kind": "Systematic review and meta-analysis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/31735252/"
+  },
+  {
+   "id": "de-pablo-2010",
+   "title": "Root anatomy and canal configuration of the permanent mandibular first molar: a systematic review",
+   "authors": "Oliver Valencia de Pablo et al.",
+   "year": "2010",
+   "locator": "Journal of Endodontics 36(12):1919–1931. DOI 10.1016/j.joen.2010.08.055. Forty-one studies; 18,781 teeth overall, mixed methods and populations.",
+   "kind": "Systematic review",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/21092807/"
+  },
+  {
+   "id": "joshi-2022",
+   "title": "Root anatomy and canal configuration of human permanent mandibular second molar: A systematic review",
+   "authors": "Poonam Shamkant Joshi et al.",
+   "year": "2022",
+   "locator": "Journal of Conservative Dentistry 24(4):298–306 (2021 issue; online 2022). DOI 10.4103/jcd.jcd_642_20. Thirty-seven studies; 12,393 teeth overall. Root-specific canal-count subset: 4,480 teeth in nine studies.",
+   "kind": "Systematic review",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8896125/"
+  },
+  {
+   "id": "martins-cshape-2019",
+   "title": "Prevalence of C-shaped canal morphology using cone beam computed tomography: a systematic review with meta-analysis",
+   "authors": "Jorge N. R. Martins et al.",
+   "year": "2019",
+   "locator": "International Endodontic Journal 52(11):1556–1572. DOI 10.1111/iej.13169. Twenty-five studies; 25,445 teeth across included tooth groups; tooth-specific pooled estimates.",
+   "kind": "Systematic review and meta-analysis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/31215045/"
+  },
+  {
+   "id": "fan-cshape-2004",
+   "title": "C-shaped canal system in mandibular second molars: Part I — Anatomical features",
+   "authors": "Bing Fan; Gary S. P. Cheung; Mingwen Fan; James L. Gutmann; Zhuan Bian",
+   "year": "2004",
+   "locator": "Journal of Endodontics 30(12):899–903. DOI 10.1097/01.don.0000136207.12204.e4. Micro-CT examination of 58 extracted fused-root mandibular second molars from a native Chinese sample; canal shape assessed at 11 levels. Supports variation along the root, not general-population prevalence.",
+   "kind": "Micro-CT anatomic study",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/15564874/"
+  },
+  {
+   "id": "alqudah-third-2023",
+   "title": "Root and canal morphology of third molar teeth",
+   "authors": "Aladdin A. Al-Qudah; Hamzeh A. B. Bani Younis; Lama A. Awawdeh; Alaa Daud",
+   "year": "2023",
+   "locator": "Scientific Reports 13:6901. DOI 10.1038/s41598-023-34134-7. North Jordan extraction sample: 592 maxillary and 639 mandibular third molars; canal staining and clearing. Results and Table 2.",
+   "kind": "Ex vivo anatomic study",
+   "link": "https://www.nature.com/articles/s41598-023-34134-7"
+  },
+  {
+   "id": "zhang-third-2018",
+   "title": "Root and root canal variations of the human maxillary and mandibular third molars in a Chinese population: A micro-computed tomographic study",
+   "authors": "W. Zhang et al.",
+   "year": "2018",
+   "locator": "Archives of Oral Biology 95:134–140. DOI 10.1016/j.archoralbio.2018.07.020. PMID 30107301. Micro-CT: 130 maxillary and 130 mandibular third molars.",
+   "kind": "Micro-CT anatomic study",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/30107301/"
+  },
+  {
+   "id": "wheeler-dimensions",
+   "title": "Wheeler's Dental Anatomy, Physiology and Occlusion — measurement tables",
+   "authors": "Stanley J. Nelson; Major M. Ash Jr.",
+   "year": "2010",
+   "locator": "9th edition. Saunders Elsevier. ISBN 9781416062097. Chapters 6–12, the measurement table of each permanent tooth (for example Table 11-1, maxillary first molar): crown and root lengths, crown and cervical diameters and cervical-line curvatures. The tables give dimensions suggested for carving technique, in millimetres; they are not measured means.",
+   "kind": "Textbook reference"
+  },
+  {
+   "id": "woelfel-dimensions",
+   "title": "Woelfel's Dental Anatomy — tables of tooth sizes",
+   "authors": "Rickne C. Scheid; Gabriela Weiss",
+   "year": "Enhanced edition",
+   "locator": "Jones & Bartlett Learning. ISBN 9781284222913. Tables 2-5A and 2-5B (incisors), 3-4 (canines), 4-5A and 4-5B (premolars), 5-8 (mandibular molars) and the maxillary molar table of chapter 5: averages and ranges of extracted teeth measured by Dr. Woelfel and his dental hygiene students, 1974–1979 (for example 321 maxillary and 316 mandibular canines).",
+   "kind": "Textbook reference"
+  },
+  {
+   "id": "wheeler-chronology",
+   "title": "Wheeler's Dental Anatomy, Physiology and Occlusion — chronology of the permanent teeth",
+   "authors": "Stanley J. Nelson; Major M. Ash Jr.",
+   "year": "2010",
+   "locator": "9th edition. Saunders Elsevier. ISBN 9781416062097. Chapter 2, Development and Eruption of the Teeth, Table 2-2, Chronology of Permanent Teeth: first evidence of calcification, crown completed, emergence and root completed. One table of typical ages; other published tables, and the single-tooth tables of the same book, differ in places.",
+   "kind": "Textbook reference"
+  },
+  {
+   "id": "ada-eruption-2012",
+   "title": "Permanent Tooth Development",
+   "authors": "American Dental Association",
+   "year": "2012",
+   "locator": "Eruption chart of the permanent teeth, upper and lower. Eruption ages only; they agree with the textbook table for all sixteen tooth types.",
+   "kind": "Professional association chart",
+   "link": "https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adapermanentteethdev_eng.pdf"
+  },
+  {
+   "id": "wheeler-nomenclature",
+   "title": "Wheeler's Dental Anatomy, Physiology and Occlusion — nomenclature",
+   "authors": "Stanley J. Nelson; Major M. Ash Jr.",
+   "year": "2010",
+   "locator": "9th edition. Saunders Elsevier. ISBN 9781416062097. Chapter 1, Introduction to Dental Anatomy: the crown and root, the tissues of the tooth, and its surfaces and ridges. Read as far as the section Surfaces and Ridges.",
+   "kind": "Textbook reference"
+  },
+  {
+   "id": "wheeler-pulp",
+   "title": "Wheeler's Dental Anatomy, Physiology and Occlusion — pulp chambers and canals",
+   "authors": "Stanley J. Nelson; Major M. Ash Jr.",
+   "year": "2010",
+   "locator": "9th edition. Saunders Elsevier. ISBN 9781416062097. Chapter 13, Pulp Chambers and Canals: pulp, pulp chamber, pulp horns, root canal and apical foramen.",
+   "kind": "Textbook reference"
+  },
+  {
+   "id": "woelfel-terminology",
+   "title": "Woelfel's Dental Anatomy — terminology",
+   "authors": "Rickne C. Scheid; Gabriela Weiss",
+   "year": "Enhanced edition",
+   "locator": "Jones & Bartlett Learning. ISBN 9781284222913. Section VI, Terminology Used to Describe the Morphology of a Tooth, and Section VII, Terminology Related to the Ideal Tooth Alignment of Teeth in Dental Arches: cusps, ridges, the cingulum, the sulcus and heights of contour.",
+   "kind": "Textbook reference"
+  },
+  {
+   "id": "dentalcare-anatomy-2025",
+   "title": "An Overview of Dental Anatomy",
+   "authors": "Vickie Parrish Foster",
+   "year": "2025",
+   "locator": "Continuing-education course CE500, dentalcare.com (Procter & Gamble); revised 13 March 2025. The pages Surfaces of the Teeth and Types of Teeth and their Functions, and the course glossary.",
+   "kind": "Continuing-education course",
+   "link": "https://www.dentalcare.com/en-us/ce-courses/ce500"
+  },
+  {
+   "id": "alshami-morphology-2019",
+   "title": "Tooth Morphology Overview",
+   "authors": "A. ALShami; S. ALHarthi; M. Binshabaib; M. Wahi",
+   "year": "2019",
+   "locator": "In: Human Teeth: Key Skills and Clinical Illustrations. IntechOpen. DOI 10.5772/intechopen.87153. Open access. Proximal and palatal surfaces and contact areas.",
+   "kind": "Open-access book chapter",
+   "link": "https://www.intechopen.com/chapters/67975"
+  },
+  {
+   "id": "al-rasheed-trunk-2019",
+   "title": "Assessing peculiarity of molar root trunk dimensions in a sample of Saudi population – A radiographic analysis",
+   "authors": "Abdulaziz S. Al-Rasheed",
+   "year": "2019",
+   "locator": "The Saudi Dental Journal 31(2):265–269. DOI 10.1016/j.sdentj.2018.12.005. Radiographs of 955 molars from 120 people at one clinic; used here only for its definition of the root trunk.",
+   "kind": "Radiographic study",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6445526/"
+  },
+  {
+   "id": "jonker-orifice-2024",
+   "title": "A New Methodology to Determine the Orifice for Root Canal Configurations in First Permanent Molar Root and Canal Morphologies Using Micro-Computed Tomography",
+   "authors": "Casper Hendrik Jonker; Guy Lambourn; Anna Catherina Oettlé; Federico Foschi; Charlotte Theye; Ericka Noelle L’Abbé",
+   "year": "2024",
+   "locator": "Journal of Clinical Medicine 13(1):71; published 22 December 2023. DOI 10.3390/jcm13010071. Micro-CT of 187 first molars; used here only for the definition of the canal orifice, which it quotes from the glossary of the American Association of Endodontists.",
+   "kind": "Micro-CT anatomic study",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10779853/"
+  },
+  {
+   "id": "AhmedDummer_ToothRootCanal",
+   "title": "Ahmed HMA, Keleş A, Martins JNR, Dummer PMH. Tooth, root, and canal anatomy. In: Ahmed HMA, Dummer PMH, editors. Endodontic Advances and Evidence-Based Clinical Guidelines. Wiley; 2022. p. 1-50.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "book chapter",
+   "how_read": "book chapter text as reproduced in a secondary online excerpt, read in part",
+   "link": "https://doi.org/10.1002/9781119553939.ch1"
+  },
+  {
+   "id": "AnatOrofacial7_Premolars",
+   "title": "Brand RW, Isselhard DE. Anatomy of Orofacial Structures: A Comprehensive Approach. 7th ed. St. Louis: Elsevier; 2014. Chapter 14, Premolars.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook text as reproduced in a secondary online excerpt, read in part (mandibular sections not visible)"
+  },
+  {
+   "id": "Boschetti2017",
+   "title": "Boschetti E, Silva-Sousa YTC, Mazzi-Chaves JF, Leoni GB, Versiani MA, Pécora JD, et al. Micro-CT evaluation of root and canal morphology of mandibular first premolars with radicular grooves. Braz Dent J. 2017;28(5):597-603.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "abstract, read; also a secondary online summary",
+   "link": "https://doi.org/10.1590/0103-6440201601784"
+  },
+  {
+   "id": "BrandIsselhard7",
+   "title": "Brand RW, Isselhard DE. Anatomy of Orofacial Structures: A Comprehensive Approach. 7th ed. St. Louis: Elsevier; 2014. Chapter 15, Molars.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook text as reproduced in a secondary online excerpt, read in part"
+  },
+  {
+   "id": "DinhHarris2005",
+   "title": "Dinh DP, Harris EF. A study of cusp base areas in the maxillary permanent molars of American whites. Dental Anthropology. 2005;18(1):22-29.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "full text, read",
+   "link": "https://doi.org/10.26575/daj.v18i1.130"
+  },
+  {
+   "id": "Grawish2017",
+   "title": "Grawish ME, Grawish LM, Grawish HM. Permanent maxillary and mandibular incisors. In: Helvacioglu Kivanc B, editor. Dental Anatomy. IntechOpen; 2018.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "book chapter",
+   "how_read": "open-access book chapter, read (uncited measurement tables carrying the standard Wheeler's values)",
+   "link": "https://doi.org/10.5772/intechopen.69542"
+  },
+  {
+   "id": "Hadziabdic2023",
+   "title": "Hadziabdic N, Dzankovic A, Maktouf M, Tahmiscija I, Hasic-Brankovic L, Korac S, et al. The clinical and radiological evaluation of impacted third molar position, crown and root morphology. Acta Med Acad. 2023;52(2):77-87.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "full text, read",
+   "link": "https://doi.org/10.5644/ama2006-124.407"
+  },
+  {
+   "id": "Hadziabdic2023_mand",
+   "title": "Hadziabdic N, Dzankovic A, Maktouf M, Tahmiscija I, Hasic-Brankovic L, Korac S, et al. The clinical and radiological evaluation of impacted third molar position, crown and root morphology. Acta Med Acad. 2023;52(2):77-87.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "full text and abstract, read",
+   "link": "https://doi.org/10.5644/ama2006-124.407"
+  },
+  {
+   "id": "Harris2007",
+   "title": "Harris EF. Carabelli's trait and tooth size of human maxillary first molars. Am J Phys Anthropol. 2007;132(2):238-246.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "abstract, read",
+   "link": "https://doi.org/10.1002/ajpa.20503"
+  },
+  {
+   "id": "HarrisDinh2006",
+   "title": "Harris EF, Dinh DP. Intercusp relationships of the permanent maxillary first and second molars in American whites. Am J Phys Anthropol. 2006;130(4):514-528.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "abstract, read (no numerical values)",
+   "link": "https://doi.org/10.1002/ajpa.20389"
+  },
+  {
+   "id": "HouTsai1997",
+   "title": "Hou GL, Tsai CC. Types and dimensions of root trunk correlating with diagnosis of molar furcation involvements. J Clin Periodontol. 1997;24(2):129-135.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "abstract, read",
+   "link": "https://doi.org/10.1111/j.1600-051x.1997.tb00479.x"
+  },
+  {
+   "id": "IntechOpen67177",
+   "title": "Dhaimy S, Bedida L, El Merini H, Benkiran I. External and internal root canal anatomy of the first and second permanent maxillary molars. In: Akarslan Z, Bourzgui F, editors. Human Teeth - Key Skills and Clinical Illustrations. IntechOpen; 2020.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "book chapter",
+   "how_read": "open-access book chapter, read",
+   "link": "https://doi.org/10.5772/intechopen.85746"
+  },
+  {
+   "id": "Kanazawa1988",
+   "title": "Kanazawa E, Morris DH, Sekikawa M, Ozaki T. Three-dimensional measurement of the occlusal surface of the upper first molar in South African samples. J Anthrop Soc Nippon. 1988;96(4):405-415.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "full text, read (Tables 1-2)",
+   "link": "https://doi.org/10.1537/ase1911.96.405"
+  },
+  {
+   "id": "Kfir2020",
+   "title": "Kfir A, Mostinsky O, Elyzur O, Hertzeanu M, Metzger Z, Pawar AM. Root canal configuration and root wall thickness of first maxillary premolars in an Israeli population. A cone-beam computed tomography study. Sci Rep. 2020;10:434.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "full text, read",
+   "link": "https://doi.org/10.1038/s41598-019-56957-z"
+  },
+  {
+   "id": "Krishnan2024",
+   "title": "Krishnan G, E SM, Rangappa A, Rangaswamy V, Murthy CS, Kumar N N. Radicular dentin thickness and root canal morphology of mandibular incisors in Indian subpopulation using cone beam computed tomography. Cureus. 2024;16(11):e73355.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "full text, read",
+   "link": "https://doi.org/10.7759/cureus.73355"
+  },
+  {
+   "id": "Li2025_DensInvaginatus",
+   "title": "Li M, Wu Z, Duan S, Zuo Y. Type IIIb dens invaginatus in a maxillary second molar and its microscopic anatomical features: a case report. BMC Oral Health. 2025;26(1):18.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "abstract, read (background statement only)",
+   "link": "https://doi.org/10.1186/s12903-025-07390-4"
+  },
+  {
+   "id": "LozanoGonzalez2025",
+   "title": "González OL, Salas Orozco MF, Marín NP, Abbott PV, Garcia-Font M, Sans FA. Prevalence of palatal grooves on maxillary anterior teeth using cone-beam computed tomography: a systematic review and meta-analysis. J Endod. 2026;52(1):14-23.e3.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "review article",
+   "how_read": "abstract, read",
+   "link": "https://doi.org/10.1016/j.joen.2025.07.002"
+  },
+  {
+   "id": "Marcano2019",
+   "title": "Marcano-Caldera M, Mejia-Cardona JL, Blanco-Uribe MDP, Chaverra-Mesa EC, Rodríguez-Lezama D, Parra-Sánchez JH. Fused roots of maxillary molars: characterization and prevalence in a Latin American sub-population: a cone beam computed tomography study. Restor Dent Endod. 2019;44(2):e16.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "abstract, read",
+   "link": "https://doi.org/10.5395/rde.2019.44.e16"
+  },
+  {
+   "id": "Martins2016",
+   "title": "Martins JNR, Mata A, Marques D, Caramês J. Prevalence of root fusions and main root canal merging in human upper and lower molars: a cone-beam computed tomography in vivo study. J Endod. 2016;42(6):900-908.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "abstract, read",
+   "link": "https://doi.org/10.1016/j.joen.2016.03.005"
+  },
+  {
+   "id": "Mehta2025",
+   "title": "Mehta PK, Shrestha K, Nepal P, Singh AK, Dahal S, Khapung A, et al. Prevalence of variants of mandibular second premolar in medical students: a descriptive cross-sectional study. JIOM Nepal. 2025;47(2):88-92.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "full text, read",
+   "link": "https://doi.org/10.59779/jiomnepal.1363"
+  },
+  {
+   "id": "Naeem2021",
+   "title": "Naeem M, Adil MI, Nisar P, Zaman R. Different cuspal pattern in mandibular second premolar and its association with other dental anomalies. J Bacha Khan Med Coll. 2021;2(2):84-90.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "full text, read",
+   "link": "https://doi.org/10.69830/jbkmc.v2i02.34"
+  },
+  {
+   "id": "Naseri2018",
+   "title": "Naseri M, Ali Mozayeni M, Safi Y, Heidarnia M, Akbarzadeh Baghban A, Norouzi N. Root canal morphology of maxillary second molars according to age and gender in a selected Iranian population: a cone-beam computed tomography evaluation. Iran Endod J. 2018;13(3):373-380.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "full text, read",
+   "link": "https://doi.org/10.22037/iej.v13i3.19278"
+  },
+  {
+   "id": "Sidow2000_mand",
+   "title": "Sidow SJ, West LA, Liewehr FR, Loushine RJ. Root canal morphology of human maxillary and mandibular third molars. J Endod. 2000;26(11):675-678.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "abstract, read",
+   "link": "https://doi.org/10.1097/00004770-200011000-00011"
+  },
+  {
+   "id": "Spagnuolo2012",
+   "title": "Spagnuolo G, Ametrano G, D'Antò V, Formisano A, Simeone M, Riccitiello F, et al. Microcomputed tomography analysis of mesiobuccal orifices and major apical foramen in first maxillary molars. Open Dent J. 2012;6:118-125.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "full text, read",
+   "link": "https://doi.org/10.2174/1874210601206010118"
+  },
+  {
+   "id": "Toplu2025",
+   "title": "Toplu D, Keleş A, Keskin C. Influence of root fusion on canal orifice configuration, lateral anatomy, isthmus formation, and apical morphology in maxillary second molars: a micro-CT analysis. Odontology. 2026;114(4):1937-1946.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "abstract, read",
+   "link": "https://doi.org/10.1007/s10266-025-01255-6"
+  },
+  {
+   "id": "Trinks2016",
+   "title": "Trinks PW, Grifo MB, Pari F, Amer MA, Sánchez GA. Characterization of third molar morphometric variables. Acta Odontol Latinoam. 2016;29(2):144-150.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "abstract, read",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/27731484/"
+  },
+  {
+   "id": "Versiani2018_RootCanalAnatomy",
+   "title": "Endodontics: Principles and Practice (edition, editors and year not recorded). Chapter 12, Root Canal Anatomy; Tables 12.1 and 12.2, adapted from Versiani MA et al. 2018.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook chapter as reproduced in a secondary online copy, read (Tables 12.1 and 12.2)"
+  },
+  {
+   "id": "Wheeler9",
+   "title": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. Chapter 11, The Permanent Maxillary Molars; measurement tables for the first, second and third molars (dimensions suggested for carving technique).",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook tables as reproduced in a secondary online excerpt, read; chapter text read in part"
+  },
+  {
+   "id": "Wheeler9_MandIncisors",
+   "title": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. Chapter 7, The Permanent Mandibular Incisors.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook chapter as reproduced in a secondary online copy, read in part (introductory text only)"
+  },
+  {
+   "id": "Wheeler9_MandPM",
+   "title": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. Chapter 10, The Permanent Mandibular Premolars; Table 10-1 and the mandibular second premolar measurement table.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook tables as reproduced in a secondary online excerpt, read; chapter text read in part"
+  },
+  {
+   "id": "Wheeler9_MaxPM",
+   "title": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. Chapter 9, The Permanent Maxillary Premolars; Table 9-1 and the maxillary second premolar measurement table.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook tables as reproduced in a secondary online excerpt, read; chapter text read in part"
+  },
+  {
+   "id": "Wheeler9_ch12",
+   "title": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. Chapter 12, The Permanent Mandibular Molars.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook chapter as reproduced in a secondary online excerpt, read in part (first molar section only)"
+  },
+  {
+   "id": "WoelfelTypeTraitsM2",
+   "title": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 5, section 'Type traits that differentiate mandibular second from first molars'.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook section as reproduced in a secondary online excerpt, read"
+  },
+  {
+   "id": "Woelfel_M3",
+   "title": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 5, section 'Maxillary and mandibular third molar type traits'.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook section as reproduced in a secondary online excerpt, read"
+  },
+  {
+   "id": "Woelfel_MandTypeTraits",
+   "title": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 4 (section: Type traits that differentiate mandibular first from second premolars); Table 4-3 (proximal contacts), Table 4-4 (root depressions) and Table 4-6 (occurrence of lingual cusps on mandibular second premolars).",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook tables as reproduced in a secondary online excerpt, read"
+  },
+  {
+   "id": "Woelfel_MaxTypeTraits",
+   "title": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 4 (section: Type traits that distinguish maxillary first from second premolars).",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook text as reproduced in a secondary online excerpt, read in part"
+  },
+  {
+   "id": "Woelfel_archtraits",
+   "title": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 5, section 'Arch traits that differentiate maxillary from mandibular molars'.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook section as reproduced in a secondary online excerpt, read"
+  },
+  {
+   "id": "Woelfel_maxi",
+   "title": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 5, Morphology of the Permanent Molars; Table 5-6 (Carabelli formations on casts) and Table 5-7 (sizes of maxillary molars).",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "textbook",
+   "how_read": "textbook tables as reproduced in a secondary online excerpt, read; chapter text read in part; study years and tooth counts partly from a search-result snippet"
+  },
+  {
+   "id": "Xiang2026",
+   "title": "Xiang M, Sun Y, Hong S, Yan Y, Ge Q, Wu Q, et al. Anatomical analysis of maxillary third molars with cone-beam computed tomography: implications for autotransplantation operation. Surg Radiol Anat. 2026;48(1):40.",
+   "authors": "",
+   "year": "",
+   "locator": "",
+   "kind": "journal article",
+   "how_read": "abstract, read",
+   "link": "https://doi.org/10.1007/s00276-025-03811-9"
+  }
+ ]
+}

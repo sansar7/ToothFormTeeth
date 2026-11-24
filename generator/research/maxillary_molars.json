@@ -1,0 +1,2963 @@
+{
+ "_about": "Published dimensions and morphology statistics for permanent maxillary first, second and third molars, collected 2026-11-18 for comparison with procedurally designed (idealised) teeth. Lengths mm, areas mm2, volumes mm3, angles degrees, prevalences percent. 'read': true means the number was read in that source during collection; values marked secondary in 'how' were read in a review or chapter that quotes the original, not in the original. Cusp names: mb = paracone, db = metacone, ml = protocone, dl = hypocone.",
+ "gaps": [
+  "No source read for Kanazawa-type cusp heights above the cervical line (cusp_height_* as defined); moire heights are relative to the central fossa.",
+  "No maxillary M2 or M3 intercusp distances with SDs (Harris & Dinh 2006 and Townsend et al. 2003 are paywalled).",
+  "Jepsen 1963 and Hermann root surface areas, per-root surface areas, MB root concavity depths (Kato 2020) and Kerns 1999 per-surface root trunk values were not read.",
+  "Wu et al. 2000 canal diameters are secondary only (credited to Vertucci in an IntechOpen chapter); verify against Cohen's Pathways of the Pulp.",
+  "Smith et al. 2006, Olejniczak 2008, Shillingburg & Grace 1973 enamel data were not obtained.",
+  "No source read for prevalence of the heart-shaped three-cusp M3, for occlusal table width as a fraction of crown BL (only an unverified flashcard claim of 50-60%), or for the palatal root's buccal apical curvature.",
+  "Pulp chamber/pulp volumes, orifice distances and canal diameters for M3 were not found; M2 pulp volumes were not found."
+ ],
+ "sources": {
+  "Wheeler9": {
+   "citation": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. Chapter 11, The Permanent Maxillary Molars; measurement tables for the first, second and third molars (dimensions suggested for carving technique).",
+   "link": "",
+   "how": "textbook tables as reproduced in a secondary online excerpt, read; chapter text read in part",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Woelfel_maxi": {
+   "citation": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 5, Morphology of the Permanent Molars; Table 5-6 (Carabelli formations on casts) and Table 5-7 (sizes of maxillary molars).",
+   "link": "",
+   "how": "textbook tables as reproduced in a secondary online excerpt, read; chapter text read in part; study years and tooth counts partly from a search-result snippet",
+   "read": true,
+   "kind": "textbook"
+  },
+  "BrandIsselhard7": {
+   "citation": "Brand RW, Isselhard DE. Anatomy of Orofacial Structures: A Comprehensive Approach. 7th ed. St. Louis: Elsevier; 2014. Chapter 15, Molars.",
+   "link": "",
+   "how": "textbook text as reproduced in a secondary online excerpt, read in part",
+   "read": true,
+   "kind": "textbook"
+  },
+  "MontgomeryHerbranson": {
+   "citation": "Montgomery S, Herbranson E. 3D Tooth Atlas, version 9 [software]. eHuman. Values as tabulated in: Dhaimy S, Bedida L, El Merini H, Benkiran I. External and internal root canal anatomy of the first and second permanent maxillary molars. In: Akarslan Z, Bourzgui F, editors. Human Teeth - Key Skills and Clinical Illustrations. IntechOpen; 2020. Tables 1-2.",
+   "link": "https://doi.org/10.5772/intechopen.85746",
+   "how": "values tabulated in an open-access book chapter (IntechOpen67177, Tables 1-2), read; atlas not consulted directly",
+   "read": true,
+   "kind": "software"
+  },
+  "IntechOpen67177": {
+   "citation": "Dhaimy S, Bedida L, El Merini H, Benkiran I. External and internal root canal anatomy of the first and second permanent maxillary molars. In: Akarslan Z, Bourzgui F, editors. Human Teeth - Key Skills and Clinical Illustrations. IntechOpen; 2020.",
+   "link": "https://doi.org/10.5772/intechopen.85746",
+   "how": "open-access book chapter, read",
+   "read": true,
+   "kind": "book chapter"
+  },
+  "Mufadhal2019": {
+   "citation": "Mufadhal AA, Aldawla MA, Madfa AA. External and internal anatomy of maxillary permanent first molars. In: Akarslan Z, Bourzgui F, editors. Human Teeth - Key Skills and Clinical Illustrations. IntechOpen; 2020.",
+   "link": "https://doi.org/10.5772/intechopen.84518",
+   "how": "open-access book chapter, read",
+   "read": true,
+   "kind": "book chapter"
+  },
+  "DinhHarris2005": {
+   "citation": "Dinh DP, Harris EF. A study of cusp base areas in the maxillary permanent molars of American whites. Dental Anthropology. 2005;18(1):22-29.",
+   "link": "https://doi.org/10.26575/daj.v18i1.130",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "HarrisDinh2006": {
+   "citation": "Harris EF, Dinh DP. Intercusp relationships of the permanent maxillary first and second molars in American whites. Am J Phys Anthropol. 2006;130(4):514-528.",
+   "link": "https://doi.org/10.1002/ajpa.20389",
+   "how": "abstract, read (no numerical values)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Harris2007": {
+   "citation": "Harris EF. Carabelli's trait and tooth size of human maxillary first molars. Am J Phys Anthropol. 2007;132(2):238-246.",
+   "link": "https://doi.org/10.1002/ajpa.20503",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Kanazawa1988": {
+   "citation": "Kanazawa E, Morris DH, Sekikawa M, Ozaki T. Three-dimensional measurement of the occlusal surface of the upper first molar in South African samples. J Anthrop Soc Nippon. 1988;96(4):405-415.",
+   "link": "https://doi.org/10.1537/ase1911.96.405",
+   "how": "full text, read (Tables 1-2)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Mayhall1989": {
+   "citation": "Mayhall JT, Kanazawa E. Three-dimensional analysis of the maxillary first molar crowns of Canadian Inuit. Am J Phys Anthropol. 1989;78(1):73-78.",
+   "link": "https://doi.org/10.1002/ajpa.1330780108",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Satake1993": {
+   "citation": "Satake T, Sasaki K, Kanazawa E, Ozaki T. A principal component analysis of morphogenetic field in the root of Japanese dentition. Okajimas Folia Anat Jpn. 1993;70(2-3):79-85.",
+   "link": "https://doi.org/10.2535/ofaj1936.70.2-3_79",
+   "how": "full text, read (Table 1)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Zylfiu2026": {
+   "citation": "Zylfiu-Latifi B, Meštrović S, Dumančić J, Sejdiu-Abazi M, Mustafa F. Tooth crown dimensions among Angle occlusion classes in Kosovar adolescents. Acta Stomatol Croat. 2026;60(3):289-301.",
+   "link": "https://doi.org/10.15644/asc60/3/3",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Hadziabdic2023": {
+   "citation": "Hadziabdic N, Dzankovic A, Maktouf M, Tahmiscija I, Hasic-Brankovic L, Korac S, et al. The clinical and radiological evaluation of impacted third molar position, crown and root morphology. Acta Med Acad. 2023;52(2):77-87.",
+   "link": "https://doi.org/10.5644/ama2006-124.407",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Jones2024": {
+   "citation": "Blankenship-Sefczek EC, Goodman AH, Hubbe M, Hunter JP, Guatelli-Steinberg D. Nutritional supplementation, tooth crown size, and trait expression in individuals from Tezonteopan, Mexico. PLoS One. 2024;19(6):e0305123.",
+   "link": "https://doi.org/10.1371/journal.pone.0305123",
+   "how": "full text, read (Tables 1-2)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Huaxi2008": {
+   "citation": "Gu ZX, Duan YZ, Ding Y, Li BR, Shu L, Chen XP. [Study on the height of marginal ridge to cusp in posterior teeth and its effect on brackets placement]. Hua Xi Kou Qiang Yi Xue Za Zhi. 2008;26(3):271-274. Chinese.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/18705509/",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Bhavyaa2022": {
+   "citation": "Bhavyaa R, Sujitha P, Muthu MS, Nirmal L, Patil SS. Prevalence of the cusp of Carabelli: a systematic review and meta-analysis. Ann Hum Biol. 2021;48(7-8):572-584.",
+   "link": "https://doi.org/10.1080/03014460.2022.2032339",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "review article"
+  },
+  "Khraisat2011": {
+   "citation": "Khraisat A, Alsoleihat F, Subramani K, Taha ST, Al-Rabab'ah MA, Al-Bitar ZB. Hypocone reduction and Carabelli's traits in contemporary Jordanians and the association between Carabelli's trait and the dimensions of the maxillary first permanent molar. Coll Antropol. 2011;35(1):73-78.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/21667532/",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Lahore2025": {
+   "citation": "Shahbaz M, Zaheer N, Zaheer U, Madiha, Bilal MH, Sajid A, et al. Morphological traits and caries susceptibility of the cusp of Carabelli in permanent maxillary molars: a study in Lahore, Pakistan. Arch Oral Biol. 2025;180:106406.",
+   "link": "https://doi.org/10.1016/j.archoralbio.2025.106406",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Vedda2011": {
+   "citation": "Peiris HRD, Arambawatta AKS, Hewapathirana TN, Nanayakkara CD, Chandrasekara M, Wickramanayake E. Nonmetric tooth crown traits in a Sri Lankan aboriginal Vedda population. Homo. 2011;62(6):466-477.",
+   "link": "https://doi.org/10.1016/j.jchb.2011.08.007",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Nasa2014": {
+   "citation": "Díaz E, García L, Hernández M, Palacio L, Ruiz D, Velandia N, et al. Frequency and variability of dental morphology in deciduous and permanent dentition of a Nasa indigenous group in the municipality of Morales, Cauca, Colombia. Colomb Med (Cali). 2014;45(1):15-24.",
+   "link": "https://doi.org/10.25100/cm.v45i1.1281",
+   "how": "full text, read (statement citing Scott and Turner)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Finland2015": {
+   "citation": "Nakayama M, Lähdesmäki R, Niinimaa A, Alvesalo L. Molar morphology and the expression of Carabelli's trait in 45,X females. Am J Hum Biol. 2015;27(4):486-493.",
+   "link": "https://doi.org/10.1002/ajhb.22674",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Kono2004_maxi": {
+   "citation": "Kono RT. Molar enamel thickness and distribution patterns in extant great apes and humans: new insights based on a 3-dimensional whole crown perspective. Anthropol Sci. 2004;112(2):121-146.",
+   "link": "https://doi.org/10.1537/ase.03106",
+   "how": "full text, read (appendix tables)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "SuwaKono2005_maxi": {
+   "citation": "Suwa G, Kono RT. A micro-CT based study of linear enamel thickness in the mesial cusp section of human molars: reevaluation of methodology and assessment of within-tooth, serial, and individual variation. Anthropol Sci. 2005;113(3):273-289.",
+   "link": "https://doi.org/10.1537/ase.050118",
+   "how": "full text, read (Tables 1-2)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Lockey2020": {
+   "citation": "Lockey AL, Alemseged Z, Hublin JJ, Skinner MM. Maxillary molar enamel thickness of Plio-Pleistocene hominins. J Hum Evol. 2020;142:102731.",
+   "link": "https://doi.org/10.1016/j.jhevol.2019.102731",
+   "how": "full text (author accepted manuscript), read (Tables 1 and 3)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "MartinFrances2020": {
+   "citation": "Martín-Francés L, Martinón-Torres M, Martínez de Pinillos M, García-Campos C, Zanolli C, Bayle P, et al. Crown tissue proportions and enamel thickness distribution in the Middle Pleistocene hominin molars from Sima de los Huesos (SH) population (Atapuerca, Spain). PLoS One. 2020;15(6):e0233281.",
+   "link": "https://doi.org/10.1371/journal.pone.0233281",
+   "how": "full text, read (modern-human comparison rows, Tables 2, 4 and 6)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Iplinsky2024_maxi": {
+   "citation": "Iplinsky NT, Gandini Junior LG, Gandini AS, Bagatini AT, Oliveira PHJ, Silva PCHD, et al. Radiographic evaluation of enamel thickness of permanent teeth: relevance and applicability. Dental Press J Orthod. 2024;29(3):e242422.",
+   "link": "https://doi.org/10.1590/2177-6709.29.3.e242422.oar",
+   "how": "full text, read (Table 1)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Zhang2026": {
+   "citation": "Zhang K, Bao R, Shen D, Wang C, Jin X, Fu B. Enamel thickness distribution of first molars impacts on tooth preparation depths of occlusal veneers and probability of dentin exposure. BMC Oral Health. 2026;26:53.",
+   "link": "https://doi.org/10.1186/s12903-025-07624-5",
+   "how": "full text, read (Table 1; row labels partly lost in the text)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Sarig2015": {
+   "citation": "Sarig R, Vardimon AD, Sussan C, Benny L, Sarne O, Hershkovitz I, et al. Pattern of maxillary and mandibular proximal enamel thickness at the contact area of the permanent dentition from first molar to first molar. Am J Orthod Dentofacial Orthop. 2015;147(4):435-444.",
+   "link": "https://doi.org/10.1016/j.ajodo.2014.11.026",
+   "how": "values read in a review table of another publication (Arias Rivera et al., Rev Estomatol 2022), original not read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Bian2020": {
+   "citation": "Bian YY, Lei JF, Hou JY, Zhang MF, Li S. [Measurement of proximal enamel thickness of 182 permanent teeth]. Zhonghua Kou Qiang Yi Xue Za Zhi. 2020;55(7):488-493. Chinese.",
+   "link": "https://doi.org/10.3760/cma.j.cn112144-20191211-00448",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Kailasam2021_maxi": {
+   "citation": "Kailasam V, Rangarajan H, Easwaran HN, Muthu MS. Proximal enamel thickness of the permanent teeth: a systematic review and meta-analysis. Am J Orthod Dentofacial Orthop. 2021;160(6):793-804.e3.",
+   "link": "https://doi.org/10.1016/j.ajodo.2021.05.007",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "review article"
+  },
+  "DeutschMusikant2004": {
+   "citation": "Deutsch AS, Musikant BL. Morphological measurements of anatomic landmarks in human maxillary and mandibular molar pulp chambers. J Endod. 2004;30(6):388-390.",
+   "link": "https://doi.org/10.1097/00004770-200406000-00003",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "BaHattab2025_maxi": {
+   "citation": "Ba-Hattab R, Tamr A, Shaweesh M, Alabduljabbar SJ, Alhaija ESA. Three-dimensional evaluation of pulp chamber volume and dimensions across skeletal and dental malocclusions using CBCT: a retrospective cross-sectional study. Clin Oral Investig. 2025;29(11):516.",
+   "link": "https://doi.org/10.1007/s00784-025-06568-y",
+   "how": "full text, read (units not stated in the paper)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Baltacioglu2018": {
+   "citation": "Baltacıoğlu İH, Demirel G, Kolsuz ME, Orhan K. In-vitro analysis of maxillary first molars morphology using three dimensional micro-CT imaging: considerations for restorative dentistry. Eur Oral Res. 2018;52(2):75-81.",
+   "link": "https://doi.org/10.26650/eor.2018.448",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Townsend2009": {
+   "citation": "Townsend et al. (2009), as cited (reference 49) for maxillary first molar pulp chamber landmarks in an Indian population in: Mufadhal AA, Aldawla MA, Madfa AA. External and internal anatomy of maxillary permanent first molars. In: Akarslan Z, Bourzgui F, editors. Human Teeth - Key Skills and Clinical Illustrations. IntechOpen; 2020. The chapter's reference 49 is: Townsend G, Hughes T, Bockmann M, Smith R, Brook A. How studies of twins can inform our understanding of dental morphology. Front Oral Biol. 2009;13:136-141.",
+   "link": "https://doi.org/10.5772/intechopen.84518",
+   "how": "values quoted in another publication (Mufadhal2019), not read",
+   "read": false,
+   "kind": "book chapter"
+  },
+  "Spagnuolo2012": {
+   "citation": "Spagnuolo G, Ametrano G, D'Antò V, Formisano A, Simeone M, Riccitiello F, et al. Microcomputed tomography analysis of mesiobuccal orifices and major apical foramen in first maxillary molars. Open Dent J. 2012;6:118-125.",
+   "link": "https://doi.org/10.2174/1874210601206010118",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "GillesReader1990": {
+   "citation": "Gilles J, Reader A. An SEM investigation of the mesiolingual canal in human maxillary first and second molars. Oral Surg Oral Med Oral Pathol. 1990;70(5):638-643.",
+   "link": "https://doi.org/10.1016/0030-4220(90)90415-o",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Su2017": {
+   "citation": "Su CC, Wu YC, Chung MP, Huang RY, Cheng WC, Cathy Tsai YW, et al. Geometric features of second mesiobuccal canal in permanent maxillary first molars: a cone-beam computed tomography study. J Dent Sci. 2017;12(3):241-248.",
+   "link": "https://doi.org/10.1016/j.jds.2017.03.002",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Lee2020": {
+   "citation": "Lee SJ, Lee EH, Park SH, Cho KM, Kim JW. A cone-beam computed tomography study of the prevalence and location of the second mesiobuccal root canal in maxillary molars. Restor Dent Endod. 2020;45(4):e46.",
+   "link": "https://doi.org/10.5395/rde.2020.45.e46",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "AlHabib2021": {
+   "citation": "Al-Habib M, Howait M. Assessment of mesiobuccal canal configuration, prevalence and inter-orifice distance at different root thirds of maxillary first molars: a CBCT study. Clin Cosmet Investig Dent. 2021;13:105-111.",
+   "link": "https://doi.org/10.2147/CCIDE.S300241",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Vhorkate2022": {
+   "citation": "Vhorkate K, Banga K, Pawar AM, Mir S, Arora S, Wahjuningrum DA, et al. Location angle of second mesio-buccal canal in maxillary molars of an Indian population: an in vivo retrospective CBCT evaluation and proposal of a new classification. PeerJ. 2022;10:e14234.",
+   "link": "https://doi.org/10.7717/peerj.14234",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Tonelli2021": {
+   "citation": "Tonelli SQ, Sousa-Neto MD, Leoni GB, Brito-Júnior M, Pereira RD, Oliveira PAX, et al. Micro-CT evaluation of maxillary first molars: interorifice distances and internal anatomy of the mesiobuccal root. Braz Oral Res. 2021;35:e060.",
+   "link": "https://doi.org/10.1590/1807-3107bor-2021.vol35.0060",
+   "how": "full text, read (text and table disagree)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "DegernessBowles2010": {
+   "citation": "Degerness RA, Bowles WR. Dimension, anatomy and morphology of the mesiobuccal root canal system in maxillary molars. J Endod. 2010;36(6):985-989.",
+   "link": "https://doi.org/10.1016/j.joen.2010.02.017",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Zhang2017": {
+   "citation": "Zhang Y, Xu H, Wang D, Gu Y, Wang J, Tu S, et al. Assessment of the second mesiobuccal root canal in maxillary first molars: a cone-beam computed tomographic study. J Endod. 2017;43(12):1990-1996.",
+   "link": "https://doi.org/10.1016/j.joen.2017.06.021",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Gorduysus2001": {
+   "citation": "Görduysus MO, Görduysus M, Friedman S. Operating microscope improves negotiation of second mesiobuccal canals in maxillary molars. J Endod. 2001;27(11):683-686.",
+   "link": "https://doi.org/10.1097/00004770-200111000-00008",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Martins2018": {
+   "citation": "Martins JNR, Alkhawas MBAM, Altaki Z, Bellardini G, Berti L, Boveda C, et al. Worldwide analyses of maxillary first molar second mesiobuccal prevalence: a multicenter cone-beam computed tomographic study. J Endod. 2018;44(11):1641-1649.e1.",
+   "link": "https://doi.org/10.1016/j.joen.2018.07.027",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Martins2019": {
+   "citation": "Martins JNR, Marques D, Silva EJNL, Caramês J, Mata A, Versiani MA. Second mesiobuccal root canal in maxillary molars—a systematic review and meta-analysis of prevalence studies using cone beam computed tomography. Arch Oral Biol. 2020;113:104589.",
+   "link": "https://doi.org/10.1016/j.archoralbio.2019.104589",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "review article"
+  },
+  "ShenGu2021": {
+   "citation": "Shen Y, Gu Y. Assessment of the presence of a second mesiobuccal canal in maxillary first molars according to the location of the main mesiobuccal canal—a micro-computed tomographic study. Clin Oral Investig. 2021;25(6):3937-3944.",
+   "link": "https://doi.org/10.1007/s00784-020-03723-5",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Marceliano2017": {
+   "citation": "Wolf TG, Paqué F, Sven Patyna M, Willershausen B, Briseño-Marroquín B. Three-dimensional analysis of the physiological foramen geometry of maxillary and mandibular molars by means of micro-CT. Int J Oral Sci. 2017;9(3):151-157.",
+   "link": "https://doi.org/10.1038/ijos.2017.29",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Asiri2023": {
+   "citation": "Asiri AF. A cone-beam computed tomographic analysis of mesiobuccal root canals of maxillary first molars. Cureus. 2023;15(9):e46110.",
+   "link": "https://doi.org/10.7759/cureus.46110",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Naseri2016": {
+   "citation": "Naseri M, Safi Y, Akbarzadeh Baghban A, Khayat A, Eftekhar L. Survey of anatomy and root canal morphology of maxillary first molars regarding age and gender in an Iranian population using cone-beam computed tomography. Iran Endod J. 2016;11(4):298-303.",
+   "link": "https://doi.org/10.22037/iej.2016.8",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Naseri2018": {
+   "citation": "Naseri M, Ali Mozayeni M, Safi Y, Heidarnia M, Akbarzadeh Baghban A, Norouzi N. Root canal morphology of maxillary second molars according to age and gender in a selected Iranian population: a cone-beam computed tomography evaluation. Iran Endod J. 2018;13(3):373-380.",
+   "link": "https://doi.org/10.22037/iej.v13i3.19278",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Toplu2025": {
+   "citation": "Toplu D, Keleş A, Keskin C. Influence of root fusion on canal orifice configuration, lateral anatomy, isthmus formation, and apical morphology in maxillary second molars: a micro-CT analysis. Odontology. 2026;114(4):1937-1946.",
+   "link": "https://doi.org/10.1007/s10266-025-01255-6",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Wu2025": {
+   "citation": "Wu JY, Chiang HS, Chen YJ, Dai ZJ, Chao YC, Chu HH, et al. Prevalence of second mesiobuccal canal in maxillary first and second molar detected using cone-beam computed tomography in the Han population: a systemic review and meta-analysis. J Dent Sci. 2026;21(1):333-340.",
+   "link": "https://doi.org/10.1016/j.jds.2025.09.008",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "review article"
+  },
+  "Hasheminia2025": {
+   "citation": "Hasheminia SM, Khazaei S, Iranmanesh P, Kolahi J, Rasteh B, Behdarvandi M. Prevalence of second mesiobuccal canal in maxillary molars of Iranian population: a systematic review with meta-analysis. PLoS One. 2025;20(7):e0327006.",
+   "link": "https://doi.org/10.1371/journal.pone.0327006",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "review article"
+  },
+  "Poclin2026": {
+   "citation": "Poclin-Quispe KJ, Arbildo-Vega HI, Becerra-Suarez FL, Guerra-Gonzales G, Rodríguez-Salazar DY, Coronel-Zubiate FT. Prevalence of the second mesiobuccal canal of maxillary molars in the South American population: a systematic review and meta-analysis of CBCT studies. Front Dent Med. 2026;7:1928424.",
+   "link": "https://doi.org/10.3389/fdmed.2026.1928424",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "review article"
+  },
+  "Sidow2000": {
+   "citation": "Sidow SJ, West LA, Liewehr FR, Loushine RJ. Root canal morphology of human maxillary and mandibular third molars. J Endod. 2000;26(11):675-678.",
+   "link": "https://doi.org/10.1097/00004770-200011000-00011",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "AlQudah2023": {
+   "citation": "Al-Qudah AA, Bani Younis HAB, Awawdeh LA, Daud A. Root and canal morphology of third molar teeth. Sci Rep. 2023;13:6901.",
+   "link": "https://doi.org/10.1038/s41598-023-34134-7",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Xiang2026": {
+   "citation": "Xiang M, Sun Y, Hong S, Yan Y, Ge Q, Wu Q, et al. Anatomical analysis of maxillary third molars with cone-beam computed tomography: implications for autotransplantation operation. Surg Radiol Anat. 2026;48(1):40.",
+   "link": "https://doi.org/10.1007/s00276-025-03811-9",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Olczyk2024": {
+   "citation": "Olczyk A, Malicka B, Skośkiewicz-Malinowska K. Retrospective study of the morphology of third maxillary molars among the population of Lower Silesia based on analysis of cone beam computed tomography. PLoS One. 2024;19(2):e0299123.",
+   "link": "https://doi.org/10.1371/journal.pone.0299123",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Wu2000_maxi": {
+   "citation": "Wu MK, R'oris A, Barkis D, Wesselink PR. Prevalence and extent of long oval canals in the apical third. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2000;89(6):739-743.",
+   "link": "https://doi.org/10.1067/moe.2000.106344",
+   "how": "values quoted in another publication (IntechOpen67177, credited there to Vertucci), not read",
+   "read": false,
+   "kind": "journal article"
+  },
+  "BMC2024": {
+   "citation": "Mukherjee M, Nair V, Phull T, Jain A, Grover V, Ali ABM, et al. Biometric analysis of furcation area of molar teeth and its relationship with instrumentation. BMC Oral Health. 2024;24:436.",
+   "link": "https://doi.org/10.1186/s12903-024-04164-2",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Hz2026": {
+   "citation": "Liu X, Xie Y, Jin C, Ding M, Zhang J, Yan M, et al. Root morphology and alveolar bone phenotype of maxillary second molars in patients with periodontitis: a cross-sectional study. BMC Oral Health. 2026;26:1813.",
+   "link": "https://doi.org/10.1186/s12903-026-09365-5",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "GherDunlap1985": {
+   "citation": "Gher ME Jr, Dunlap RW. Linear variation of the root surface area of the maxillary first molar. J Periodontol. 1985;56(1):39-43.",
+   "link": "https://doi.org/10.1902/jop.1985.56.1.39",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Kerns1999": {
+   "citation": "Kerns DG, Greenwell H, Wittwer JW, Drisko C, Williams JN, Kerns LL. Root trunk dimensions of 5 different tooth types. Int J Periodontics Restorative Dent. 1999;19(1):82-91.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/10379289/",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "HouTsai1997": {
+   "citation": "Hou GL, Tsai CC. Types and dimensions of root trunk correlating with diagnosis of molar furcation involvements. J Clin Periodontol. 1997;24(2):129-135.",
+   "link": "https://doi.org/10.1111/j.1600-051x.1997.tb00479.x",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Braz2005": {
+   "citation": "Romito GA, Pustiglioni FE. Biometric study of furcation area of first maxillary molars. Braz Dent J. 2004;15(2):155-158.",
+   "link": "https://doi.org/10.1590/s0103-64402004000200013",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Dutra2014": {
+   "citation": "Dutra DA, da Silva FB, Moreira CH, Kantorski KZ. Use of cone beam imaging to assess inter-root distance in molar furcations. Gen Dent. 2014;62(2):e1-e4.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/24598502/",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Bower1979": {
+   "citation": "Bower RC. Furcation morphology relative to periodontal treatment: furcation entrance architecture. J Periodontol. 1979;50(1):23-27.",
+   "link": "https://doi.org/10.1902/jop.1979.50.1.23",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Saudi2021": {
+   "citation": "Robaian A, Alqhtani NR, Alghomlas ZI, Alzahrani A, Almalki AK, Al Rafedah A, et al. Vertical relationships between the divergence angle of maxillary molar roots and the maxillary sinus floor: a cone-beam computed tomography (CBCT) study. Saudi Dent J. 2021;33(8):958-964.",
+   "link": "https://doi.org/10.1016/j.sdentj.2021.08.004",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Inv2023": {
+   "citation": "Elfouly D, El-Harouni NM, Ismail HA, El-Bialy T, Ghoneima A. Does maxillary sinus proximity affect molar root resorption during distalization using Invisalign? A CBCT study. BMC Oral Health. 2023;23:905.",
+   "link": "https://doi.org/10.1186/s12903-023-03672-x",
+   "how": "full text, read (root order taken from a table footnote)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Fujian2022": {
+   "citation": "Xu YQ, Lin JQ, Guan WQ. Cone-beam computed tomography study of the incidence and characteristics of the second mesiobuccal canal in maxillary permanent molars. Front Physiol. 2022;13:993006.",
+   "link": "https://doi.org/10.3389/fphys.2022.993006",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "JE2020": {
+   "citation": "Moidu NP, Sharma S, Kumar V, Chawla A, Logani A. Association between the mesiobuccal canal configuration, interorifice distance, and the corresponding root length of permanent maxillary first molar tooth: a cone-beam computed tomographic study. J Endod. 2021;47(1):39-43.",
+   "link": "https://doi.org/10.1016/j.joen.2020.08.025",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Kerman2020": {
+   "citation": "Azimi VF, Samadi I, Saffarzadeh A, Motaghi R, Hatami N, Shahravan A. Comparison of dentinal wall thickness in the furcation area (danger zone) in the first and second mesiobuccal canals in the maxillary first and second molars using cone-beam computed tomography. Eur Endod J. 2020;5(2):81-85.",
+   "link": "https://doi.org/10.14744/eej.2020.18189",
+   "how": "full text, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Croat2022": {
+   "citation": "Yanık D, Nalbantoğlu AM. Dentin thickness at danger zone and canal morphology of maxillary molars. Acta Stomatol Croat. 2022;56(1):50-60.",
+   "link": "https://doi.org/10.15644/asc56/1/6",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Chan2025": {
+   "citation": "Wei Chan CX, Leow WK, Cheng AH, Chiong Foong KW. The geometric relationship between root length and root surface area determined from digital tooth models. Comput Biol Med. 2025;191:110189.",
+   "link": "https://doi.org/10.1016/j.compbiomed.2025.110189",
+   "how": "full text (corrected proof), read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Gu2017": {
+   "citation": "Gu Y, Zhu Q, Tang Y, Zhang Y, Feng X. Measurement of root surface area of permanent teeth in a Chinese population. Arch Oral Biol. 2017;81:26-30.",
+   "link": "https://doi.org/10.1016/j.archoralbio.2017.04.015",
+   "how": "abstract, read; tooth values taken as quoted in another publication (Chan2025, Table 13)",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Hujoel1994": {
+   "citation": "Hujoel PP. A meta-analysis of normal ranges for root surface areas of the permanent dentition. J Clin Periodontol. 1994;21(4):225-229.",
+   "link": "https://doi.org/10.1111/j.1600-051x.1994.tb00310.x",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "review article"
+  },
+  "Martins2016": {
+   "citation": "Martins JNR, Mata A, Marques D, Caramês J. Prevalence of root fusions and main root canal merging in human upper and lower molars: a cone-beam computed tomography in vivo study. J Endod. 2016;42(6):900-908.",
+   "link": "https://doi.org/10.1016/j.joen.2016.03.005",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Martins2016b": {
+   "citation": "Martins JNR, Mata A, Marques D, Anderson C, Caramês J. Prevalence and characteristics of the maxillary C-shaped molar. J Endod. 2016;42(3):383-389.",
+   "link": "https://doi.org/10.1016/j.joen.2015.12.013",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Aydin2021": {
+   "citation": "Aydin H. Analysis of root and canal morphology of fused and separate rooted maxillary molar teeth in Turkish population. Niger J Clin Pract. 2021;24(3):435-442.",
+   "link": "https://doi.org/10.4103/njcp.njcp_316_20",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Aydin2020": {
+   "citation": "Aydın H. Relationship between crown and root canal anatomy of four-rooted maxillary molar teeth. Aust Endod J. 2021;47(2):298-306.",
+   "link": "https://doi.org/10.1111/aej.12478",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Marcano2019": {
+   "citation": "Marcano-Caldera M, Mejia-Cardona JL, Blanco-Uribe MDP, Chaverra-Mesa EC, Rodríguez-Lezama D, Parra-Sánchez JH. Fused roots of maxillary molars: characterization and prevalence in a Latin American sub-population: a cone beam computed tomography study. Restor Dent Endod. 2019;44(2):e16.",
+   "link": "https://doi.org/10.5395/rde.2019.44.e16",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Rouhani2014": {
+   "citation": "Rouhani A, Bagherpour A, Akbari M, Azizi M, Nejat A, Naghavi N. Cone-beam computed tomography evaluation of maxillary first and second molars in Iranian population: a morphological study. Iran Endod J. 2014;9(3):190-194.",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4099950/",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Spain2017": {
+   "citation": "Pérez-Heredia M, Ferrer-Luque CM, Bravo M, Castelo-Baz P, Ruíz-Piñón M, Baca P. Cone-beam computed tomographic study of root anatomy and canal configuration of molars in a Spanish population. J Endod. 2017;43(9):1511-1516.",
+   "link": "https://doi.org/10.1016/j.joen.2017.03.026",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Qian2022": {
+   "citation": "Qian Y, Li Y, Song J, Zhang P, Chen Z. Evaluation of C-shaped canals in maxillary molars in a Chinese population using CBCT. BMC Med Imaging. 2022;22:104.",
+   "link": "https://doi.org/10.1186/s12880-022-00831-4",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Iraq2022": {
+   "citation": "Abdalrahman K, Talabani R, Kazzaz S, Babarasul D. Assessment of C-shaped canal morphology in mandibular and maxillary second molars in an Iraqi subpopulation using cone-beam computed tomography. Scanning. 2022;2022:4886993.",
+   "link": "https://doi.org/10.1155/2022/4886993",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Alavi2002": {
+   "citation": "Alavi AM, Opasanon A, Ng YL, Gulabivala K. Root and canal morphology of Thai maxillary molars. Int Endod J. 2002;35(5):478-485.",
+   "link": "https://doi.org/10.1046/j.1365-2591.2002.00511.x",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Ng2001": {
+   "citation": "Ng YL, Aung TH, Alavi A, Gulabivala K. Root and canal morphology of Burmese maxillary molars. Int Endod J. 2001;34(8):620-630.",
+   "link": "https://doi.org/10.1046/j.1365-2591.2001.00438.x",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Ind2016": {
+   "citation": "Rawtiya M, Somasundaram P, Wadhwani S, Munuga S, Agarwal M, Sethi P. Retrospective study of root canal configurations of maxillary third molars in Central India population using cone beam computed tomography Part- I. Eur J Dent. 2016;10(1):97-102.",
+   "link": "https://doi.org/10.4103/1305-7456.175690",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  },
+  "Bos2024": {
+   "citation": "Džanković A, Mahmutović A, Korać S, Tahmiščija I, Konjhodžić A, Hasić-Branković L, et al. Exploring the root canal morphology of third molars in the Bosnia and Herzegovina population. Acta Stomatol Croat. 2024;58(3):255-266.",
+   "link": "https://doi.org/10.15644/asc58/3/6",
+   "how": "abstract, read",
+   "read": true,
+   "kind": "journal article"
+  }
+ },
+ "teeth": {
+  "max_m1": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 7.5,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Cervico-occlusal crown length, 'dimensions suggested for carving technique' (not a measured mean)."
+    },
+    {
+     "key": "mb_root_length",
+     "value": 12.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Wheeler gives one buccal root length (buccal = 12) for both buccal roots; carving dimension."
+    },
+    {
+     "key": "db_root_length",
+     "value": 12.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Same single 'buccal' value as the MB root; Wheeler text says the two buccal roots usually differ by about 1 mm."
+    },
+    {
+     "key": "palatal_root_length",
+     "value": 13.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Lingual root = 13; carving dimension."
+    },
+    {
+     "key": "crown_md",
+     "value": 10.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "cervix_md",
+     "value": 8.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "crown_fl",
+     "value": 11.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Labio- or buccolingual crown diameter; carving dimension."
+    },
+    {
+     "key": "cervix_fl",
+     "value": 10.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 1.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Curvature of cervical line, mesial; carving dimension."
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 0.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Curvature of cervical line, distal; carving dimension."
+    },
+    {
+     "key": "furcation_below_cej",
+     "value": 4.0,
+     "spread": "approx.",
+     "source": "Wheeler9",
+     "note": "Text: point of bifurcation of the two buccal roots about 4 mm above (apical to) the cervical line."
+    },
+    {
+     "key": "crown_length",
+     "value": 7.5,
+     "spread": "6.3-9.6",
+     "source": "Woelfel_maxi",
+     "note": "Measured average, n=308 extracted maxillary first molars (Woelfel and dental hygiene students, 1974-79)."
+    },
+    {
+     "key": "mb_root_length",
+     "value": 12.9,
+     "spread": "8.5-18.8",
+     "source": "Woelfel_maxi",
+     "note": "n=308, extracted teeth."
+    },
+    {
+     "key": "db_root_length",
+     "value": 12.2,
+     "spread": "8.9-15.5",
+     "source": "Woelfel_maxi",
+     "note": "n=308."
+    },
+    {
+     "key": "palatal_root_length",
+     "value": 13.7,
+     "spread": "10.6-17.5",
+     "source": "Woelfel_maxi",
+     "note": "Lingual root, n=308."
+    },
+    {
+     "key": "overall_length",
+     "value": 20.1,
+     "spread": "17.0-27.4",
+     "source": "Woelfel_maxi",
+     "note": "n=308."
+    },
+    {
+     "key": "crown_md",
+     "value": 10.4,
+     "spread": "8.8-13.3",
+     "source": "Woelfel_maxi",
+     "note": "n=308."
+    },
+    {
+     "key": "cervix_md",
+     "value": 7.9,
+     "spread": "6.4-10.9",
+     "source": "Woelfel_maxi",
+     "note": "Root width at cervix, n=308."
+    },
+    {
+     "key": "crown_fl",
+     "value": 11.5,
+     "spread": "9.8-14.1",
+     "source": "Woelfel_maxi",
+     "note": "Faciolingual crown size, n=308."
+    },
+    {
+     "key": "cervix_fl",
+     "value": 10.7,
+     "spread": "7.4-14.0",
+     "source": "Woelfel_maxi",
+     "note": "Faciolingual root at cervix, n=308."
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 0.7,
+     "spread": "0.0-2.1",
+     "source": "Woelfel_maxi",
+     "note": "n=308."
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 0.3,
+     "spread": "0.0-1.4",
+     "source": "Woelfel_maxi",
+     "note": "n=308."
+    },
+    {
+     "key": "overall_length",
+     "value": 22.0,
+     "spread": "",
+     "source": "MontgomeryHerbranson",
+     "note": "3D Tooth Atlas v9 table (secondary, IntechOpen 67177); crown length there 8 mm."
+    },
+    {
+     "key": "crown_length",
+     "value": 8.0,
+     "spread": "",
+     "source": "MontgomeryHerbranson",
+     "note": "Secondary table."
+    },
+    {
+     "key": "crown_md",
+     "value": 10.8,
+     "spread": "",
+     "source": "MontgomeryHerbranson",
+     "note": "'Crown width' (assumed MD), secondary table."
+    },
+    {
+     "key": "crown_fl",
+     "value": 11.6,
+     "spread": "",
+     "source": "MontgomeryHerbranson",
+     "note": "Secondary table."
+    },
+    {
+     "key": "mb_root_length",
+     "value": 12.9,
+     "spread": "",
+     "source": "MontgomeryHerbranson",
+     "note": "Secondary table."
+    },
+    {
+     "key": "db_root_length",
+     "value": 12.7,
+     "spread": "",
+     "source": "MontgomeryHerbranson",
+     "note": "Secondary table."
+    },
+    {
+     "key": "palatal_root_length",
+     "value": 14.0,
+     "spread": "",
+     "source": "MontgomeryHerbranson",
+     "note": "Secondary table."
+    },
+    {
+     "key": "crown_md",
+     "value": 10.51,
+     "spread": "SD 0.59",
+     "source": "Satake1993",
+     "note": "Extracted teeth, Japanese males, n=206, sliding caliper."
+    },
+    {
+     "key": "crown_fl",
+     "value": 11.68,
+     "spread": "SD 0.56",
+     "source": "Satake1993",
+     "note": "n=208, same sample."
+    },
+    {
+     "key": "crown_length",
+     "value": 6.76,
+     "spread": "SD 0.52",
+     "source": "Satake1993",
+     "note": "Anatomical crown height, n=203, same sample."
+    },
+    {
+     "key": "root_length_mean",
+     "value": 12.26,
+     "spread": "SD 1.34",
+     "source": "Satake1993",
+     "note": "Root length (as defined by the authors), same sample."
+    },
+    {
+     "key": "overall_length",
+     "value": 19.07,
+     "spread": "SD 1.47",
+     "source": "Satake1993",
+     "note": "Total tooth length, same sample."
+    },
+    {
+     "key": "crown_md",
+     "value": 10.16,
+     "spread": "SD 0.69",
+     "source": "Zylfiu2026",
+     "note": "Tooth 16, Angle Class I subgroup (n=212) of 400 Kosovar adolescents 13-19 y, stone casts, digital caliper; tooth 26 = 10.24 (SD 0.70)."
+    },
+    {
+     "key": "crown_fl",
+     "value": 10.93,
+     "spread": "SD 0.70",
+     "source": "Zylfiu2026",
+     "note": "Tooth 16, same sample; tooth 26 = 10.96 (SD 0.68)."
+    },
+    {
+     "key": "clinical_crown_height",
+     "value": 5.02,
+     "spread": "SD 0.69",
+     "source": "Zylfiu2026",
+     "note": "Gingival margin to cusp tip on casts (clinical, not anatomical crown), tooth 16."
+    },
+    {
+     "key": "crown_diagonal_mb_dl",
+     "value": 11.56,
+     "spread": "SD 0.65",
+     "source": "Zylfiu2026",
+     "note": "Crown diagonal mesiobuccal-distolingual, tooth 16."
+    },
+    {
+     "key": "crown_diagonal_ml_db",
+     "value": 9.99,
+     "spread": "SD 0.76",
+     "source": "Zylfiu2026",
+     "note": "Crown diagonal mesiolingual-distobuccal, tooth 16 (the rhomboid's short diagonal)."
+    },
+    {
+     "key": "crown_area_md_x_bl",
+     "value": 116.73,
+     "spread": "",
+     "source": "Jones2024",
+     "note": "MD x BL product, Tezonteopan (Mexico) supplemented group n=34."
+    },
+    {
+     "key": "cusp_base_area_ml",
+     "value": 32.23,
+     "spread": "SD 4.78",
+     "source": "DinhHarris2005",
+     "note": "Protocone basal area (mm2) incl. Carabelli trait, occlusal photographs of casts, n=160, North American whites."
+    },
+    {
+     "key": "cusp_base_area_mb",
+     "value": 24.06,
+     "spread": "SD 3.41",
+     "source": "DinhHarris2005",
+     "note": "Paracone basal area, mm2, n=160."
+    },
+    {
+     "key": "cusp_base_area_db",
+     "value": 21.46,
+     "spread": "SD 3.09",
+     "source": "DinhHarris2005",
+     "note": "Metacone basal area, mm2, n=160."
+    },
+    {
+     "key": "cusp_base_area_dl",
+     "value": 19.35,
+     "spread": "SD 3.83",
+     "source": "DinhHarris2005",
+     "note": "Hypocone basal area, mm2, n=160."
+    },
+    {
+     "key": "occlusal_crown_area",
+     "value": 96.94,
+     "spread": "SD 10.45",
+     "source": "DinhHarris2005",
+     "note": "Sum of cusp areas in occlusal view, mm2, n=160 (males 99.85, females 94.78)."
+    },
+    {
+     "key": "intercusp_mb_ml",
+     "value": 6.53,
+     "spread": "SD 0.42",
+     "source": "Kanazawa1988",
+     "note": "Paracone-protocone horizontal distance in moire contourograms (tri-cuspal plane), Asian Indian males n=18. Other samples: Dutch 6.01 (n=21), Japanese males 6.91, San 6.24 (SD 0.51), Aboriginal Australian males 7.20, Inuit males 6.65."
+    },
+    {
+     "key": "intercusp_mb_db",
+     "value": 5.13,
+     "spread": "SD 0.41",
+     "source": "Kanazawa1988",
+     "note": "Paracone-metacone, Asian Indian males. Dutch 4.76, Japanese males 5.12, San 5.02, Aboriginal males 5.50, Sotho males 5.37 (SD 0.34)."
+    },
+    {
+     "key": "intercusp_db_ml",
+     "value": 6.84,
+     "spread": "SD 0.38",
+     "source": "Kanazawa1988",
+     "note": "Metacone-protocone, Asian Indian males. Dutch 6.15, Japanese males 6.88, San 6.50, Aboriginal males 7.64."
+    },
+    {
+     "key": "intercusp_mb_dl",
+     "value": 9.07,
+     "spread": "SD 0.39",
+     "source": "Kanazawa1988",
+     "note": "Paracone-hypocone, Asian Indian males. Dutch 8.54, Japanese males 9.22, San 8.86, Aboriginal males 9.66."
+    },
+    {
+     "key": "intercusp_ml_dl",
+     "value": 4.57,
+     "spread": "SD 0.35",
+     "source": "Kanazawa1988",
+     "note": "Protocone-hypocone, Asian Indian males. Dutch 4.24, Japanese males 4.49, San 4.30, Aboriginal males 4.80."
+    },
+    {
+     "key": "intercusp_db_dl",
+     "value": 6.3,
+     "spread": "SD 0.38",
+     "source": "Kanazawa1988",
+     "note": "Metacone-hypocone, Asian Indian males. Dutch 5.88, Japanese males 6.24, San 6.25, Aboriginal males 6.88."
+    },
+    {
+     "key": "intercusp_mb_ml",
+     "value": 6.01,
+     "spread": "",
+     "source": "Kanazawa1988",
+     "note": "Dutch, n=21, moire horizontal distance (smallest occlusal table of the samples)."
+    },
+    {
+     "key": "intercusp_mb_ml",
+     "value": 7.77,
+     "spread": "",
+     "source": "Jones2024",
+     "note": "Caliper tip-to-tip (3D) distance on casts, upper molars, Tezonteopan supplemented group n=34; paracone-metacone 5.61, metacone-hypocone 6.93, protocone-hypocone 5.22, paracone-hypocone 9.77, protocone-metacone 8.29. Larger than moire values because 3D, not projected; table may not be M1 only."
+    },
+    {
+     "key": "central_fossa_below_trigon_cusp_plane",
+     "value": 2.56,
+     "spread": "",
+     "source": "Kanazawa1988",
+     "note": "Height of the plane through paracone, protocone and metacone tips above the deepest point of the central fossa ('3 cusp height'), Asian Indian males n=18 (SD 0.16). Dutch 2.96, Japanese M 2.54 / F 2.35, Inuit M 2.50 / F 2.32, Sotho M 2.44, San 2.23, Aboriginal M 2.70 / F 2.58."
+    },
+    {
+     "key": "cusp_height_dl_above_central_fossa",
+     "value": 1.88,
+     "spread": "SD 0.38",
+     "source": "Kanazawa1988",
+     "note": "Hypocone tip above central fossa, Asian Indian males. Dutch 2.06, Japanese M 1.98 / F 1.76, Sotho M 1.85, San 1.67, Aboriginal M 2.07. Note: reference is the central fossa, not the cervical line."
+    },
+    {
+     "key": "distal_fossa_above_central_fossa",
+     "value": 0.23,
+     "spread": "SD 0.31",
+     "source": "Kanazawa1988",
+     "note": "Distal (distolingual) fossa height relative to central fossa, Asian Indian males; Sotho 0.09, San -0.03."
+    },
+    {
+     "key": "mesial_marginal_ridge_above_central_fossa",
+     "value": 0.93,
+     "spread": "SD 0.35",
+     "source": "Kanazawa1988",
+     "note": "Mesial marginal ridge notch, Asian Indian males; Sotho 1.08, San 0.72."
+    },
+    {
+     "key": "distal_marginal_ridge_above_central_fossa",
+     "value": 0.13,
+     "spread": "SD 0.38",
+     "source": "Kanazawa1988",
+     "note": "Distal marginal ridge notch, Asian Indian males; Sotho 0.25, San -0.01."
+    },
+    {
+     "key": "oblique_ridge_low_point_above_central_fossa",
+     "value": 0.93,
+     "spread": "SD 0.22",
+     "source": "Kanazawa1988",
+     "note": "Lowest point of the oblique ridge, Asian Indian males; Sotho 0.87, San 0.66."
+    },
+    {
+     "key": "buccal_notch_above_central_fossa",
+     "value": 1.33,
+     "spread": "SD 0.21-0.31",
+     "source": "Kanazawa1988",
+     "note": "Notch between buccal cusps, Asian Indian males (Sotho 1.21); lingual notch 1.06 (Sotho 1.05)."
+    },
+    {
+     "key": "marginal_ridge_below_mesial_cusp",
+     "value": 0.83,
+     "spread": "SD 0.40",
+     "source": "Huaxi2008",
+     "note": "Vertical marginal ridge to cusp height difference, laser-scanned casts, 60 Chinese adolescents 12-14 y with treated normal occlusion."
+    },
+    {
+     "key": "carabelli_pct",
+     "value": 59,
+     "spread": "",
+     "source": "Bhavyaa2022",
+     "note": "Pooled prevalence, systematic review and meta-analysis, 16,607 participants; highest in Europe."
+    },
+    {
+     "key": "carabelli_pct",
+     "value": 65.0,
+     "spread": "",
+     "source": "Khraisat2011",
+     "note": "'Positive forms', 287 Jordanian students about 15.5 y, casts."
+    },
+    {
+     "key": "carabelli_pct",
+     "value": 46.5,
+     "spread": "",
+     "source": "Lahore2025",
+     "note": "ASUDAS grades 1-7, n=432, Lahore, clinical examination; grade 1 commonest."
+    },
+    {
+     "key": "three_cusp_form_pct",
+     "value": 1.3,
+     "spread": "",
+     "source": "Finland2015",
+     "note": "Three-cusped (hypocone absent) M1 in control Finnish females, n=150, Dahlberg plaques on casts."
+    },
+    {
+     "key": "enamel_volume_mm3",
+     "value": 290.3,
+     "spread": "SD 47.8",
+     "source": "Kono2004_maxi",
+     "note": "Micro-CT/laser scan of unworn molars, pooled Jomon, Edo-period and modern Asian samples, n=8."
+    },
+    {
+     "key": "crown_dentin_pulp_volume_mm3",
+     "value": 294.4,
+     "spread": "SD 57.5",
+     "source": "Kono2004_maxi",
+     "note": "Coronal 'dentine' volume including the pulp cavity in the crown, n=8."
+    },
+    {
+     "key": "dej_area_mm2",
+     "value": 207.2,
+     "spread": "SD 27.4",
+     "source": "Kono2004_maxi",
+     "note": "n=8."
+    },
+    {
+     "key": "enamel_average_thickness",
+     "value": 1.398,
+     "spread": "SD 0.113",
+     "source": "Kono2004_maxi",
+     "note": "3D AET = enamel volume / EDJ area, n=8."
+    },
+    {
+     "key": "enamel_average_thickness",
+     "value": 1.14,
+     "spread": "SD 0.20 (0.84-1.58)",
+     "source": "MartinFrances2020",
+     "note": "3D AET, modern humans n=13 (partly compiled from literature)."
+    },
+    {
+     "key": "enamel_average_thickness_2d",
+     "value": 1.1,
+     "spread": "SD 0.1",
+     "source": "Lockey2020",
+     "note": "2D mesial-cusp section, micro-CT, modern humans n=10."
+    },
+    {
+     "key": "enamel_average_thickness_2d",
+     "value": 1.226,
+     "spread": "SD 0.110",
+     "source": "Kono2004_maxi",
+     "note": "2D mesial cusp section."
+    },
+    {
+     "key": "relative_enamel_thickness_3d",
+     "value": 18.61,
+     "spread": "SD 3.67",
+     "source": "MartinFrances2020",
+     "note": "3D RET (scale-free), modern humans n=13."
+    },
+    {
+     "key": "crown_dentin_pulp_pct_of_crown",
+     "value": 54.54,
+     "spread": "SD 4.68",
+     "source": "MartinFrances2020",
+     "note": "Coronal dentine+pulp volume as % of crown volume, n=13."
+    },
+    {
+     "key": "enamel_cusp_tip_mb",
+     "value": 0.85,
+     "spread": "SD 0.206 (0.45-1.25)",
+     "source": "SuwaKono2005_maxi",
+     "note": "Micro-CT 28 um, mesial cusp section, buccal (paracone) cusp-tip enamel, n=31 (mainly Libben, Ohio, plus Japanese)."
+    },
+    {
+     "key": "enamel_cusp_tip_ml",
+     "value": 1.53,
+     "spread": "SD 0.221 (0.96-2.00)",
+     "source": "SuwaKono2005_maxi",
+     "note": "Lingual (protocone) cusp-tip enamel, n=31."
+    },
+    {
+     "key": "enamel_lateral_buccal_mesial_cusps",
+     "value": 1.47,
+     "spread": "SD 0.119",
+     "source": "SuwaKono2005_maxi",
+     "note": "Maximum lateral buccal enamel, mesial section, n=31."
+    },
+    {
+     "key": "enamel_lateral_lingual_mesial_cusps",
+     "value": 1.76,
+     "spread": "SD 0.153",
+     "source": "SuwaKono2005_maxi",
+     "note": "Maximum lateral lingual enamel, mesial section, n=31."
+    },
+    {
+     "key": "enamel_occlusal_basin_max_buccal",
+     "value": 1.54,
+     "spread": "SD 0.172",
+     "source": "SuwaKono2005_maxi",
+     "note": "Maximum occlusal-basin enamel on the buccal side, n=31 (lingual side 1.40, SD 0.170)."
+    },
+    {
+     "key": "enamel_occlusal_basin_mean",
+     "value": 1.358,
+     "spread": "SD 0.012 (as printed)",
+     "source": "Kono2004_maxi",
+     "note": "3D occlusal basin mean thickness."
+    },
+    {
+     "key": "enamel_lateral_mean",
+     "value": 1.062,
+     "spread": "SD 0.086",
+     "source": "Kono2004_maxi",
+     "note": "3D lateral enamel mean; cuspal region mean 2.146 and cervical region mean 0.717 (n=3)."
+    },
+    {
+     "key": "enamel_lateral_average_by_cusp",
+     "value": 0.96,
+     "spread": "",
+     "source": "Kono2004_maxi",
+     "note": "Lateral average under paracone (mb) 0.96; protocone (ml) 1.13; metacone (db) 1.01; hypocone (dl) 1.14."
+    },
+    {
+     "key": "enamel_cusp_tip_mb",
+     "value": 1.17,
+     "spread": "IQR 0.22 (median)",
+     "source": "Zhang2026",
+     "note": "CBCT 0.16 mm voxel, 45 unworn M1 of Chinese children (mean 5.6 y); row labelling partly inferred. ML 1.93, DB 1.56, DL 1.84; central fossa 0.96; marginal ridges mesial 1.46 / distal 1.52; oblique ridge 1.48."
+    },
+    {
+     "key": "enamel_cusp_tip_ml",
+     "value": 1.93,
+     "spread": "IQR 0.13 (median)",
+     "source": "Zhang2026",
+     "note": "As above (CBCT, children)."
+    },
+    {
+     "key": "enamel_cusp_tip_db",
+     "value": 1.56,
+     "spread": "IQR 0.31 (median)",
+     "source": "Zhang2026",
+     "note": "As above (CBCT, children)."
+    },
+    {
+     "key": "enamel_cusp_tip_dl",
+     "value": 1.84,
+     "spread": "IQR 0.30 (median)",
+     "source": "Zhang2026",
+     "note": "As above (CBCT, children)."
+    },
+    {
+     "key": "enamel_occlusal_central_fossa",
+     "value": 0.96,
+     "spread": "IQR 0.21 (median)",
+     "source": "Zhang2026",
+     "note": "Central fossa enamel, CBCT children."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 1.2,
+     "spread": "SD 0.09 (1.04-1.38)",
+     "source": "Iplinsky2024_maxi",
+     "note": "Corrected bitewing radiographs at the contact, 34 Brazilian patients 13-24 y."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 1.33,
+     "spread": "SD 0.11 (1.07-1.59)",
+     "source": "Iplinsky2024_maxi",
+     "note": "Same sample; distal minus mesial 0.13 (p<0.001)."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 1.35,
+     "spread": "SD 0.29",
+     "source": "Sarig2015",
+     "note": "Sectioned extracted teeth at contact areas; secondary (review table)."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 1.48,
+     "spread": "SD 0.17",
+     "source": "Sarig2015",
+     "note": "Secondary (review table)."
+    },
+    {
+     "key": "cusp_to_pulp_roof",
+     "value": 6.24,
+     "spread": "SD 0.88",
+     "source": "DeutschMusikant2004",
+     "note": "Buccal cusp to pulp chamber ceiling, radiographs of 100 random extracted maxillary molars (M1/M2 not separated), stereomicroscope to 0.5 mm."
+    },
+    {
+     "key": "cusp_to_pulp_floor",
+     "value": 8.08,
+     "spread": "SD 0.88",
+     "source": "DeutschMusikant2004",
+     "note": "Buccal cusp to chamber floor, same sample."
+    },
+    {
+     "key": "chamber_height",
+     "value": 1.88,
+     "spread": "SD 0.69",
+     "source": "DeutschMusikant2004",
+     "note": "Same sample."
+    },
+    {
+     "key": "pulp_floor_to_furcation",
+     "value": 3.05,
+     "spread": "SD 0.79",
+     "source": "DeutschMusikant2004",
+     "note": "Same sample."
+    },
+    {
+     "key": "pulp_roof_to_furcation",
+     "value": 4.91,
+     "spread": "SD 1.06",
+     "source": "DeutschMusikant2004",
+     "note": "Same sample."
+    },
+    {
+     "key": "cusp_to_furcation",
+     "value": 11.15,
+     "spread": "SD 1.21",
+     "source": "DeutschMusikant2004",
+     "note": "Buccal cusp to furcation, same sample; chamber ceiling at the CEJ level in 98%."
+    },
+    {
+     "key": "cusp_to_pulp_roof",
+     "value": 6.2,
+     "spread": "SD 0.66",
+     "source": "Townsend2009",
+     "note": "Palatal cusp to roof, Indian population; secondary (Mufadhal 2019)."
+    },
+    {
+     "key": "cusp_to_pulp_floor",
+     "value": 8.86,
+     "spread": "SD 0.68",
+     "source": "Townsend2009",
+     "note": "Palatal cusp to floor; secondary."
+    },
+    {
+     "key": "pulp_floor_to_furcation",
+     "value": 2.7,
+     "spread": "SD 0.63",
+     "source": "Townsend2009",
+     "note": "Secondary."
+    },
+    {
+     "key": "pulp_roof_to_furcation",
+     "value": 5.34,
+     "spread": "SD 0.90",
+     "source": "Townsend2009",
+     "note": "Secondary."
+    },
+    {
+     "key": "chamber_md_roof",
+     "value": 3.95,
+     "spread": "SD 0.65",
+     "source": "BaHattab2025_maxi",
+     "note": "CBCT 0.2 mm voxel, 184 Jordanian adults (mean 24 y), average-face group n=179 teeth, single sagittal slice; units not stated (presumably mm)."
+    },
+    {
+     "key": "chamber_md_floor",
+     "value": 2.87,
+     "spread": "SD 0.60",
+     "source": "BaHattab2025_maxi",
+     "note": "Same sample."
+    },
+    {
+     "key": "chamber_height_middle",
+     "value": 2.37,
+     "spread": "SD 0.61",
+     "source": "BaHattab2025_maxi",
+     "note": "Floor to roof at mid-chamber, same sample."
+    },
+    {
+     "key": "pulp_horn_height_mesial",
+     "value": 4.0,
+     "spread": "SD 0.75",
+     "source": "BaHattab2025_maxi",
+     "note": "Chamber floor to mesial horn tip; distal horn 3.21 (SD 0.65): mesial horn higher."
+    },
+    {
+     "key": "pulp_chamber_volume_mm3",
+     "value": 7.75,
+     "spread": "SD 2.88",
+     "source": "BaHattab2025_maxi",
+     "note": "CBCT, ITK-SNAP; volume falls with age, larger in males."
+    },
+    {
+     "key": "pulp_volume_mm3",
+     "value": 33.35,
+     "spread": "SD 2.95 (27.84-38.65)",
+     "source": "Baltacioglu2018",
+     "note": "Whole pulp, micro-CT, 21 extracted teeth aged 20-30, Turkey."
+    },
+    {
+     "key": "chamber_md",
+     "value": 4.91,
+     "spread": "SD 0.42 (4.2-5.6)",
+     "source": "Baltacioglu2018",
+     "note": "Maximum chamber length, micro-CT n=21."
+    },
+    {
+     "key": "chamber_bl",
+     "value": 3.14,
+     "spread": "SD 0.47 (2.5-4.1)",
+     "source": "Baltacioglu2018",
+     "note": "Maximum chamber width, n=21."
+    },
+    {
+     "key": "mb_horn_to_enamel",
+     "value": 2.39,
+     "spread": "SD 0.21",
+     "source": "Baltacioglu2018",
+     "note": "Minimum distance MB pulp horn to enamel; DB horn 3.51 (SD 0.14), palatal horn 3.42 (SD 0.08)."
+    },
+    {
+     "key": "crown_volume_mm3",
+     "value": 132.43,
+     "spread": "SD 4.68",
+     "source": "Baltacioglu2018",
+     "note": "Crown volume in this micro-CT study (definition per authors; much smaller than Kono's enamel+dentine volume), crown/pulp ratio 3.82."
+    },
+    {
+     "key": "orifice_mb_mb2",
+     "value": 1.91,
+     "spread": "SD 0.59",
+     "source": "Su2017",
+     "note": "CBCT, n=108, Taiwan."
+    },
+    {
+     "key": "orifice_mb_mb2",
+     "value": 2.1,
+     "spread": "SD 0.44",
+     "source": "Lee2020",
+     "note": "CBCT, Korea, 1 mm below floor."
+    },
+    {
+     "key": "orifice_mb_mb2",
+     "value": 2.52,
+     "spread": "SD 0.76",
+     "source": "AlHabib2021",
+     "note": "CBCT, n=106, Saudi."
+    },
+    {
+     "key": "orifice_mb_mb2",
+     "value": 2.31,
+     "spread": "",
+     "source": "GillesReader1990",
+     "note": "SEM, n=21; MB2 orifice diameter 0.49 mm."
+    },
+    {
+     "key": "orifice_mb_mb2",
+     "value": 1.21,
+     "spread": "SD 0.50",
+     "source": "Spagnuolo2012",
+     "note": "Micro-CT, 7 teeth with MB2 orifice on the floor; in 10 others MB2 orifice 1.68 (SD 0.83) below the floor plane."
+    },
+    {
+     "key": "orifice_mb_p",
+     "value": 5.73,
+     "spread": "SD 0.66",
+     "source": "Su2017",
+     "note": "CBCT, n=108; MB2 to palatal 4.11 (SD 0.79)."
+    },
+    {
+     "key": "orifice_mb_p",
+     "value": 5.39,
+     "spread": "SD 0.68",
+     "source": "Tonelli2021",
+     "note": "Micro-CT n=62, teeth with MB2 (5.12 without); text and table disagree."
+    },
+    {
+     "key": "orifice_db_p",
+     "value": 3.88,
+     "spread": "SD 0.57",
+     "source": "Tonelli2021",
+     "note": "With MB2 (4.16 without); text and table disagree."
+    },
+    {
+     "key": "orifice_mb_db",
+     "value": 2.79,
+     "spread": "SD 0.51",
+     "source": "Tonelli2021",
+     "note": "Micro-CT; same caveat."
+    },
+    {
+     "key": "orifice_db_p",
+     "value": 5.14,
+     "spread": "5.06-5.22 (reported range)",
+     "source": "Vhorkate2022",
+     "note": "CBCT, India; MB1-MB2 3.12-3.31."
+    },
+    {
+     "key": "mb_canal_separation",
+     "value": 1.2,
+     "spread": "SD 0.60",
+     "source": "DegernessBowles2010",
+     "note": "Distance between the two MB canals in root sections."
+    },
+    {
+     "key": "mb2_pct",
+     "value": 73.8,
+     "spread": "48.0 (Venezuela) - 97.6 (Belgium)",
+     "source": "Martins2018",
+     "note": "Worldwide multicentre CBCT, 5,250 teeth, 21 regions."
+    },
+    {
+     "key": "mb2_pct",
+     "value": 69.6,
+     "spread": "95% CI 64.5-74.8",
+     "source": "Martins2019",
+     "note": "Meta-analysis, 26 CBCT studies, 15,285 teeth."
+    },
+    {
+     "key": "mb2_pct",
+     "value": 76.4,
+     "spread": "",
+     "source": "ShenGu2021",
+     "note": "Micro-CT, n=72, China. Vertucci: 2-2 37.5%, 1-1 23.6%, 2-1 16.7%, 2-1-2 8.3%, 1-2 6.9%."
+    },
+    {
+     "key": "mb1_mb2_join_pct",
+     "value": 58,
+     "spread": "",
+     "source": "AlHabib2021",
+     "note": "MB1 and MB2 joined in 58% of two-canal roots; junction in coronal third 23%, middle 27%, apical 50%."
+    },
+    {
+     "key": "canal_mb_bl_1mm",
+     "value": 0.19,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary (credited to Vertucci in IntechOpen 67177); BL 0.37 at 2 mm, 0.46 at 5 mm."
+    },
+    {
+     "key": "canal_mb_bl_2mm",
+     "value": 0.37,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_mb_bl_5mm",
+     "value": 0.46,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_mb_md_1mm",
+     "value": 0.13,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary; MD 0.27 at 2 mm, 0.32 at 5 mm."
+    },
+    {
+     "key": "canal_mb_md_2mm",
+     "value": 0.27,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_mb_md_5mm",
+     "value": 0.32,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_mb2_bl_1mm",
+     "value": 0.19,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary; MB2 BL 0.31 at 2 mm, 0.38 at 5 mm; MD 0.16 at 1, 2 and 5 mm."
+    },
+    {
+     "key": "canal_db_bl_1mm",
+     "value": 0.22,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_db_bl_2mm",
+     "value": 0.33,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_db_bl_5mm",
+     "value": 0.49,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_db_md_1mm",
+     "value": 0.17,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_db_md_2mm",
+     "value": 0.25,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_db_md_5mm",
+     "value": 0.31,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_p_bl_1mm",
+     "value": 0.29,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_p_bl_2mm",
+     "value": 0.4,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_p_bl_5mm",
+     "value": 0.55,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_p_md_1mm",
+     "value": 0.33,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_p_md_2mm",
+     "value": 0.4,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "canal_p_md_5mm",
+     "value": 0.74,
+     "spread": "",
+     "source": "Wu2000_maxi",
+     "note": "Secondary."
+    },
+    {
+     "key": "orifice_size_p",
+     "value": 1.79,
+     "spread": "x 1.15 width",
+     "source": "Baltacioglu2018",
+     "note": "Palatal orifice length x width, micro-CT; MB 1.15 x 0.70, DB 1.50 x 0.69."
+    },
+    {
+     "key": "foramen_to_apex_mb",
+     "value": 0.82,
+     "spread": "",
+     "source": "Marceliano2017",
+     "note": "Physiological foramen to anatomical apex, micro-CT 20 um; DB 0.81, P 1.02."
+    },
+    {
+     "key": "foramen_to_apex_p",
+     "value": 0.488,
+     "spread": "SD 0.224",
+     "source": "Spagnuolo2012",
+     "note": "Major foramen to apex, micro-CT n=22; DB 0.371 (0.182), single MB 0.712 (0.543), MB2 1.416 (0.650)."
+    },
+    {
+     "key": "foramen_diameter_p",
+     "value": 0.33,
+     "spread": "narrow 0.33 / wide 0.42",
+     "source": "Marceliano2017",
+     "note": "MB 0.24/0.33, DB 0.22/0.31; 64-71% of foramina oval."
+    },
+    {
+     "key": "canal_curvature_mb_deg",
+     "value": 30,
+     "spread": "21-40 band commonest (188 of 285)",
+     "source": "Asiri2023",
+     "note": "CBCT of 286 resected MB roots, Saudi: MB1 curvature 0-20 deg in 56, 21-40 deg in 188, >40 deg in 41. Value 30 is the band centre, not a published mean."
+    },
+    {
+     "key": "tooth_length",
+     "value": 19.8,
+     "spread": "F 19.3, M 20.3",
+     "source": "Naseri2016",
+     "note": "CBCT, n=149, Iran; value is the mean of the female and male means."
+    },
+    {
+     "key": "root_trunk_mesial",
+     "value": 4.09,
+     "spread": "SD 0.71",
+     "source": "BMC2024",
+     "note": "Extracted teeth, n=50, India; CEJ to furcation with divider."
+    },
+    {
+     "key": "root_trunk_buccal",
+     "value": 3.65,
+     "spread": "SD 0.63",
+     "source": "BMC2024",
+     "note": "Same sample."
+    },
+    {
+     "key": "root_trunk_distal",
+     "value": 4.07,
+     "spread": "SD 0.98",
+     "source": "BMC2024",
+     "note": "Same sample."
+    },
+    {
+     "key": "root_trunk_mesial",
+     "value": 3.6,
+     "spread": "",
+     "source": "GherDunlap1985",
+     "note": "Mesial furcation entrance from CEJ, n=20 extracted, serial 1 mm sections."
+    },
+    {
+     "key": "root_trunk_buccal",
+     "value": 4.2,
+     "spread": "",
+     "source": "GherDunlap1985",
+     "note": "Buccal furcation entrance from CEJ, n=20."
+    },
+    {
+     "key": "root_trunk_distal",
+     "value": 4.8,
+     "spread": "",
+     "source": "GherDunlap1985",
+     "note": "Distal furcation entrance from CEJ, n=20; MB root separates at 5.0 mm, DB root at 5.5 mm."
+    },
+    {
+     "key": "root_divergence_mb_db_deg",
+     "value": 27.46,
+     "spread": "SD 8.23",
+     "source": "BMC2024",
+     "note": "Protractor, CEJ to apices, n=50."
+    },
+    {
+     "key": "root_divergence_mb_p_deg",
+     "value": 40.66,
+     "spread": "SD 6.36",
+     "source": "BMC2024",
+     "note": "n=50."
+    },
+    {
+     "key": "root_divergence_db_p_deg",
+     "value": 43.78,
+     "spread": "SD 8.43",
+     "source": "BMC2024",
+     "note": "n=50."
+    },
+    {
+     "key": "root_length_mean",
+     "value": 12.79,
+     "spread": "",
+     "source": "BMC2024",
+     "note": "Mean root length CEJ to apex, n=50."
+    },
+    {
+     "key": "root_trunk_volume_cm3",
+     "value": 0.22,
+     "spread": "SD 0.08",
+     "source": "BMC2024",
+     "note": "Mercury displacement (cm3); root cones below trunk 0.51 (SD 0.12)."
+    },
+    {
+     "key": "mb_root_length",
+     "value": 11.23,
+     "spread": "SD 1.22",
+     "source": "Fujian2022",
+     "note": "CBCT, tooth 16 without MB2 (12.05 with MB2), 1,000 M1, Fujian China, CEJ to apex."
+    },
+    {
+     "key": "mb_root_length",
+     "value": 11.19,
+     "spread": "SD 1.35",
+     "source": "JE2020",
+     "note": "CBCT, Vertucci type II MB roots; type IV 9.13 (SD 0.52)."
+    },
+    {
+     "key": "buccal_furcation_to_palatal_root",
+     "value": 6.72,
+     "spread": "SD 0.99 (4.73-8.67)",
+     "source": "Braz2005",
+     "note": "Serial sections, n=35, Brazil; mesial furcation to distal root 5.42, distal furcation to mesial root 5.90, trifurcation centre 4.26."
+    },
+    {
+     "key": "inter_root_distance_mesial_furcation_1mm",
+     "value": 3.81,
+     "spread": "SD 0.87",
+     "source": "Dutra2014",
+     "note": "CBCT, 1 mm from fornix (5.30 at 3 mm); arch not stated in abstract (mesial furcation implies maxillary)."
+    },
+    {
+     "key": "mb1_canal_to_furcal_surface_2mm_below_furcation",
+     "value": 1.04,
+     "spread": "SD 0.19",
+     "source": "Kerman2020",
+     "note": "CBCT n=50 Iran; canal centre to furcal root surface (0 mm 1.12, 4 mm 0.99). MB2: 0.92 / 0.86 / 0.83."
+    },
+    {
+     "key": "danger_zone_dentin_thickness_3mm",
+     "value": 0.88,
+     "spread": "",
+     "source": "Croat2022",
+     "note": "MB root single canal, 3 mm below furcation, CBCT 1,251 molars (M1/M2 pooled); MB1 0.83, MB2 0.80."
+    },
+    {
+     "key": "root_surface_area_mm2",
+     "value": 444.17,
+     "spread": "",
+     "source": "Chan2025",
+     "note": "Single digital tooth model (Japanese adult male)."
+    },
+    {
+     "key": "root_surface_area_mm2",
+     "value": 410.45,
+     "spread": "",
+     "source": "Gu2017",
+     "note": "Micro-CT, Chinese; secondary via Chan2025 Table 13 (Yamamoto 467.7, Lakhani 375.45 in the same table)."
+    },
+    {
+     "key": "fused_roots_pct",
+     "value": 7.1,
+     "spread": "Turkey 7.14, Colombia 23.4, Iran CBCT 1.3, Iran extracted 2.4",
+     "source": "Martins2016",
+     "note": "Portugal CBCT (4,120 M1+M2); other values from Aydin2021, Marcano2019, Naseri2016, Rouhani2014."
+    },
+    {
+     "key": "three_separate_roots_pct",
+     "value": 92.69,
+     "spread": "Spain 97.2; Thai and Burmese 100",
+     "source": "Aydin2021",
+     "note": "Turkey CBCT n=616; four roots 0.16% (Aydin2020: 0.17% of 1,799)."
+    },
+    {
+     "key": "c_shaped_pct",
+     "value": 0.54,
+     "spread": "Portugal 1.1",
+     "source": "Qian2022",
+     "note": "CBCT, 1,488 M1, China; Portugal value Martins2016b (928 M1)."
+    },
+    {
+     "key": "mb_root_length",
+     "value": 13.23,
+     "spread": "SD 1.60 (9.2-19.3)",
+     "source": "Inv2023",
+     "note": "M1 and M2 pooled, 61 molars of 19 adults, pre-treatment CBCT, CEJ line to apex; root labels assigned from footnote order."
+    },
+    {
+     "key": "db_root_length",
+     "value": 13.05,
+     "spread": "SD 1.88 (6.5-19.3)",
+     "source": "Inv2023",
+     "note": "M1+M2 pooled, as above."
+    },
+    {
+     "key": "palatal_root_length",
+     "value": 13.82,
+     "spread": "SD 1.99 (9.1-19.3)",
+     "source": "Inv2023",
+     "note": "M1+M2 pooled, as above."
+    },
+    {
+     "key": "root_divergence_db_p_deg",
+     "value": 44.9,
+     "spread": "SD 10.5",
+     "source": "Saudi2021",
+     "note": "M1+M2 pooled, 316 molars, Saudi CBCT, apex to pulp floor; MB-DB 21.3 (SD 8.5)."
+    },
+    {
+     "key": "orifice_ratio_mbp_to_dbp_mb2_threshold",
+     "value": 1.26,
+     "spread": "none <1.16 had MB2; all >1.37 had MB2",
+     "source": "Zhang2017",
+     "note": "Ratio of MB1-P to DB-P orifice distances predicting MB2, CBCT 1,008 M1, China."
+    },
+    {
+     "key": "enamel_proximal_molar_pooled",
+     "value": 1.46,
+     "spread": "SD 0.25",
+     "source": "Bian2020",
+     "note": "Micro-CT, maxillary and mandibular molars pooled, Beijing Han, 182 teeth."
+    },
+    {
+     "key": "enamel_proximal_distal_minus_mesial",
+     "value": 0.1,
+     "spread": "M2 only 0.02",
+     "source": "Kailasam2021_maxi",
+     "note": "Meta-analysis: distal enamel thicker than mesial by 0.10 mm overall (all teeth), 0.02 mm at maxillary M2."
+    },
+    {
+     "key": "mb2_negotiated_pct",
+     "value": 80,
+     "spread": "orifice visible in 96%",
+     "source": "Gorduysus2001",
+     "note": "MB2 negotiable under the microscope in 80% of molars although an orifice was seen in 96%."
+    },
+    {
+     "key": "dentition_root_surface_area_mm2",
+     "value": 7500,
+     "spread": "95% range 6500-8600",
+     "source": "Hujoel1994",
+     "note": "Whole dentition without third molars (75 cm2), meta-analysis; context for per-tooth values."
+    }
+   ],
+   "morphology": [
+    {
+     "fact": "The buccolingual crown dimension is usually greater than the mesiodistal.",
+     "source": "Wheeler9"
+    },
+    {
+     "fact": "From the buccal, the crown outline is trapezoidal with the cervical line as the shorter parallel side; the mesiobuccal cusp is broader, the distobuccal cusp sharper and at least as long.",
+     "source": "Wheeler9"
+    },
+    {
+     "fact": "Mesial contact crest lies about two-thirds of the way from cervical line to the mesiobuccal cusp tip (occlusal/middle third junction); distal contact lies in the middle of the crown (middle third).",
+     "source": "Wheeler9"
+    },
+    {
+     "fact": "Mesial contact at the occlusal/middle junction and distal contact at the middle of the crown for maxillary first and second molars.",
+     "source": "Woelfel_maxi"
+    },
+    {
+     "fact": "Buccal developmental groove ends about halfway from its occlusal origin to the cervical line.",
+     "source": "Wheeler9"
+    },
+    {
+     "fact": "Mesiolingual cusp occupies about three-fifths of the crown's mesiodistal diameter in lingual view, the distolingual cusp the remaining two-fifths.",
+     "source": "Wheeler9"
+    },
+    {
+     "fact": "The lingual root is the longest; the two buccal roots differ slightly in length; the roots are much longer than the crown; the mesiobuccal root axis is near right angles to the cervical line while the distobuccal root forms an acute angle with it.",
+     "source": "Wheeler9"
+    },
+    {
+     "fact": "Cusp base areas rank protocone (ML) > paracone (MB) > metacone (DB) > hypocone (DL), with variability rising in that order; the hypocone was present in all M1 studied.",
+     "source": "DinhHarris2005"
+    },
+    {
+     "fact": "In moire studies the trigon cusps stand about 2.2-3.0 mm above the deepest point of the central fossa and the hypocone about 1.7-2.1 mm, so the hypocone is the lowest principal cusp; the distal fossa and distal marginal ridge notch lie nearly level with the central fossa while the mesial marginal ridge notch is about 0.7-1.1 mm higher.",
+     "source": "Kanazawa1988"
+    },
+    {
+     "fact": "Carabelli's trait occurs preferentially on larger crowns with isometric enlargement and no change of cusp-tip angles.",
+     "source": "Harris2007"
+    },
+    {
+     "fact": "Upper molars have thicker enamel on the lingual (functional) side at cusp tips and lateral walls; the M1 mesiobuccal cusp tip is characteristically thin (about 0.85 mm, ~60% of M2/M3).",
+     "source": "SuwaKono2005_maxi"
+    },
+    {
+     "fact": "Occlusal-basin enamel is the thickest region of modern human maxillary molars; lateral and cervical enamel is much thinner.",
+     "source": "Lockey2020"
+    },
+    {
+     "fact": "MB pulp horn projects most, then DB, then palatal; a horn may lie under a Carabelli cusp.",
+     "source": "Baltacioglu2018"
+    },
+    {
+     "fact": "MB2 orifice lies palatal to MB1 and slightly mesial to the line MB1-palatal orifice; in 10 of 22 teeth it lay about 1.7 mm below the floor level.",
+     "source": "Spagnuolo2012"
+    },
+    {
+     "fact": "MB root distal canal wall is about one-third thinner than the mesial wall coronally (danger zone towards the furcation).",
+     "source": "DegernessBowles2010"
+    },
+    {
+     "fact": "MB root most often curves distally in one radiographic plane; DB and palatal roots are mostly straight.",
+     "source": "Naseri2016"
+    },
+    {
+     "fact": "Mesiobuccal root has a mesial surface depression and variable distal depression; the lingual root has a lingual surface depression; the root trunk of many first molars has a concavity between the cervical line and the distobuccal root.",
+     "source": "Woelfel_maxi"
+    },
+    {
+     "fact": "In 11 of 20 M1 the furcation roof was dome-shaped, coronal to all root separations.",
+     "source": "GherDunlap1985"
+    },
+    {
+     "fact": "The buccal furcation entrance of M1 tends to be the narrowest; 58% of first-molar furcation entrances were narrower than common curette blades.",
+     "source": "Bower1979"
+    },
+    {
+     "fact": "Short root trunks are commonest on the buccal side and long trunks on the mesial side.",
+     "source": "HouTsai1997"
+    },
+    {
+     "fact": "Inuit males have significantly higher M1 cusps than females, but cusp heights correlate poorly with crown widths.",
+     "source": "Mayhall1989"
+    }
+   ]
+  },
+  "max_m2": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 7.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "mb_root_length",
+     "value": 11.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Buccal = 11 (both buccal roots); carving dimension."
+    },
+    {
+     "key": "db_root_length",
+     "value": 11.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Same single buccal value."
+    },
+    {
+     "key": "palatal_root_length",
+     "value": 12.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Lingual = 12; carving dimension."
+    },
+    {
+     "key": "crown_md",
+     "value": 9.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "cervix_md",
+     "value": 7.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "crown_fl",
+     "value": 11.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "cervix_fl",
+     "value": 10.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 1.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 0.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "crown_length",
+     "value": 7.6,
+     "spread": "6.1-9.4",
+     "source": "Woelfel_maxi",
+     "note": "n=309 extracted maxillary second molars."
+    },
+    {
+     "key": "mb_root_length",
+     "value": 12.9,
+     "spread": "9.0-18.2",
+     "source": "Woelfel_maxi",
+     "note": "n=309."
+    },
+    {
+     "key": "db_root_length",
+     "value": 12.1,
+     "spread": "9.0-16.3",
+     "source": "Woelfel_maxi",
+     "note": "n=309."
+    },
+    {
+     "key": "palatal_root_length",
+     "value": 13.5,
+     "spread": "9.8-18.8",
+     "source": "Woelfel_maxi",
+     "note": "Lingual root, n=309."
+    },
+    {
+     "key": "overall_length",
+     "value": 20.0,
+     "spread": "16.0-26.2",
+     "source": "Woelfel_maxi",
+     "note": "n=309."
+    },
+    {
+     "key": "crown_md",
+     "value": 9.8,
+     "spread": "8.5-11.7",
+     "source": "Woelfel_maxi",
+     "note": "n=309."
+    },
+    {
+     "key": "cervix_md",
+     "value": 7.6,
+     "spread": "6.2-8.4",
+     "source": "Woelfel_maxi",
+     "note": "n=309."
+    },
+    {
+     "key": "crown_fl",
+     "value": 11.4,
+     "spread": "9.9-14.3",
+     "source": "Woelfel_maxi",
+     "note": "n=309."
+    },
+    {
+     "key": "cervix_fl",
+     "value": 10.7,
+     "spread": "8.9-12.7",
+     "source": "Woelfel_maxi",
+     "note": "n=309."
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 0.6,
+     "spread": "0.0-2.2",
+     "source": "Woelfel_maxi",
+     "note": "n=309."
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 0.2,
+     "spread": "0.0-1.0",
+     "source": "Woelfel_maxi",
+     "note": "n=309."
+    },
+    {
+     "key": "overall_length",
+     "value": 21.4,
+     "spread": "",
+     "source": "MontgomeryHerbranson",
+     "note": "Secondary table; crown length 7.7, crown width 9.7, BL 11.4, roots DB 12.5 / MB 13.1 / P 13.7."
+    },
+    {
+     "key": "crown_length",
+     "value": 7.7,
+     "spread": "",
+     "source": "MontgomeryHerbranson",
+     "note": "Secondary table."
+    },
+    {
+     "key": "palatal_root_length",
+     "value": 13.7,
+     "spread": "",
+     "source": "MontgomeryHerbranson",
+     "note": "Secondary table."
+    },
+    {
+     "key": "crown_md",
+     "value": 9.71,
+     "spread": "SD 0.60",
+     "source": "Satake1993",
+     "note": "Extracted teeth, Japanese males, n=200."
+    },
+    {
+     "key": "crown_fl",
+     "value": 11.79,
+     "spread": "SD 0.67",
+     "source": "Satake1993",
+     "note": "n=203 (slightly larger than M1 in this sample, as printed)."
+    },
+    {
+     "key": "crown_length",
+     "value": 6.83,
+     "spread": "SD 0.57",
+     "source": "Satake1993",
+     "note": "Anatomical crown height, n=198; root 12.25 (SD 1.47), total 19.09 (SD 1.58)."
+    },
+    {
+     "key": "crown_md",
+     "value": 9.56,
+     "spread": "SD 0.71",
+     "source": "Zylfiu2026",
+     "note": "Tooth 17, Class I Kosovar adolescents n=212, casts; tooth 27 = 9.64."
+    },
+    {
+     "key": "crown_fl",
+     "value": 10.59,
+     "spread": "SD 0.84",
+     "source": "Zylfiu2026",
+     "note": "Tooth 17; tooth 27 = 10.59 (SD 0.75)."
+    },
+    {
+     "key": "clinical_crown_height",
+     "value": 4.47,
+     "spread": "SD 0.79",
+     "source": "Zylfiu2026",
+     "note": "Gingival margin to cusp tip, tooth 17."
+    },
+    {
+     "key": "crown_diagonal_mb_dl",
+     "value": 10.35,
+     "spread": "SD 1.03",
+     "source": "Zylfiu2026",
+     "note": "Tooth 17; ML-DB diagonal 8.98 (SD 0.73)."
+    },
+    {
+     "key": "crown_area_md_x_bl",
+     "value": 110.05,
+     "spread": "",
+     "source": "Jones2024",
+     "note": "Tezonteopan supplemented group n=34."
+    },
+    {
+     "key": "cusp_base_area_ml",
+     "value": 36.97,
+     "spread": "SD 7.48",
+     "source": "DinhHarris2005",
+     "note": "Protocone incl. Carabelli, n=183, mm2 (12.8% larger than on M1)."
+    },
+    {
+     "key": "cusp_base_area_mb",
+     "value": 25.47,
+     "spread": "SD 3.65",
+     "source": "DinhHarris2005",
+     "note": "Paracone, n=183, mm2 (+5.5% vs M1)."
+    },
+    {
+     "key": "cusp_base_area_db",
+     "value": 16.07,
+     "spread": "SD 3.15",
+     "source": "DinhHarris2005",
+     "note": "Metacone, n=183, mm2 (-33.5% vs M1)."
+    },
+    {
+     "key": "cusp_base_area_dl",
+     "value": 14.58,
+     "spread": "SD 5.29",
+     "source": "DinhHarris2005",
+     "note": "Hypocone where present (n=102), mm2 (-32.7% vs M1)."
+    },
+    {
+     "key": "occlusal_crown_area",
+     "value": 85.67,
+     "spread": "SD 11.90",
+     "source": "DinhHarris2005",
+     "note": "n=183, about 13% smaller than M1."
+    },
+    {
+     "key": "hypocone_absent_pct",
+     "value": 47,
+     "spread": "66/140",
+     "source": "DinhHarris2005",
+     "note": "Hypocone absent on about half of M2 in North American whites (casts)."
+    },
+    {
+     "key": "hypocone_reduced_pct",
+     "value": 29.8,
+     "spread": "",
+     "source": "Khraisat2011",
+     "note": "Jordanian students, casts."
+    },
+    {
+     "key": "hypocone_absent_pct",
+     "value": 93.8,
+     "spread": "",
+     "source": "Vedda2011",
+     "note": "Sri Lankan Vedda, 50 casts, ASUDAS."
+    },
+    {
+     "key": "hypocone_reduced_pct",
+     "value": 54,
+     "spread": "13-95 world range",
+     "source": "Nasa2014",
+     "note": "Secondary statement citing Scott & Turner: lowest in Aboriginal Australians, highest in Mongoloid groups; value is midpoint of the range, not a mean."
+    },
+    {
+     "key": "carabelli_pct",
+     "value": 8,
+     "spread": "",
+     "source": "Bhavyaa2022",
+     "note": "Pooled, 2,277 participants."
+    },
+    {
+     "key": "carabelli_pct",
+     "value": 3.8,
+     "spread": "",
+     "source": "Khraisat2011",
+     "note": "Positive forms, Jordanian students."
+    },
+    {
+     "key": "carabelli_pct",
+     "value": 1.6,
+     "spread": "",
+     "source": "Lahore2025",
+     "note": "ASUDAS 1-7, Lahore."
+    },
+    {
+     "key": "enamel_volume_mm3",
+     "value": 236.9,
+     "spread": "SD 19.9",
+     "source": "Kono2004_maxi",
+     "note": "n=7; smaller than M1 (p<0.05)."
+    },
+    {
+     "key": "crown_dentin_pulp_volume_mm3",
+     "value": 243.1,
+     "spread": "SD 39.7",
+     "source": "Kono2004_maxi",
+     "note": "Coronal dentine incl. pulp, n=7."
+    },
+    {
+     "key": "dej_area_mm2",
+     "value": 177.3,
+     "spread": "SD 14.4",
+     "source": "Kono2004_maxi",
+     "note": "n=7."
+    },
+    {
+     "key": "enamel_average_thickness",
+     "value": 1.346,
+     "spread": "SD 0.180",
+     "source": "Kono2004_maxi",
+     "note": "3D AET, n=7."
+    },
+    {
+     "key": "enamel_average_thickness",
+     "value": 1.33,
+     "spread": "SD 0.19 (0.96-1.78)",
+     "source": "MartinFrances2020",
+     "note": "3D AET modern humans n=14; RET 21.93 (SD 3.94); coronal dentine+pulp 51.03% of crown volume."
+    },
+    {
+     "key": "enamel_average_thickness_2d",
+     "value": 1.4,
+     "spread": "SD 0.2",
+     "source": "Lockey2020",
+     "note": "2D mesial section, n=10; RET 22.8."
+    },
+    {
+     "key": "enamel_cusp_tip_mb",
+     "value": 1.35,
+     "spread": "SD 0.186 (1.00-1.75)",
+     "source": "SuwaKono2005_maxi",
+     "note": "Micro-CT mesial section, n=23."
+    },
+    {
+     "key": "enamel_cusp_tip_ml",
+     "value": 1.8,
+     "spread": "SD 0.309 (1.13-2.40)",
+     "source": "SuwaKono2005_maxi",
+     "note": "n=23."
+    },
+    {
+     "key": "enamel_lateral_buccal_mesial_cusps",
+     "value": 1.65,
+     "spread": "SD 0.119",
+     "source": "SuwaKono2005_maxi",
+     "note": "Maximum lateral buccal, n=23."
+    },
+    {
+     "key": "enamel_lateral_lingual_mesial_cusps",
+     "value": 1.95,
+     "spread": "SD 0.143",
+     "source": "SuwaKono2005_maxi",
+     "note": "Maximum lateral lingual, n=23."
+    },
+    {
+     "key": "enamel_occlusal_basin_mean",
+     "value": 1.435,
+     "spread": "SD 0.021 (as printed)",
+     "source": "Kono2004_maxi",
+     "note": "3D occlusal basin mean; lateral mean 0.977, cervical region mean 0.556."
+    },
+    {
+     "key": "enamel_proximal_mesial",
+     "value": 1.28,
+     "spread": "SD 0.08 (1.08-1.46)",
+     "source": "Iplinsky2024_maxi",
+     "note": "Bitewings, 34 Brazilian patients 13-24 y."
+    },
+    {
+     "key": "enamel_proximal_distal",
+     "value": 1.43,
+     "spread": "SD 0.10 (1.17-1.61)",
+     "source": "Iplinsky2024_maxi",
+     "note": "Same sample."
+    },
+    {
+     "key": "mb2_pct",
+     "value": 39.0,
+     "spread": "95% CI 31.1-46.9",
+     "source": "Martins2019",
+     "note": "Meta-analysis, 8,641 teeth, CBCT."
+    },
+    {
+     "key": "mb2_pct",
+     "value": 23.3,
+     "spread": "Iran 33; South America 41",
+     "source": "Wu2025",
+     "note": "Han Chinese meta-analysis, 35,929 teeth; Iran (Hasheminia2025) and South America (Poclin2026) meta-analyses."
+    },
+    {
+     "key": "mb2_pct",
+     "value": 28.9,
+     "spread": "",
+     "source": "Lee2020",
+     "note": "CBCT, Korea."
+    },
+    {
+     "key": "mb2_pct",
+     "value": 67.5,
+     "spread": "",
+     "source": "Naseri2018",
+     "note": "Two canals in the MB root, CBCT n=157, Iran; commonest two-canal types VI 26.8% and II 18.5%; DB type I 94.3%, P type I 93.6%."
+    },
+    {
+     "key": "orifice_mb_mb2",
+     "value": 1.98,
+     "spread": "SD 0.42",
+     "source": "Lee2020",
+     "note": "CBCT, Korea."
+    },
+    {
+     "key": "orifice_mb_mb2",
+     "value": 2.06,
+     "spread": "",
+     "source": "GillesReader1990",
+     "note": "SEM; separate MB2 orifice in 59%; type 3 in 35%; MB2 foramen 1.45 mm from apex in type 3."
+    },
+    {
+     "key": "orifice_db_p",
+     "value": 5.35,
+     "spread": "4.9-5.8 (reported range)",
+     "source": "Vhorkate2022",
+     "note": "CBCT India; MB1-MB2 2.8-3.1; value is the range midpoint."
+    },
+    {
+     "key": "foramen_to_apex_mb",
+     "value": 0.54,
+     "spread": "",
+     "source": "Marceliano2017",
+     "note": "Micro-CT; DB 0.43, P 0.63."
+    },
+    {
+     "key": "tooth_length",
+     "value": 20.05,
+     "spread": "F 19.6, M 20.5",
+     "source": "Naseri2018",
+     "note": "CBCT n=157, Iran; mean of the female and male means."
+    },
+    {
+     "key": "root_trunk_mesial",
+     "value": 4.85,
+     "spread": "SD 1.12",
+     "source": "BMC2024",
+     "note": "Extracted n=50, India; longer than M1 (p<0.01)."
+    },
+    {
+     "key": "root_trunk_buccal",
+     "value": 3.87,
+     "spread": "SD 0.91",
+     "source": "BMC2024",
+     "note": "n=50."
+    },
+    {
+     "key": "root_trunk_distal",
+     "value": 4.22,
+     "spread": "SD 0.99",
+     "source": "BMC2024",
+     "note": "n=50."
+    },
+    {
+     "key": "root_divergence_mb_db_deg",
+     "value": 21.05,
+     "spread": "SD 6.19",
+     "source": "BMC2024",
+     "note": "n=50."
+    },
+    {
+     "key": "root_divergence_mb_p_deg",
+     "value": 36.74,
+     "spread": "SD 7.97",
+     "source": "BMC2024",
+     "note": "n=50."
+    },
+    {
+     "key": "root_divergence_db_p_deg",
+     "value": 36.45,
+     "spread": "SD 7.82",
+     "source": "BMC2024",
+     "note": "n=50."
+    },
+    {
+     "key": "root_length_mean",
+     "value": 13.1,
+     "spread": "",
+     "source": "BMC2024",
+     "note": "n=50."
+    },
+    {
+     "key": "mb_root_length",
+     "value": 11.44,
+     "spread": "SD 1.22",
+     "source": "Fujian2022",
+     "note": "CBCT tooth 17 without MB2 (12.46 with MB2), 1,000 M2, Fujian."
+    },
+    {
+     "key": "inter_root_distance_buccal_furcation_1mm",
+     "value": 1.49,
+     "spread": "SD 0.37",
+     "source": "Dutra2014",
+     "note": "CBCT; smallest of all furcations; 1.90 at 3 mm."
+    },
+    {
+     "key": "mb1_canal_to_furcal_surface_2mm_below_furcation",
+     "value": 1.01,
+     "spread": "SD 0.13",
+     "source": "Kerman2020",
+     "note": "CBCT n=50 Iran; 0 mm 1.09, 4 mm 0.94; MB2 0.89 / 0.96 / 0.79."
+    },
+    {
+     "key": "root_surface_area_mm2",
+     "value": 328.67,
+     "spread": "",
+     "source": "Chan2025",
+     "note": "Single digital model."
+    },
+    {
+     "key": "root_surface_area_mm2",
+     "value": 383.02,
+     "spread": "",
+     "source": "Gu2017",
+     "note": "Micro-CT Chinese, secondary via Chan2025 (Yamamoto 368.4, Lakhani 351.05)."
+    },
+    {
+     "key": "fused_roots_pct",
+     "value": 25.2,
+     "spread": "Turkey 23.47; Colombia 57.6; Iran CBCT 18.6; Iran extracted 8.8; China periodontitis 44.1",
+     "source": "Martins2016",
+     "note": "Portugal CBCT; other values Aydin2021, Marcano2019, Naseri2018, Rouhani2014, Hz2026."
+    },
+    {
+     "key": "root_number_3_pct",
+     "value": 55.21,
+     "spread": "2 roots 24.65, 1 root 19.44, 4 roots 0.69",
+     "source": "Hz2026",
+     "note": "CBCT n=576, periodontitis patients, Hangzhou."
+    },
+    {
+     "key": "three_separate_roots_pct",
+     "value": 74.68,
+     "spread": "Spain 79; Thai and Burmese 100",
+     "source": "Aydin2021",
+     "note": "Turkey CBCT; four roots 1.85% (Aydin2020 1.41% of 2,123)."
+    },
+    {
+     "key": "c_shaped_pct",
+     "value": 5.24,
+     "spread": "Portugal 3.8; Iraq 7.9",
+     "source": "Qian2022",
+     "note": "CBCT, 1,547 M2 China; Martins2016b; Iraq2022."
+    }
+   ],
+   "morphology": [
+    {
+     "fact": "Mesiodistal crown diameter is smaller than M1 but buccolingual diameter is about the same; the distolingual cusp is progressively smaller on second and third molars.",
+     "source": "BrandIsselhard7"
+    },
+    {
+     "fact": "Over one third of maxillary second molars have only three cusps; in four-cusp forms the mesiolingual cusp is considerably wider than the distolingual; a Carabelli cusp is rare.",
+     "source": "Woelfel_maxi"
+    },
+    {
+     "fact": "From M1 to M2 the mesial cusps (protocone, paracone) become larger in base area while the metacone and hypocone shrink by about one-third; overall occlusal area falls about 13%.",
+     "source": "DinhHarris2005"
+    },
+    {
+     "fact": "When the hypocone is absent the metacone moves lingually, giving a more isosceles trigon; intercusp distances decrease and variability increases from M1 to M2.",
+     "source": "HarrisDinh2006"
+    },
+    {
+     "fact": "Roots are relatively straight with a distal inclination; the root trunk is relatively long.",
+     "source": "IntechOpen67177"
+    },
+    {
+     "fact": "Roots of second molars are almost as long as, sometimes longer than, those of first molars.",
+     "source": "BrandIsselhard7"
+    },
+    {
+     "fact": "Long root trunks are more common in second than first molars and go with short roots; root trunk length increases from M1 to M2.",
+     "source": "HouTsai1997"
+    },
+    {
+     "fact": "In M2 the MB root mostly deviates distally and buccally while DB and palatal roots are mainly straight.",
+     "source": "Naseri2018"
+    },
+    {
+     "fact": "Cone-shaped fusion is the commonest fusion type of fused M2 (45.2%), whereas in M1 DB-P fusion predominates.",
+     "source": "Marcano2019"
+    },
+    {
+     "fact": "Canals in fused roots merge most often between MB and DB canals in M2 (DB and P in M1).",
+     "source": "Martins2016"
+    },
+    {
+     "fact": "Enamel is thicker on M2 than M1 for most linear measures (cusp tips, lateral and basin enamel), while M2 and M3 do not differ significantly.",
+     "source": "SuwaKono2005_maxi"
+    },
+    {
+     "fact": "Fused M2 roots have shorter MB1-P and DB-P orifice distances (fusion cut-offs MB1-P 3.87 mm, DB-P 3.38 mm).",
+     "source": "Toplu2025"
+    }
+   ]
+  },
+  "max_m3": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 6.5,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "root_length",
+     "value": 11.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Single root length (roots usually fused); carving dimension."
+    },
+    {
+     "key": "crown_md",
+     "value": 8.5,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "cervix_md",
+     "value": 6.5,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "crown_fl",
+     "value": 10.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "cervix_fl",
+     "value": 9.5,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 1.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 0.0,
+     "spread": "",
+     "source": "Wheeler9",
+     "note": "Carving dimension."
+    },
+    {
+     "key": "crown_length",
+     "value": 7.2,
+     "spread": "5.7-9.0",
+     "source": "Woelfel_maxi",
+     "note": "n=303 extracted maxillary third molars."
+    },
+    {
+     "key": "overall_length",
+     "value": 17.5,
+     "spread": "14.0-22.5",
+     "source": "Woelfel_maxi",
+     "note": "n=303."
+    },
+    {
+     "key": "crown_md",
+     "value": 9.2,
+     "spread": "7.0-11.1",
+     "source": "Woelfel_maxi",
+     "note": "n=303."
+    },
+    {
+     "key": "cervix_md",
+     "value": 7.2,
+     "spread": "5.3-9.4",
+     "source": "Woelfel_maxi",
+     "note": "n=303."
+    },
+    {
+     "key": "crown_fl",
+     "value": 11.1,
+     "spread": "8.9-13.2",
+     "source": "Woelfel_maxi",
+     "note": "n=303."
+    },
+    {
+     "key": "cervix_fl",
+     "value": 10.4,
+     "spread": "7.5-12.5",
+     "source": "Woelfel_maxi",
+     "note": "n=303."
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 0.5,
+     "spread": "0.0-2.0",
+     "source": "Woelfel_maxi",
+     "note": "n=303."
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 0.2,
+     "spread": "0.0-1.7",
+     "source": "Woelfel_maxi",
+     "note": "n=303."
+    },
+    {
+     "key": "crown_md",
+     "value": 9.53,
+     "spread": "",
+     "source": "Hadziabdic2023",
+     "note": "61 extracted impacted/partly impacted M3, Bosnia and Herzegovina, dental caliper (9.38 by digital caliper on photos)."
+    },
+    {
+     "key": "crown_fl",
+     "value": 8.61,
+     "spread": "",
+     "source": "Hadziabdic2023",
+     "note": "Same sample (8.47 digital); notably smaller than Woelfel's 11.1 (impacted teeth)."
+    },
+    {
+     "key": "crown_length",
+     "value": 7.23,
+     "spread": "",
+     "source": "Hadziabdic2023",
+     "note": "Cusp crest to CEJ, same sample."
+    },
+    {
+     "key": "cervix_md",
+     "value": 9.07,
+     "spread": "",
+     "source": "Hadziabdic2023",
+     "note": "Cervical MD, same sample (cervical BL 8.27)."
+    },
+    {
+     "key": "cervix_fl",
+     "value": 8.27,
+     "spread": "",
+     "source": "Hadziabdic2023",
+     "note": "Same sample."
+    },
+    {
+     "key": "overall_length",
+     "value": 17.86,
+     "spread": "",
+     "source": "Hadziabdic2023",
+     "note": "Total tooth length, same sample."
+    },
+    {
+     "key": "root_length_mean",
+     "value": 10.66,
+     "spread": "SD 1.56",
+     "source": "Xiang2026",
+     "note": "CBCT, 800 teeth, China; canal length 16.95 (SD 1.79); crown:root 1:1.8."
+    },
+    {
+     "key": "canal_length",
+     "value": 16.95,
+     "spread": "SD 1.79",
+     "source": "Xiang2026",
+     "note": "Same sample; commonest canal curvature band 10-30 deg (35.44%)."
+    },
+    {
+     "key": "single_root_pct",
+     "value": 65.63,
+     "spread": "Poland 24.49; Jordan 10.81; Sidow 15",
+     "source": "Xiang2026",
+     "note": "China CBCT; Olczyk2024 CBCT n=196 (females 33.89%, males 10.26%); AlQudah2023 cleared n=592; Sidow2000 n=150."
+    },
+    {
+     "key": "root_number_3_pct",
+     "value": 64.29,
+     "spread": "Jordan 69.9; Central India 55.2; Bosnia 77.13; Sidow 45",
+     "source": "Olczyk2024",
+     "note": "Poland CBCT; AlQudah2023; Ind2016 (n=116); Bos2024 (n=105, extracted); Sidow2000."
+    },
+    {
+     "key": "root_number_2_pct",
+     "value": 7.65,
+     "spread": "Jordan 9.79; Sidow 32",
+     "source": "Olczyk2024",
+     "note": "4 roots 3.57 (Poland), 9.12 (Jordan), 7 (Sidow)."
+    },
+    {
+     "key": "fused_roots_pct",
+     "value": 31,
+     "spread": "Bosnia 33.33",
+     "source": "Ng2001",
+     "note": "Burmese extracted teeth (n=72; only 25% three separate roots); Bos2024 'three fused roots'. Thai: 51% three separate roots (Alavi2002)."
+    },
+    {
+     "key": "canal_number_3_pct",
+     "value": 52.36,
+     "spread": "4 canals 28.2",
+     "source": "AlQudah2023",
+     "note": "Cleared teeth, Jordan n=592."
+    },
+    {
+     "key": "vertucci_type_i_pct",
+     "value": 76.17,
+     "spread": "",
+     "source": "Xiang2026",
+     "note": "CBCT China."
+    },
+    {
+     "key": "carabelli_pct",
+     "value": 10,
+     "spread": "",
+     "source": "Bhavyaa2022",
+     "note": "Pooled, only 89 participants."
+    },
+    {
+     "key": "cusp_number_4_pct",
+     "value": 42.62,
+     "spread": "",
+     "source": "Hadziabdic2023",
+     "note": "Four cusps was the modal form, n=61."
+    },
+    {
+     "key": "occlusal_outline_triangular_pct",
+     "value": 36.07,
+     "spread": "rhomboid 31.15, oval 11.47, trapezoid 9.84, circular 6.55",
+     "source": "Hadziabdic2023",
+     "note": "n=61 impacted M3."
+    },
+    {
+     "key": "enamel_cusp_tip_mb",
+     "value": 1.49,
+     "spread": "SD 0.317 (0.98-2.04)",
+     "source": "SuwaKono2005_maxi",
+     "note": "Micro-CT mesial section, n=19."
+    },
+    {
+     "key": "enamel_cusp_tip_ml",
+     "value": 1.84,
+     "spread": "SD 0.318 (1.26-2.39)",
+     "source": "SuwaKono2005_maxi",
+     "note": "n=19."
+    },
+    {
+     "key": "enamel_lateral_buccal_mesial_cusps",
+     "value": 1.69,
+     "spread": "SD 0.170",
+     "source": "SuwaKono2005_maxi",
+     "note": "n=19."
+    },
+    {
+     "key": "enamel_lateral_lingual_mesial_cusps",
+     "value": 1.94,
+     "spread": "SD 0.258",
+     "source": "SuwaKono2005_maxi",
+     "note": "n=19."
+    },
+    {
+     "key": "enamel_occlusal_basin_max_buccal",
+     "value": 1.76,
+     "spread": "SD 0.206",
+     "source": "SuwaKono2005_maxi",
+     "note": "n=19; lingual side 1.64 (SD 0.190)."
+    },
+    {
+     "key": "enamel_average_thickness",
+     "value": 1.44,
+     "spread": "SD 0.24 (0.91-1.94)",
+     "source": "MartinFrances2020",
+     "note": "3D AET, modern humans n=22; RET 26.10 (SD 5.14); coronal dentine+pulp 46.44% of crown volume."
+    },
+    {
+     "key": "enamel_average_thickness_2d",
+     "value": 1.5,
+     "spread": "SD 0.2",
+     "source": "Lockey2020",
+     "note": "2D mesial section, n=9; RET 26.1 (SD 5.0); bicervical diameter 9.8."
+    }
+   ],
+   "morphology": [
+    {
+     "fact": "Crown of a third molar is shorter than that of a second molar and the roots tend to fuse into one; roots are almost always smaller than those of first or second molars.",
+     "source": "BrandIsselhard7"
+    },
+    {
+     "fact": "Distolingual cusp is poorly developed or absent and the tooth may have only three major cusps; Carabelli cusp occurs infrequently.",
+     "source": "BrandIsselhard7"
+    },
+    {
+     "fact": "Maxillary third molars are most often triangular in occlusal outline, with four cusps as the modal type, in an impacted-tooth sample.",
+     "source": "Hadziabdic2023"
+    },
+    {
+     "fact": "Root number differs strongly between populations: a single root is commonest in a Chinese CBCT sample while three roots predominate in Polish, Jordanian, Indian and Bosnian samples.",
+     "source": "Xiang2026"
+    },
+    {
+     "fact": "Single-rooted maxillary third molars contained from one to six canals.",
+     "source": "Sidow2000"
+    },
+    {
+     "fact": "Enamel average and relative thickness rise from M1 to M3 (M3 thickest).",
+     "source": "Lockey2020"
+    },
+    {
+     "fact": "Mesiobuccal cusp-tip enamel of M3 (about 1.5 mm) is markedly thicker than that of M1 (about 0.85 mm).",
+     "source": "SuwaKono2005_maxi"
+    },
+    {
+     "fact": "In Woelfel's measurements the third molar's roots and overall length are shorter than those of the first and second molars.",
+     "source": "Woelfel_maxi"
+    }
+   ]
+  }
+ }
+}

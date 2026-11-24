@@ -1,0 +1,139 @@
+{
+ "name": "Mandibular left lateral incisor",
+ "tooth_type": "Mandibular lateral incisor",
+ "type_key": "man_lateral",
+ "universal": 23,
+ "fdi": 32,
+ "palmer": "LL2",
+ "arch": "lower",
+ "side": "left",
+ "designed_as": "mirror image of the right tooth of the same type (#26)",
+ "mirror_of": 26,
+ "mesial_axis": "+X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_23_display.glb",
+  "detail": "tooth_23_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 254672,
+   "dentin": 344168,
+   "pulp": 49900,
+   "surface": 338980
+  },
+  "display": {
+   "enamel": 63284,
+   "dentin": 85876,
+   "pulp": 12432,
+   "surface": 84760
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 9.537,
+  "root_length": 13.703,
+  "overall_length": 23.24,
+  "crown_md": 5.614,
+  "crown_fl": 6.334,
+  "cervix_md": 3.927,
+  "cervix_fl": 5.817,
+  "cej_curve_mesial": 2.513,
+  "cej_curve_distal": 1.677
+ },
+ "volumes_mm3": {
+  "enamel": 62.718,
+  "dentin": 233.206,
+  "pulp": 8.995,
+  "tooth": 304.919
+ },
+ "areas_mm2": {
+  "enamel_surface": 135.129,
+  "enamel_dentin_junction": 94.216,
+  "root_surface": 176.818,
+  "pulp_surface": 47.431
+ },
+ "form_designed": "Slightly larger, distoincisal angle rounder, crown turned a little on its root",
+ "form_chosen_where_teeth_vary": null,
+ "development_ages": {
+  "first_calcification": "3–4 months",
+  "crown_completed": "4–5 years",
+  "eruption": "7–8 years",
+  "root_completed": "10 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A slightly larger and less symmetrical lower incisor, distinguished by a distolingual twist of its incisal edge.",
+  "summary_source_ids": [
+   "unmc-tooth-identification",
+   "Grawish2017",
+   "Versiani2018_RootCanalAnatomy"
+  ],
+  "morphology": [
+   {
+    "title": "Incisal twist",
+    "text": "From the incisal aspect, the distal part of the edge turns lingually to follow the dental arch. The cingulum is commonly shifted distally.",
+    "source_ids": [
+     "unmc-tooth-identification",
+     "Grawish2017"
+    ]
+   },
+   {
+    "title": "Facial outline",
+    "text": "The crown is slightly broader than the central incisor. The distoincisal angle is more rounded, and the distal contact is more cervical than the mesial contact.",
+    "source_ids": [
+     "Grawish2017",
+     "Versiani2018_RootCanalAnatomy"
+    ]
+   },
+   {
+    "title": "Root",
+    "text": "One flattened root is typical, often with a more pronounced distal longitudinal depression. A single external root can contain two canal pathways.",
+    "source_ids": [
+     "Grawish2017",
+     "martins-anterior-2020",
+     "Krishnan2024"
+    ]
+   }
+  ],
+  "source_ids": [
+   "Grawish2017",
+   "Krishnan2024",
+   "Versiani2018_RootCanalAnatomy",
+   "martins-anterior-2020",
+   "unmc-tooth-identification"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "The main canal may divide into labial and lingual pathways, often with subsequent merging. Second canals are encountered more frequently than in the central incisor in the cited pooled data.",
+  "typical_canals": "Usually 1; a second canal is common",
+  "configurations": [
+   {
+    "label": "Second canal detected",
+    "percentage": "25.3%",
+    "detail": "Pooled CBCT prevalence; 95% CI 20.0–30.7%. Lateral-incisor sample: 14,433 teeth in the 16-study review.",
+    "source_ids": [
+     "martins-anterior-2020"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "Canal division can occur below a single coronal opening. Canal count at the chamber and at the apex may differ."
+  ],
+  "source_ids": [
+   "martins-anterior-2020"
+  ]
+ },
+ "design_record": "../../designs/man_lateral/man_lateral_design.json",
+ "plate": "../../designs/man_lateral/man_lateral_plate.png",
+ "comparison": "../../literature/comparison/man_lateral.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

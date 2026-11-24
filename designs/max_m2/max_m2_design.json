@@ -1,0 +1,2649 @@
+{
+ "detail": {
+  "voxel_mm": 0.05,
+  "interfaces": {
+   "enamel_surface": {
+    "vertices": 161188,
+    "triangles": 321502
+   },
+   "root_surface": {
+    "vertices": 215780,
+    "triangles": 430682
+   },
+   "dej": {
+    "vertices": 93807,
+    "triangles": 186738
+   },
+   "pulp_wall": {
+    "vertices": 64251,
+    "triangles": 128504
+   }
+  },
+  "tissues": {
+   "enamel": {
+    "vertices": 254042,
+    "triangles": 508240,
+    "open_edges": 0,
+    "overshared_edges": 80,
+    "area_mm2": 444.46,
+    "volume_mm3": 244.99
+   },
+   "dentin": {
+    "vertices": 372962,
+    "triangles": 745924,
+    "open_edges": 0,
+    "overshared_edges": 6,
+    "area_mm2": 674.28,
+    "volume_mm3": 668.68
+   },
+   "pulp": {
+    "vertices": 64251,
+    "triangles": 128504,
+    "open_edges": 0,
+    "overshared_edges": 5,
+    "area_mm2": 115.33,
+    "volume_mm3": 35.59
+   },
+   "surface": {
+    "vertices": 376092,
+    "triangles": 752184,
+    "open_edges": 0,
+    "overshared_edges": 2,
+    "area_mm2": 670.77,
+    "volume_mm3": 949.25
+   }
+  }
+ },
+ "measurements_mm": {
+  "crown_length": 7.275,
+  "root_length": 12.806,
+  "overall_length": 20.081,
+  "crown_md": 9.454,
+  "crown_fl": 11.248,
+  "cervix_md": 7.343,
+  "cervix_fl": 10.326,
+  "contact_mesial_height": 4.975,
+  "contact_distal_height": 4.575,
+  "facial_crest_height": 2.075,
+  "lingual_crest_height": 3.725,
+  "facial_crest_bulge": 0.415,
+  "lingual_crest_bulge": 0.507,
+  "cej_facial_level": -0.033,
+  "cej_lingual_level": 0.102,
+  "cej_curve_mesial": 0.813,
+  "cej_curve_distal": 0.177,
+  "enamel_volume_mm3": 244.991,
+  "dentin_volume_mm3": 668.675,
+  "pulp_volume_mm3": 35.587,
+  "tooth_volume_mm3": 949.254,
+  "enamel_surface_area_mm2": 278.14,
+  "dej_area_mm2": 166.319,
+  "root_surface_area_mm2": 392.634,
+  "pulp_surface_area_mm2": 115.326,
+  "enamel_average_thickness": 1.473,
+  "enamel_thickness_max": 2.046,
+  "crown_dentin_pulp_volume_mm3": 234.635,
+  "enamel_relative_thickness": 23.882,
+  "cusp_height_mb": 7.275,
+  "cusp_tip_x_mb": 2.975,
+  "cusp_tip_y_mb": 3.075,
+  "enamel_cusp_tip_mb": 1.2,
+  "cusp_height_db": 7.067,
+  "cusp_tip_x_db": -1.925,
+  "cusp_tip_y_db": 2.525,
+  "enamel_cusp_tip_db": 1.712,
+  "cusp_height_ml": 7.676,
+  "cusp_tip_x_ml": 1.175,
+  "cusp_tip_y_ml": -3.325,
+  "enamel_cusp_tip_ml": 2.006,
+  "cusp_height_dl": 6.33,
+  "cusp_tip_x_dl": -2.625,
+  "cusp_tip_y_dl": -2.775,
+  "enamel_cusp_tip_dl": 1.775,
+  "intercusp_mb_db": 4.935,
+  "intercusp_mb_ml": 6.66,
+  "intercusp_mb_dl": 8.153,
+  "intercusp_db_ml": 6.649,
+  "intercusp_db_dl": 5.397,
+  "intercusp_ml_dl": 4.069,
+  "occlusal_table_bl": 6.4,
+  "occlusal_table_fraction": 0.569,
+  "lingual_cusp_above_buccal": 0.401,
+  "central_fossa_height": 5.191,
+  "central_fossa_below_mb_cusp": 2.085,
+  "central_fossa_below_ml_cusp": 2.485,
+  "enamel_central_fossa": 0.843,
+  "enamel_lateral_buccal_mesial_cusps": 1.54,
+  "enamel_lateral_lingual_mesial_cusps": 1.76,
+  "enamel_lateral_buccal_distal_cusps": 1.645,
+  "enamel_lateral_lingual_distal_cusps": 1.904,
+  "enamel_occlusal_basin_mean": 1.418,
+  "enamel_proximal_mesial": 1.209,
+  "enamel_proximal_distal": 1.458,
+  "pulp_horn_height_mb": 3.462,
+  "pulp_horn_to_cusp_tip_mb": 3.916,
+  "pulp_horn_to_occlusal_surface_mb": 3.627,
+  "pulp_horn_height_db": 2.854,
+  "pulp_horn_to_cusp_tip_db": 4.249,
+  "pulp_horn_to_occlusal_surface_db": 4.085,
+  "pulp_horn_height_ml": 3.134,
+  "pulp_horn_to_cusp_tip_ml": 4.613,
+  "pulp_horn_to_occlusal_surface_ml": 4.305,
+  "pulp_horn_height_dl": 2.351,
+  "pulp_horn_to_cusp_tip_dl": 4.086,
+  "pulp_horn_to_occlusal_surface_dl": 3.555,
+  "pulp_horn_highest": 3.462,
+  "cusp_to_pulp_roof": 6.068,
+  "cusp_to_pulp_floor": 7.889,
+  "chamber_height": 1.821,
+  "fossa_to_pulp_roof": 3.983,
+  "fossa_to_pulp_floor": 5.804,
+  "chamber_md": 3.122,
+  "chamber_bl": 4.973,
+  "chamber_md_roof": 3.192,
+  "chamber_md_floor": 2.856,
+  "pulp_chamber_volume_mm3": 27.619,
+  "floor_to_mb_horn": 4.075,
+  "floor_to_db_horn": 3.468,
+  "floor_to_ml_horn": 3.747,
+  "floor_to_dl_horn": 2.964,
+  "root_md_cej": 7.284,
+  "root_fl_cej": 10.233,
+  "pulp_floor_to_furcation": 3.678,
+  "pulp_roof_to_furcation": 5.499,
+  "cusp_to_furcation": 11.567,
+  "furcation_below_facial_cej": 4.258,
+  "fossa_to_furcation": 9.482,
+  "root_trunk_buccal": 4.121,
+  "root_trunk_mesial": 5.034,
+  "root_trunk_distal": 4.45,
+  "mb_root_length": 11.854,
+  "mb_root_md_3mm_above_apex": 1.9,
+  "mb_root_bl_3mm_above_apex": 3.25,
+  "mb_root_md_2mm_below_furcation": 2.25,
+  "mb_root_bl_2mm_below_furcation": 4.5,
+  "db_root_length": 11.582,
+  "db_root_md_3mm_above_apex": 2.15,
+  "db_root_bl_3mm_above_apex": 2.6,
+  "db_root_md_2mm_below_furcation": 2.65,
+  "db_root_bl_2mm_below_furcation": 3.45,
+  "palatal_root_length": 12.806,
+  "palatal_root_md_3mm_above_apex": 3.85,
+  "palatal_root_bl_3mm_above_apex": 3.15,
+  "palatal_root_md_2mm_below_furcation": 5.45,
+  "palatal_root_bl_2mm_below_furcation": 3.7,
+  "interapical_mb_db": 3.86,
+  "root_divergence_mb_db_deg": 27.199,
+  "interapical_mb_p": 6.846,
+  "root_divergence_mb_p_deg": 45.202,
+  "interapical_db_p": 6.94,
+  "root_divergence_db_p_deg": 45.355,
+  "canal_length_mb": 10.554,
+  "canal_end_to_apex_mb": 0.687,
+  "canal_mb_md_1mm": 0.2,
+  "canal_mb_bl_1mm": 0.196,
+  "canal_mb_md_2mm": 0.174,
+  "canal_mb_bl_2mm": 0.242,
+  "canal_mb_md_5mm": 0.244,
+  "canal_mb_bl_5mm": 0.428,
+  "dentin_min_wall_mb_2mm_below_furcation": 1.031,
+  "dentin_min_wall_mb_4mm_below_furcation": 0.856,
+  "canal_length_db": 10.367,
+  "canal_end_to_apex_db": 0.602,
+  "canal_db_md_1mm": 0.185,
+  "canal_db_bl_1mm": 0.221,
+  "canal_db_md_2mm": 0.229,
+  "canal_db_bl_2mm": 0.263,
+  "canal_db_md_5mm": 0.241,
+  "canal_db_bl_5mm": 0.274,
+  "dentin_min_wall_db_2mm_below_furcation": 1.201,
+  "dentin_min_wall_db_4mm_below_furcation": 0.922,
+  "canal_length_p": 11.732,
+  "canal_end_to_apex_p": 0.461,
+  "canal_p_md_1mm": 0.362,
+  "canal_p_bl_1mm": 0.31,
+  "canal_p_md_2mm": 0.42,
+  "canal_p_bl_2mm": 0.338,
+  "canal_p_md_5mm": 0.814,
+  "canal_p_bl_5mm": 0.498,
+  "dentin_min_wall_p_2mm_below_furcation": 1.501,
+  "dentin_min_wall_p_4mm_below_furcation": 1.469,
+  "orifice_mb_db": 2.919,
+  "orifice_mb_p": 5.569,
+  "orifice_db_p": 4.642
+ },
+ "design_targets_mm": {
+  "crown_length": 7.3,
+  "root_length": 12.8,
+  "crown_md": 9.4,
+  "cervix_md": 7.3,
+  "crown_fl": 11.2,
+  "cervix_fl": 10.35,
+  "cej_mesial": 1.0,
+  "cej_distal": 0.0
+ },
+ "recorded": [
+  {
+   "key": "crown_length",
+   "value": 7.0,
+   "spread": "",
+   "source": "Wheeler9",
+   "note": "Carving dimension."
+  },
+  {
+   "key": "mb_root_length",
+   "value": 11.0,
+   "spread": "",
+   "source": "Wheeler9",
+   "note": "Buccal = 11 (both buccal roots); carving dimension."
+  },
+  {
+   "key": "db_root_length",
+   "value": 11.0,
+   "spread": "",
+   "source": "Wheeler9",
+   "note": "Same single buccal value."
+  },
+  {
+   "key": "palatal_root_length",
+   "value": 12.0,
+   "spread": "",
+   "source": "Wheeler9",
+   "note": "Lingual = 12; carving dimension."
+  },
+  {
+   "key": "crown_md",
+   "value": 9.0,
+   "spread": "",
+   "source": "Wheeler9",
+   "note": "Carving dimension."
+  },
+  {
+   "key": "cervix_md",
+   "value": 7.0,
+   "spread": "",
+   "source": "Wheeler9",
+   "note": "Carving dimension."
+  },
+  {
+   "key": "crown_fl",
+   "value": 11.0,
+   "spread": "",
+   "source": "Wheeler9",
+   "note": "Carving dimension."
+  },
+  {
+   "key": "cervix_fl",
+   "value": 10.0,
+   "spread": "",
+   "source": "Wheeler9",
+   "note": "Carving dimension."
+  },
+  {
+   "key": "cej_curve_mesial",
+   "value": 1.0,
+   "spread": "",
+   "source": "Wheeler9",
+   "note": "Carving dimension."
+  },
+  {
+   "key": "cej_curve_distal",
+   "value": 0.0,
+   "spread": "",
+   "source": "Wheeler9",
+   "note": "Carving dimension."
+  },
+  {
+   "key": "crown_length",
+   "value": 7.6,
+   "spread": "6.1-9.4",
+   "source": "Woelfel_maxi",
+   "note": "n=309 extracted maxillary second molars."
+  },
+  {
+   "key": "mb_root_length",
+   "value": 12.9,
+   "spread": "9.0-18.2",
+   "source": "Woelfel_maxi",
+   "note": "n=309."
+  },
+  {
+   "key": "db_root_length",
+   "value": 12.1,
+   "spread": "9.0-16.3",
+   "source": "Woelfel_maxi",
+   "note": "n=309."
+  },
+  {
+   "key": "palatal_root_length",
+   "value": 13.5,
+   "spread": "9.8-18.8",
+   "source": "Woelfel_maxi",
+   "note": "Lingual root, n=309."
+  },
+  {
+   "key": "overall_length",
+   "value": 20.0,
+   "spread": "16.0-26.2",
+   "source": "Woelfel_maxi",
+   "note": "n=309."
+  },
+  {
+   "key": "crown_md",
+   "value": 9.8,
+   "spread": "8.5-11.7",
+   "source": "Woelfel_maxi",
+   "note": "n=309."
+  },
+  {
+   "key": "cervix_md",
+   "value": 7.6,
+   "spread": "6.2-8.4",
+   "source": "Woelfel_maxi",
+   "note": "n=309."
+  },
+  {
+   "key": "crown_fl",
+   "value": 11.4,
+   "spread": "9.9-14.3",
+   "source": "Woelfel_maxi",
+   "note": "n=309."
+  },
+  {
+   "key": "cervix_fl",
+   "value": 10.7,
+   "spread": "8.9-12.7",
+   "source": "Woelfel_maxi",
+   "note": "n=309."
+  },
+  {
+   "key": "cej_curve_mesial",
+   "value": 0.6,
+   "spread": "0.0-2.2",
+   "source": "Woelfel_maxi",
+   "note": "n=309."
+  },
+  {
+   "key": "cej_curve_distal",
+   "value": 0.2,
+   "spread": "0.0-1.0",
+   "source": "Woelfel_maxi",
+   "note": "n=309."
+  },
+  {
+   "key": "overall_length",
+   "value": 21.4,
+   "spread": "",
+   "source": "MontgomeryHerbranson",
+   "note": "Secondary table; crown length 7.7, crown width 9.7, BL 11.4, roots DB 12.5 / MB 13.1 / P 13.7."
+  },
+  {
+   "key": "crown_length",
+   "value": 7.7,
+   "spread": "",
+   "source": "MontgomeryHerbranson",
+   "note": "Secondary table."
+  },
+  {
+   "key": "palatal_root_length",
+   "value": 13.7,
+   "spread": "",
+   "source": "MontgomeryHerbranson",
+   "note": "Secondary table."
+  },
+  {
+   "key": "crown_md",
+   "value": 9.71,
+   "spread": "SD 0.60",
+   "source": "Satake1993",
+   "note": "Extracted teeth, Japanese males, n=200."
+  },
+  {
+   "key": "crown_fl",
+   "value": 11.79,
+   "spread": "SD 0.67",
+   "source": "Satake1993",
+   "note": "n=203 (slightly larger than M1 in this sample, as printed)."
+  },
+  {
+   "key": "crown_length",
+   "value": 6.83,
+   "spread": "SD 0.57",
+   "source": "Satake1993",
+   "note": "Anatomical crown height, n=198; root 12.25 (SD 1.47), total 19.09 (SD 1.58)."
+  },
+  {
+   "key": "crown_md",
+   "value": 9.56,
+   "spread": "SD 0.71",
+   "source": "Zylfiu2026",
+   "note": "Tooth 17, Class I Kosovar adolescents n=212, casts; tooth 27 = 9.64."
+  },
+  {
+   "key": "crown_fl",
+   "value": 10.59,
+   "spread": "SD 0.84",
+   "source": "Zylfiu2026",
+   "note": "Tooth 17; tooth 27 = 10.59 (SD 0.75)."
+  },
+  {
+   "key": "clinical_crown_height",
+   "value": 4.47,
+   "spread": "SD 0.79",
+   "source": "Zylfiu2026",
+   "note": "Gingival margin to cusp tip, tooth 17."
+  },
+  {
+   "key": "crown_diagonal_mb_dl",
+   "value": 10.35,
+   "spread": "SD 1.03",
+   "source": "Zylfiu2026",
+   "note": "Tooth 17; ML-DB diagonal 8.98 (SD 0.73)."
+  },
+  {
+   "key": "crown_area_md_x_bl",
+   "value": 110.05,
+   "spread": "",
+   "source": "Jones2024",
+   "note": "Tezonteopan supplemented group n=34."
+  },
+  {
+   "key": "cusp_base_area_ml",
+   "value": 36.97,
+   "spread": "SD 7.48",
+   "source": "DinhHarris2005",
+   "note": "Protocone incl. Carabelli, n=183, mm2 (12.8% larger than on M1)."
+  },
+  {
+   "key": "cusp_base_area_mb",
+   "value": 25.47,
+   "spread": "SD 3.65",
+   "source": "DinhHarris2005",
+   "note": "Paracone, n=183, mm2 (+5.5% vs M1)."
+  },
+  {
+   "key": "cusp_base_area_db",
+   "value": 16.07,
+   "spread": "SD 3.15",
+   "source": "DinhHarris2005",
+   "note": "Metacone, n=183, mm2 (-33.5% vs M1)."
+  },
+  {
+   "key": "cusp_base_area_dl",
+   "value": 14.58,
+   "spread": "SD 5.29",
+   "source": "DinhHarris2005",
+   "note": "Hypocone where present (n=102), mm2 (-32.7% vs M1)."
+  },
+  {
+   "key": "occlusal_crown_area",
+   "value": 85.67,
+   "spread": "SD 11.90",
+   "source": "DinhHarris2005",
+   "note": "n=183, about 13% smaller than M1."
+  },
+  {
+   "key": "hypocone_absent_pct",
+   "value": 47.0,
+   "spread": "",
+   "source": "DinhHarris2005",
+   "note": "Hypocone absent on about half of M2 in North American whites (casts). [published: 66/140]"
+  },
+  {
+   "key": "hypocone_reduced_pct",
+   "value": 29.8,
+   "spread": "",
+   "source": "Khraisat2011",
+   "note": "Jordanian students, casts."
+  },
+  {
+   "key": "hypocone_absent_pct",
+   "value": 93.8,
+   "spread": "",
+   "source": "Vedda2011",
+   "note": "Sri Lankan Vedda, 50 casts, ASUDAS."
+  },
+  {
+   "key": "hypocone_reduced_pct",
+   "value": 54.0,
+   "spread": "13-95",
+   "source": "Nasa2014",
+   "note": "Secondary statement citing Scott & Turner: lowest in Aboriginal Australians, highest in Mongoloid groups; value is midpoint of the range, not a mean. [published: 13-95 world range]"
+  },
+  {
+   "key": "carabelli_pct",
+   "value": 8.0,
+   "spread": "",
+   "source": "Bhavyaa2022",
+   "note": "Pooled, 2,277 participants."
+  },
+  {
+   "key": "carabelli_pct",
+   "value": 3.8,
+   "spread": "",
+   "source": "Khraisat2011",
+   "note": "Positive forms, Jordanian students."
+  },
+  {
+   "key": "carabelli_pct",
+   "value": 1.6,
+   "spread": "",
+   "source": "Lahore2025",
+   "note": "ASUDAS 1-7, Lahore."
+  },
+  {
+   "key": "enamel_volume_mm3",
+   "value": 236.9,
+   "spread": "SD 19.9",
+   "source": "Kono2004_maxi",
+   "note": "n=7; smaller than M1 (p<0.05)."
+  },
+  {
+   "key": "crown_dentin_pulp_volume_mm3",
+   "value": 243.1,
+   "spread": "SD 39.7",
+   "source": "Kono2004_maxi",
+   "note": "Coronal dentine incl. pulp, n=7."
+  },
+  {
+   "key": "dej_area_mm2",
+   "value": 177.3,
+   "spread": "SD 14.4",
+   "source": "Kono2004_maxi",
+   "note": "n=7."
+  },
+  {
+   "key": "enamel_average_thickness",
+   "value": 1.346,
+   "spread": "SD 0.180",
+   "source": "Kono2004_maxi",
+   "note": "3D AET, n=7."
+  },
+  {
+   "key": "enamel_average_thickness",
+   "value": 1.33,
+   "spread": "SD 0.19",
+   "source": "MartinFrances2020",
+   "note": "3D AET modern humans n=14; RET 21.93 (SD 3.94); coronal dentine+pulp 51.03% of crown volume. [published: SD 0.19 (0.96-1.78)]"
+  },
+  {
+   "key": "enamel_average_thickness_2d",
+   "value": 1.4,
+   "spread": "SD 0.2",
+   "source": "Lockey2020",
+   "note": "2D mesial section, n=10; RET 22.8."
+  },
+  {
+   "key": "enamel_cusp_tip_mb",
+   "value": 1.35,
+   "spread": "SD 0.186",
+   "source": "SuwaKono2005_maxi",
+   "note": "Micro-CT mesial section, n=23. [published: SD 0.186 (1.00-1.75)]"
+  },
+  {
+   "key": "enamel_cusp_tip_ml",
+   "value": 1.8,
+   "spread": "SD 0.309",
+   "source": "SuwaKono2005_maxi",
+   "note": "n=23. [published: SD 0.309 (1.13-2.40)]"
+  },
+  {
+   "key": "enamel_lateral_buccal_mesial_cusps",
+   "value": 1.65,
+   "spread": "SD 0.119",
+   "source": "SuwaKono2005_maxi",
+   "note": "Maximum lateral buccal, n=23."
+  },
+  {
+   "key": "enamel_lateral_lingual_mesial_cusps",
+   "value": 1.95,
+   "spread": "SD 0.143",
+   "source": "SuwaKono2005_maxi",
+   "note": "Maximum lateral lingual, n=23."
+  },
+  {
+   "key": "enamel_occlusal_basin_mean",
+   "value": 1.435,
+   "spread": "SD 0.021",
+   "source": "Kono2004_maxi",
+   "note": "3D occlusal basin mean; lateral mean 0.977, cervical region mean 0.556. [published: SD 0.021 (as printed)]"
+  },
+  {
+   "key": "enamel_proximal_mesial",
+   "value": 1.28,
+   "spread": "SD 0.08",
+   "source": "Iplinsky2024_maxi",
+   "note": "Bitewings, 34 Brazilian patients 13-24 y. [published: SD 0.08 (1.08-1.46)]"
+  },
+  {
+   "key": "enamel_proximal_distal",
+   "value": 1.43,
+   "spread": "SD 0.10",
+   "source": "Iplinsky2024_maxi",
+   "note": "Same sample. [published: SD 0.10 (1.17-1.61)]"
+  },
+  {
+   "key": "mb2_pct",
+   "value": 39.0,
+   "spread": "",
+   "source": "Martins2019",
+   "note": "Meta-analysis, 8,641 teeth, CBCT. [published: 95% CI 31.1-46.9]"
+  },
+  {
+   "key": "mb2_pct",
+   "value": 23.3,
+   "spread": "",
+   "source": "Wu2025",
+   "note": "Han Chinese meta-analysis, 35,929 teeth; Iran (Hasheminia2025) and South America (Poclin2026) meta-analyses. [published: Iran 33; South America 41]"
+  },
+  {
+   "key": "mb2_pct",
+   "value": 28.9,
+   "spread": "",
+   "source": "Lee2020",
+   "note": "CBCT, Korea."
+  },
+  {
+   "key": "mb2_pct",
+   "value": 67.5,
+   "spread": "",
+   "source": "Naseri2018",
+   "note": "Two canals in the MB root, CBCT n=157, Iran; commonest two-canal types VI 26.8% and II 18.5%; DB type I 94.3%, P type I 93.6%."
+  },
+  {
+   "key": "orifice_mb_mb2",
+   "value": 1.98,
+   "spread": "SD 0.42",
+   "source": "Lee2020",
+   "note": "CBCT, Korea."
+  },
+  {
+   "key": "orifice_mb_mb2",
+   "value": 2.06,
+   "spread": "",
+   "source": "GillesReader1990",
+   "note": "SEM; separate MB2 orifice in 59%; type 3 in 35%; MB2 foramen 1.45 mm from apex in type 3."
+  },
+  {
+   "key": "orifice_db_p",
+   "value": 5.35,
+   "spread": "4.9-5.8",
+   "source": "Vhorkate2022",
+   "note": "CBCT India; MB1-MB2 2.8-3.1; value is the range midpoint. [published: 4.9-5.8 (reported range)]"
+  },
+  {
+   "key": "foramen_to_apex_mb",
+   "value": 0.54,
+   "spread": "",
+   "source": "Marceliano2017",
+   "note": "Micro-CT; DB 0.43, P 0.63."
+  },
+  {
+   "key": "tooth_length",
+   "value": 20.05,
+   "spread": "",
+   "source": "Naseri2018",
+   "note": "CBCT n=157, Iran; mean of the female and male means. [published: F 19.6, M 20.5]"
+  },
+  {
+   "key": "root_trunk_mesial",
+   "value": 4.85,
+   "spread": "SD 1.12",
+   "source": "BMC2024",
+   "note": "Extracted n=50, India; longer than M1 (p<0.01)."
+  },
+  {
+   "key": "root_trunk_buccal",
+   "value": 3.87,
+   "spread": "SD 0.91",
+   "source": "BMC2024",
+   "note": "n=50."
+  },
+  {
+   "key": "root_trunk_distal",
+   "value": 4.22,
+   "spread": "SD 0.99",
+   "source": "BMC2024",
+   "note": "n=50."
+  },
+  {
+   "key": "root_divergence_mb_db_deg",
+   "value": 21.05,
+   "spread": "SD 6.19",
+   "source": "BMC2024",
+   "note": "n=50."
+  },
+  {
+   "key": "root_divergence_mb_p_deg",
+   "value": 36.74,
+   "spread": "SD 7.97",
+   "source": "BMC2024",
+   "note": "n=50."
+  },
+  {
+   "key": "root_divergence_db_p_deg",
+   "value": 36.45,
+   "spread": "SD 7.82",
+   "source": "BMC2024",
+   "note": "n=50."
+  },
+  {
+   "key": "root_length_mean",
+   "value": 13.1,
+   "spread": "",
+   "source": "BMC2024",
+   "note": "n=50."
+  },
+  {
+   "key": "mb_root_length",
+   "value": 11.44,
+   "spread": "SD 1.22",
+   "source": "Fujian2022",
+   "note": "CBCT tooth 17 without MB2 (12.46 with MB2), 1,000 M2, Fujian."
+  },
+  {
+   "key": "inter_root_distance_buccal_furcation_1mm",
+   "value": 1.49,
+   "spread": "SD 0.37",
+   "source": "Dutra2014",
+   "note": "CBCT; smallest of all furcations; 1.90 at 3 mm."
+  },
+  {
+   "key": "mb1_canal_to_furcal_surface_2mm_below_furcation",
+   "value": 1.01,
+   "spread": "SD 0.13",
+   "source": "Kerman2020",
+   "note": "CBCT n=50 Iran; 0 mm 1.09, 4 mm 0.94; MB2 0.89 / 0.96 / 0.79."
+  },
+  {
+   "key": "root_surface_area_mm2",
+   "value": 328.67,
+   "spread": "",
+   "source": "Chan2025",
+   "note": "Single digital model."
+  },
+  {
+   "key": "root_surface_area_mm2",
+   "value": 383.02,
+   "spread": "",
+   "source": "Gu2017",
+   "note": "Micro-CT Chinese, secondary via Chan2025 (Yamamoto 368.4, Lakhani 351.05)."
+  },
+  {
+   "key": "fused_roots_pct",
+   "value": 25.2,
+   "spread": "",
+   "source": "Martins2016",
+   "note": "Portugal CBCT; other values Aydin2021, Marcano2019, Naseri2018, Rouhani2014, Hz2026. [published: Turkey 23.47; Colombia 57.6; Iran CBCT 18.6; Iran extracted 8.8; China periodontitis 44.1]"
+  },
+  {
+   "key": "root_number_3_pct",
+   "value": 55.21,
+   "spread": "",
+   "source": "Hz2026",
+   "note": "CBCT n=576, periodontitis patients, Hangzhou. [published: 2 roots 24.65, 1 root 19.44, 4 roots 0.69]"
+  },
+  {
+   "key": "three_separate_roots_pct",
+   "value": 74.68,
+   "spread": "",
+   "source": "Aydin2021",
+   "note": "Turkey CBCT; four roots 1.85% (Aydin2020 1.41% of 2,123). [published: Spain 79; Thai and Burmese 100]"
+  },
+  {
+   "key": "c_shaped_pct",
+   "value": 5.24,
+   "spread": "",
+   "source": "Qian2022",
+   "note": "CBCT, 1,547 M2 China; Martins2016b; Iraq2022. [published: Portugal 3.8; Iraq 7.9]"
+  },
+  {
+   "key": "root_surface_area_mm2",
+   "value": 431.0,
+   "spread": "SD 62.5",
+   "source": "Jepsen1963_mand",
+   "note": "Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 14.5%"
+  },
+  {
+   "key": "root_surface_area_mm2",
+   "value": 272.0,
+   "spread": "",
+   "source": "Tylman1960",
+   "note": "Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order."
+  },
+  {
+   "key": "root_surface_area_mm2",
+   "value": 421.3,
+   "spread": "",
+   "source": "Oda1982",
+   "note": "Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+  },
+  {
+   "key": "root_surface_area_mm2",
+   "value": 361.47,
+   "spread": "SD 69.85",
+   "source": "Suteerapongpun2017_mand",
+   "note": "CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled."
+  },
+  {
+   "key": "root_surface_area_openbite_mm2",
+   "value": 377.0,
+   "spread": "SD 80.89",
+   "source": "Suteerapongpun2017_mand",
+   "note": "Same study, ANTERIOR OPEN BITE group n=18 patients (mean age 19.0); incisors significantly smaller and PM2 larger than normal bite."
+  },
+  {
+   "key": "root_surface_area_cervical6mm_mm2",
+   "value": 199.31,
+   "spread": "SD 27.72",
+   "source": "Park2017",
+   "note": "Root surface area of the coronal 6 mm below the CEJ only (not total RSA); CBCT (0.6 mm slices), Mimics/3-Matic; 33 Korean adults 20-35 y (mean 24.4); RIGHT-side mean, left in note. Left 198.92 (SD 30.87)."
+  },
+  {
+   "key": "enamel_average_thickness_3d",
+   "value": 1.33,
+   "spread": "SD 0.19",
+   "source": "MartinFrances2020_mand",
+   "note": "Modern-human comparative sample (South Africa, North America, Europe; micro-CT) in a Sima de los Huesos study; upper/lower assignment inferred from table order (M1,M2,M3 of first jaw block then second; super/subscripts lost in text) and title order 'maxillary and mandibular'. n=14; whole-crown 3D AET (mm)."
+  },
+  {
+   "key": "enamel_relative_thickness_3d",
+   "value": 21.93,
+   "spread": "",
+   "source": "MartinFrances2020_mand",
+   "note": "Modern-human comparative sample (South Africa, North America, Europe; micro-CT) in a Sima de los Huesos study; upper/lower assignment inferred from table order (M1,M2,M3 of first jaw block then second; super/subscripts lost in text) and title order 'maxillary and mandibular'. n=14."
+  },
+  {
+   "key": "crown_dentin_pulp_pct_of_crown_volume_pct",
+   "value": 51.03,
+   "spread": "",
+   "source": "MartinFrances2020_mand",
+   "note": "Modern-human comparative sample (South Africa, North America, Europe; micro-CT) in a Sima de los Huesos study; upper/lower assignment inferred from table order (M1,M2,M3 of first jaw block then second; super/subscripts lost in text) and title order 'maxillary and mandibular'. n=14; Vcdp/Vc = dentine+pulp share of crown volume, so enamel share = 100 - value."
+  },
+  {
+   "key": "enamel_average_thickness_2d",
+   "value": 1.4,
+   "spread": "SD 0.17",
+   "source": "MartinFrances2020_mand",
+   "note": "Modern-human comparative sample (South Africa, North America, Europe; micro-CT) in a Sima de los Huesos study; upper/lower assignment inferred from table order (M1,M2,M3 of first jaw block then second; super/subscripts lost in text) and title order 'maxillary and mandibular'. n=25; 2D AET (mm) in mesial cusp section, literature-compiled *MH sample."
+  }
+ ],
+ "materials": {
+  "enamel": {
+   "optical": {
+    "refractive_index": {
+     "value": 1.631,
+     "sd": 0.007,
+     "source": "Meng 2009, doi:10.1117/1.3130322 (OCT, in vitro)"
+    },
+    "scattering_per_cm": {
+     "543nm": 105,
+     "632nm": 60,
+     "1053nm": 15,
+     "source": "Fried 1995, doi:10.1364/AO.34.001278"
+    },
+    "absorption_per_cm": {
+     "value": "<1",
+     "source": "Fried 1995"
+    },
+    "anisotropy_g": {
+     "value": 0.96,
+     "note": "Henyey-Greenstein lobe plus a 30-60% isotropic part",
+     "source": "Fried 1995"
+    },
+    "translucency_parameter_1mm": {
+     "value": 18.7,
+     "source": "Yu 2009, Acta Odontol Scand 67:57 (as cited)"
+    },
+    "opalescence_parameter": {
+     "value": 22.9,
+     "sd": 1.9,
+     "source": "Lee and Yu 2007, doi:10.1016/j.jdent.2007.05.010"
+    },
+    "cielab_1mm_slab_over_black": {
+     "L": 65.61,
+     "a": -2.35,
+     "b": 6.46,
+     "source": "doi:10.1186/s12903-021-01404-7"
+    }
+   },
+   "surface": {
+    "roughness_sa_um": {
+     "value": 1.4,
+     "note": "natural unpolished enamel, median 1.32-1.45; polished 0.04-0.05",
+     "source": "Mullan 2017, doi:10.1016/j.dental.2017.04.004 (secondary report of the medians)"
+    },
+    "gloss_units": {
+     "value": "80-110",
+     "source": "Lefever 2012, Am J Dent 25:54; Oper Dent 2020;45:134"
+    },
+    "perikymata_groove_depth_um": {
+     "upper_central_incisor": 1.79,
+     "upper_canine": 4.18,
+     "range": "1.1-11.3",
+     "source": "doi:10.1038/s41598-020-80148-w (confocal profilometry)"
+    },
+    "perikymata_spacing_um": {
+     "mid_crown": "50-100",
+     "near_cervix": "30-40",
+     "count_per_anterior_crown": 136,
+     "source": "doi:10.1364/BOE.4.002124; Dean and Reid 2001, doi:10.1002/ajpa.1116"
+    }
+   },
+   "structure": {
+    "rod_diameter_um": 5,
+    "aprismatic_surface_layer_um": 30,
+    "source": "doi:10.1038/ijos.2014.21; doi:10.1016/j.archoralbio.2017.11.008"
+   },
+   "physical": {
+    "mineral_fraction": 0.96,
+    "hardness_gpa": "3.1-4.1",
+    "elastic_modulus_gpa": "75-87",
+    "source": "doi:10.1038/ijos.2014.21"
+   }
+  },
+  "dentin": {
+   "optical": {
+    "refractive_index": {
+     "value": 1.54,
+     "sd": 0.013,
+     "source": "Meng 2009"
+    },
+    "scattering_per_cm": {
+     "value": 260,
+     "note": "little change from 500 to 1050 nm",
+     "source": "Fried 1995"
+    },
+    "absorption_per_cm": {
+     "value": 4,
+     "source": "Fried 1995"
+    },
+    "anisotropy_g": {
+     "value": 0.93,
+     "note": "plus about 2% isotropic; light is guided along the tubules (intensity ratio across/along 2.88)",
+     "source": "Fried 1995; doi:10.1159/000262033"
+    },
+    "translucency_parameter_1mm": {
+     "value": 16.4,
+     "source": "Yu 2009 (as cited)"
+    },
+    "cielab_1mm_slab_over_black": {
+     "L": 86.89,
+     "a": -1.22,
+     "b": 7.57,
+     "source": "doi:10.1186/s12903-021-01404-7"
+    }
+   },
+   "junction": {
+    "scallop_equivalent_diameter_um": {
+     "molar": 41,
+     "incisor": 32,
+     "canine": 28,
+     "note": "from scallop areas 1311, 788 and 616 um2",
+     "source": "doi:10.1016/j.jdent.2010.03.010"
+    }
+   },
+   "structure": {
+    "tubules_per_mm2": {
+     "near_pulp": 45000,
+     "middle": 29500,
+     "near_enamel": 20000
+    },
+    "tubule_diameter_um": {
+     "near_pulp": 2.5,
+     "middle": 1.2,
+     "near_enamel": 0.9
+    },
+    "source": "Garberoglio and Brannstrom 1976, doi:10.1016/s0003-9969(76)80003-9 (as cited)"
+   },
+   "physical": {
+    "mineral_fraction": "0.65-0.70",
+    "intertubular_modulus_gpa": "17-25",
+    "source": "doi:10.1038/ijos.2014.21"
+   }
+  },
+  "cementum": {
+   "optical": {
+    "refractive_index": {
+     "value": 1.582,
+     "sd": 0.01,
+     "source": "Meng 2009"
+    }
+   },
+   "surface": {
+    "roughness_rq_um": {
+     "value": 1.58,
+     "sd": 0.55,
+     "note": "untreated root surface",
+     "source": "doi:10.3390/jcm14176174"
+    }
+   },
+   "thickness_um": {
+    "cervical": 97,
+    "middle": 158,
+    "apical": 217,
+    "note": "medians; not a separate layer in the mesh",
+    "source": "Birimisa 2021, J Forensic Odontostomatol 39(3):41"
+   },
+   "junction_with_enamel": {
+    "edge_to_edge": 0.525,
+    "gap": 0.4,
+    "cementum_over_enamel": 0.075,
+    "source": "doi:10.4103/0975-1475.132531"
+   },
+   "physical": {
+    "mineral_fraction": "0.45-0.50",
+    "source": "doi:10.1038/ijos.2014.21"
+   }
+  },
+  "pulp": {
+   "optical": {
+    "note": "No measured optical properties of pulp were found. Assumed: loose connective tissue with 0.5-5% blood by volume, refractive index about 1.39, anisotropy 0.8-0.9 (as used in a published light-transport model).",
+    "refractive_index_assumed": 1.39,
+    "anisotropy_g_assumed": "0.8-0.9",
+    "source": "doi:10.3390/s25103217"
+   },
+   "physical": {
+    "water_fraction": "0.75-0.80"
+   }
+  },
+  "whole_tooth": {
+   "cielab_extracted_incisors": {
+    "L": 69.9,
+    "a": 1.22,
+    "b": 17.9,
+    "source": "ten Bosch and Coops 1995, doi:10.1177/00220345950740011401"
+   },
+   "cielab_by_region": {
+    "gingival": [
+     72.6,
+     1.5,
+     18.4
+    ],
+    "middle": [
+     72.4,
+     1.2,
+     16.2
+    ],
+    "incisal": [
+     71.4,
+     0.9,
+     12.8
+    ],
+    "source": "O'Brien 1997, doi:10.1016/S0109-5641(97)80121-2"
+   },
+   "note": "Tooth colour follows the dentin; enamel scattering sets lightness."
+  }
+ },
+ "modelled_relief_mm": {
+  "perikymata_groove_depth": 0.0024,
+  "junction_scallop_relief": 0.014,
+  "perikymata_spacing": 0.2,
+  "junction_scallop_size": 0.36,
+  "root_roughness_relief": "0.006-0.018 over 0.3-1.3 mm",
+  "note": "Depths follow the measurements; spacings are 2-10 times coarser than the real structures so that the mesh can hold them."
+ },
+ "cervical_line": [
+  [
+   -3.659,
+   -1.122,
+   0.176
+  ],
+  [
+   -3.69,
+   -1.029,
+   0.219
+  ],
+  [
+   -3.699,
+   -0.876,
+   0.207
+  ],
+  [
+   -3.697,
+   -0.776,
+   0.174
+  ],
+  [
+   -3.699,
+   -0.625,
+   0.169
+  ],
+  [
+   -3.695,
+   -0.474,
+   0.132
+  ],
+  [
+   -3.696,
+   -0.377,
+   0.131
+  ],
+  [
+   -3.699,
+   -0.274,
+   0.164
+  ],
+  [
+   -3.695,
+   -0.125,
+   0.17
+  ],
+  [
+   -3.699,
+   0.024,
+   0.165
+  ],
+  [
+   -3.695,
+   0.125,
+   0.129
+  ],
+  [
+   -3.696,
+   0.274,
+   0.131
+  ],
+  [
+   -3.695,
+   0.382,
+   0.132
+  ],
+  [
+   -3.695,
+   0.475,
+   0.13
+  ],
+  [
+   -3.7,
+   0.576,
+   0.16
+  ],
+  [
+   -3.692,
+   0.727,
+   0.17
+  ],
+  [
+   -3.675,
+   0.826,
+   0.129
+  ],
+  [
+   -3.668,
+   0.975,
+   0.124
+  ],
+  [
+   -3.662,
+   1.125,
+   0.122
+  ],
+  [
+   -3.61,
+   -1.481,
+   0.174
+  ],
+  [
+   -3.64,
+   -1.377,
+   0.225
+  ],
+  [
+   -3.65,
+   -1.279,
+   0.21
+  ],
+  [
+   -3.655,
+   -1.136,
+   0.17
+  ],
+  [
+   -3.643,
+   1.32,
+   0.131
+  ],
+  [
+   -3.644,
+   1.37,
+   0.157
+  ],
+  [
+   -3.604,
+   1.517,
+   0.124
+  ],
+  [
+   -3.585,
+   -1.721,
+   0.219
+  ],
+  [
+   -3.596,
+   -1.574,
+   0.179
+  ],
+  [
+   -3.606,
+   -1.498,
+   0.168
+  ],
+  [
+   -3.594,
+   1.619,
+   0.131
+  ],
+  [
+   -3.578,
+   1.729,
+   0.128
+  ],
+  [
+   -3.559,
+   1.824,
+   0.119
+  ],
+  [
+   -3.529,
+   -1.984,
+   0.18
+  ],
+  [
+   -3.548,
+   -1.931,
+   0.202
+  ],
+  [
+   -3.558,
+   -1.783,
+   0.17
+  ],
+  [
+   -3.543,
+   1.927,
+   0.127
+  ],
+  [
+   -3.524,
+   2.019,
+   0.116
+  ],
+  [
+   -3.469,
+   -2.276,
+   0.175
+  ],
+  [
+   -3.493,
+   -2.172,
+   0.179
+  ],
+  [
+   -3.506,
+   -2.083,
+   0.169
+  ],
+  [
+   -3.502,
+   2.136,
+   0.108
+  ],
+  [
+   -3.487,
+   2.227,
+   0.117
+  ],
+  [
+   -3.407,
+   -2.519,
+   0.172
+  ],
+  [
+   -3.445,
+   -2.379,
+   0.171
+  ],
+  [
+   -3.445,
+   2.373,
+   0.078
+  ],
+  [
+   -3.442,
+   2.422,
+   0.115
+  ],
+  [
+   -3.361,
+   -2.672,
+   0.171
+  ],
+  [
+   -3.4,
+   -2.531,
+   0.167
+  ],
+  [
+   -3.371,
+   2.627,
+   0.071
+  ],
+  [
+   -3.335,
+   -2.775,
+   0.179
+  ],
+  [
+   -3.351,
+   2.683,
+   0.067
+  ],
+  [
+   -3.319,
+   2.774,
+   0.069
+  ],
+  [
+   -3.292,
+   -2.925,
+   0.202
+  ],
+  [
+   -3.308,
+   -2.836,
+   0.167
+  ],
+  [
+   -3.296,
+   2.833,
+   0.069
+  ],
+  [
+   -3.209,
+   -3.121,
+   0.171
+  ],
+  [
+   -3.258,
+   -2.986,
+   0.169
+  ],
+  [
+   -3.208,
+   3.025,
+   0.03
+  ],
+  [
+   -3.169,
+   -3.224,
+   0.167
+  ],
+  [
+   -3.201,
+   3.041,
+   0.026
+  ],
+  [
+   -3.166,
+   3.131,
+   0.029
+  ],
+  [
+   -3.11,
+   -3.328,
+   0.13
+  ],
+  [
+   -3.144,
+   -3.285,
+   0.168
+  ],
+  [
+   -3.147,
+   3.188,
+   0.061
+  ],
+  [
+   -3.106,
+   3.26,
+   0.026
+  ],
+  [
+   -3.089,
+   -3.37,
+   0.13
+  ],
+  [
+   -3.099,
+   3.276,
+   0.029
+  ],
+  [
+   -3.089,
+   3.323,
+   0.067
+  ],
+  [
+   -3.028,
+   -3.522,
+   0.172
+  ],
+  [
+   -3.05,
+   -3.444,
+   0.125
+  ],
+  [
+   -3.01,
+   3.473,
+   0.028
+  ],
+  [
+   -2.99,
+   -3.584,
+   0.168
+  ],
+  [
+   -2.978,
+   3.525,
+   0.03
+  ],
+  [
+   -2.922,
+   -3.683,
+   0.129
+  ],
+  [
+   -2.938,
+   3.583,
+   0.028
+  ],
+  [
+   -2.876,
+   -3.781,
+   0.127
+  ],
+  [
+   -2.902,
+   -3.742,
+   0.153
+  ],
+  [
+   -2.856,
+   3.708,
+   0.021
+  ],
+  [
+   -2.837,
+   -3.873,
+   0.163
+  ],
+  [
+   -2.84,
+   3.734,
+   0.026
+  ],
+  [
+   -2.787,
+   -3.932,
+   0.126
+  ],
+  [
+   -2.785,
+   3.826,
+   0.025
+  ],
+  [
+   -2.744,
+   -3.99,
+   0.127
+  ],
+  [
+   -2.716,
+   3.925,
+   0.021
+  ],
+  [
+   -2.704,
+   -4.042,
+   0.121
+  ],
+  [
+   -2.615,
+   -4.167,
+   0.12
+  ],
+  [
+   -2.618,
+   4.03,
+   -0.022
+  ],
+  [
+   -2.581,
+   -4.194,
+   0.079
+  ],
+  [
+   -2.578,
+   4.077,
+   -0.023
+  ],
+  [
+   -2.554,
+   4.102,
+   -0.032
+  ],
+  [
+   -2.467,
+   -4.318,
+   0.076
+  ],
+  [
+   -2.463,
+   4.213,
+   -0.021
+  ],
+  [
+   -2.446,
+   4.23,
+   -0.019
+  ],
+  [
+   -2.365,
+   -4.414,
+   0.079
+  ],
+  [
+   -2.371,
+   4.321,
+   0.028
+  ],
+  [
+   -2.342,
+   4.343,
+   0.017
+  ],
+  [
+   -2.282,
+   -4.483,
+   0.08
+  ],
+  [
+   -2.227,
+   -4.528,
+   0.077
+  ],
+  [
+   -2.178,
+   -4.569,
+   0.075
+  ],
+  [
+   -2.178,
+   4.467,
+   -0.02
+  ],
+  [
+   -2.143,
+   -4.596,
+   0.079
+  ],
+  [
+   -2.079,
+   -4.636,
+   0.076
+  ],
+  [
+   -2.062,
+   4.56,
+   -0.024
+  ],
+  [
+   -2.032,
+   4.584,
+   -0.023
+  ],
+  [
+   -1.998,
+   4.605,
+   -0.032
+  ],
+  [
+   -1.928,
+   -4.734,
+   0.072
+  ],
+  [
+   -1.915,
+   4.662,
+   -0.025
+  ],
+  [
+   -1.88,
+   4.684,
+   -0.023
+  ],
+  [
+   -1.84,
+   4.706,
+   -0.03
+  ],
+  [
+   -1.777,
+   -4.819,
+   0.072
+  ],
+  [
+   -1.708,
+   -4.854,
+   0.071
+  ],
+  [
+   -1.727,
+   4.771,
+   -0.027
+  ],
+  [
+   -1.688,
+   4.794,
+   -0.025
+  ],
+  [
+   -1.647,
+   4.8,
+   -0.075
+  ],
+  [
+   -1.577,
+   -4.917,
+   0.072
+  ],
+  [
+   -1.529,
+   -4.94,
+   0.078
+  ],
+  [
+   -1.522,
+   4.869,
+   -0.033
+  ],
+  [
+   -1.48,
+   4.889,
+   -0.028
+  ],
+  [
+   -1.445,
+   4.904,
+   -0.033
+  ],
+  [
+   -1.387,
+   -4.999,
+   0.102
+  ],
+  [
+   -1.335,
+   -5.006,
+   0.072
+  ],
+  [
+   -1.281,
+   -5.022,
+   0.08
+  ],
+  [
+   -1.278,
+   4.96,
+   -0.074
+  ],
+  [
+   -1.224,
+   4.987,
+   -0.025
+  ],
+  [
+   -1.124,
+   -5.048,
+   0.077
+  ],
+  [
+   -1.124,
+   5.01,
+   -0.031
+  ],
+  [
+   -1.076,
+   5.022,
+   -0.028
+  ],
+  [
+   -0.979,
+   -5.075,
+   0.08
+  ],
+  [
+   -0.928,
+   -5.092,
+   0.119
+  ],
+  [
+   -0.878,
+   -5.098,
+   0.109
+  ],
+  [
+   -0.836,
+   -5.104,
+   0.107
+  ],
+  [
+   -0.771,
+   -5.106,
+   0.086
+  ],
+  [
+   -0.776,
+   5.07,
+   -0.075
+  ],
+  [
+   -0.676,
+   -5.123,
+   0.117
+  ],
+  [
+   -0.625,
+   5.093,
+   -0.073
+  ],
+  [
+   -0.523,
+   -5.141,
+   0.125
+  ],
+  [
+   -0.473,
+   5.099,
+   -0.079
+  ],
+  [
+   -0.372,
+   -5.147,
+   0.08
+  ],
+  [
+   -0.325,
+   -5.149,
+   0.075
+  ],
+  [
+   -0.279,
+   5.102,
+   -0.085
+  ],
+  [
+   -0.23,
+   -5.151,
+   0.073
+  ],
+  [
+   -0.175,
+   5.102,
+   -0.093
+  ],
+  [
+   -0.075,
+   -5.163,
+   0.12
+  ],
+  [
+   -0.024,
+   5.099,
+   -0.088
+  ],
+  [
+   0.083,
+   -5.159,
+   0.082
+  ],
+  [
+   0.125,
+   -5.16,
+   0.082
+  ],
+  [
+   0.175,
+   5.096,
+   -0.084
+  ],
+  [
+   0.225,
+   5.096,
+   -0.083
+  ],
+  [
+   0.325,
+   -5.167,
+   0.118
+  ],
+  [
+   0.376,
+   5.085,
+   -0.079
+  ],
+  [
+   0.429,
+   -5.15,
+   0.073
+  ],
+  [
+   0.493,
+   5.054,
+   -0.129
+  ],
+  [
+   0.52,
+   -5.145,
+   0.082
+  ],
+  [
+   0.577,
+   -5.148,
+   0.116
+  ],
+  [
+   0.626,
+   -5.144,
+   0.12
+  ],
+  [
+   0.676,
+   5.049,
+   -0.081
+  ],
+  [
+   0.776,
+   -5.129,
+   0.117
+  ],
+  [
+   0.82,
+   -5.123,
+   0.115
+  ],
+  [
+   0.869,
+   -5.105,
+   0.078
+  ],
+  [
+   0.922,
+   -5.097,
+   0.079
+  ],
+  [
+   0.977,
+   -5.096,
+   0.11
+  ],
+  [
+   1.021,
+   -5.091,
+   0.118
+  ],
+  [
+   1.078,
+   4.998,
+   -0.074
+  ],
+  [
+   1.124,
+   -5.059,
+   0.073
+  ],
+  [
+   1.13,
+   5.0,
+   -0.034
+  ],
+  [
+   1.18,
+   4.993,
+   -0.021
+  ],
+  [
+   1.228,
+   4.982,
+   -0.022
+  ],
+  [
+   1.324,
+   -5.009,
+   0.071
+  ],
+  [
+   1.321,
+   4.959,
+   -0.023
+  ],
+  [
+   1.371,
+   4.944,
+   -0.022
+  ],
+  [
+   1.423,
+   -4.979,
+   0.116
+  ],
+  [
+   1.478,
+   -4.951,
+   0.081
+  ],
+  [
+   1.528,
+   -4.939,
+   0.123
+  ],
+  [
+   1.58,
+   -4.909,
+   0.078
+  ],
+  [
+   1.571,
+   4.893,
+   0.029
+  ],
+  [
+   1.636,
+   -4.895,
+   0.127
+  ],
+  [
+   1.689,
+   4.86,
+   0.066
+  ],
+  [
+   1.73,
+   -4.849,
+   0.127
+  ],
+  [
+   1.742,
+   4.852,
+   0.103
+  ],
+  [
+   1.78,
+   4.841,
+   0.113
+  ],
+  [
+   1.839,
+   -4.796,
+   0.174
+  ],
+  [
+   1.878,
+   -4.771,
+   0.171
+  ],
+  [
+   1.868,
+   4.807,
+   0.126
+  ],
+  [
+   1.927,
+   4.781,
+   0.131
+  ],
+  [
+   1.994,
+   -4.697,
+   0.218
+  ],
+  [
+   2.024,
+   -4.675,
+   0.224
+  ],
+  [
+   2.035,
+   4.741,
+   0.157
+  ],
+  [
+   2.075,
+   4.725,
+   0.171
+  ],
+  [
+   2.142,
+   -4.594,
+   0.26
+  ],
+  [
+   2.201,
+   -4.552,
+   0.267
+  ],
+  [
+   2.229,
+   -4.532,
+   0.272
+  ],
+  [
+   2.258,
+   -4.507,
+   0.271
+  ],
+  [
+   2.294,
+   4.597,
+   0.209
+  ],
+  [
+   2.343,
+   -4.441,
+   0.31
+  ],
+  [
+   2.371,
+   -4.421,
+   0.327
+  ],
+  [
+   2.382,
+   4.531,
+   0.221
+  ],
+  [
+   2.427,
+   4.492,
+   0.223
+  ],
+  [
+   2.482,
+   -4.324,
+   0.363
+  ],
+  [
+   2.479,
+   4.479,
+   0.266
+  ],
+  [
+   2.551,
+   4.403,
+   0.264
+  ],
+  [
+   2.59,
+   -4.205,
+   0.38
+  ],
+  [
+   2.581,
+   4.38,
+   0.274
+  ],
+  [
+   2.65,
+   4.3,
+   0.271
+  ],
+  [
+   2.697,
+   -4.093,
+   0.423
+  ],
+  [
+   2.716,
+   -4.068,
+   0.42
+  ],
+  [
+   2.721,
+   4.227,
+   0.281
+  ],
+  [
+   2.776,
+   -3.981,
+   0.383
+  ],
+  [
+   2.784,
+   4.181,
+   0.322
+  ],
+  [
+   2.82,
+   -3.931,
+   0.425
+  ],
+  [
+   2.85,
+   4.099,
+   0.323
+  ],
+  [
+   2.896,
+   -3.84,
+   0.477
+  ],
+  [
+   2.911,
+   -3.815,
+   0.474
+  ],
+  [
+   2.95,
+   3.996,
+   0.371
+  ],
+  [
+   2.969,
+   -3.73,
+   0.474
+  ],
+  [
+   3.001,
+   -3.692,
+   0.513
+  ],
+  [
+   2.988,
+   3.98,
+   0.417
+  ],
+  [
+   3.038,
+   -3.628,
+   0.52
+  ],
+  [
+   3.043,
+   3.886,
+   0.424
+  ],
+  [
+   3.092,
+   -3.535,
+   0.526
+  ],
+  [
+   3.106,
+   -3.509,
+   0.521
+  ],
+  [
+   3.151,
+   3.732,
+   0.472
+  ],
+  [
+   3.157,
+   -3.412,
+   0.522
+  ],
+  [
+   3.201,
+   -3.328,
+   0.532
+  ],
+  [
+   3.182,
+   3.68,
+   0.48
+  ],
+  [
+   3.221,
+   -3.285,
+   0.532
+  ],
+  [
+   3.258,
+   3.536,
+   0.514
+  ],
+  [
+   3.231,
+   3.622,
+   0.52
+  ],
+  [
+   3.288,
+   -3.173,
+   0.616
+  ],
+  [
+   3.305,
+   -3.096,
+   0.568
+  ],
+  [
+   3.266,
+   3.524,
+   0.521
+  ],
+  [
+   3.343,
+   -3.028,
+   0.623
+  ],
+  [
+   3.341,
+   3.379,
+   0.561
+  ],
+  [
+   3.363,
+   -2.975,
+   0.622
+  ],
+  [
+   3.405,
+   3.191,
+   0.567
+  ],
+  [
+   3.365,
+   3.323,
+   0.57
+  ],
+  [
+   3.437,
+   -2.825,
+   0.669
+  ],
+  [
+   3.454,
+   3.044,
+   0.57
+  ],
+  [
+   3.446,
+   3.13,
+   0.607
+  ],
+  [
+   3.454,
+   -2.757,
+   0.625
+  ],
+  [
+   3.493,
+   -2.681,
+   0.667
+  ],
+  [
+   3.507,
+   2.935,
+   0.612
+  ],
+  [
+   3.485,
+   3.028,
+   0.619
+  ],
+  [
+   3.531,
+   -2.576,
+   0.669
+  ],
+  [
+   3.551,
+   2.729,
+   0.619
+  ],
+  [
+   3.547,
+   2.832,
+   0.649
+  ],
+  [
+   3.514,
+   2.923,
+   0.62
+  ],
+  [
+   3.584,
+   -2.423,
+   0.716
+  ],
+  [
+   3.605,
+   -2.336,
+   0.712
+  ],
+  [
+   3.596,
+   2.526,
+   0.625
+  ],
+  [
+   3.596,
+   2.629,
+   0.664
+  ],
+  [
+   3.581,
+   2.721,
+   0.669
+  ],
+  [
+   3.628,
+   -2.226,
+   0.719
+  ],
+  [
+   3.648,
+   -2.126,
+   0.726
+  ],
+  [
+   3.659,
+   2.331,
+   0.667
+  ],
+  [
+   3.611,
+   2.477,
+   0.633
+  ],
+  [
+   3.666,
+   -2.026,
+   0.726
+  ],
+  [
+   3.694,
+   -1.927,
+   0.768
+  ],
+  [
+   3.706,
+   -1.837,
+   0.76
+  ],
+  [
+   3.697,
+   2.126,
+   0.672
+  ],
+  [
+   3.696,
+   2.227,
+   0.702
+  ],
+  [
+   3.664,
+   2.321,
+   0.673
+  ],
+  [
+   3.731,
+   -1.727,
+   0.772
+  ],
+  [
+   3.755,
+   -1.58,
+   0.768
+  ],
+  [
+   3.754,
+   1.727,
+   0.712
+  ],
+  [
+   3.744,
+   1.876,
+   0.715
+  ],
+  [
+   3.717,
+   2.031,
+   0.68
+  ],
+  [
+   3.758,
+   -1.57,
+   0.772
+  ],
+  [
+   3.786,
+   -1.434,
+   0.779
+  ],
+  [
+   3.8,
+   -1.384,
+   0.799
+  ],
+  [
+   3.799,
+   -1.225,
+   0.774
+  ],
+  [
+   3.795,
+   0.825,
+   0.73
+  ],
+  [
+   3.803,
+   0.926,
+   0.761
+  ],
+  [
+   3.799,
+   1.075,
+   0.767
+  ],
+  [
+   3.798,
+   1.225,
+   0.766
+  ],
+  [
+   3.789,
+   1.376,
+   0.761
+  ],
+  [
+   3.77,
+   1.475,
+   0.728
+  ],
+  [
+   3.764,
+   1.625,
+   0.722
+  ],
+  [
+   3.806,
+   -1.177,
+   0.786
+  ],
+  [
+   3.83,
+   -1.076,
+   0.823
+  ],
+  [
+   3.835,
+   -0.925,
+   0.826
+  ],
+  [
+   3.845,
+   -0.823,
+   0.848
+  ],
+  [
+   3.842,
+   -0.671,
+   0.83
+  ],
+  [
+   3.843,
+   -0.575,
+   0.825
+  ],
+  [
+   3.843,
+   -0.425,
+   0.825
+  ],
+  [
+   3.84,
+   -0.275,
+   0.827
+  ],
+  [
+   3.838,
+   -0.125,
+   0.823
+  ],
+  [
+   3.842,
+   0.024,
+   0.812
+  ],
+  [
+   3.849,
+   0.174,
+   0.807
+  ],
+  [
+   3.851,
+   0.267,
+   0.8
+  ],
+  [
+   3.843,
+   0.425,
+   0.773
+  ],
+  [
+   3.837,
+   0.573,
+   0.778
+  ],
+  [
+   3.818,
+   0.725,
+   0.769
+  ]
+ ],
+ "landmarks": {
+  "fossa": [
+   0.637,
+   0.45
+  ],
+  "chamber": [
+   0.3185,
+   0.1
+  ],
+  "furcation": [
+   0.1,
+   -0.2
+  ],
+  "cusps": {
+   "MB": [
+    2.75,
+    3.05
+   ],
+   "DB": [
+    -1.75,
+    2.55
+   ],
+   "ML": [
+    1.15,
+    -3.15
+   ],
+   "DL": [
+    -2.7,
+    -2.95
+   ]
+  }
+ },
+ "display": {
+  "voxel_mm": 0.1,
+  "interfaces": {
+   "enamel_surface": {
+    "vertices": 40269,
+    "triangles": 80110
+   },
+   "root_surface": {
+    "vertices": 54080,
+    "triangles": 107730
+   },
+   "dej": {
+    "vertices": 23546,
+    "triangles": 46666
+   },
+   "pulp_wall": {
+    "vertices": 16092,
+    "triangles": 32184
+   }
+  },
+  "tissues": {
+   "enamel": {
+    "vertices": 63359,
+    "triangles": 126776,
+    "open_edges": 0,
+    "overshared_edges": 31,
+    "area_mm2": 443.19,
+    "volume_mm3": 243.88
+   },
+   "dentin": {
+    "vertices": 93288,
+    "triangles": 186580,
+    "open_edges": 0,
+    "overshared_edges": 6,
+    "area_mm2": 673.15,
+    "volume_mm3": 669.25
+   },
+   "pulp": {
+    "vertices": 16092,
+    "triangles": 32184,
+    "open_edges": 0,
+    "overshared_edges": 2,
+    "area_mm2": 114.13,
+    "volume_mm3": 35.24
+   },
+   "surface": {
+    "vertices": 93919,
+    "triangles": 187840,
+    "open_edges": 0,
+    "overshared_edges": 3,
+    "area_mm2": 669.34,
+    "volume_mm3": 948.38
+   }
+  }
+ },
+ "key": "max_m2",
+ "name": "Maxillary right second molar",
+ "tooth_type": "Maxillary second molar",
+ "family": "molar",
+ "arch": "upper",
+ "universal": 2,
+ "universal_left": 15,
+ "fdi": 17,
+ "fdi_left": 27,
+ "side": "right",
+ "units": "millimetre",
+ "mesial_axis": "+X",
+ "left_tooth": "mirror image of the right tooth across the plane x = 0 (tooth_15_*.glb)",
+ "generator": "generator/"
+}

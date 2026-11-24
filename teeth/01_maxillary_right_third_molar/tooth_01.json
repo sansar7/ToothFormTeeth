@@ -1,0 +1,193 @@
+{
+ "name": "Maxillary right third molar",
+ "tooth_type": "Maxillary third molar",
+ "type_key": "max_m3",
+ "universal": 1,
+ "fdi": 18,
+ "palmer": "UR8",
+ "arch": "upper",
+ "side": "right",
+ "designed_as": "right tooth",
+ "mirror_of": null,
+ "mesial_axis": "+X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_01_display.glb",
+  "detail": "tooth_01_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 442616,
+   "dentin": 553164,
+   "pulp": 110404,
+   "surface": 564440
+  },
+  "display": {
+   "enamel": 110048,
+   "dentin": 138224,
+   "pulp": 27628,
+   "surface": 140976
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 6.906,
+  "root_length": 11.115,
+  "overall_length": 18.022,
+  "crown_md": 8.836,
+  "crown_fl": 10.667,
+  "cervix_md": 6.853,
+  "cervix_fl": 9.759,
+  "cej_curve_mesial": 0.631,
+  "cej_curve_distal": 0.172
+ },
+ "volumes_mm3": {
+  "enamel": 211.52,
+  "dentin": 550.003,
+  "pulp": 32.109,
+  "tooth": 793.632
+ },
+ "areas_mm2": {
+  "enamel_surface": 242.551,
+  "enamel_dentin_junction": 140.063,
+  "root_surface": 255.495,
+  "pulp_surface": 99.09
+ },
+ "form_designed": "Smallest crown, roots fused into one tapering body, three canals",
+ "form_chosen_where_teeth_vary": {
+  "form": "Crown like a smaller second molar with four cusps; roots fused into one tapering body, three canals",
+  "why": "Textbook description. Third molars vary more than any other tooth: fused roots were found in 31–37% of the samples read, and five cusps are about as common as four on the lower third molar in some samples"
+ },
+ "development_ages": {
+  "first_calcification": "7–9 years",
+  "crown_completed": "12–16 years",
+  "eruption": "17–21 years",
+  "root_completed": "18–25 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A highly variable terminal molar, often with a compact heart-shaped crown, reduced distal cusps and convergent or fused roots.",
+  "summary_source_ids": [
+   "BrandIsselhard7",
+   "Hadziabdic2023",
+   "Xiang2026",
+   "alqudah-third-2023",
+   "zhang-third-2018"
+  ],
+  "morphology": [
+   {
+    "title": "Crown variation",
+    "text": "A three-cusp heart-shaped form is a useful teaching example, but four-cusp and irregular forms also occur. The distopalatal cusp may be small or absent.",
+    "source_ids": [
+     "BrandIsselhard7",
+     "Hadziabdic2023"
+    ]
+   },
+   {
+    "title": "Occlusal relief",
+    "text": "Supplemental grooves and irregular cusp development can make the surface complex. The primary cusp triangle may be easier to recognize than a uniform outline.",
+    "source_ids": [
+     "Woelfel_M3",
+     "BrandIsselhard7",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Root variation",
+    "text": "Root number, curvature, separation and fusion vary widely. A short fused root mass is possible, but it is not the only normal pattern.",
+    "source_ids": [
+     "alqudah-third-2023",
+     "zhang-third-2018",
+     "Xiang2026",
+     "BrandIsselhard7",
+     "Woelfel_maxi"
+    ]
+   },
+   {
+    "title": "Identification",
+    "text": "Its distal position and variability are more informative than one fixed measurement. Compare it with the second molar while allowing substantial individual differences.",
+    "source_ids": [
+     "BrandIsselhard7",
+     "Xiang2026",
+     "Hadziabdic2023"
+    ]
+   }
+  ],
+  "source_ids": [
+   "BrandIsselhard7",
+   "Hadziabdic2023",
+   "Woelfel_M3",
+   "Woelfel_maxi",
+   "Xiang2026",
+   "alqudah-third-2023",
+   "magne-posterior",
+   "zhang-third-2018"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "Canal anatomy is particularly variable. Root fusion can coexist with multiple canals, and a familiar three-root external form does not guarantee a three-canal interior.",
+  "typical_canals": "Variable; 1–5 canals reported in the cited sample",
+  "configurations": [
+   {
+    "label": "Three canals",
+    "percentage": "52.4%",
+    "detail": "North Jordan study: 592 extracted maxillary third molars examined by staining and clearing; reported in Results/Table 2.",
+    "source_ids": [
+     "alqudah-third-2023"
+    ]
+   },
+   {
+    "label": "Four canals",
+    "percentage": "28.2%",
+    "detail": "Same maxillary sample.",
+    "source_ids": [
+     "alqudah-third-2023"
+    ]
+   },
+   {
+    "label": "Two canals",
+    "percentage": "11.5%",
+    "detail": "Same sample; rounded from 11.48%.",
+    "source_ids": [
+     "alqudah-third-2023"
+    ]
+   },
+   {
+    "label": "One canal",
+    "percentage": "5.9%",
+    "detail": "Same sample; rounded from 5.91%.",
+    "source_ids": [
+     "alqudah-third-2023"
+    ]
+   },
+   {
+    "label": "Five canals",
+    "percentage": "2.0%",
+    "detail": "Same sample; rounded from 2.03%.",
+    "source_ids": [
+     "alqudah-third-2023"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "These are regional extracted-tooth data, not worldwide prevalence. A Chinese micro-CT study found markedly different root and canal-system patterns.",
+   "A single anatomical example cannot represent third-molar variation."
+  ],
+  "source_ids": [
+   "alqudah-third-2023",
+   "zhang-third-2018"
+  ]
+ },
+ "design_record": "../../designs/max_m3/max_m3_design.json",
+ "plate": "../../designs/max_m3/max_m3_plate.png",
+ "comparison": "../../literature/comparison/max_m3.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

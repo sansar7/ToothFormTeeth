@@ -1,0 +1,174 @@
+{
+ "name": "Maxillary left second premolar",
+ "tooth_type": "Maxillary second premolar",
+ "type_key": "max_pm2",
+ "universal": 13,
+ "fdi": 25,
+ "palmer": "UL5",
+ "arch": "upper",
+ "side": "left",
+ "designed_as": "mirror image of the right tooth of the same type (#4)",
+ "mirror_of": 4,
+ "mesial_axis": "-X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_13_display.glb",
+  "detail": "tooth_13_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 379008,
+   "dentin": 449940,
+   "pulp": 69672,
+   "surface": 480980
+  },
+  "display": {
+   "enamel": 94396,
+   "dentin": 112484,
+   "pulp": 17464,
+   "surface": 120256
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 8.104,
+  "root_length": 14.037,
+  "overall_length": 22.141,
+  "crown_md": 6.832,
+  "crown_fl": 9.041,
+  "cervix_md": 4.841,
+  "cervix_fl": 8.091,
+  "cej_curve_mesial": 0.974,
+  "cej_curve_distal": 0.28
+ },
+ "volumes_mm3": {
+  "enamel": 152.735,
+  "dentin": 383.852,
+  "pulp": 15.801,
+  "tooth": 552.388
+ },
+ "areas_mm2": {
+  "enamel_surface": 209.41,
+  "enamel_dentin_junction": 124.986,
+  "root_surface": 222.348,
+  "pulp_surface": 67.49
+ },
+ "form_designed": "Two nearly equal cusps, short central groove, one root with one oval canal",
+ "form_chosen_where_teeth_vary": {
+  "form": "One root, one oval canal",
+  "why": "One canal in 55–60%"
+ },
+ "development_ages": {
+  "first_calcification": "2–2¼ years",
+  "crown_completed": "6–7 years",
+  "eruption": "10–12 years",
+  "root_completed": "12–14 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A rounder, more balanced premolar with nearly equal cusp heights, a short central groove and more supplemental occlusal grooves.",
+  "summary_source_ids": [
+   "Woelfel_MaxTypeTraits",
+   "AnatOrofacial7_Premolars",
+   "unmc-tooth-identification"
+  ],
+  "morphology": [
+   {
+    "title": "Crown comparison",
+    "text": "The crown is less angular than the first premolar. Buccal and palatal cusp heights are more similar, and the buccal cusp tip is commonly shifted mesially.",
+    "source_ids": [
+     "Wheeler9_MaxPM",
+     "Woelfel_MaxTypeTraits",
+     "unmc-tooth-identification"
+    ]
+   },
+   {
+    "title": "Occlusal surface",
+    "text": "A rounded or oval outline surrounds a shorter central developmental groove. Numerous supplemental grooves can create a more textured occlusal appearance.",
+    "source_ids": [
+     "AnatOrofacial7_Premolars",
+     "Woelfel_MaxTypeTraits",
+     "unmc-tooth-identification"
+    ]
+   },
+   {
+    "title": "Mesial surface",
+    "text": "The pronounced mesial concavity and marginal groove of the first premolar are usually absent. Proximal contour is smoother.",
+    "source_ids": [
+     "Wheeler9_MaxPM",
+     "Woelfel_MandTypeTraits",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Root",
+    "text": "A single root is common, with variable proximal depressions. The external root may contain one canal or a canal system that divides, merges or has multiple exits.",
+    "source_ids": [
+     "Wheeler9_MaxPM",
+     "Woelfel_MandTypeTraits",
+     "kartal-1998",
+     "wolf-premolar-2020"
+    ]
+   }
+  ],
+  "source_ids": [
+   "AnatOrofacial7_Premolars",
+   "Wheeler9_MaxPM",
+   "Woelfel_MandTypeTraits",
+   "Woelfel_MaxTypeTraits",
+   "kartal-1998",
+   "magne-posterior",
+   "unmc-tooth-identification",
+   "wolf-premolar-2020"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "One- and two-canal patterns are both common. A single root may still contain two pathways, and canal number can change between the chamber and apex.",
+  "typical_canals": "Commonly 1 or 2 main canals",
+  "configurations": [
+   {
+    "label": "Type I: one continuous canal",
+    "percentage": "48.7%",
+    "detail": "48.66% as published in a dye-clearing study of 300 extracted maxillary second premolars; an example sample, not a global pooled estimate.",
+    "source_ids": [
+     "kartal-1998"
+    ]
+   },
+   {
+    "label": "Types II–VII: two-pathway configurations",
+    "percentage": "50.6%",
+    "detail": "50.64% as published in the same sample. These configurations can split or merge; this does not mean two separate canals and exits throughout.",
+    "source_ids": [
+     "kartal-1998"
+    ]
+   },
+   {
+    "label": "Type VIII: three canals",
+    "percentage": "0.7%",
+    "detail": "0.66% as published in the same sample. Rounding and the original reported values mean these figures need not sum exactly to 100%.",
+    "source_ids": [
+     "kartal-1998"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "Micro-CT of 116 Swiss-German specimens also found substantial branching and exit variation; a canal that appears single coronally may have multiple apical exits."
+  ],
+  "source_ids": [
+   "kartal-1998",
+   "wolf-premolar-2020"
+  ]
+ },
+ "design_record": "../../designs/max_pm2/max_pm2_design.json",
+ "plate": "../../designs/max_pm2/max_pm2_plate.png",
+ "comparison": "../../literature/comparison/max_pm2.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

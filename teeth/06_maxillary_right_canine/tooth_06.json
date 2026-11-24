@@ -1,0 +1,133 @@
+{
+ "name": "Maxillary right canine",
+ "tooth_type": "Maxillary canine",
+ "type_key": "max_canine",
+ "universal": 6,
+ "fdi": 13,
+ "palmer": "UR3",
+ "arch": "upper",
+ "side": "right",
+ "designed_as": "right tooth",
+ "mirror_of": null,
+ "mesial_axis": "+X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_06_display.glb",
+  "detail": "tooth_06_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 362612,
+   "dentin": 496508,
+   "pulp": 71096,
+   "surface": 498640
+  },
+  "display": {
+   "enamel": 90056,
+   "dentin": 123880,
+   "pulp": 17532,
+   "surface": 124640
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 10.298,
+  "root_length": 16.667,
+  "overall_length": 26.965,
+  "crown_md": 7.566,
+  "crown_fl": 8.039,
+  "cervix_md": 5.523,
+  "cervix_fl": 7.293,
+  "cej_curve_mesial": 2.273,
+  "cej_curve_distal": 1.424
+ },
+ "volumes_mm3": {
+  "enamel": 119.47,
+  "dentin": 430.239,
+  "pulp": 18.059,
+  "tooth": 567.768
+ },
+ "areas_mm2": {
+  "enamel_surface": 183.789,
+  "enamel_dentin_junction": 123.62,
+  "root_surface": 257.158,
+  "pulp_surface": 65.831
+ },
+ "form_designed": "One cusp, lingual ridge between two fossae, the longest root",
+ "form_chosen_where_teeth_vary": null,
+ "development_ages": {
+  "first_calcification": "4–5 months",
+  "crown_completed": "6–7 years",
+  "eruption": "11–12 years",
+  "root_completed": "13–15 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A robust single-cusp tooth at the transition between the anterior and posterior segments, with a prominent labial ridge and strong palatal relief.",
+  "summary_source_ids": [
+   "unmc-tooth-identification",
+   "magne-anterior"
+  ],
+  "morphology": [
+   {
+    "title": "Cusp and crown",
+    "text": "The mesial cusp ridge is usually shorter than the distal ridge, placing the cusp tip slightly mesial to the crown center. The crown appears pentagonal from the facial aspect.",
+    "source_ids": [
+     "Wheeler9_MaxPM",
+     "magne-anterior"
+    ]
+   },
+   {
+    "title": "Facial ridge",
+    "text": "A strong central labial ridge extends cervically from the cusp. Mesial and distal developmental depressions separate this ridge from the adjacent facial lobes.",
+    "source_ids": [
+     "magne-anterior"
+    ]
+   },
+   {
+    "title": "Palatal relief",
+    "text": "A lingual ridge connects the cusp toward the cingulum and divides the palatal surface into shallow mesial and distal fossae. Marginal ridges and the cingulum are more robust than in incisors.",
+    "source_ids": [
+     "unmc-tooth-identification"
+    ]
+   }
+  ],
+  "source_ids": [
+   "Wheeler9_MaxPM",
+   "magne-anterior",
+   "unmc-tooth-identification"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "A single broad main canal is usual. The pulp space is commonly elongated labiolingually, and its shape changes along the long root.",
+  "typical_canals": "Usually 1 main canal",
+  "configurations": [
+   {
+    "label": "Type I: one continuous main canal",
+    "percentage": ">97%",
+    "detail": "Pooled result for maxillary canines in a systematic review of Asian adult populations. Rare canal divisions are still possible.",
+    "source_ids": [
+     "usha-2021"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "A long root does not imply a straight canal. Apical curvature and small branches are not captured by a simple canal-count label."
+  ],
+  "source_ids": [
+   "usha-2021"
+  ]
+ },
+ "design_record": "../../designs/max_canine/max_canine_design.json",
+ "plate": "../../designs/max_canine/max_canine_plate.png",
+ "comparison": "../../literature/comparison/max_canine.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

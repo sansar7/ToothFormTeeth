@@ -1,0 +1,133 @@
+{
+ "name": "Maxillary right central incisor",
+ "tooth_type": "Maxillary central incisor",
+ "type_key": "max_central",
+ "universal": 8,
+ "fdi": 11,
+ "palmer": "UR1",
+ "arch": "upper",
+ "side": "right",
+ "designed_as": "right tooth",
+ "mirror_of": null,
+ "mesial_axis": "+X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_08_display.glb",
+  "detail": "tooth_08_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 390156,
+   "dentin": 464820,
+   "pulp": 55900,
+   "surface": 480568
+  },
+  "display": {
+   "enamel": 97096,
+   "dentin": 116036,
+   "pulp": 13996,
+   "surface": 120124
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 10.87,
+  "root_length": 13.006,
+  "overall_length": 23.876,
+  "crown_md": 8.493,
+  "crown_fl": 6.952,
+  "cervix_md": 6.747,
+  "cervix_fl": 6.103,
+  "cej_curve_mesial": 3.25,
+  "cej_curve_distal": 2.437
+ },
+ "volumes_mm3": {
+  "enamel": 119.006,
+  "dentin": 423.697,
+  "pulp": 12.179,
+  "tooth": 554.882
+ },
+ "areas_mm2": {
+  "enamel_surface": 209.944,
+  "enamel_dentin_junction": 142.228,
+  "root_surface": 221.371,
+  "pulp_surface": 52.201
+ },
+ "form_designed": "Fan-shaped pulp with three horns, one canal",
+ "form_chosen_where_teeth_vary": null,
+ "development_ages": {
+  "first_calcification": "3–4 months",
+  "crown_completed": "4–5 years",
+  "eruption": "7–8 years",
+  "root_completed": "10 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A broad, blade-like crown with a sharper mesioincisal corner and a rounded distoincisal corner. Its facial planes and palatal architecture define much of the anterior smile.",
+  "summary_source_ids": [
+   "magne-anterior",
+   "magne-core",
+   "unmc-tooth-identification"
+  ],
+  "morphology": [
+   {
+    "title": "Facial form",
+    "text": "The crown is wider mesiodistally than the lateral incisor. Three facial developmental lobes create subtle vertical relief; the cervical, middle and incisal regions form distinct planes rather than a single flat surface.",
+    "source_ids": [
+     "magne-anterior"
+    ]
+   },
+   {
+    "title": "Incisal landmarks",
+    "text": "The mesial outline is relatively straight. The distal outline and distoincisal angle are more rounded. Mamelons can be visible soon after eruption and diminish with functional wear.",
+    "source_ids": [
+     "magne-anterior"
+    ]
+   },
+   {
+    "title": "Palatal form",
+    "text": "A cervical cingulum, often displaced slightly distally, and two marginal ridges frame the palatal fossa. The incisal edge forms its incisal boundary.",
+    "source_ids": [
+     "unmc-tooth-identification"
+    ]
+   }
+  ],
+  "source_ids": [
+   "magne-anterior",
+   "magne-core",
+   "unmc-tooth-identification"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "Usually a single main canal runs through one root. The chamber follows the broad coronal form and narrows toward the root; young teeth may have more prominent pulp horns.",
+  "typical_canals": "Usually 1 main canal",
+  "configurations": [
+   {
+    "label": "Type I: one continuous main canal",
+    "percentage": ">97%",
+    "detail": "Pooled result for this maxillary anterior tooth class in a review of Asian adult studies (60 articles across all included anterior classes). This is not a worldwide 100% rule.",
+    "source_ids": [
+     "usha-2021"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "An immature apex, trauma, calcification or developmental anomaly can substantially alter the expected pulp-space appearance."
+  ],
+  "source_ids": [
+   "usha-2021"
+  ]
+ },
+ "design_record": "../../designs/max_central/max_central_design.json",
+ "plate": "../../designs/max_central/max_central_plate.png",
+ "comparison": "../../literature/comparison/max_central.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

@@ -1,0 +1,176 @@
+{
+ "name": "Mandibular right second molar",
+ "tooth_type": "Mandibular second molar",
+ "type_key": "man_m2",
+ "universal": 31,
+ "fdi": 47,
+ "palmer": "LR7",
+ "arch": "lower",
+ "side": "right",
+ "designed_as": "right tooth",
+ "mirror_of": null,
+ "mesial_axis": "-X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_31_display.glb",
+  "detail": "tooth_31_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 544024,
+   "dentin": 789072,
+   "pulp": 142380,
+   "surface": 780684
+  },
+  "display": {
+   "enamel": 135640,
+   "dentin": 196832,
+   "pulp": 35508,
+   "surface": 195072
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 7.303,
+  "root_length": 13.45,
+  "mesial_root_length": 13.45,
+  "distal_root_length": 13.004,
+  "overall_length": 20.753,
+  "crown_md": 10.649,
+  "crown_fl": 9.961,
+  "cervix_md": 8.534,
+  "cervix_fl": 8.844,
+  "cej_curve_mesial": 0.756,
+  "cej_curve_distal": 0.262
+ },
+ "volumes_mm3": {
+  "enamel": 238.388,
+  "dentin": 736.165,
+  "pulp": 35.06,
+  "tooth": 1009.613
+ },
+ "areas_mm2": {
+  "enamel_surface": 291.674,
+  "enamel_dentin_junction": 182.724,
+  "root_surface": 412.51,
+  "pulp_surface": 130.662
+ },
+ "form_designed": "Four cusps with a cross-shaped groove pattern, roots closer and more parallel, three canals",
+ "form_chosen_where_teeth_vary": {
+  "form": "Four cusps with a cross-shaped groove pattern, two separate roots, three canals",
+  "why": "Four cusps in 72–94%; C-shaped canals are the minority outside East Asian samples"
+ },
+ "development_ages": {
+  "first_calcification": "2½–3 years",
+  "crown_completed": "7–8 years",
+  "eruption": "11–13 years",
+  "root_completed": "14–15 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A more regular four-cusp molar with a rectangular outline and a characteristic cross-shaped developmental-groove pattern.",
+  "summary_source_ids": [
+   "unmc-tooth-identification",
+   "WoelfelTypeTraitsM2",
+   "Woelfel_archtraits"
+  ],
+  "morphology": [
+   {
+    "title": "Four-cusp pattern",
+    "text": "Mesiobuccal, distobuccal, mesiolingual and distolingual cusps are more similar in size than the five-cusp arrangement of the first molar. The separate distal fifth cusp is usually absent.",
+    "source_ids": [
+     "WoelfelTypeTraitsM2",
+     "Woelfel_archtraits",
+     "unmc-tooth-identification"
+    ]
+   },
+   {
+    "title": "Occlusal pattern",
+    "text": "Buccal and lingual grooves meet the central developmental groove to create the familiar cross. Supplemental grooves add detail around the triangular ridges.",
+    "source_ids": [
+     "WoelfelTypeTraitsM2",
+     "unmc-tooth-identification",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Crown outline",
+    "text": "The crown is usually rectangular with a rounder distal outline. Lingual crown inclination and a mesiobuccal cervical prominence remain useful identifying features.",
+    "source_ids": [
+     "WoelfelTypeTraitsM2",
+     "unmc-tooth-identification"
+    ]
+   },
+   {
+    "title": "Root pattern",
+    "text": "Mesial and distal roots are common and usually less divergent than in the first molar. Fusion and C-shaped root/canal forms are important alternatives.",
+    "source_ids": [
+     "WoelfelTypeTraitsM2",
+     "joshi-2022",
+     "martins-cshape-2019",
+     "fan-cshape-2004"
+    ]
+   }
+  ],
+  "source_ids": [
+   "WoelfelTypeTraitsM2",
+   "Woelfel_archtraits",
+   "fan-cshape-2004",
+   "joshi-2022",
+   "magne-posterior",
+   "martins-cshape-2019",
+   "unmc-tooth-identification"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "A common pattern is two mesial canals and one distal canal. Additional canals and fused C-shaped systems are significant alternatives; canal shape can change down the root.",
+  "typical_canals": "Often 3; fused and C-shaped patterns occur",
+  "configurations": [
+   {
+    "label": "Mesial root with two canals",
+    "percentage": "70.4%",
+    "detail": "Root-specific summary from nine studies covering 4,480 teeth within a 37-study review. This is not a whole-tooth three-canal percentage.",
+    "source_ids": [
+     "joshi-2022"
+    ]
+   },
+   {
+    "label": "Distal root with one canal",
+    "percentage": "77.0%",
+    "detail": "Root-specific canal-count result from the same review; the two root-specific rows are not additive.",
+    "source_ids": [
+     "joshi-2022"
+    ]
+   },
+   {
+    "label": "C-shaped canal system",
+    "percentage": "12.0%",
+    "detail": "Pooled CBCT estimate; 95% CI 10.3–13.7%. East Asian subgroup: 39.6% (36.0–43.1%), illustrating geographic heterogeneity.",
+    "source_ids": [
+     "martins-cshape-2019"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "A C-shaped system may form a continuous ribbon at one level and divide into separate canals at another. Its middle and apical cross sections cannot be predicted from the orifice shape alone.",
+   "Root-specific estimates and C-shaped prevalence describe different outcomes and must not be summed."
+  ],
+  "source_ids": [
+   "fan-cshape-2004",
+   "joshi-2022",
+   "martins-cshape-2019"
+  ]
+ },
+ "design_record": "../../designs/man_m2/man_m2_design.json",
+ "plate": "../../designs/man_m2/man_m2_plate.png",
+ "comparison": "../../literature/comparison/man_m2.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

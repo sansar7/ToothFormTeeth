@@ -1,0 +1,398 @@
+{
+ "note": "Glossary of the anatomy notes, in the app's own words. Sources: anatomy/sources.json.",
+ "terms": [
+  {
+   "term": "Mesial",
+   "aliases": [],
+   "definition": "Towards the midline of the dental arch. The mesial surface of a tooth faces the midline along the arch.",
+   "source_ids": [
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Distal",
+   "aliases": [],
+   "definition": "Away from the midline of the dental arch. The distal surface of a tooth faces away from the midline along the arch.",
+   "source_ids": [
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Facial",
+   "aliases": [
+    "labial",
+    "buccal"
+   ],
+   "definition": "The outer surface of a tooth, towards the lips or cheeks. It is called labial on incisors and canines and buccal on premolars and molars.",
+   "source_ids": [
+    "wheeler-nomenclature",
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Lingual",
+   "aliases": [
+    "palatal"
+   ],
+   "definition": "The surface of a tooth that faces the tongue. On maxillary teeth it faces the palate and is also called palatal.",
+   "source_ids": [
+    "dentalcare-anatomy-2025",
+    "alshami-morphology-2019"
+   ]
+  },
+  {
+   "term": "Incisal",
+   "aliases": [],
+   "definition": "Of the cutting edge of an incisor or canine.",
+   "source_ids": [
+    "wheeler-nomenclature",
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Occlusal",
+   "aliases": [],
+   "definition": "Of the chewing surface of a premolar or molar.",
+   "source_ids": [
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Proximal",
+   "aliases": [
+    "interproximal"
+   ],
+   "definition": "The mesial or distal surface of a tooth, which faces the neighbouring tooth in the same arch. Interproximal describes the region between two such surfaces.",
+   "source_ids": [
+    "dentalcare-anatomy-2025",
+    "alshami-morphology-2019"
+   ]
+  },
+  {
+   "term": "Cervical",
+   "aliases": [],
+   "definition": "Towards the neck of the tooth, where the crown meets the root.",
+   "source_ids": [
+    "wheeler-nomenclature"
+   ]
+  },
+  {
+   "term": "Apical",
+   "aliases": [],
+   "definition": "Towards the tip of the root.",
+   "source_ids": [
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Cusp",
+   "aliases": [
+    "cusps"
+   ],
+   "definition": "A raised point or rounded elevation on the crown. Canines have one; premolars and molars have two or more.",
+   "source_ids": [
+    "wheeler-nomenclature",
+    "woelfel-terminology"
+   ]
+  },
+  {
+   "term": "Cusp of Carabelli",
+   "aliases": [
+    "Carabelli"
+   ],
+   "definition": "A variable extra feature on the lingual side of the mesiolingual cusp of maxillary molars. It ranges from a groove or pit to a distinct cusp and may be absent.",
+   "source_ids": [
+    "hunter-carabelli-2010"
+   ]
+  },
+  {
+   "term": "Cingulum",
+   "aliases": [],
+   "definition": "A rounded bulge of enamel in the cervical third of the lingual surface of an incisor or canine.",
+   "source_ids": [
+    "woelfel-terminology"
+   ]
+  },
+  {
+   "term": "Mamelon",
+   "aliases": [
+    "mamelons"
+   ],
+   "definition": "One of the three rounded bumps on the incisal edge of a newly erupted incisor. They are what remains of the developmental lobes and usually wear away soon after eruption.",
+   "source_ids": [
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Lobe",
+   "aliases": [
+    "lobes",
+    "developmental lobe",
+    "developmental lobes"
+   ],
+   "definition": "One of the primary centres from which a crown forms. Cusps and mamelons represent lobes; an incisor forms from four.",
+   "source_ids": [
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Marginal ridge",
+   "aliases": [
+    "marginal ridges"
+   ],
+   "definition": "A rounded ridge of enamel along the mesial or distal border of the lingual surface of an anterior tooth, or of the occlusal surface of a posterior tooth.",
+   "source_ids": [
+    "woelfel-terminology"
+   ]
+  },
+  {
+   "term": "Triangular ridge",
+   "aliases": [
+    "triangular ridges"
+   ],
+   "definition": "A ridge that runs from a cusp tip down towards the central part of the occlusal surface.",
+   "source_ids": [
+    "woelfel-terminology"
+   ]
+  },
+  {
+   "term": "Transverse ridge",
+   "aliases": [
+    "transverse ridges"
+   ],
+   "definition": "A ridge formed where a buccal and a lingual triangular ridge meet across the occlusal surface.",
+   "source_ids": [
+    "woelfel-terminology"
+   ]
+  },
+  {
+   "term": "Oblique ridge",
+   "aliases": [
+    "oblique ridges"
+   ],
+   "definition": "A diagonal ridge of maxillary molars, formed where the triangular ridge of the distobuccal cusp joins a ridge of the mesiolingual cusp.",
+   "source_ids": [
+    "woelfel-terminology"
+   ]
+  },
+  {
+   "term": "Cusp ridge",
+   "aliases": [
+    "cusp ridges",
+    "cusp slope",
+    "cusp slopes"
+   ],
+   "definition": "One of the ridges that run mesially and distally from a cusp tip; also called a cusp slope or cusp arm.",
+   "source_ids": [
+    "woelfel-terminology"
+   ]
+  },
+  {
+   "term": "Incisal ridge",
+   "aliases": [
+    "incisal edge"
+   ],
+   "definition": "The ridge of an incisor crown that forms its cutting edge.",
+   "source_ids": [
+    "wheeler-nomenclature"
+   ]
+  },
+  {
+   "term": "Fossa",
+   "aliases": [
+    "fossae"
+   ],
+   "definition": "A broad, shallow depression on a crown surface, such as the lingual fossa of an incisor.",
+   "source_ids": [
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Sulcus",
+   "aliases": [],
+   "definition": "A long depression on the occlusal surface where the slopes of triangular ridges meet.",
+   "source_ids": [
+    "woelfel-terminology"
+   ]
+  },
+  {
+   "term": "Contact area",
+   "aliases": [
+    "contact areas",
+    "contact",
+    "contacts"
+   ],
+   "definition": "The part of a tooth's mesial or distal surface that touches the neighbouring tooth in the arch.",
+   "source_ids": [
+    "alshami-morphology-2019"
+   ]
+  },
+  {
+   "term": "Embrasure",
+   "aliases": [
+    "embrasures"
+   ],
+   "definition": "A space between neighbouring teeth that widens away from their contact area. The one towards the gum is normally filled by the gingiva.",
+   "source_ids": [
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Height of contour",
+   "aliases": [
+    "heights of contour",
+    "crest of curvature"
+   ],
+   "definition": "The most prominent bulge of a crown's outline, judged against a line parallel to the root axis; also called the crest of curvature. It usually lies in the cervical or middle third.",
+   "source_ids": [
+    "woelfel-terminology"
+   ]
+  },
+  {
+   "term": "Cervical line",
+   "aliases": [
+    "cementoenamel junction",
+    "cemento-enamel junction",
+    "CEJ"
+   ],
+   "definition": "The line around the neck of the tooth where the enamel of the crown meets the cementum of the root; the cementoenamel junction.",
+   "source_ids": [
+    "wheeler-nomenclature"
+   ]
+  },
+  {
+   "term": "Enamel",
+   "aliases": [],
+   "definition": "The hardest and most mineralised tissue of the tooth. It covers the anatomic crown.",
+   "source_ids": [
+    "wheeler-nomenclature"
+   ]
+  },
+  {
+   "term": "Dentin",
+   "aliases": [
+    "dentine"
+   ],
+   "definition": "The hard tissue that forms the bulk of the tooth, beneath the enamel of the crown and the cementum of the root.",
+   "source_ids": [
+    "wheeler-nomenclature"
+   ]
+  },
+  {
+   "term": "Cementum",
+   "aliases": [],
+   "definition": "A thin, bone-like layer that covers the root and to which the periodontal ligament attaches.",
+   "source_ids": [
+    "wheeler-nomenclature"
+   ]
+  },
+  {
+   "term": "Pulp",
+   "aliases": [],
+   "definition": "The soft tissue in the central cavity of the tooth, with its blood vessels and nerves. It forms dentin.",
+   "source_ids": [
+    "wheeler-pulp"
+   ]
+  },
+  {
+   "term": "Pulp chamber",
+   "aliases": [
+    "chamber"
+   ],
+   "definition": "The part of the pulp cavity inside the crown. Its shape follows the shape of the crown.",
+   "source_ids": [
+    "wheeler-pulp"
+   ]
+  },
+  {
+   "term": "Pulp horn",
+   "aliases": [
+    "pulp horns"
+   ],
+   "definition": "An extension of the roof of the pulp chamber towards a cusp or lobe. Pulp horns are prominent in young teeth and recede with age.",
+   "source_ids": [
+    "wheeler-pulp"
+   ]
+  },
+  {
+   "term": "Root canal",
+   "aliases": [
+    "root canals",
+    "canal",
+    "canals"
+   ],
+   "definition": "The part of the pulp cavity inside the root; also called the pulp canal.",
+   "source_ids": [
+    "wheeler-pulp"
+   ]
+  },
+  {
+   "term": "Canal orifice",
+   "aliases": [
+    "canal orifices",
+    "orifice",
+    "orifices"
+   ],
+   "definition": "The opening in the floor of the pulp chamber that leads into a root canal.",
+   "source_ids": [
+    "jonker-orifice-2024"
+   ]
+  },
+  {
+   "term": "Apex",
+   "aliases": [
+    "apices"
+   ],
+   "definition": "The tip of a root. A tooth with several roots has several.",
+   "source_ids": [
+    "wheeler-nomenclature"
+   ]
+  },
+  {
+   "term": "Apical foramen",
+   "aliases": [
+    "apical foramina"
+   ],
+   "definition": "The opening at or near the tip of the root through which blood vessels and nerves reach the pulp. It narrows once the root is complete.",
+   "source_ids": [
+    "wheeler-pulp"
+   ]
+  },
+  {
+   "term": "Dentinoenamel junction",
+   "aliases": [
+    "DEJ",
+    "enamel–dentin junction",
+    "enamel-dentin junction",
+    "dentin–enamel junction",
+    "dentin-enamel junction"
+   ],
+   "definition": "The boundary between the enamel and the dentin beneath it.",
+   "source_ids": [
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Furcation",
+   "aliases": [
+    "furcations",
+    "bifurcation",
+    "trifurcation"
+   ],
+   "definition": "The place on a tooth with several roots where the roots divide.",
+   "source_ids": [
+    "dentalcare-anatomy-2025"
+   ]
+  },
+  {
+   "term": "Root trunk",
+   "aliases": [
+    "root trunks"
+   ],
+   "definition": "The undivided part of the root of a multi-rooted tooth, from the cervical line to where the roots separate.",
+   "source_ids": [
+    "al-rasheed-trunk-2019"
+   ]
+  }
+ ]
+}

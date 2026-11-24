@@ -1,0 +1,166 @@
+{
+ "name": "Mandibular right second premolar",
+ "tooth_type": "Mandibular second premolar",
+ "type_key": "man_pm2",
+ "universal": 29,
+ "fdi": 45,
+ "palmer": "LR5",
+ "arch": "lower",
+ "side": "right",
+ "designed_as": "right tooth",
+ "mirror_of": null,
+ "mesial_axis": "-X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_29_display.glb",
+  "detail": "tooth_29_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 340876,
+   "dentin": 437072,
+   "pulp": 73708,
+   "surface": 458884
+  },
+  "display": {
+   "enamel": 85000,
+   "dentin": 109288,
+   "pulp": 18520,
+   "surface": 114608
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 8.156,
+  "root_length": 14.573,
+  "overall_length": 22.729,
+  "crown_md": 7.052,
+  "crown_fl": 8.1,
+  "cervix_md": 4.986,
+  "cervix_fl": 7.275,
+  "cej_curve_mesial": 0.92,
+  "cej_curve_distal": 0.283
+ },
+ "volumes_mm3": {
+  "enamel": 141.201,
+  "dentin": 357.284,
+  "pulp": 20.652,
+  "tooth": 519.138
+ },
+ "areas_mm2": {
+  "enamel_surface": 191.788,
+  "enamel_dentin_junction": 112.367,
+  "root_surface": 221.21,
+  "pulp_surface": 68.191
+ },
+ "form_designed": "Three cusps with a Y-shaped groove pattern, one canal",
+ "form_chosen_where_teeth_vary": {
+  "form": "Three cusps (Y groove pattern), one canal",
+  "why": "Three-cusp type in 37–54%; one canal in about 98%"
+ },
+ "development_ages": {
+  "first_calcification": "2¼–2½ years",
+  "crown_completed": "6–7 years",
+  "eruption": "11–12 years",
+  "root_completed": "13–14 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A fuller occlusal table and better developed lingual cusp or cusps distinguish it from the first premolar.",
+  "summary_source_ids": [
+   "Wheeler9_MandPM",
+   "Woelfel_MandTypeTraits",
+   "unmc-tooth-identification"
+  ],
+  "morphology": [
+   {
+    "title": "Two-cusp form",
+    "text": "One buccal and one lingual cusp create a rounded outline. H- or U-like groove patterns are common teaching descriptions; cusp proportions vary.",
+    "source_ids": [
+     "Naeem2021",
+     "Mehta2025",
+     "yoo-premolars-2015"
+    ]
+   },
+   {
+    "title": "Three-cusp form",
+    "text": "A buccal cusp and two lingual cusps create a squarer outline. The mesiolingual cusp is usually larger than the distolingual cusp, and the principal grooves form a Y pattern.",
+    "source_ids": [
+     "Wheeler9_MandPM",
+     "Naeem2021",
+     "Woelfel_MandTypeTraits",
+     "Mehta2025",
+     "yoo-premolars-2015"
+    ]
+   },
+   {
+    "title": "Marginal ridges",
+    "text": "The mesial marginal ridge is more nearly horizontal than on the first premolar. The characteristic mesiolingual groove of the first premolar is absent in the usual form.",
+    "source_ids": [
+     "Woelfel_MandTypeTraits",
+     "yoo-premolars-2015"
+    ]
+   },
+   {
+    "title": "Root and inclination",
+    "text": "One root is common. The crown remains lingually inclined but the occlusal table is broader and the lingual portion more developed than in the first premolar.",
+    "source_ids": [
+     "cleghorn-second-2007",
+     "Naeem2021",
+     "Woelfel_MandTypeTraits",
+     "unmc-tooth-identification"
+    ]
+   }
+  ],
+  "source_ids": [
+   "Mehta2025",
+   "Naeem2021",
+   "Wheeler9_MandPM",
+   "Woelfel_MandTypeTraits",
+   "cleghorn-second-2007",
+   "unmc-tooth-identification",
+   "yoo-premolars-2015"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "A single main canal is common. Less frequent divisions, two canals and rare more complex systems remain possible, even under a three-cusp crown.",
+  "typical_canals": "Usually 1 main canal",
+  "configurations": [
+   {
+    "label": "One canal",
+    "percentage": "91.0%",
+    "detail": "2007 literature-review summary; reviewed studies covered more than 7,700 teeth overall with mixed methods.",
+    "source_ids": [
+     "cleghorn-second-2007"
+    ]
+   },
+   {
+    "label": "Lingual canal detected on CBCT",
+    "percentage": "5.3%",
+    "detail": "Separate multicenter CBCT study: 6,900 second premolars across 23 countries; country estimates ranged 1.0–15.3%.",
+    "source_ids": [
+     "martins-premolar-2021"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "These two estimates come from different evidence sets and must not be treated as complementary percentages. A three-cusp crown does not imply three root canals."
+  ],
+  "source_ids": [
+   "cleghorn-second-2007",
+   "martins-premolar-2021"
+  ]
+ },
+ "design_record": "../../designs/man_pm2/man_pm2_design.json",
+ "plate": "../../designs/man_pm2/man_pm2_plate.png",
+ "comparison": "../../literature/comparison/man_pm2.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

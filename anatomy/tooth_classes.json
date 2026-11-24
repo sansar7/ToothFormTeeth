@@ -1,0 +1,1531 @@
+{
+ "note": "Anatomy notes of the sixteen permanent tooth types, written for the ToothForm app in its own words. Left and right teeth share a type. Sources: anatomy/sources.json. These notes describe typical anatomy and published study samples; they are not measurements of the designed models and not clinical guidance.",
+ "tooth_classes": [
+  {
+   "class_id": "maxillary-central-incisor",
+   "type_key": "max_central",
+   "development_ages": {
+    "first_calcification": "3–4 months",
+    "crown_completed": "4–5 years",
+    "eruption": "7–8 years",
+    "root_completed": "10 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A broad, blade-like crown with a sharper mesioincisal corner and a rounded distoincisal corner. Its facial planes and palatal architecture define much of the anterior smile.",
+    "summary_source_ids": [
+     "magne-anterior",
+     "magne-core",
+     "unmc-tooth-identification"
+    ],
+    "morphology": [
+     {
+      "title": "Facial form",
+      "text": "The crown is wider mesiodistally than the lateral incisor. Three facial developmental lobes create subtle vertical relief; the cervical, middle and incisal regions form distinct planes rather than a single flat surface.",
+      "source_ids": [
+       "magne-anterior"
+      ]
+     },
+     {
+      "title": "Incisal landmarks",
+      "text": "The mesial outline is relatively straight. The distal outline and distoincisal angle are more rounded. Mamelons can be visible soon after eruption and diminish with functional wear.",
+      "source_ids": [
+       "magne-anterior"
+      ]
+     },
+     {
+      "title": "Palatal form",
+      "text": "A cervical cingulum, often displaced slightly distally, and two marginal ridges frame the palatal fossa. The incisal edge forms its incisal boundary.",
+      "source_ids": [
+       "unmc-tooth-identification"
+      ]
+     }
+    ],
+    "source_ids": [
+     "magne-anterior",
+     "magne-core",
+     "unmc-tooth-identification"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "Usually a single main canal runs through one root. The chamber follows the broad coronal form and narrows toward the root; young teeth may have more prominent pulp horns.",
+    "typical_canals": "Usually 1 main canal",
+    "configurations": [
+     {
+      "label": "Type I: one continuous main canal",
+      "percentage": ">97%",
+      "detail": "Pooled result for this maxillary anterior tooth class in a review of Asian adult studies (60 articles across all included anterior classes). This is not a worldwide 100% rule.",
+      "source_ids": [
+       "usha-2021"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "An immature apex, trauma, calcification or developmental anomaly can substantially alter the expected pulp-space appearance."
+    ],
+    "source_ids": [
+     "usha-2021"
+    ]
+   }
+  },
+  {
+   "class_id": "maxillary-lateral-incisor",
+   "type_key": "max_lateral",
+   "development_ages": {
+    "first_calcification": "10–12 months",
+    "crown_completed": "4–5 years",
+    "eruption": "8–9 years",
+    "root_completed": "11 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A smaller, rounder companion to the central incisor, with more pronounced palatal relief and considerable natural variation.",
+    "summary_source_ids": [
+     "Grawish2017",
+     "fekonja-2022",
+     "magne-anterior",
+     "unmc-tooth-identification"
+    ],
+    "morphology": [
+     {
+      "title": "Facial silhouette",
+      "text": "Usually narrower and more rounded than the central incisor. Both incisal angles are softer, especially the distal corner; the distal contact lies more cervically than the mesial contact.",
+      "source_ids": [
+       "Grawish2017",
+       "magne-anterior"
+      ]
+     },
+     {
+      "title": "Palatal anatomy",
+      "text": "The cingulum and marginal ridges may be prominent around a deeper palatal fossa. A palatal pit or developmental groove may occur near the cingulum.",
+      "source_ids": [
+       "Grawish2017",
+       "unmc-tooth-identification",
+       "fekonja-2022",
+       "LozanoGonzalez2025"
+      ]
+     },
+     {
+      "title": "Variation",
+      "text": "Peg-shaped forms, small crowns and congenital absence occur. Dens invaginatus and a groove extending from the palatal crown onto the root can change the internal or periodontal anatomy.",
+      "source_ids": [
+       "fekonja-2022",
+       "Li2025_DensInvaginatus",
+       "LozanoGonzalez2025",
+       "magne-anterior"
+      ]
+     }
+    ],
+    "source_ids": [
+     "Grawish2017",
+     "Li2025_DensInvaginatus",
+     "LozanoGonzalez2025",
+     "fekonja-2022",
+     "magne-anterior",
+     "unmc-tooth-identification"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "The usual pattern is one root and one main canal. Developmental anomalies deserve separate evaluation because their spaces may not follow this pattern.",
+    "typical_canals": "Usually 1 main canal",
+    "configurations": [
+     {
+      "label": "Type I: one continuous main canal",
+      "percentage": ">97%",
+      "detail": "Pooled result for this maxillary anterior tooth class in the Asian-population review; normal-anatomy prevalence does not characterize teeth with dens invaginatus.",
+      "source_ids": [
+       "usha-2021"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "A palatal invagination or radicular groove should not be interpreted as a routine extra canal. The 3D teaching form does not depict every developmental anomaly."
+    ],
+    "source_ids": [
+     "usha-2021"
+    ]
+   }
+  },
+  {
+   "class_id": "maxillary-canine",
+   "type_key": "max_canine",
+   "development_ages": {
+    "first_calcification": "4–5 months",
+    "crown_completed": "6–7 years",
+    "eruption": "11–12 years",
+    "root_completed": "13–15 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A robust single-cusp tooth at the transition between the anterior and posterior segments, with a prominent labial ridge and strong palatal relief.",
+    "summary_source_ids": [
+     "unmc-tooth-identification",
+     "magne-anterior"
+    ],
+    "morphology": [
+     {
+      "title": "Cusp and crown",
+      "text": "The mesial cusp ridge is usually shorter than the distal ridge, placing the cusp tip slightly mesial to the crown center. The crown appears pentagonal from the facial aspect.",
+      "source_ids": [
+       "Wheeler9_MaxPM",
+       "magne-anterior"
+      ]
+     },
+     {
+      "title": "Facial ridge",
+      "text": "A strong central labial ridge extends cervically from the cusp. Mesial and distal developmental depressions separate this ridge from the adjacent facial lobes.",
+      "source_ids": [
+       "magne-anterior"
+      ]
+     },
+     {
+      "title": "Palatal relief",
+      "text": "A lingual ridge connects the cusp toward the cingulum and divides the palatal surface into shallow mesial and distal fossae. Marginal ridges and the cingulum are more robust than in incisors.",
+      "source_ids": [
+       "unmc-tooth-identification"
+      ]
+     }
+    ],
+    "source_ids": [
+     "Wheeler9_MaxPM",
+     "magne-anterior",
+     "unmc-tooth-identification"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "A single broad main canal is usual. The pulp space is commonly elongated labiolingually, and its shape changes along the long root.",
+    "typical_canals": "Usually 1 main canal",
+    "configurations": [
+     {
+      "label": "Type I: one continuous main canal",
+      "percentage": ">97%",
+      "detail": "Pooled result for maxillary canines in a systematic review of Asian adult populations. Rare canal divisions are still possible.",
+      "source_ids": [
+       "usha-2021"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "A long root does not imply a straight canal. Apical curvature and small branches are not captured by a simple canal-count label."
+    ],
+    "source_ids": [
+     "usha-2021"
+    ]
+   }
+  },
+  {
+   "class_id": "maxillary-first-premolar",
+   "type_key": "max_pm1",
+   "development_ages": {
+    "first_calcification": "1½–1¾ years",
+    "crown_completed": "5–6 years",
+    "eruption": "10–11 years",
+    "root_completed": "12–13 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "An angular two-cusp crown: a taller buccal cusp, a mesial marginal groove and a characteristic mesial crown-root concavity.",
+    "summary_source_ids": [
+     "unmc-tooth-identification",
+     "Wheeler9_MaxPM",
+     "Woelfel_MaxTypeTraits",
+     "Woelfel_MandTypeTraits",
+     "magne-posterior"
+    ],
+    "morphology": [
+     {
+      "title": "Cusp asymmetry",
+      "text": "The buccal cusp is usually taller and bulkier than the palatal cusp. Its mesial cusp ridge is often longer than its distal ridge, placing the buccal tip distally—a useful contrast with the canine.",
+      "source_ids": [
+       "Wheeler9_MaxPM",
+       "Woelfel_MaxTypeTraits",
+       "unmc-tooth-identification"
+      ]
+     },
+     {
+      "title": "Occlusal architecture",
+      "text": "The outline is broadly hexagonal and wider buccolingually than mesiodistally. A long central groove links mesial and distal fossae; opposing triangular ridges form a transverse ridge.",
+      "source_ids": [
+       "Woelfel_MaxTypeTraits",
+       "AnatOrofacial7_Premolars",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Mesial signature",
+      "text": "A developmental groove crosses the mesial marginal ridge. A mesial concavity continues toward the cervical region and root, an important feature when understanding proximal contour.",
+      "source_ids": [
+       "unmc-tooth-identification",
+       "Woelfel_MandTypeTraits",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Roots",
+      "text": "One-rooted and two-rooted forms are both common; a third root is uncommon. Two main canals can occur within either a single root or two roots.",
+      "source_ids": [
+       "ahmad-premolar-2016",
+       "Kfir2020",
+       "AhmedDummer_ToothRootCanal"
+      ]
+     }
+    ],
+    "source_ids": [
+     "AhmedDummer_ToothRootCanal",
+     "AnatOrofacial7_Premolars",
+     "Kfir2020",
+     "Wheeler9_MaxPM",
+     "Woelfel_MandTypeTraits",
+     "Woelfel_MaxTypeTraits",
+     "ahmad-premolar-2016",
+     "magne-posterior",
+     "unmc-tooth-identification"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "Two principal canals, buccal and palatal, are common. They may stay separate or merge. Root number alone does not establish canal number.",
+    "typical_canals": "Usually 2 main canals",
+    "configurations": [
+     {
+      "label": "Two root canals",
+      "percentage": "86.6%",
+      "detail": "Weighted average in the 2016 review (11,299 teeth across the reviewed anatomic material). Methods and populations varied.",
+      "source_ids": [
+       "ahmad-premolar-2016"
+      ]
+     },
+     {
+      "label": "Type IV: two separate canals, two exits",
+      "percentage": "64.8%",
+      "detail": "Configuration estimate from the same review. This overlaps the two-canal category above and must not be added to it.",
+      "source_ids": [
+       "ahmad-premolar-2016"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "One- and three-canal variants occur. An apparently single root must not be used to exclude a palatal canal."
+    ],
+    "source_ids": [
+     "ahmad-premolar-2016"
+    ]
+   }
+  },
+  {
+   "class_id": "maxillary-second-premolar",
+   "type_key": "max_pm2",
+   "development_ages": {
+    "first_calcification": "2–2¼ years",
+    "crown_completed": "6–7 years",
+    "eruption": "10–12 years",
+    "root_completed": "12–14 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A rounder, more balanced premolar with nearly equal cusp heights, a short central groove and more supplemental occlusal grooves.",
+    "summary_source_ids": [
+     "Woelfel_MaxTypeTraits",
+     "AnatOrofacial7_Premolars",
+     "unmc-tooth-identification"
+    ],
+    "morphology": [
+     {
+      "title": "Crown comparison",
+      "text": "The crown is less angular than the first premolar. Buccal and palatal cusp heights are more similar, and the buccal cusp tip is commonly shifted mesially.",
+      "source_ids": [
+       "Wheeler9_MaxPM",
+       "Woelfel_MaxTypeTraits",
+       "unmc-tooth-identification"
+      ]
+     },
+     {
+      "title": "Occlusal surface",
+      "text": "A rounded or oval outline surrounds a shorter central developmental groove. Numerous supplemental grooves can create a more textured occlusal appearance.",
+      "source_ids": [
+       "AnatOrofacial7_Premolars",
+       "Woelfel_MaxTypeTraits",
+       "unmc-tooth-identification"
+      ]
+     },
+     {
+      "title": "Mesial surface",
+      "text": "The pronounced mesial concavity and marginal groove of the first premolar are usually absent. Proximal contour is smoother.",
+      "source_ids": [
+       "Wheeler9_MaxPM",
+       "Woelfel_MandTypeTraits",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Root",
+      "text": "A single root is common, with variable proximal depressions. The external root may contain one canal or a canal system that divides, merges or has multiple exits.",
+      "source_ids": [
+       "Wheeler9_MaxPM",
+       "Woelfel_MandTypeTraits",
+       "kartal-1998",
+       "wolf-premolar-2020"
+      ]
+     }
+    ],
+    "source_ids": [
+     "AnatOrofacial7_Premolars",
+     "Wheeler9_MaxPM",
+     "Woelfel_MandTypeTraits",
+     "Woelfel_MaxTypeTraits",
+     "kartal-1998",
+     "magne-posterior",
+     "unmc-tooth-identification",
+     "wolf-premolar-2020"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "One- and two-canal patterns are both common. A single root may still contain two pathways, and canal number can change between the chamber and apex.",
+    "typical_canals": "Commonly 1 or 2 main canals",
+    "configurations": [
+     {
+      "label": "Type I: one continuous canal",
+      "percentage": "48.7%",
+      "detail": "48.66% as published in a dye-clearing study of 300 extracted maxillary second premolars; an example sample, not a global pooled estimate.",
+      "source_ids": [
+       "kartal-1998"
+      ]
+     },
+     {
+      "label": "Types II–VII: two-pathway configurations",
+      "percentage": "50.6%",
+      "detail": "50.64% as published in the same sample. These configurations can split or merge; this does not mean two separate canals and exits throughout.",
+      "source_ids": [
+       "kartal-1998"
+      ]
+     },
+     {
+      "label": "Type VIII: three canals",
+      "percentage": "0.7%",
+      "detail": "0.66% as published in the same sample. Rounding and the original reported values mean these figures need not sum exactly to 100%.",
+      "source_ids": [
+       "kartal-1998"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "Micro-CT of 116 Swiss-German specimens also found substantial branching and exit variation; a canal that appears single coronally may have multiple apical exits."
+    ],
+    "source_ids": [
+     "kartal-1998",
+     "wolf-premolar-2020"
+    ]
+   }
+  },
+  {
+   "class_id": "maxillary-first-molar",
+   "type_key": "max_m1",
+   "development_ages": {
+    "first_calcification": "At birth",
+    "crown_completed": "2½–3 years",
+    "eruption": "6–7 years",
+    "root_completed": "9–10 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A broad rhomboidal crown organized around a prominent mesiopalatal cusp and an oblique ridge, usually supported by three roots.",
+    "summary_source_ids": [
+     "DinhHarris2005",
+     "Wheeler9",
+     "unmc-tooth-identification",
+     "magne-posterior"
+    ],
+    "morphology": [
+     {
+      "title": "Cusp pattern",
+      "text": "Four main cusps are typical: mesiobuccal, distobuccal, mesiopalatal and distopalatal. The mesiopalatal cusp is especially substantial. A Carabelli trait may appear as a pit, groove, tubercle or accessory cusp on its palatal surface.",
+      "source_ids": [
+       "DinhHarris2005",
+       "Wheeler9",
+       "hunter-carabelli-2010",
+       "Harris2007",
+       "unmc-tooth-identification"
+      ]
+     },
+     {
+      "title": "Oblique ridge",
+      "text": "The ridge crosses from the mesiopalatal region to the distobuccal cusp, separating central and distal fossae. It is a defining landmark of maxillary molar anatomy.",
+      "source_ids": [
+       "unmc-tooth-identification",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Grooves and outline",
+      "text": "The crown is generally wider buccolingually than mesiodistally. Buccal and palatal developmental grooves separate the paired cusps; marginal ridges border the mesial and distal aspects.",
+      "source_ids": [
+       "Wheeler9",
+       "Kanazawa1988",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Roots",
+      "text": "Three roots are usual: mesiobuccal, distobuccal and palatal. The palatal root is prominent; the broad mesiobuccal root frequently contains more than one canal.",
+      "source_ids": [
+       "Wheeler9",
+       "Woelfel_maxi",
+       "martins-mb2-2020",
+       "Spagnuolo2012"
+      ]
+     }
+    ],
+    "source_ids": [
+     "DinhHarris2005",
+     "Harris2007",
+     "Kanazawa1988",
+     "Spagnuolo2012",
+     "Wheeler9",
+     "Woelfel_maxi",
+     "hunter-carabelli-2010",
+     "magne-posterior",
+     "martins-mb2-2020",
+     "unmc-tooth-identification"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "Three main root pathways are expected, with a second mesiobuccal canal (MB2) frequently adding complexity. MB1 and MB2 can merge or retain separate apical exits.",
+    "typical_canals": "Commonly 3 or 4 main canals",
+    "configurations": [
+     {
+      "label": "MB2 present in the mesiobuccal root",
+      "percentage": "69.6%",
+      "detail": "Pooled CBCT estimate: 95% CI 64.5–74.8%; 15,285 first molars in a 26-study review of first and second molars.",
+      "source_ids": [
+       "martins-mb2-2020"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "MB2 prevalence is not the percentage of teeth with exactly four canals. Additional pathways, merging canals and detection limits prevent that equivalence.",
+     "Geographic and individual variation in canal anatomy is substantial."
+    ],
+    "source_ids": [
+     "martins-mb2-2020"
+    ]
+   }
+  },
+  {
+   "class_id": "maxillary-second-molar",
+   "type_key": "max_m2",
+   "development_ages": {
+    "first_calcification": "2½–3 years",
+    "crown_completed": "7–8 years",
+    "eruption": "12–13 years",
+    "root_completed": "14–16 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A more compact maxillary molar, often with a reduced distopalatal cusp and less divergent roots than the first molar.",
+    "summary_source_ids": [
+     "BrandIsselhard7",
+     "Woelfel_maxi",
+     "DinhHarris2005",
+     "unmc-tooth-identification",
+     "HouTsai1997",
+     "IntechOpen67177"
+    ],
+    "morphology": [
+     {
+      "title": "Distal reduction",
+      "text": "The distal part of the crown is commonly reduced. A small or absent distopalatal cusp produces a more pronounced rhomboid or a three-cusp heart-shaped outline.",
+      "source_ids": [
+       "DinhHarris2005",
+       "BrandIsselhard7",
+       "Woelfel_maxi",
+       "HarrisDinh2006",
+       "unmc-tooth-identification"
+      ]
+     },
+     {
+      "title": "Ridges and grooves",
+      "text": "An oblique ridge remains a useful landmark but may be less prominent or crossed by a transverse groove. Supplemental grooves can be more numerous than on the first molar.",
+      "source_ids": [
+       "unmc-tooth-identification",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Cusp arrangement",
+      "text": "The mesiopalatal, mesiobuccal and distobuccal cusps form the main cusp triangle. A prominent Carabelli cusp is less characteristic than on the first molar.",
+      "source_ids": [
+       "HarrisDinh2006",
+       "DinhHarris2005",
+       "Woelfel_maxi"
+      ]
+     },
+     {
+      "title": "Roots",
+      "text": "Three roots remain common, but their separation is often reduced and fusion can occur. Fused roots do not necessarily contain a single canal.",
+      "source_ids": [
+       "Naseri2018",
+       "HouTsai1997",
+       "Marcano2019",
+       "Martins2016",
+       "Toplu2025",
+       "martins-mb2-2020"
+      ]
+     }
+    ],
+    "source_ids": [
+     "BrandIsselhard7",
+     "DinhHarris2005",
+     "HarrisDinh2006",
+     "HouTsai1997",
+     "IntechOpen67177",
+     "Marcano2019",
+     "Martins2016",
+     "Naseri2018",
+     "Toplu2025",
+     "Woelfel_maxi",
+     "magne-posterior",
+     "martins-mb2-2020",
+     "unmc-tooth-identification"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "Three main canals are a useful starting pattern, with MB2 an important common variation. Root fusion introduces additional possibilities.",
+    "typical_canals": "Commonly 3 or 4 main canals",
+    "configurations": [
+     {
+      "label": "MB2 present in the mesiobuccal root",
+      "percentage": "39.0%",
+      "detail": "Pooled CBCT estimate: 95% CI 31.1–46.9%; 8,641 second molars in the 26-study review.",
+      "source_ids": [
+       "martins-mb2-2020"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "This MB2 estimate must not be read as an exact four-canal frequency. Canal merging and root fusion require separate description."
+    ],
+    "source_ids": [
+     "martins-mb2-2020"
+    ]
+   }
+  },
+  {
+   "class_id": "maxillary-third-molar",
+   "type_key": "max_m3",
+   "development_ages": {
+    "first_calcification": "7–9 years",
+    "crown_completed": "12–16 years",
+    "eruption": "17–21 years",
+    "root_completed": "18–25 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A highly variable terminal molar, often with a compact heart-shaped crown, reduced distal cusps and convergent or fused roots.",
+    "summary_source_ids": [
+     "BrandIsselhard7",
+     "Hadziabdic2023",
+     "Xiang2026",
+     "alqudah-third-2023",
+     "zhang-third-2018"
+    ],
+    "morphology": [
+     {
+      "title": "Crown variation",
+      "text": "A three-cusp heart-shaped form is a useful teaching example, but four-cusp and irregular forms also occur. The distopalatal cusp may be small or absent.",
+      "source_ids": [
+       "BrandIsselhard7",
+       "Hadziabdic2023"
+      ]
+     },
+     {
+      "title": "Occlusal relief",
+      "text": "Supplemental grooves and irregular cusp development can make the surface complex. The primary cusp triangle may be easier to recognize than a uniform outline.",
+      "source_ids": [
+       "Woelfel_M3",
+       "BrandIsselhard7",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Root variation",
+      "text": "Root number, curvature, separation and fusion vary widely. A short fused root mass is possible, but it is not the only normal pattern.",
+      "source_ids": [
+       "alqudah-third-2023",
+       "zhang-third-2018",
+       "Xiang2026",
+       "BrandIsselhard7",
+       "Woelfel_maxi"
+      ]
+     },
+     {
+      "title": "Identification",
+      "text": "Its distal position and variability are more informative than one fixed measurement. Compare it with the second molar while allowing substantial individual differences.",
+      "source_ids": [
+       "BrandIsselhard7",
+       "Xiang2026",
+       "Hadziabdic2023"
+      ]
+     }
+    ],
+    "source_ids": [
+     "BrandIsselhard7",
+     "Hadziabdic2023",
+     "Woelfel_M3",
+     "Woelfel_maxi",
+     "Xiang2026",
+     "alqudah-third-2023",
+     "magne-posterior",
+     "zhang-third-2018"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "Canal anatomy is particularly variable. Root fusion can coexist with multiple canals, and a familiar three-root external form does not guarantee a three-canal interior.",
+    "typical_canals": "Variable; 1–5 canals reported in the cited sample",
+    "configurations": [
+     {
+      "label": "Three canals",
+      "percentage": "52.4%",
+      "detail": "North Jordan study: 592 extracted maxillary third molars examined by staining and clearing; reported in Results/Table 2.",
+      "source_ids": [
+       "alqudah-third-2023"
+      ]
+     },
+     {
+      "label": "Four canals",
+      "percentage": "28.2%",
+      "detail": "Same maxillary sample.",
+      "source_ids": [
+       "alqudah-third-2023"
+      ]
+     },
+     {
+      "label": "Two canals",
+      "percentage": "11.5%",
+      "detail": "Same sample; rounded from 11.48%.",
+      "source_ids": [
+       "alqudah-third-2023"
+      ]
+     },
+     {
+      "label": "One canal",
+      "percentage": "5.9%",
+      "detail": "Same sample; rounded from 5.91%.",
+      "source_ids": [
+       "alqudah-third-2023"
+      ]
+     },
+     {
+      "label": "Five canals",
+      "percentage": "2.0%",
+      "detail": "Same sample; rounded from 2.03%.",
+      "source_ids": [
+       "alqudah-third-2023"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "These are regional extracted-tooth data, not worldwide prevalence. A Chinese micro-CT study found markedly different root and canal-system patterns.",
+     "A single anatomical example cannot represent third-molar variation."
+    ],
+    "source_ids": [
+     "alqudah-third-2023",
+     "zhang-third-2018"
+    ]
+   }
+  },
+  {
+   "class_id": "mandibular-central-incisor",
+   "type_key": "man_central",
+   "development_ages": {
+    "first_calcification": "3–4 months",
+    "crown_completed": "4–5 years",
+    "eruption": "6–7 years",
+    "root_completed": "9 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "The smallest permanent crown: narrow, nearly symmetrical and comparatively smooth on its lingual surface.",
+    "summary_source_ids": [
+     "Wheeler9_MandIncisors",
+     "unmc-tooth-identification",
+     "Grawish2017"
+    ],
+    "morphology": [
+     {
+      "title": "Facial symmetry",
+      "text": "The mesial and distal crown halves are very similar. Both incisal angles are relatively sharp, and the contacts are close to the incisal edge.",
+      "source_ids": [
+       "unmc-tooth-identification",
+       "Grawish2017",
+       "Wheeler9_MandIncisors"
+      ]
+     },
+     {
+      "title": "Lingual form",
+      "text": "The cingulum and marginal ridges are subdued, framing a shallow lingual fossa. This restrained relief contrasts with maxillary incisors.",
+      "source_ids": [
+       "unmc-tooth-identification",
+       "Grawish2017"
+      ]
+     },
+     {
+      "title": "Incisal relationship",
+      "text": "The incisal edge is usually straight from above and lies lingual to the center of the root in proximal view. The crown is narrow mesiodistally.",
+      "source_ids": [
+       "unmc-tooth-identification",
+       "Wheeler9_MandIncisors"
+      ]
+     },
+     {
+      "title": "Root",
+      "text": "A single root is typical. It is flattened mesiodistally, wider labiolingually and may show longitudinal proximal depressions; this flattened form can hide a second canal.",
+      "source_ids": [
+       "Wheeler9_MandIncisors",
+       "Grawish2017",
+       "martins-anterior-2020",
+       "Krishnan2024"
+      ]
+     }
+    ],
+    "source_ids": [
+     "Grawish2017",
+     "Krishnan2024",
+     "Wheeler9_MandIncisors",
+     "martins-anterior-2020",
+     "unmc-tooth-identification"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "A single root is usual, but a second, commonly lingual, canal is not rare. Two pathways may merge before the apex.",
+    "typical_canals": "Usually 1; a second canal is important",
+    "configurations": [
+     {
+      "label": "Second canal detected",
+      "percentage": "20.4%",
+      "detail": "Pooled CBCT prevalence; 95% CI 15.0–25.7%. Central-incisor sample: 14,278 teeth within a 16-study review.",
+      "source_ids": [
+       "martins-anterior-2020"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "A second-canal estimate does not specify two separate apical exits. A narrow facial radiographic projection may superimpose labial and lingual pathways."
+    ],
+    "source_ids": [
+     "martins-anterior-2020"
+    ]
+   }
+  },
+  {
+   "class_id": "mandibular-lateral-incisor",
+   "type_key": "man_lateral",
+   "development_ages": {
+    "first_calcification": "3–4 months",
+    "crown_completed": "4–5 years",
+    "eruption": "7–8 years",
+    "root_completed": "10 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A slightly larger and less symmetrical lower incisor, distinguished by a distolingual twist of its incisal edge.",
+    "summary_source_ids": [
+     "unmc-tooth-identification",
+     "Grawish2017",
+     "Versiani2018_RootCanalAnatomy"
+    ],
+    "morphology": [
+     {
+      "title": "Incisal twist",
+      "text": "From the incisal aspect, the distal part of the edge turns lingually to follow the dental arch. The cingulum is commonly shifted distally.",
+      "source_ids": [
+       "unmc-tooth-identification",
+       "Grawish2017"
+      ]
+     },
+     {
+      "title": "Facial outline",
+      "text": "The crown is slightly broader than the central incisor. The distoincisal angle is more rounded, and the distal contact is more cervical than the mesial contact.",
+      "source_ids": [
+       "Grawish2017",
+       "Versiani2018_RootCanalAnatomy"
+      ]
+     },
+     {
+      "title": "Root",
+      "text": "One flattened root is typical, often with a more pronounced distal longitudinal depression. A single external root can contain two canal pathways.",
+      "source_ids": [
+       "Grawish2017",
+       "martins-anterior-2020",
+       "Krishnan2024"
+      ]
+     }
+    ],
+    "source_ids": [
+     "Grawish2017",
+     "Krishnan2024",
+     "Versiani2018_RootCanalAnatomy",
+     "martins-anterior-2020",
+     "unmc-tooth-identification"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "The main canal may divide into labial and lingual pathways, often with subsequent merging. Second canals are encountered more frequently than in the central incisor in the cited pooled data.",
+    "typical_canals": "Usually 1; a second canal is common",
+    "configurations": [
+     {
+      "label": "Second canal detected",
+      "percentage": "25.3%",
+      "detail": "Pooled CBCT prevalence; 95% CI 20.0–30.7%. Lateral-incisor sample: 14,433 teeth in the 16-study review.",
+      "source_ids": [
+       "martins-anterior-2020"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "Canal division can occur below a single coronal opening. Canal count at the chamber and at the apex may differ."
+    ],
+    "source_ids": [
+     "martins-anterior-2020"
+    ]
+   }
+  },
+  {
+   "class_id": "mandibular-canine",
+   "type_key": "man_canine",
+   "development_ages": {
+    "first_calcification": "4–5 months",
+    "crown_completed": "6–7 years",
+    "eruption": "9–10 years",
+    "root_completed": "12–14 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": null,
+    "summary_source_ids": [],
+    "morphology": [
+     {
+      "title": "Lingual anatomy",
+      "text": "A cingulum, marginal ridges and lingual ridge may be recognized, but their relief is more subdued than in the maxillary canine.",
+      "source_ids": [
+       "unmc-tooth-identification"
+      ]
+     }
+    ],
+    "source_ids": [
+     "unmc-tooth-identification"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "Most have one main canal. A second labial or lingual pathway, sometimes associated with root division, is a recognized variant.",
+    "typical_canals": "Usually 1 main canal",
+    "configurations": [
+     {
+      "label": "Second canal detected",
+      "percentage": "5.9%",
+      "detail": "Pooled CBCT prevalence; 95% CI 4.1–7.7%. Canine sample: 12,073 teeth within the 16-study review.",
+      "source_ids": [
+       "martins-anterior-2020"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "A second canal may exist within one root. A two-rooted canine is a separate anatomic finding, not a synonym for this prevalence estimate."
+    ],
+    "source_ids": [
+     "martins-anterior-2020"
+    ]
+   }
+  },
+  {
+   "class_id": "mandibular-first-premolar",
+   "type_key": "man_pm1",
+   "development_ages": {
+    "first_calcification": "1¾–2 years",
+    "crown_completed": "5–6 years",
+    "eruption": "10–12 years",
+    "root_completed": "12–13 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A canine-like premolar with a dominant buccal cusp, a small lingual cusp and a conspicuously sloping mesial marginal ridge.",
+    "summary_source_ids": [
+     "unmc-tooth-identification",
+     "Wheeler9_MandPM",
+     "Woelfel_MandTypeTraits"
+    ],
+    "morphology": [
+     {
+      "title": "Cusp balance",
+      "text": "The tall buccal cusp dominates the crown; the lingual cusp is much smaller and is commonly non-supporting in usual occlusion. The buccal cusp tip is close to the root axis.",
+      "source_ids": [
+       "Wheeler9_MandPM",
+       "Woelfel_MandTypeTraits",
+       "unmc-tooth-identification"
+      ]
+     },
+     {
+      "title": "Lingual inclination",
+      "text": "The crown tilts lingually over the root, producing a diamond-like occlusal outline. Much of the buccal surface is visible from above.",
+      "source_ids": [
+       "Woelfel_MandTypeTraits",
+       "Wheeler9_MandPM",
+       "unmc-tooth-identification",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Mesial signature",
+      "text": "The mesial marginal ridge slopes cervically toward the lingual. A mesiolingual developmental groove interrupts the ridge and distinguishes this tooth from the second premolar.",
+      "source_ids": [
+       "Woelfel_MandTypeTraits",
+       "yoo-premolars-2015"
+      ]
+     },
+     {
+      "title": "Occlusal relief",
+      "text": "A strong transverse ridge connects the buccal and lingual triangular ridges, with separate mesial and distal fossae. The distal fossa is commonly larger.",
+      "source_ids": [
+       "unmc-tooth-identification",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Root",
+      "text": "One root is usual, but deep longitudinal grooves, canal divisions and occasional extra roots occur. The crown’s inclination differs from the root’s direction.",
+      "source_ids": [
+       "cleghorn-first-2007",
+       "martins-premolar-2021",
+       "Boschetti2017",
+       "Woelfel_MandTypeTraits"
+      ]
+     }
+    ],
+    "source_ids": [
+     "Boschetti2017",
+     "Wheeler9_MandPM",
+     "Woelfel_MandTypeTraits",
+     "cleghorn-first-2007",
+     "magne-posterior",
+     "martins-premolar-2021",
+     "unmc-tooth-identification",
+     "yoo-premolars-2015"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "One canal is the most frequent pattern, but branching toward a lingual canal makes this a variable tooth. A single coronal opening does not exclude a lower division.",
+    "typical_canals": "Usually 1; 2 or more are a substantial minority",
+    "configurations": [
+     {
+      "label": "One canal",
+      "percentage": "75.8%",
+      "detail": "2007 literature-review summary; the included studies covered more than 6,700 teeth overall and used varied methods.",
+      "source_ids": [
+       "cleghorn-first-2007"
+      ]
+     },
+     {
+      "label": "Two or more canals",
+      "percentage": "24.2%",
+      "detail": "Same review; includes several branching patterns, not only two canals remaining separate throughout.",
+      "source_ids": [
+       "cleghorn-first-2007"
+      ]
+     },
+     {
+      "label": "Lingual canal detected on CBCT",
+      "percentage": "≈24%",
+      "detail": "Separate 23-country study, 6,900 first premolars. Results report 23.8%, conclusion 23.6%; rounded here to avoid unsupported precision.",
+      "source_ids": [
+       "martins-premolar-2021"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "The lingual-canal row is a different study and outcome; do not add it to the two canal-count rows. Root grooves and C-shaped sections can accompany complex anatomy."
+    ],
+    "source_ids": [
+     "cleghorn-first-2007",
+     "martins-premolar-2021"
+    ]
+   }
+  },
+  {
+   "class_id": "mandibular-second-premolar",
+   "type_key": "man_pm2",
+   "development_ages": {
+    "first_calcification": "2¼–2½ years",
+    "crown_completed": "6–7 years",
+    "eruption": "11–12 years",
+    "root_completed": "13–14 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A fuller occlusal table and better developed lingual cusp or cusps distinguish it from the first premolar.",
+    "summary_source_ids": [
+     "Wheeler9_MandPM",
+     "Woelfel_MandTypeTraits",
+     "unmc-tooth-identification"
+    ],
+    "morphology": [
+     {
+      "title": "Two-cusp form",
+      "text": "One buccal and one lingual cusp create a rounded outline. H- or U-like groove patterns are common teaching descriptions; cusp proportions vary.",
+      "source_ids": [
+       "Naeem2021",
+       "Mehta2025",
+       "yoo-premolars-2015"
+      ]
+     },
+     {
+      "title": "Three-cusp form",
+      "text": "A buccal cusp and two lingual cusps create a squarer outline. The mesiolingual cusp is usually larger than the distolingual cusp, and the principal grooves form a Y pattern.",
+      "source_ids": [
+       "Wheeler9_MandPM",
+       "Naeem2021",
+       "Woelfel_MandTypeTraits",
+       "Mehta2025",
+       "yoo-premolars-2015"
+      ]
+     },
+     {
+      "title": "Marginal ridges",
+      "text": "The mesial marginal ridge is more nearly horizontal than on the first premolar. The characteristic mesiolingual groove of the first premolar is absent in the usual form.",
+      "source_ids": [
+       "Woelfel_MandTypeTraits",
+       "yoo-premolars-2015"
+      ]
+     },
+     {
+      "title": "Root and inclination",
+      "text": "One root is common. The crown remains lingually inclined but the occlusal table is broader and the lingual portion more developed than in the first premolar.",
+      "source_ids": [
+       "cleghorn-second-2007",
+       "Naeem2021",
+       "Woelfel_MandTypeTraits",
+       "unmc-tooth-identification"
+      ]
+     }
+    ],
+    "source_ids": [
+     "Mehta2025",
+     "Naeem2021",
+     "Wheeler9_MandPM",
+     "Woelfel_MandTypeTraits",
+     "cleghorn-second-2007",
+     "unmc-tooth-identification",
+     "yoo-premolars-2015"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "A single main canal is common. Less frequent divisions, two canals and rare more complex systems remain possible, even under a three-cusp crown.",
+    "typical_canals": "Usually 1 main canal",
+    "configurations": [
+     {
+      "label": "One canal",
+      "percentage": "91.0%",
+      "detail": "2007 literature-review summary; reviewed studies covered more than 7,700 teeth overall with mixed methods.",
+      "source_ids": [
+       "cleghorn-second-2007"
+      ]
+     },
+     {
+      "label": "Lingual canal detected on CBCT",
+      "percentage": "5.3%",
+      "detail": "Separate multicenter CBCT study: 6,900 second premolars across 23 countries; country estimates ranged 1.0–15.3%.",
+      "source_ids": [
+       "martins-premolar-2021"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "These two estimates come from different evidence sets and must not be treated as complementary percentages. A three-cusp crown does not imply three root canals."
+    ],
+    "source_ids": [
+     "cleghorn-second-2007",
+     "martins-premolar-2021"
+    ]
+   }
+  },
+  {
+   "class_id": "mandibular-first-molar",
+   "type_key": "man_m1",
+   "development_ages": {
+    "first_calcification": "At birth",
+    "crown_completed": "2½–3 years",
+    "eruption": "6–7 years",
+    "root_completed": "9–10 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A broad five-cusp molar, usually with two roots and a complex mesial canal system.",
+    "summary_source_ids": [
+     "unmc-tooth-identification",
+     "WoelfelTypeTraitsM2",
+     "de-pablo-2010"
+    ],
+    "morphology": [
+     {
+      "title": "Five-cusp pattern",
+      "text": "The usual crown has mesiobuccal, distobuccal, distal, mesiolingual and distolingual cusps. The distal cusp is usually small, creating a pentagonal occlusal outline.",
+      "source_ids": [
+       "unmc-tooth-identification",
+       "WoelfelTypeTraitsM2",
+       "Woelfel_archtraits"
+      ]
+     },
+     {
+      "title": "Grooves and ridges",
+      "text": "Two buccal developmental grooves separate the three buccal/distal cusps; a lingual groove separates the lingual pair. Triangular ridges descend toward the central fossa.",
+      "source_ids": [
+       "WoelfelTypeTraitsM2",
+       "unmc-tooth-identification",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Crown inclination",
+      "text": "The crown is generally wider mesiodistally than buccolingually and tilts lingually over the roots. Lingual cusps tend to be sharper; buccal cusps are broader.",
+      "source_ids": [
+       "Wheeler9_ch12",
+       "unmc-tooth-identification",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Roots",
+      "text": "A broad mesial root and a distal root are usual. A separate additional distolingual root is a recognized population-dependent variant.",
+      "source_ids": [
+       "de-pablo-2010",
+       "WoelfelTypeTraitsM2"
+      ]
+     }
+    ],
+    "source_ids": [
+     "Wheeler9_ch12",
+     "WoelfelTypeTraitsM2",
+     "Woelfel_archtraits",
+     "de-pablo-2010",
+     "magne-posterior",
+     "unmc-tooth-identification"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "Two mesial canals and one distal canal form a common three-canal pattern. A second distal canal, an additional root or a middle mesial pathway can produce more complex anatomy.",
+    "typical_canals": "Commonly 3 or 4 main canals",
+    "configurations": [
+     {
+      "label": "Three canals",
+      "percentage": "61.3%",
+      "detail": "Summary in a 41-study systematic review covering 18,781 teeth overall; mixed populations and methods.",
+      "source_ids": [
+       "de-pablo-2010"
+      ]
+     },
+     {
+      "label": "Four canals",
+      "percentage": "35.7%",
+      "detail": "Reported in the same review. The fourth canal may be within an existing root or associated with an additional root.",
+      "source_ids": [
+       "de-pablo-2010"
+      ]
+     },
+     {
+      "label": "Five canals",
+      "percentage": "≈1%",
+      "detail": "Approximate value reported in the review. The selected rows are not an exhaustive distribution.",
+      "source_ids": [
+       "de-pablo-2010"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "Isthmuses and fins can connect canals, particularly in the mesial root. Canal-count summaries do not describe the full complexity of this three-dimensional network."
+    ],
+    "source_ids": [
+     "de-pablo-2010"
+    ]
+   }
+  },
+  {
+   "class_id": "mandibular-second-molar",
+   "type_key": "man_m2",
+   "development_ages": {
+    "first_calcification": "2½–3 years",
+    "crown_completed": "7–8 years",
+    "eruption": "11–13 years",
+    "root_completed": "14–15 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A more regular four-cusp molar with a rectangular outline and a characteristic cross-shaped developmental-groove pattern.",
+    "summary_source_ids": [
+     "unmc-tooth-identification",
+     "WoelfelTypeTraitsM2",
+     "Woelfel_archtraits"
+    ],
+    "morphology": [
+     {
+      "title": "Four-cusp pattern",
+      "text": "Mesiobuccal, distobuccal, mesiolingual and distolingual cusps are more similar in size than the five-cusp arrangement of the first molar. The separate distal fifth cusp is usually absent.",
+      "source_ids": [
+       "WoelfelTypeTraitsM2",
+       "Woelfel_archtraits",
+       "unmc-tooth-identification"
+      ]
+     },
+     {
+      "title": "Occlusal pattern",
+      "text": "Buccal and lingual grooves meet the central developmental groove to create the familiar cross. Supplemental grooves add detail around the triangular ridges.",
+      "source_ids": [
+       "WoelfelTypeTraitsM2",
+       "unmc-tooth-identification",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Crown outline",
+      "text": "The crown is usually rectangular with a rounder distal outline. Lingual crown inclination and a mesiobuccal cervical prominence remain useful identifying features.",
+      "source_ids": [
+       "WoelfelTypeTraitsM2",
+       "unmc-tooth-identification"
+      ]
+     },
+     {
+      "title": "Root pattern",
+      "text": "Mesial and distal roots are common and usually less divergent than in the first molar. Fusion and C-shaped root/canal forms are important alternatives.",
+      "source_ids": [
+       "WoelfelTypeTraitsM2",
+       "joshi-2022",
+       "martins-cshape-2019",
+       "fan-cshape-2004"
+      ]
+     }
+    ],
+    "source_ids": [
+     "WoelfelTypeTraitsM2",
+     "Woelfel_archtraits",
+     "fan-cshape-2004",
+     "joshi-2022",
+     "magne-posterior",
+     "martins-cshape-2019",
+     "unmc-tooth-identification"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "A common pattern is two mesial canals and one distal canal. Additional canals and fused C-shaped systems are significant alternatives; canal shape can change down the root.",
+    "typical_canals": "Often 3; fused and C-shaped patterns occur",
+    "configurations": [
+     {
+      "label": "Mesial root with two canals",
+      "percentage": "70.4%",
+      "detail": "Root-specific summary from nine studies covering 4,480 teeth within a 37-study review. This is not a whole-tooth three-canal percentage.",
+      "source_ids": [
+       "joshi-2022"
+      ]
+     },
+     {
+      "label": "Distal root with one canal",
+      "percentage": "77.0%",
+      "detail": "Root-specific canal-count result from the same review; the two root-specific rows are not additive.",
+      "source_ids": [
+       "joshi-2022"
+      ]
+     },
+     {
+      "label": "C-shaped canal system",
+      "percentage": "12.0%",
+      "detail": "Pooled CBCT estimate; 95% CI 10.3–13.7%. East Asian subgroup: 39.6% (36.0–43.1%), illustrating geographic heterogeneity.",
+      "source_ids": [
+       "martins-cshape-2019"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "A C-shaped system may form a continuous ribbon at one level and divide into separate canals at another. Its middle and apical cross sections cannot be predicted from the orifice shape alone.",
+     "Root-specific estimates and C-shaped prevalence describe different outcomes and must not be summed."
+    ],
+    "source_ids": [
+     "fan-cshape-2004",
+     "joshi-2022",
+     "martins-cshape-2019"
+    ]
+   }
+  },
+  {
+   "class_id": "mandibular-third-molar",
+   "type_key": "man_m3",
+   "development_ages": {
+    "first_calcification": "8–10 years",
+    "crown_completed": "12–16 years",
+    "eruption": "17–21 years",
+    "root_completed": "18–25 years",
+    "source_ids": [
+     "wheeler-chronology",
+     "ada-eruption-2012"
+    ]
+   },
+   "anatomy": {
+    "summary": "A variable terminal molar that may resemble either lower molar, with irregular cusps and roots that can be curved, close together or fused.",
+    "summary_source_ids": [
+     "Woelfel_M3",
+     "alqudah-third-2023",
+     "zhang-third-2018",
+     "Sidow2000_mand"
+    ],
+    "morphology": [
+     {
+      "title": "Crown form",
+      "text": "Four-, five- and additional-cusp forms occur. A rounded rectangular or irregular occlusal outline is more useful as a starting point than a fixed cusp template.",
+      "source_ids": [
+       "Woelfel_M3",
+       "Trinks2016",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Occlusal texture",
+      "text": "Supplemental grooves and small cusp variations are frequent. Major ridges and fossae should be identified before interpreting fine surface detail.",
+      "source_ids": [
+       "Woelfel_M3",
+       "magne-posterior"
+      ]
+     },
+     {
+      "title": "Roots",
+      "text": "Two roots are a common pattern, but one fused mass or additional roots also occur. Root curvature and fusion vary substantially between specimens.",
+      "source_ids": [
+       "Sidow2000_mand",
+       "alqudah-third-2023",
+       "zhang-third-2018",
+       "Woelfel_M3",
+       "Hadziabdic2023_mand"
+      ]
+     }
+    ],
+    "source_ids": [
+     "Hadziabdic2023_mand",
+     "Sidow2000_mand",
+     "Trinks2016",
+     "Woelfel_M3",
+     "alqudah-third-2023",
+     "magne-posterior",
+     "zhang-third-2018"
+    ]
+   },
+   "root_and_canals": {
+    "summary": "Two- and three-canal patterns are common in several samples, but one, four or more canals and C-shaped systems are reported. Root number is an unreliable shortcut.",
+    "typical_canals": "Variable; commonly 2 or 3 in cited samples",
+    "configurations": [
+     {
+      "label": "Three canals",
+      "percentage": "55.7%",
+      "detail": "North Jordan study: 639 extracted mandibular third molars examined by staining and clearing.",
+      "source_ids": [
+       "alqudah-third-2023"
+      ]
+     },
+     {
+      "label": "Two canals",
+      "percentage": "29.4%",
+      "detail": "Same mandibular sample; rounded from 29.42%.",
+      "source_ids": [
+       "alqudah-third-2023"
+      ]
+     },
+     {
+      "label": "Four canals",
+      "percentage": "13.6%",
+      "detail": "Same sample; rounded from 13.61%.",
+      "source_ids": [
+       "alqudah-third-2023"
+      ]
+     },
+     {
+      "label": "One canal",
+      "percentage": "1.1%",
+      "detail": "Same sample; rounded from 1.09%.",
+      "source_ids": [
+       "alqudah-third-2023"
+      ]
+     },
+     {
+      "label": "Five canals",
+      "percentage": "0.2%",
+      "detail": "Same sample; rounded from 0.15%.",
+      "source_ids": [
+       "alqudah-third-2023"
+      ]
+     }
+    ],
+    "cautions": [
+     "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+     "These regional extraction-sample percentages are not a global prediction. Chinese micro-CT data demonstrate different fusion and canal-system patterns.",
+     "One representative model does not cover the range of third-molar anatomy."
+    ],
+    "source_ids": [
+     "alqudah-third-2023",
+     "zhang-third-2018"
+    ]
+   }
+  }
+ ]
+}

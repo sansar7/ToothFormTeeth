@@ -1,0 +1,168 @@
+{
+ "name": "Mandibular right first molar",
+ "tooth_type": "Mandibular first molar",
+ "type_key": "man_m1",
+ "universal": 30,
+ "fdi": 46,
+ "palmer": "LR6",
+ "arch": "lower",
+ "side": "right",
+ "designed_as": "right tooth",
+ "mirror_of": null,
+ "mesial_axis": "-X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_30_display.glb",
+  "detail": "tooth_30_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 578160,
+   "dentin": 843580,
+   "pulp": 156888,
+   "surface": 836344
+  },
+  "display": {
+   "enamel": 144040,
+   "dentin": 210088,
+   "pulp": 38864,
+   "surface": 208264
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 7.545,
+  "root_length": 14.0,
+  "mesial_root_length": 14.0,
+  "distal_root_length": 13.036,
+  "overall_length": 21.545,
+  "crown_md": 11.018,
+  "crown_fl": 10.509,
+  "cervix_md": 8.977,
+  "cervix_fl": 8.901,
+  "cej_curve_mesial": 0.986,
+  "cej_curve_distal": 0.301
+ },
+ "volumes_mm3": {
+  "enamel": 266.39,
+  "dentin": 725.045,
+  "pulp": 41.297,
+  "tooth": 1032.731
+ },
+ "areas_mm2": {
+  "enamel_surface": 308.751,
+  "enamel_dentin_junction": 189.936,
+  "root_surface": 436.096,
+  "pulp_surface": 142.799
+ },
+ "form_designed": "Five cusps, two roots, three canals",
+ "form_chosen_where_teeth_vary": null,
+ "development_ages": {
+  "first_calcification": "At birth",
+  "crown_completed": "2½–3 years",
+  "eruption": "6–7 years",
+  "root_completed": "9–10 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A broad five-cusp molar, usually with two roots and a complex mesial canal system.",
+  "summary_source_ids": [
+   "unmc-tooth-identification",
+   "WoelfelTypeTraitsM2",
+   "de-pablo-2010"
+  ],
+  "morphology": [
+   {
+    "title": "Five-cusp pattern",
+    "text": "The usual crown has mesiobuccal, distobuccal, distal, mesiolingual and distolingual cusps. The distal cusp is usually small, creating a pentagonal occlusal outline.",
+    "source_ids": [
+     "unmc-tooth-identification",
+     "WoelfelTypeTraitsM2",
+     "Woelfel_archtraits"
+    ]
+   },
+   {
+    "title": "Grooves and ridges",
+    "text": "Two buccal developmental grooves separate the three buccal/distal cusps; a lingual groove separates the lingual pair. Triangular ridges descend toward the central fossa.",
+    "source_ids": [
+     "WoelfelTypeTraitsM2",
+     "unmc-tooth-identification",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Crown inclination",
+    "text": "The crown is generally wider mesiodistally than buccolingually and tilts lingually over the roots. Lingual cusps tend to be sharper; buccal cusps are broader.",
+    "source_ids": [
+     "Wheeler9_ch12",
+     "unmc-tooth-identification",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Roots",
+    "text": "A broad mesial root and a distal root are usual. A separate additional distolingual root is a recognized population-dependent variant.",
+    "source_ids": [
+     "de-pablo-2010",
+     "WoelfelTypeTraitsM2"
+    ]
+   }
+  ],
+  "source_ids": [
+   "Wheeler9_ch12",
+   "WoelfelTypeTraitsM2",
+   "Woelfel_archtraits",
+   "de-pablo-2010",
+   "magne-posterior",
+   "unmc-tooth-identification"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "Two mesial canals and one distal canal form a common three-canal pattern. A second distal canal, an additional root or a middle mesial pathway can produce more complex anatomy.",
+  "typical_canals": "Commonly 3 or 4 main canals",
+  "configurations": [
+   {
+    "label": "Three canals",
+    "percentage": "61.3%",
+    "detail": "Summary in a 41-study systematic review covering 18,781 teeth overall; mixed populations and methods.",
+    "source_ids": [
+     "de-pablo-2010"
+    ]
+   },
+   {
+    "label": "Four canals",
+    "percentage": "35.7%",
+    "detail": "Reported in the same review. The fourth canal may be within an existing root or associated with an additional root.",
+    "source_ids": [
+     "de-pablo-2010"
+    ]
+   },
+   {
+    "label": "Five canals",
+    "percentage": "≈1%",
+    "detail": "Approximate value reported in the review. The selected rows are not an exhaustive distribution.",
+    "source_ids": [
+     "de-pablo-2010"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "Isthmuses and fins can connect canals, particularly in the mesial root. Canal-count summaries do not describe the full complexity of this three-dimensional network."
+  ],
+  "source_ids": [
+   "de-pablo-2010"
+  ]
+ },
+ "design_record": "../../designs/man_m1/man_m1_design.json",
+ "plate": "../../designs/man_m1/man_m1_plate.png",
+ "comparison": "../../literature/comparison/man_m1.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

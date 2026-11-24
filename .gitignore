@@ -1,0 +1,15 @@
+# Generator builds, STL exports and Python caches
+build/
+stl/
+__pycache__/
+*.pyc
+
+# Release archives and the files they carry (published as release assets, not tracked)
+dist/
+release/
+*.zip
+teeth/*/tooth_*_detail.glb
+*.stl
+
+# System files
+.DS_Store

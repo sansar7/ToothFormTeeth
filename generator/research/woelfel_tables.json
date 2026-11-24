@@ -1,0 +1,723 @@
+{
+ "sources": {
+  "Woelfel_Incisors_Max": {
+   "citation": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 2, Table 2-5A: size of maxillary incisors (Woelfel's measurements).",
+   "link": "",
+   "how": "textbook table as reproduced in a secondary online copy, read (caption not seen)",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Woelfel_Incisors_Man": {
+   "citation": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 2, Table 2-5B: size of mandibular incisors (Woelfel's measurements).",
+   "link": "",
+   "how": "textbook table as reproduced in a secondary online copy, read (no caption; jaw inferred from its values)",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Woelfel_Canines": {
+   "citation": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 3, Table 3-4: size of canines (measured by Dr. Woelfel and his dental hygiene students, 1974-1979).",
+   "link": "",
+   "how": "textbook table as reproduced in a secondary online copy, read (caption and footnote read)",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Woelfel_Mandibular_Molars": {
+   "citation": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 5, Table 5-8: size of mandibular molars (Woelfel's measurements).",
+   "link": "",
+   "how": "textbook table as reproduced in a secondary online copy, read (caption and one footnote unreadable; jaw inferred from root names)",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Woelfel_Mandibular_Molar_Text": {
+   "citation": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 5, section 'Type traits that differentiate mandibular second from first molars'.",
+   "link": "",
+   "how": "textbook text as reproduced in a secondary online copy, read in part (free portion only)",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Woelfel_Maxillary_Incisor_Text": {
+   "citation": "Scheid RC, Weiss G. Woelfel's Dental Anatomy. Enhanced ed. Burlington (MA): Jones & Bartlett Learning (ISBN 9781284222913; year not recorded). Chapter 2, section 'Type traits that differentiate maxillary central from lateral incisors from all views'.",
+   "link": "",
+   "how": "textbook text as reproduced in a secondary online copy, read",
+   "read": true,
+   "kind": "textbook"
+  }
+ },
+ "teeth": {
+  "max_central": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 11.2,
+     "spread": "8.6-14.7",
+     "source": "Woelfel_Incisors_Max",
+     "note": "average and range, n=398 teeth; annotated 'longest incisor crown'"
+    },
+    {
+     "key": "root_length",
+     "value": 13.0,
+     "spread": "6.3-20.3",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=398"
+    },
+    {
+     "key": "overall_length",
+     "value": 23.6,
+     "spread": "16.5-32.6",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=398"
+    },
+    {
+     "key": "crown_to_root_ratio",
+     "value": 1.16,
+     "spread": null,
+     "source": "Woelfel_Incisors_Max",
+     "note": "table row 'Root-to-crown ratio' (root/crown), no range given"
+    },
+    {
+     "key": "crown_md",
+     "value": 8.6,
+     "spread": "7.1-10.5",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=398"
+    },
+    {
+     "key": "cervix_md",
+     "value": 6.4,
+     "spread": "5.0-8.0",
+     "source": "Woelfel_Incisors_Max",
+     "note": "'Root width (cervix)', n=398"
+    },
+    {
+     "key": "crown_fl",
+     "value": 7.1,
+     "spread": "6.0-8.5",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=398"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 6.4,
+     "spread": "5.1-7.8",
+     "source": "Woelfel_Incisors_Max",
+     "note": "'Faciolingual root (cervix)', n=398"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 2.8,
+     "spread": "1.4-4.8",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=398; annotated 'greatest CEJ curve'"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 2.3,
+     "spread": "0.7-4.0",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=398"
+    }
+   ],
+   "morphology": [
+    {
+     "fact": "The incisal ridge of the maxillary central incisor is thick faciolingually.",
+     "source": "Woelfel_Maxillary_Incisor_Text"
+    },
+    {
+     "fact": "The text says the maxillary central has the smallest root-to-crown ratio of any permanent tooth.",
+     "source": "Woelfel_Maxillary_Incisor_Text"
+    }
+   ]
+  },
+  "max_lateral": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 9.8,
+     "spread": "7.4-11.9",
+     "source": "Woelfel_Incisors_Max",
+     "note": "average and range, n=295 teeth"
+    },
+    {
+     "key": "root_length",
+     "value": 13.4,
+     "spread": "9.6-19.4",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=295"
+    },
+    {
+     "key": "overall_length",
+     "value": 22.5,
+     "spread": "17.7-28.9",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=295"
+    },
+    {
+     "key": "crown_to_root_ratio",
+     "value": 1.37,
+     "spread": null,
+     "source": "Woelfel_Incisors_Max",
+     "note": "table row 'Root-to-crown ratio' (root/crown), no range given"
+    },
+    {
+     "key": "crown_md",
+     "value": 6.6,
+     "spread": "5.0-9.0",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=295"
+    },
+    {
+     "key": "cervix_md",
+     "value": 4.7,
+     "spread": "3.4-6.4",
+     "source": "Woelfel_Incisors_Max",
+     "note": "'Root width (cervix)', n=295"
+    },
+    {
+     "key": "crown_fl",
+     "value": 6.2,
+     "spread": "5.3-7.3",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=295"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 5.8,
+     "spread": "4.5-7.0",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=295"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 2.5,
+     "spread": "1.3-4.0",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=295"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 1.9,
+     "spread": "0.8-3.7",
+     "source": "Woelfel_Incisors_Max",
+     "note": "n=295"
+    }
+   ],
+   "morphology": []
+  },
+  "man_central": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 8.8,
+     "spread": "6.3-11.6",
+     "source": "Woelfel_Incisors_Man",
+     "note": "average and range, n=226 teeth"
+    },
+    {
+     "key": "root_length",
+     "value": 12.6,
+     "spread": "7.7-17.9",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=226"
+    },
+    {
+     "key": "overall_length",
+     "value": 20.8,
+     "spread": "16.9-26.7",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=226"
+    },
+    {
+     "key": "crown_md",
+     "value": 5.3,
+     "spread": "4.4-6.7",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=226; annotated 'narrowest adult crown'"
+    },
+    {
+     "key": "cervix_md",
+     "value": 3.5,
+     "spread": "2.7-4.6",
+     "source": "Woelfel_Incisors_Man",
+     "note": "'Root width (cervix)', n=226"
+    },
+    {
+     "key": "crown_fl",
+     "value": 5.7,
+     "spread": "4.8-6.8",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=226"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 5.4,
+     "spread": "4.3-6.5",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=226"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 2.0,
+     "spread": "1.0-3.3",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=226"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 1.6,
+     "spread": "0.6-2.8",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=226"
+    }
+   ],
+   "morphology": []
+  },
+  "man_lateral": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 9.4,
+     "spread": "7.3-12.6",
+     "source": "Woelfel_Incisors_Man",
+     "note": "average and range, n=234 teeth"
+    },
+    {
+     "key": "root_length",
+     "value": 13.5,
+     "spread": "9.4-18.1",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=234"
+    },
+    {
+     "key": "overall_length",
+     "value": 22.1,
+     "spread": "18.5-26.6",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=234"
+    },
+    {
+     "key": "crown_md",
+     "value": 5.7,
+     "spread": "4.6-8.2",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=234"
+    },
+    {
+     "key": "cervix_md",
+     "value": 3.8,
+     "spread": "3.0-4.9",
+     "source": "Woelfel_Incisors_Man",
+     "note": "'Root width (cervix)', n=234"
+    },
+    {
+     "key": "crown_fl",
+     "value": 6.1,
+     "spread": "5.2-7.4",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=234"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 5.8,
+     "spread": "4.3-6.8",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=234"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 2.1,
+     "spread": "1.0-3.6",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=234"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 1.5,
+     "spread": "0.8-2.4",
+     "source": "Woelfel_Incisors_Man",
+     "note": "n=234"
+    }
+   ],
+   "morphology": []
+  },
+  "max_canine": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 10.6,
+     "spread": "8.2-13.6",
+     "source": "Woelfel_Canines",
+     "note": "average and range, n=321 teeth"
+    },
+    {
+     "key": "root_length",
+     "value": 16.5,
+     "spread": "10.8-28.5",
+     "source": "Woelfel_Canines",
+     "note": "n=321; annotated 'longest root in mouth'"
+    },
+    {
+     "key": "overall_length",
+     "value": 26.4,
+     "spread": "20.0-38.4",
+     "source": "Woelfel_Canines",
+     "note": "n=321; annotated 'longest tooth in mouth'"
+    },
+    {
+     "key": "crown_md",
+     "value": 7.6,
+     "spread": "6.3-9.5",
+     "source": "Woelfel_Canines",
+     "note": "n=321"
+    },
+    {
+     "key": "cervix_md",
+     "value": 5.6,
+     "spread": "3.6-7.3",
+     "source": "Woelfel_Canines",
+     "note": "'Root width (cervix)', n=321"
+    },
+    {
+     "key": "crown_fl",
+     "value": 8.1,
+     "spread": "6.7-10.7",
+     "source": "Woelfel_Canines",
+     "note": "n=321"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 7.6,
+     "spread": "6.1-10.4",
+     "source": "Woelfel_Canines",
+     "note": "n=321"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 2.1,
+     "spread": "0.3-4.0",
+     "source": "Woelfel_Canines",
+     "note": "'Mesial cervical curve', n=321"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 1.4,
+     "spread": "0.2-3.5",
+     "source": "Woelfel_Canines",
+     "note": "'Distal cervical curve', n=321"
+    }
+   ],
+   "morphology": []
+  },
+  "man_canine": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 11.0,
+     "spread": "6.8-16.4",
+     "source": "Woelfel_Canines",
+     "note": "average and range, n=316 teeth; a footnote credits Kraus and Ash with calling it the longest crown in the mouth"
+    },
+    {
+     "key": "root_length",
+     "value": 15.9,
+     "spread": "9.5-22.2",
+     "source": "Woelfel_Canines",
+     "note": "n=316"
+    },
+    {
+     "key": "overall_length",
+     "value": 25.9,
+     "spread": "16.1-34.5",
+     "source": "Woelfel_Canines",
+     "note": "n=316"
+    },
+    {
+     "key": "crown_md",
+     "value": 6.8,
+     "spread": "5.7-8.6",
+     "source": "Woelfel_Canines",
+     "note": "n=316"
+    },
+    {
+     "key": "cervix_md",
+     "value": 5.2,
+     "spread": "4.1-6.4",
+     "source": "Woelfel_Canines",
+     "note": "'Root width (cervix)', n=316"
+    },
+    {
+     "key": "crown_fl",
+     "value": 7.7,
+     "spread": "6.4-9.5",
+     "source": "Woelfel_Canines",
+     "note": "n=316"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 7.5,
+     "spread": "5.8-9.4",
+     "source": "Woelfel_Canines",
+     "note": "n=316"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 2.4,
+     "spread": "0.2-4.8",
+     "source": "Woelfel_Canines",
+     "note": "'Mesial cervical curve', n=316"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 1.6,
+     "spread": "0.2-3.5",
+     "source": "Woelfel_Canines",
+     "note": "'Distal cervical curve', n=316"
+    }
+   ],
+   "morphology": [
+    {
+     "fact": "The text notes that the mandibular canine crown is longer than the maxillary canine crown.",
+     "source": "Woelfel_Canines"
+    }
+   ]
+  },
+  "man_m1": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 7.7,
+     "spread": "6.1-9.6",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "average and range, n=281 teeth; carries footnote a (text not readable)"
+    },
+    {
+     "key": "mesial_root_length",
+     "value": 14.0,
+     "spread": "10.6-20.0",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=281; carries footnote a"
+    },
+    {
+     "key": "distal_root_length",
+     "value": 13.0,
+     "spread": "8.1-17.7",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=281"
+    },
+    {
+     "key": "overall_length",
+     "value": 20.9,
+     "spread": "17.0-27.7",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=281; carries footnote a"
+    },
+    {
+     "key": "crown_md",
+     "value": 11.4,
+     "spread": "9.8-14.5",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=281"
+    },
+    {
+     "key": "cervix_md",
+     "value": 9.2,
+     "spread": "7.7-12.4",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "'Root width (cervix)', n=281"
+    },
+    {
+     "key": "crown_fl",
+     "value": 10.2,
+     "spread": "8.9-13.7",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=281"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 9.0,
+     "spread": "7.3-11.6",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=281"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 0.5,
+     "spread": "0.0-1.6",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=281"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 0.2,
+     "spread": "0.0-1.2",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=281"
+    }
+   ],
+   "morphology": [
+    {
+     "fact": "Mandibular first and second molars: both roots are nearly twice as long as the crown.",
+     "source": "Woelfel_Mandibular_Molar_Text"
+    }
+   ]
+  },
+  "man_m2": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 7.7,
+     "spread": "6.1-9.8",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "average and range, n=296 teeth; carries footnote a (text not readable)"
+    },
+    {
+     "key": "mesial_root_length",
+     "value": 13.9,
+     "spread": "9.3-18.3",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=296; carries footnote a"
+    },
+    {
+     "key": "distal_root_length",
+     "value": 13.0,
+     "spread": "8.5-18.3",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=296"
+    },
+    {
+     "key": "overall_length",
+     "value": 20.6,
+     "spread": "15.0-25.5",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=296; carries footnote a"
+    },
+    {
+     "key": "crown_md",
+     "value": 10.8,
+     "spread": "9.6-13.0",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=296"
+    },
+    {
+     "key": "cervix_md",
+     "value": 9.1,
+     "spread": "7.4-10.6",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "'Root width (cervix)', n=296"
+    },
+    {
+     "key": "crown_fl",
+     "value": 9.9,
+     "spread": "7.6-11.8",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=296"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 8.8,
+     "spread": "7.1-10.9",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=296"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 0.5,
+     "spread": "0.0-1.4",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=296"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 0.2,
+     "spread": "0.0-1.2",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=296"
+    }
+   ],
+   "morphology": [
+    {
+     "fact": "Mandibular first and second molars: both roots are nearly twice as long as the crown.",
+     "source": "Woelfel_Mandibular_Molar_Text"
+    },
+    {
+     "fact": "A buccal groove pit was seen on a few of the second molars in the book's figure set.",
+     "source": "Woelfel_Mandibular_Molar_Text"
+    }
+   ]
+  },
+  "man_m3": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 7.5,
+     "spread": "6.1-9.2",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "average and range, n=262 teeth; carries footnote a (text not readable)"
+    },
+    {
+     "key": "mesial_root_length",
+     "value": 11.8,
+     "spread": "7.3-14.6",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=262; carries footnote a"
+    },
+    {
+     "key": "distal_root_length",
+     "value": 10.8,
+     "spread": "5.2-14.0",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=262"
+    },
+    {
+     "key": "overall_length",
+     "value": 18.2,
+     "spread": "14.8-22.0",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=262; carries footnote a"
+    },
+    {
+     "key": "crown_md",
+     "value": 11.3,
+     "spread": "8.5-14.2",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=262"
+    },
+    {
+     "key": "cervix_md",
+     "value": 9.2,
+     "spread": "6.4-10.7",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "'Root width (cervix)', n=262"
+    },
+    {
+     "key": "crown_fl",
+     "value": 10.1,
+     "spread": "8.2-13.2",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=262"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 8.9,
+     "spread": "7.0-11.5",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=262"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 0.4,
+     "spread": "0.0-1.4",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=262"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 0.2,
+     "spread": "0.0-1.0",
+     "source": "Woelfel_Mandibular_Molars",
+     "note": "n=262"
+    }
+   ],
+   "morphology": []
+  }
+ }
+}

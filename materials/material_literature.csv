@@ -1,0 +1,154 @@
+tissue,property,tooth,value,unit,published_spread,source,note
+enamel,mineral_content_wt,,95,wt%,,Lacruz2017,"mature enamel, approximate ('~95% mineral')"
+enamel,organic_content_wt,,1.5,wt%,1-2,Lacruz2017,mature enamel; stated as ~1-2%; value is midpoint
+enamel,water_content_wt,,3,wt%,2-4,Lacruz2017,mature enamel; stated as ~2-4%; value is midpoint
+enamel,mineral_content_wt,,95,wt%,,Elliott1998,'often quoted' value for permanent human enamel (hydroxyapatite)
+enamel,mineral_content_vol,,87,vol%,,Elliott1998,often-quoted value; assumes mineral density 3.15 g/cm3 (hydroxyapatite)
+enamel,mineral_content_vol,,93,vol%,,Elliott1998,approximate; recalculated with enamel-mineral density 2.99 g/cm3 instead of 3.15
+enamel,mineral_phase_density,,2.99,g/cm3,,Elliott1998,"density of enamel mineral (not whole tissue) suggested by Elliott 1997, used for wt%->vol% conversion"
+enamel,mass_density,,2.69,g/cm3,2.61-2.77,Gradl2016,"grating-based X-ray phase tomography, 53 keV, water-immersed; 27 VOIs from 2 human teeth; reported span 2.61+-0.04 to 2.77+-0.04; value is midpoint computed here"
+dentin,mass_density,,1.96,g/cm3,1.79-2.12,Gradl2016,"same method, 102 VOIs from 5 teeth; span 1.79+-0.02 to 2.12+-0.03 with 13-19% gradients over 1-2 mm; midpoint computed here"
+enamel,particle_density,,2.92,g/ml,2.84-3.00,Weidmann1967,"density-gradient columns, surface enamel particles 2.84-3.00 g/ml by tooth type/area, decreasing toward EDJ; midpoint; NOT verified from the paper"
+enamel,nanoindentation_hardness,,3.9,GPa,+-0.3,Habelitz2001,"AFM nanoindentation (<500 nm) of third-molar cusp enamel, parallel to rods"
+enamel,nanoindentation_hardness,,3.3,GPa,+-0.3,Habelitz2001,perpendicular to rods; lower in rod tail and inter-rod enamel
+enamel,nanoindentation_hardness,max_m2,6,GPa,>6,Cuy2002,"maxillary M2 axial section, at enamel surface: H > 6 GPa (lower bound)"
+enamel,nanoindentation_hardness,max_m2,3,GPa,<3,Cuy2002,at enamel-dentine junction: H < 3 GPa (upper bound)
+enamel,nanoindentation_hardness,,6.5,GPa,6-7,Braly2007,Berkovich 200 nm indents near occlusal surface of human molar; reported 6-7 GPa; midpoint
+enamel,nanoindentation_hardness,,6.4,GPa,,Braly2007,"maximum at cusp tip, as cited from Cuy et al."
+enamel,nanoindentation_hardness,,2.7,GPa,,Braly2007,"near the DEJ, as cited from Cuy et al."
+enamel,knoop_hardness,,271,kg/mm2,SD 39,tenBosch1995,"102 extracted incisors, labial facet near incisal edge, 500 g load"
+dentin,nanoindentation_hardness,,0.8,GPa,,Marshall2001,"AFM nanoindentation, hydrated intertubular dentin in the transparent zone of carious teeth (values near-constant from sound inner dentin into this zone)"
+enamel,youngs_modulus_nanoindentation,,87.5,GPa,+-2.2,Habelitz2001,"parallel to rods, third molars"
+enamel,youngs_modulus_nanoindentation,,72.2,GPa,+-4.5,Habelitz2001,perpendicular to rods
+enamel,youngs_modulus_nanoindentation,max_m2,115,GPa,>115,Cuy2002,at enamel surface E > 115 GPa (lower bound)
+enamel,youngs_modulus_nanoindentation,max_m2,70,GPa,<70,Cuy2002,at EDJ E < 70 GPa (upper bound)
+enamel,youngs_modulus_nanoindentation,,125,GPa,120-130,Braly2007,"near occlusal surface, measured 120-130 GPa; midpoint"
+enamel,youngs_modulus_nanoindentation,,120,GPa,,Braly2007,"cusp tip maximum, cited from Cuy et al."
+enamel,youngs_modulus_nanoindentation,,47,GPa,,Braly2007,"near DEJ, cited from Cuy et al."
+dentin,youngs_modulus_bulk,,22.5,GPa,20-25,Kinney2003,critical review: Young's modulus 20-25 GPa; midpoint
+dentin,shear_modulus,,8.5,GPa,7-10,Kinney2003,7-10 GPa; midpoint
+dentin,youngs_modulus_relaxed,,12,GPa,,Kinney2003,"reduced modulus at infinite relaxation time (viscoelastic), about 12 GPa"
+dentin,complex_modulus_intertubular,,19.6,GPa,,Ryou2011,"nanoDMA, hydrated coronal dentin; storage modulus 19.2 GPa"
+dentin,complex_modulus_peritubular,,31.1,GPa,,Ryou2011,"nanoDMA, hydrated; storage modulus 30.3 GPa"
+dentin,youngs_modulus_nanoindentation,,20.2,GPa,19.5-20.9,Poolthong2001,spherical indenters 1-20 um radius; 19.5-20.9 GPa; midpoint
+dentin,youngs_modulus_peritubular,,28.0,GPa,,Poolthong2001,1 um spherical indenter
+dentin,youngs_modulus_intertubular,,14.9,GPa,,Poolthong2001,1 um spherical indenter
+dentin,youngs_modulus_intertubular,,18.3,GPa,,Marshall2001,"hydrated, AFM nanoindentation, transparent zone of carious teeth"
+dentin,youngs_modulus_knoop,,8.7,GPa,,Meredith1996,"Knoop diagonal-recovery method, molars, near amelodentinal junction"
+dentin,youngs_modulus_knoop,,11.2,GPa,,Meredith1996,"same method, deeper from the amelodentinal junction"
+enamel,prism_diameter,,4.5,um,3-6,Braly2007,stated 3-6 um cross-sectional diameter; midpoint
+enamel,prism_periodicity,,5.4,um,,Zijp1995,from Fraunhofer diffraction of HeNe beam through 80-100 um enamel slabs
+dentin,tubule_density_near_pulp,,55000,per mm2,45000-65000,LoGiudice2015,"introduction citing literature: 45,000-65,000 near pulp; midpoint"
+dentin,tubule_density_outer,,17500,per mm2,15000-20000,LoGiudice2015,"introduction citing literature: 15,000-20,000 in outer dentin; midpoint"
+dentin,tubule_density_root_canal_coronal,,46798,per mm2,+-10644,LoGiudice2015,"FE-SEM of root canal wall, 30 premolars from 10-14 y patients, coronal third"
+dentin,tubule_density_root_canal_middle,,30940,per mm2,+-7651,LoGiudice2015,middle third
+dentin,tubule_density_root_canal_apical,,45192,per mm2,+-10888,LoGiudice2015,apical third
+dentin,tubule_diameter_root_canal_coronal,,4.32,um,,LoGiudice2015,"mean of 9 tubules per specimen, etched surface"
+dentin,tubule_diameter_root_canal_middle,,3.74,um,,LoGiudice2015,
+dentin,tubule_diameter_root_canal_apical,,1.73,um,,LoGiudice2015,
+dentin,tubule_diameter_dej,,1.7,um,,LoGiudice2015,introduction citing literature (ref 11); also 3-4 um near pulp
+dentin,tubule_density_ratio_pulp_to_dej,,3,ratio,>3,Fosse1992,human premolars: density rose 'more than three times' from DEJ to pulp; centre spacing halved (lower bound)
+whole_tooth,cie_l,max_central,82.6,,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects (Kosovo); b* not given in text"
+whole_tooth,cie_a,max_central,-1.5,,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects (Kosovo); b* not given in text"
+whole_tooth,cie_chroma,max_central,18.8,,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects (Kosovo); b* not given in text"
+whole_tooth,cie_hue_angle,max_central,95.1,deg,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects (Kosovo); b* not given in text"
+whole_tooth,cie_l,max_lateral,82.3,,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects (Kosovo); b* not given in text"
+whole_tooth,cie_a,max_lateral,-1.0,,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects (Kosovo); b* not given in text"
+whole_tooth,cie_chroma,max_lateral,19.5,,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects (Kosovo); b* not given in text"
+whole_tooth,cie_hue_angle,max_lateral,93.6,deg,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects (Kosovo); b* not given in text"
+whole_tooth,cie_l,max_canine,79.9,,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects"
+whole_tooth,cie_a,max_canine,0.48,,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects"
+whole_tooth,cie_b,max_canine,26.6,,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects"
+whole_tooth,cie_chroma,max_canine,26.7,,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects"
+whole_tooth,cie_hue_angle,max_canine,89.4,deg,,PustinaKrasniqi2017,"VITA Easyshade, middle third of labial surface, 255 subjects"
+whole_tooth,cie_b,,21.6,,,PustinaKrasniqi2017,intercanine-sector mean of all 6 maxillary anteriors; a* given as 0.67 in abstract but -0.67 in results
+whole_tooth,cie_l,max_central,85.3,,,PopCiutrila2015a,"Easyshade Advance 4.0, D65, middle third of facial surface of right tooth, 123 students aged 21-29 (Romania); SD L 3.3, a 0.7, b 11.4"
+whole_tooth,cie_a,max_central,-1.5,,,PopCiutrila2015a,"Easyshade Advance 4.0, D65, middle third of facial surface of right tooth, 123 students aged 21-29 (Romania); SD L 3.3, a 0.7, b 11.4"
+whole_tooth,cie_b,max_central,16.3,,,PopCiutrila2015a,"Easyshade Advance 4.0, D65, middle third of facial surface of right tooth, 123 students aged 21-29 (Romania); SD L 3.3, a 0.7, b 11.4"
+whole_tooth,cie_l,max_canine,81.7,,,PopCiutrila2015a,"Easyshade Advance 4.0, D65, middle third of facial surface of right tooth, 123 students aged 21-29 (Romania); SD L 3.8, a 1.6, b 5.6"
+whole_tooth,cie_a,max_canine,0.4,,,PopCiutrila2015a,"Easyshade Advance 4.0, D65, middle third of facial surface of right tooth, 123 students aged 21-29 (Romania); SD L 3.8, a 1.6, b 5.6"
+whole_tooth,cie_b,max_canine,24.4,,,PopCiutrila2015a,"Easyshade Advance 4.0, D65, middle third of facial surface of right tooth, 123 students aged 21-29 (Romania); SD L 3.8, a 1.6, b 5.6"
+whole_tooth,cie_l,max_m1,79.7,,,PopCiutrila2015a,"Easyshade Advance 4.0, D65, middle third of facial surface of right tooth, 123 students aged 21-29 (Romania); SD L 4.3, a 3.8, b 4.9"
+whole_tooth,cie_a,max_m1,0.9,,,PopCiutrila2015a,"Easyshade Advance 4.0, D65, middle third of facial surface of right tooth, 123 students aged 21-29 (Romania); SD L 4.3, a 3.8, b 4.9"
+whole_tooth,cie_b,max_m1,29.1,,,PopCiutrila2015a,"Easyshade Advance 4.0, D65, middle third of facial surface of right tooth, 123 students aged 21-29 (Romania); SD L 4.3, a 3.8, b 4.9"
+whole_tooth,cie_l,max_central,74.98,,,GomezPolo2015,"Easyshade Compact, middle third facial, D65; White Spanish adults 16-89 y, men n=671"
+whole_tooth,cie_a,max_central,0.59,,,GomezPolo2015,"Easyshade Compact, middle third facial, D65; White Spanish adults 16-89 y, men n=671"
+whole_tooth,cie_b,max_central,21.42,,,GomezPolo2015,"Easyshade Compact, middle third facial, D65; White Spanish adults 16-89 y, men n=671"
+whole_tooth,cie_chroma,max_central,21.53,,,GomezPolo2015,"Easyshade Compact, middle third facial, D65; White Spanish adults 16-89 y, men n=671"
+whole_tooth,cie_hue_angle,max_central,89.9,deg,,GomezPolo2015,"Easyshade Compact, middle third facial, D65; White Spanish adults 16-89 y, men n=671"
+whole_tooth,cie_l,max_central,77.51,,,GomezPolo2015,"Easyshade Compact, middle third facial, D65; White Spanish adults 16-89 y, women n=690"
+whole_tooth,cie_a,max_central,-0.32,,,GomezPolo2015,"Easyshade Compact, middle third facial, D65; White Spanish adults 16-89 y, women n=690"
+whole_tooth,cie_b,max_central,18.31,,,GomezPolo2015,"Easyshade Compact, middle third facial, D65; White Spanish adults 16-89 y, women n=690"
+whole_tooth,cie_chroma,max_central,18.37,,,GomezPolo2015,"Easyshade Compact, middle third facial, D65; White Spanish adults 16-89 y, women n=690"
+whole_tooth,cie_hue_angle,max_central,91.87,deg,,GomezPolo2015,"Easyshade Compact, middle third facial, D65; White Spanish adults 16-89 y, women n=690"
+whole_tooth,cie_l_change_per_year,max_central,-0.6,units/yr,,GomezPolo2015,average change with age (L* and h* decrease ~0.60/yr)
+whole_tooth,cie_chroma_change_per_year,max_central,0.6,units/yr,,GomezPolo2015,average increase with age
+whole_tooth,cie_b_change_per_year,max_central,0.56,units/yr,,GomezPolo2015,average increase with age
+whole_tooth,cie_a_change_per_year,max_central,0.26,units/yr,,GomezPolo2015,average increase with age
+whole_tooth,cie_l,max_central,74.64,,,GomezPolo2017,"centroid of 1361 maxillary central incisors (Easyshade Compact, middle third); C* 22.87, h* 88.85"
+whole_tooth,cie_l,,69.9,,SD 4.1,tenBosch1995,"102 extracted incisors (formalin, pumiced), 45/0 spectroradiometer, whole-tooth illumination"
+whole_tooth,cie_a,,1.22,,SD 1.4,tenBosch1995,same
+whole_tooth,cie_b,,17.9,,SD 2.9,tenBosch1995,same
+dentin,cie_l,,86.89,,,PopCiutrila2021,"1 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+dentin,cie_a,,-1.22,,,PopCiutrila2021,"1 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+dentin,cie_b,,7.57,,,PopCiutrila2021,"1 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+dentin,cie_l,,82.67,,,PopCiutrila2021,"2 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+dentin,cie_a,,-0.92,,,PopCiutrila2021,"2 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+dentin,cie_b,,12.78,,,PopCiutrila2021,"2 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+enamel,cie_l,,65.61,,,PopCiutrila2021,"1 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+enamel,cie_a,,-2.35,,,PopCiutrila2021,"1 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+enamel,cie_b,,6.46,,,PopCiutrila2021,"1 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+enamel,cie_l,,66.54,,,PopCiutrila2021,"2 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+enamel,cie_a,,-0.58,,,PopCiutrila2021,"2 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+enamel,cie_b,,12.08,,,PopCiutrila2021,"2 mm slices of extracted posterior teeth over BLACK background; PR-670 spectroradiometer, 45/0, D65, 2 deg observer"
+enamel,translucency_parameter_1mm,,18.7,TP,,Yu2009,"human enamel, 1 mm, 3 mm round aperture, plasticine backings; bigger aperture gives higher TP"
+dentin,translucency_parameter_1mm,,16.4,TP,,Yu2009,"human dentin, 1 mm, 3 mm aperture"
+dentin,translucency_parameter_1mm_large_aperture,,21.7,TP,,Lee2016_mand,"human dentin 1 mm, 3x8 mm aperture (TP38), from Yu 2009"
+enamel,translucency_parameter_slope,,-12.7,TP per mm,,Lee2016_mand,"TP3 = -12.7*t + 31.4 (r2 0.64), t 0.9-1.6 mm, from Yu 2009"
+enamel,translucency_parameter_intercept,,31.4,TP,,Lee2016_mand,intercept of the above fit
+dentin,translucency_parameter_slope,,-9.3,TP per mm,,Lee2016_mand,"TP3 = -9.3*t + 25.7 (r2 0.71), t 0.7-1.6 mm, from Yu 2009"
+dentin,translucency_parameter_intercept,,25.7,TP,,Lee2016_mand,intercept of the above fit
+whole_tooth,translucency_parameter_incisal,max_central,15,TP,,Lee2016_mand,about 15 at incisal site of in vivo central incisors (Hasegawa 2000)
+whole_tooth,translucency_parameter_cervical,max_central,5,TP,,Lee2016_mand,about 5 at cervical site (Hasegawa 2000)
+whole_tooth,light_transmission,,0.39,%,0.13-0.65,Lee2016_mand,"0.13-0.65% for maxillary incisors, decreasing incisal to cervical (Xiong 2008); midpoint"
+enamel,opalescence_parameter,,22.9,OP,+-1.9,LeeYu2007,"human enamel, reflectance vs transmittance difference in a* and b*; bovine 10.6-19.0 depending on instrument"
+enamel,anisotropy_g,,0.96,,,Fried1995,"HG component, 543/632/1053 nm, index-matched goniometry + Monte Carlo; combined with 30-60% isotropic phase function"
+enamel,isotropic_fraction,,0.45,fraction,0.30-0.60,Fried1995,30-60% isotropic component; midpoint
+dentin,anisotropy_g,,0.93,,,Fried1995,HG component with ~2% isotropic component
+dentin,isotropic_fraction,,0.02,fraction,,Fried1995,'very weak' ~2%
+enamel,anisotropy_g,,0.68,,,Zijp1995,"633 nm, 80-100 um slabs, scattering intensity functions"
+enamel,scattering_coefficient,,6.6,mm-1,,Zijp1995,"633 nm, collimated beam attenuation (differs from Fried 1995 range)"
+enamel,anisotropy_g,,0.68,,+-0.09,Vaarkamp1995,"633 nm HeNe, enamel bars; prism structure influence small"
+enamel,transmission_ratio_perp_to_parallel,,0.86,ratio,+-0.06,Vaarkamp1995,"transmitted intensity perpendicular vs parallel to approximal surface, 633 nm"
+dentin,transmission_ratio_perp_to_parallel,,2.88,ratio,+-0.43,Vaarkamp1995,strong anisotropy attributed to tubules
+whole_tooth,scattering_coefficient,,0.6,mm-1,SD 0.4,tenBosch1995,extracted incisors; both enamel (45/0) and enamel+dentin (0/0) scattering coefficients averaged 0.6
+enamel,autofluorescence_emission_peak,,480,nm,400-600,Lin2010,two-photon excitation 750 nm; broad 400-600 nm
+dentin,autofluorescence_emission_peak,,470,nm,400-600,Lin2010,two-photon excitation 750 nm; broad 400-600 nm
+dentin,fluorescence_lifetime_long,,2.8,ns,,Lin2010,"sound dentin, tau2 (62%); tau1 0.6 ns (38%)"
+enamel,fluorescence_lifetime_long,,2.4,ns,,Lin2010,"sound enamel, tau2 (46%); tau1 0.4 ns (54%)"
+whole_tooth,fluorescence_stokes_shift,,62.5,nm,50-75,Zhang2011,"broad peak shifted 50-75 nm from the laser excitation (405, 444, 532 nm) for dentin, enamel and whole teeth; midpoint"
+whole_tooth,fluorescence_emission_peak,,480,nm,,Zhang2011_peaks,at 405 nm excitation; NOT verified from paper
+whole_tooth,fluorescence_emission_peak,,579,nm,,Zhang2011_peaks,at 532 nm excitation; NOT verified from paper
+enamel,thermal_conductivity,,0.81,W/m/K,,Niu2016,calculated from measured diffusivity
+dentin,thermal_conductivity,,0.48,W/m/K,,Niu2016,
+enamel,thermal_diffusivity,,4.2e-07,m2/s,,Niu2016,
+dentin,thermal_diffusivity,,2.6e-07,m2/s,,Niu2016,
+whole_tooth,thermal_conductivity,,0.6,W/m/K,,Niu2016,"'about 0.6', citing Linsuwanont 2007 and Oskui 2013"
+enamel,thermal_conductivity,,0.81,W/m/K,,Soori2022,"laser flash at 30 degC; 1.20 at 40, 1.53 at 50 degC; NOT verified from paper"
+enamel,surface_roughness_ra,,0.48,um,0.466-0.491,Yildirim2021,"baseline buccal middle-third enamel after standardising with 800-1200 grit carbide papers (not native enamel); stylus profilometer, 0.8 mm cutoff; subgroup means 0.466-0.491; mean computed here"
+cementum,surface_roughness_ra,,4.6,um,3.62-5.35,Yildirim2021,untreated root surface 5 mm apical to CEJ (cementum/dentin not separated); subgroup means 3.62-5.35; mean computed here
+enamel,gloss_60deg,,80,GU,,OperDent2020_gloss,human tooth specimen POLISHED to 80+-0.9 GU as reference; not native enamel; NOT verified
+pulp,pulp_to_tooth_volume_ratio,,0.045,ratio,0.01-0.08,Gulsahi2017,"CBCT of single-rooted teeth (maxillary anteriors, canines, mandibular canine/premolars), 204 patients >15 y, range 0.01-0.08; midpoint"
+cementum,thickness_apical_third,,216.72,um,IQR 128.25-375.00,Birimisa2021,"median, ground sections, 57 teeth, ages 10-19/30-39/60-69 pooled"
+cementum,thickness_middle_third,,158.44,um,IQR 87.66-284.90,Birimisa2021,median
+cementum,thickness_cervical_third,,96.6,um,IQR 70.05-165.59,Birimisa2021,median
+cementum,thickness_acellular,,125,um,50-200,Yamamoto2016,"acellular extrinsic fibre cementum 50-200 um, increases with age; midpoint"
+cementum,thickness_cellular_incisor,,500,um,400-600,Yamamoto2016,"cellular mixed stratified cementum, middle-aged (Schroeder), incisors 400-600; midpoint"
+cementum,thickness_cellular_canine,,500,um,,Yamamoto2016,about 500 um (Schroeder)
+cementum,thickness_cellular_premolar,,650,um,300-1000,Yamamoto2016,300-1000 um (Schroeder); midpoint
+cementum,thickness_cellular_molar,,1100,um,700-1500,Yamamoto2016,700-1500 um (Schroeder); midpoint
+cementum,acellular_deposition_rate,max_pm1,2.9,um/yr,,Yamamoto2016,"about 2.9 um/year, citing Sequeira et al."
+cementum,acellular_deposition_rate,man_pm2,1.5,um/yr,,Yamamoto2016,"about 1.5 um/year, citing Sequeira et al."
+dentin,secondary_dentin_thickness_age_25_34,,257.8,um,,Gupta2014,"ground sections, root thirds pooled, n=27"
+dentin,secondary_dentin_thickness_age_35_44,,320.1,um,,Gupta2014,n=43
+dentin,secondary_dentin_thickness_age_45_54,,411.4,um,,Gupta2014,n=30; r=0.965 with age but ANOVA non-significant

@@ -1,0 +1,182 @@
+{
+ "name": "Mandibular right first premolar",
+ "tooth_type": "Mandibular first premolar",
+ "type_key": "man_pm1",
+ "universal": 28,
+ "fdi": 44,
+ "palmer": "LR4",
+ "arch": "lower",
+ "side": "right",
+ "designed_as": "right tooth",
+ "mirror_of": null,
+ "mesial_axis": "-X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_28_display.glb",
+  "detail": "tooth_28_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 320880,
+   "dentin": 402196,
+   "pulp": 67512,
+   "surface": 422872
+  },
+  "display": {
+   "enamel": 80336,
+   "dentin": 100668,
+   "pulp": 16720,
+   "surface": 105964
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 8.713,
+  "root_length": 14.271,
+  "overall_length": 22.984,
+  "crown_md": 7.009,
+  "crown_fl": 7.609,
+  "cervix_md": 4.938,
+  "cervix_fl": 6.829,
+  "cej_curve_mesial": 0.897,
+  "cej_curve_distal": 0.253
+ },
+ "volumes_mm3": {
+  "enamel": 123.518,
+  "dentin": 305.74,
+  "pulp": 18.508,
+  "tooth": 447.766
+ },
+ "areas_mm2": {
+  "enamel_surface": 174.993,
+  "enamel_dentin_junction": 102.971,
+  "root_surface": 199.951,
+  "pulp_surface": 62.387
+ },
+ "form_designed": "Tall buccal cusp, small lingual cusp, crown tilted lingually, mesiolingual groove, one canal",
+ "form_chosen_where_teeth_vary": {
+  "form": "One lingual cusp, one canal",
+  "why": "Textbook form; one canal in 63–94%"
+ },
+ "development_ages": {
+  "first_calcification": "1¾–2 years",
+  "crown_completed": "5–6 years",
+  "eruption": "10–12 years",
+  "root_completed": "12–13 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A canine-like premolar with a dominant buccal cusp, a small lingual cusp and a conspicuously sloping mesial marginal ridge.",
+  "summary_source_ids": [
+   "unmc-tooth-identification",
+   "Wheeler9_MandPM",
+   "Woelfel_MandTypeTraits"
+  ],
+  "morphology": [
+   {
+    "title": "Cusp balance",
+    "text": "The tall buccal cusp dominates the crown; the lingual cusp is much smaller and is commonly non-supporting in usual occlusion. The buccal cusp tip is close to the root axis.",
+    "source_ids": [
+     "Wheeler9_MandPM",
+     "Woelfel_MandTypeTraits",
+     "unmc-tooth-identification"
+    ]
+   },
+   {
+    "title": "Lingual inclination",
+    "text": "The crown tilts lingually over the root, producing a diamond-like occlusal outline. Much of the buccal surface is visible from above.",
+    "source_ids": [
+     "Woelfel_MandTypeTraits",
+     "Wheeler9_MandPM",
+     "unmc-tooth-identification",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Mesial signature",
+    "text": "The mesial marginal ridge slopes cervically toward the lingual. A mesiolingual developmental groove interrupts the ridge and distinguishes this tooth from the second premolar.",
+    "source_ids": [
+     "Woelfel_MandTypeTraits",
+     "yoo-premolars-2015"
+    ]
+   },
+   {
+    "title": "Occlusal relief",
+    "text": "A strong transverse ridge connects the buccal and lingual triangular ridges, with separate mesial and distal fossae. The distal fossa is commonly larger.",
+    "source_ids": [
+     "unmc-tooth-identification",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Root",
+    "text": "One root is usual, but deep longitudinal grooves, canal divisions and occasional extra roots occur. The crown’s inclination differs from the root’s direction.",
+    "source_ids": [
+     "cleghorn-first-2007",
+     "martins-premolar-2021",
+     "Boschetti2017",
+     "Woelfel_MandTypeTraits"
+    ]
+   }
+  ],
+  "source_ids": [
+   "Boschetti2017",
+   "Wheeler9_MandPM",
+   "Woelfel_MandTypeTraits",
+   "cleghorn-first-2007",
+   "magne-posterior",
+   "martins-premolar-2021",
+   "unmc-tooth-identification",
+   "yoo-premolars-2015"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "One canal is the most frequent pattern, but branching toward a lingual canal makes this a variable tooth. A single coronal opening does not exclude a lower division.",
+  "typical_canals": "Usually 1; 2 or more are a substantial minority",
+  "configurations": [
+   {
+    "label": "One canal",
+    "percentage": "75.8%",
+    "detail": "2007 literature-review summary; the included studies covered more than 6,700 teeth overall and used varied methods.",
+    "source_ids": [
+     "cleghorn-first-2007"
+    ]
+   },
+   {
+    "label": "Two or more canals",
+    "percentage": "24.2%",
+    "detail": "Same review; includes several branching patterns, not only two canals remaining separate throughout.",
+    "source_ids": [
+     "cleghorn-first-2007"
+    ]
+   },
+   {
+    "label": "Lingual canal detected on CBCT",
+    "percentage": "≈24%",
+    "detail": "Separate 23-country study, 6,900 first premolars. Results report 23.8%, conclusion 23.6%; rounded here to avoid unsupported precision.",
+    "source_ids": [
+     "martins-premolar-2021"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "The lingual-canal row is a different study and outcome; do not add it to the two canal-count rows. Root grooves and C-shaped sections can accompany complex anatomy."
+  ],
+  "source_ids": [
+   "cleghorn-first-2007",
+   "martins-premolar-2021"
+  ]
+ },
+ "design_record": "../../designs/man_pm1/man_pm1_design.json",
+ "plate": "../../designs/man_pm1/man_pm1_plate.png",
+ "comparison": "../../literature/comparison/man_pm1.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

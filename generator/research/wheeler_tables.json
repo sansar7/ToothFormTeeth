@@ -1,0 +1,377 @@
+{
+ "sources": {
+  "Wheeler_MaxIncisors": {
+   "citation": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. Chapter 6, The Permanent Maxillary Incisors; measurement tables for the central and lateral incisors (dimensions suggested for carving technique).",
+   "link": "",
+   "how": "textbook tables as reproduced in a secondary online copy, read (captions not seen; teeth identified by order and eruption age)",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Wheeler_ManIncisors": {
+   "citation": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. Chapter 7, The Permanent Mandibular Incisors; measurement tables for the central and lateral incisors (dimensions suggested for carving technique).",
+   "link": "",
+   "how": "textbook tables as reproduced in a secondary online copy, read (captions not seen; teeth identified by eruption age)",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Wheeler_Canines": {
+   "citation": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. Chapter 8, The Permanent Canines: Maxillary and Mandibular; Table 8-1, Maxillary Canine, and the mandibular canine table (dimensions suggested for carving technique).",
+   "link": "",
+   "how": "textbook tables as reproduced in a secondary online copy, read (mandibular table identified by order and eruption age)",
+   "read": true,
+   "kind": "textbook"
+  },
+  "Wheeler_ManMolars": {
+   "citation": "Nelson SJ, Ash MM Jr. Wheeler's Dental Anatomy, Physiology and Occlusion. 9th ed. St. Louis: Saunders Elsevier; 2010. Chapter 12, The Permanent Mandibular Molars; Table 12-1, Mandibular First Molar, and the second and third molar tables (dimensions suggested for carving technique).",
+   "link": "",
+   "how": "textbook tables as reproduced in a secondary online copy, read",
+   "read": true,
+   "kind": "textbook"
+  }
+ },
+ "teeth": {
+  "man_canine": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 11.0,
+     "spread": "",
+     "source": "Wheeler_Canines",
+     "note": "measurement table, cervicoincisal length of crown"
+    },
+    {
+     "key": "crown_md",
+     "value": 7.0,
+     "spread": "",
+     "source": "Wheeler_Canines",
+     "note": "measurement table"
+    },
+    {
+     "key": "cervix_md",
+     "value": 5.5,
+     "spread": "",
+     "source": "Wheeler_Canines",
+     "note": "measurement table"
+    },
+    {
+     "key": "crown_fl",
+     "value": 7.5,
+     "spread": "",
+     "source": "Wheeler_Canines",
+     "note": "measurement table, labiolingual"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 7.0,
+     "spread": "",
+     "source": "Wheeler_Canines",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 2.5,
+     "spread": "",
+     "source": "Wheeler_Canines",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 1.0,
+     "spread": "",
+     "source": "Wheeler_Canines",
+     "note": "measurement table"
+    }
+   ],
+   "morphology": []
+  },
+  "max_canine": {
+   "dimensions": [],
+   "morphology": []
+  },
+  "man_m1": {
+   "dimensions": [],
+   "morphology": []
+  },
+  "man_m2": {
+   "dimensions": [
+    {
+     "key": "crown_md",
+     "value": 10.5,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table"
+    },
+    {
+     "key": "cervix_md",
+     "value": 8.0,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table"
+    },
+    {
+     "key": "crown_fl",
+     "value": 10.0,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table, buccolingual"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 9.0,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 1.0,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 0.0,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table"
+    }
+   ],
+   "morphology": []
+  },
+  "man_m3": {
+   "dimensions": [
+    {
+     "key": "crown_md",
+     "value": 10.0,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table"
+    },
+    {
+     "key": "cervix_md",
+     "value": 7.5,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table"
+    },
+    {
+     "key": "crown_fl",
+     "value": 9.5,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table, buccolingual"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 9.0,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 1.0,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 0.0,
+     "spread": "",
+     "source": "Wheeler_ManMolars",
+     "note": "measurement table"
+    }
+   ],
+   "morphology": []
+  },
+  "man_central": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 9.5,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "root_length",
+     "value": 12.5,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "crown_md",
+     "value": 5.0,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cervix_md",
+     "value": 3.5,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "crown_fl",
+     "value": 6.0,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 5.3,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 3.0,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 2.0,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    }
+   ],
+   "morphology": []
+  },
+  "man_lateral": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 9.5,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "root_length",
+     "value": 14.0,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "crown_md",
+     "value": 5.5,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cervix_md",
+     "value": 4.0,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "crown_fl",
+     "value": 6.5,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 5.8,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 3.0,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 2.0,
+     "spread": "",
+     "source": "Wheeler_ManIncisors",
+     "note": "measurement table"
+    }
+   ],
+   "morphology": []
+  },
+  "max_central": {
+   "dimensions": [],
+   "morphology": []
+  },
+  "max_lateral": {
+   "dimensions": [
+    {
+     "key": "crown_length",
+     "value": 9.0,
+     "spread": "",
+     "source": "Wheeler_MaxIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "root_length",
+     "value": 13.0,
+     "spread": "",
+     "source": "Wheeler_MaxIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "crown_md",
+     "value": 6.5,
+     "spread": "",
+     "source": "Wheeler_MaxIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cervix_md",
+     "value": 5.0,
+     "spread": "",
+     "source": "Wheeler_MaxIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "crown_fl",
+     "value": 6.0,
+     "spread": "",
+     "source": "Wheeler_MaxIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cervix_fl",
+     "value": 5.0,
+     "spread": "",
+     "source": "Wheeler_MaxIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_mesial",
+     "value": 3.0,
+     "spread": "",
+     "source": "Wheeler_MaxIncisors",
+     "note": "measurement table"
+    },
+    {
+     "key": "cej_curve_distal",
+     "value": 2.0,
+     "spread": "",
+     "source": "Wheeler_MaxIncisors",
+     "note": "measurement table"
+    }
+   ],
+   "morphology": []
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "name": "Maxillary left second molar",
+ "tooth_type": "Maxillary second molar",
+ "type_key": "max_m2",
+ "universal": 15,
+ "fdi": 27,
+ "palmer": "UL7",
+ "arch": "upper",
+ "side": "left",
+ "designed_as": "mirror image of the right tooth of the same type (#2)",
+ "mirror_of": 2,
+ "mesial_axis": "-X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_15_display.glb",
+  "detail": "tooth_15_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 508240,
+   "dentin": 745924,
+   "pulp": 128504,
+   "surface": 752184
+  },
+  "display": {
+   "enamel": 126776,
+   "dentin": 186580,
+   "pulp": 32184,
+   "surface": 187840
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 7.275,
+  "root_length": 12.806,
+  "mb_root_length": 11.854,
+  "db_root_length": 11.582,
+  "palatal_root_length": 12.806,
+  "overall_length": 20.081,
+  "crown_md": 9.454,
+  "crown_fl": 11.248,
+  "cervix_md": 7.343,
+  "cervix_fl": 10.326,
+  "cej_curve_mesial": 0.813,
+  "cej_curve_distal": 0.177
+ },
+ "volumes_mm3": {
+  "enamel": 244.991,
+  "dentin": 668.675,
+  "pulp": 35.587,
+  "tooth": 949.254
+ },
+ "areas_mm2": {
+  "enamel_surface": 278.14,
+  "enamel_dentin_junction": 166.319,
+  "root_surface": 392.634,
+  "pulp_surface": 115.326
+ },
+ "form_designed": "Smaller distolingual cusp, no Carabelli cusp, roots closer together and inclined distally, three canals",
+ "form_chosen_where_teeth_vary": {
+  "form": "Four cusps, three separate roots, three canals",
+  "why": "Second mesiobuccal canal in the minority (23–39% in most samples)"
+ },
+ "development_ages": {
+  "first_calcification": "2½–3 years",
+  "crown_completed": "7–8 years",
+  "eruption": "12–13 years",
+  "root_completed": "14–16 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A more compact maxillary molar, often with a reduced distopalatal cusp and less divergent roots than the first molar.",
+  "summary_source_ids": [
+   "BrandIsselhard7",
+   "Woelfel_maxi",
+   "DinhHarris2005",
+   "unmc-tooth-identification",
+   "HouTsai1997",
+   "IntechOpen67177"
+  ],
+  "morphology": [
+   {
+    "title": "Distal reduction",
+    "text": "The distal part of the crown is commonly reduced. A small or absent distopalatal cusp produces a more pronounced rhomboid or a three-cusp heart-shaped outline.",
+    "source_ids": [
+     "DinhHarris2005",
+     "BrandIsselhard7",
+     "Woelfel_maxi",
+     "HarrisDinh2006",
+     "unmc-tooth-identification"
+    ]
+   },
+   {
+    "title": "Ridges and grooves",
+    "text": "An oblique ridge remains a useful landmark but may be less prominent or crossed by a transverse groove. Supplemental grooves can be more numerous than on the first molar.",
+    "source_ids": [
+     "unmc-tooth-identification",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Cusp arrangement",
+    "text": "The mesiopalatal, mesiobuccal and distobuccal cusps form the main cusp triangle. A prominent Carabelli cusp is less characteristic than on the first molar.",
+    "source_ids": [
+     "HarrisDinh2006",
+     "DinhHarris2005",
+     "Woelfel_maxi"
+    ]
+   },
+   {
+    "title": "Roots",
+    "text": "Three roots remain common, but their separation is often reduced and fusion can occur. Fused roots do not necessarily contain a single canal.",
+    "source_ids": [
+     "Naseri2018",
+     "HouTsai1997",
+     "Marcano2019",
+     "Martins2016",
+     "Toplu2025",
+     "martins-mb2-2020"
+    ]
+   }
+  ],
+  "source_ids": [
+   "BrandIsselhard7",
+   "DinhHarris2005",
+   "HarrisDinh2006",
+   "HouTsai1997",
+   "IntechOpen67177",
+   "Marcano2019",
+   "Martins2016",
+   "Naseri2018",
+   "Toplu2025",
+   "Woelfel_maxi",
+   "magne-posterior",
+   "martins-mb2-2020",
+   "unmc-tooth-identification"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "Three main canals are a useful starting pattern, with MB2 an important common variation. Root fusion introduces additional possibilities.",
+  "typical_canals": "Commonly 3 or 4 main canals",
+  "configurations": [
+   {
+    "label": "MB2 present in the mesiobuccal root",
+    "percentage": "39.0%",
+    "detail": "Pooled CBCT estimate: 95% CI 31.1–46.9%; 8,641 second molars in the 26-study review.",
+    "source_ids": [
+     "martins-mb2-2020"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "This MB2 estimate must not be read as an exact four-canal frequency. Canal merging and root fusion require separate description."
+  ],
+  "source_ids": [
+   "martins-mb2-2020"
+  ]
+ },
+ "design_record": "../../designs/max_m2/max_m2_design.json",
+ "plate": "../../designs/max_m2/max_m2_plate.png",
+ "comparison": "../../literature/comparison/max_m2.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

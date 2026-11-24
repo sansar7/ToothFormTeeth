@@ -1,0 +1,165 @@
+{
+ "name": "Maxillary left first molar",
+ "tooth_type": "Maxillary first molar",
+ "type_key": "max_m1",
+ "universal": 14,
+ "fdi": 26,
+ "palmer": "UL6",
+ "arch": "upper",
+ "side": "left",
+ "designed_as": "mirror image of the right tooth of the same type (#3)",
+ "mirror_of": 3,
+ "mesial_axis": "-X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_14_display.glb",
+  "detail": "tooth_14_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 577340,
+   "dentin": 846052,
+   "pulp": 145004,
+   "surface": 833696
+  },
+  "display": {
+   "enamel": 143660,
+   "dentin": 210640,
+   "pulp": 35656,
+   "surface": 208140
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 7.488,
+  "root_length": 13.36,
+  "mb_root_length": 12.401,
+  "db_root_length": 12.073,
+  "palatal_root_length": 13.36,
+  "overall_length": 20.849,
+  "crown_md": 10.203,
+  "crown_fl": 11.258,
+  "cervix_md": 7.949,
+  "cervix_fl": 10.365,
+  "cej_curve_mesial": 0.786,
+  "cej_curve_distal": 0.175
+ },
+ "volumes_mm3": {
+  "enamel": 253.138,
+  "dentin": 785.624,
+  "pulp": 39.62,
+  "tooth": 1078.383
+ },
+ "areas_mm2": {
+  "enamel_surface": 305.78,
+  "enamel_dentin_junction": 198.332,
+  "root_surface": 432.743,
+  "pulp_surface": 129.929
+ },
+ "form_designed": "Rhomboid crown, four cusps and a cusp of Carabelli, oblique ridge, three roots, four canals (the second mesiobuccal canal joins the first)",
+ "form_chosen_where_teeth_vary": {
+  "form": "Cusp of Carabelli present; four canals, the second mesiobuccal canal joining the first",
+  "why": "Carabelli trait in 47–71%; second mesiobuccal canal in about 70–76%"
+ },
+ "development_ages": {
+  "first_calcification": "At birth",
+  "crown_completed": "2½–3 years",
+  "eruption": "6–7 years",
+  "root_completed": "9–10 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A broad rhomboidal crown organized around a prominent mesiopalatal cusp and an oblique ridge, usually supported by three roots.",
+  "summary_source_ids": [
+   "DinhHarris2005",
+   "Wheeler9",
+   "unmc-tooth-identification",
+   "magne-posterior"
+  ],
+  "morphology": [
+   {
+    "title": "Cusp pattern",
+    "text": "Four main cusps are typical: mesiobuccal, distobuccal, mesiopalatal and distopalatal. The mesiopalatal cusp is especially substantial. A Carabelli trait may appear as a pit, groove, tubercle or accessory cusp on its palatal surface.",
+    "source_ids": [
+     "DinhHarris2005",
+     "Wheeler9",
+     "hunter-carabelli-2010",
+     "Harris2007",
+     "unmc-tooth-identification"
+    ]
+   },
+   {
+    "title": "Oblique ridge",
+    "text": "The ridge crosses from the mesiopalatal region to the distobuccal cusp, separating central and distal fossae. It is a defining landmark of maxillary molar anatomy.",
+    "source_ids": [
+     "unmc-tooth-identification",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Grooves and outline",
+    "text": "The crown is generally wider buccolingually than mesiodistally. Buccal and palatal developmental grooves separate the paired cusps; marginal ridges border the mesial and distal aspects.",
+    "source_ids": [
+     "Wheeler9",
+     "Kanazawa1988",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Roots",
+    "text": "Three roots are usual: mesiobuccal, distobuccal and palatal. The palatal root is prominent; the broad mesiobuccal root frequently contains more than one canal.",
+    "source_ids": [
+     "Wheeler9",
+     "Woelfel_maxi",
+     "martins-mb2-2020",
+     "Spagnuolo2012"
+    ]
+   }
+  ],
+  "source_ids": [
+   "DinhHarris2005",
+   "Harris2007",
+   "Kanazawa1988",
+   "Spagnuolo2012",
+   "Wheeler9",
+   "Woelfel_maxi",
+   "hunter-carabelli-2010",
+   "magne-posterior",
+   "martins-mb2-2020",
+   "unmc-tooth-identification"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "Three main root pathways are expected, with a second mesiobuccal canal (MB2) frequently adding complexity. MB1 and MB2 can merge or retain separate apical exits.",
+  "typical_canals": "Commonly 3 or 4 main canals",
+  "configurations": [
+   {
+    "label": "MB2 present in the mesiobuccal root",
+    "percentage": "69.6%",
+    "detail": "Pooled CBCT estimate: 95% CI 64.5–74.8%; 15,285 first molars in a 26-study review of first and second molars.",
+    "source_ids": [
+     "martins-mb2-2020"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "MB2 prevalence is not the percentage of teeth with exactly four canals. Additional pathways, merging canals and detection limits prevent that equivalence.",
+   "Geographic and individual variation in canal anatomy is substantial."
+  ],
+  "source_ids": [
+   "martins-mb2-2020"
+  ]
+ },
+ "design_record": "../../designs/max_m1/max_m1_design.json",
+ "plate": "../../designs/max_m1/max_m1_plate.png",
+ "comparison": "../../literature/comparison/max_m1.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

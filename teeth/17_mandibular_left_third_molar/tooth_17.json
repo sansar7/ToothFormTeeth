@@ -1,0 +1,182 @@
+{
+ "name": "Mandibular left third molar",
+ "tooth_type": "Mandibular third molar",
+ "type_key": "man_m3",
+ "universal": 17,
+ "fdi": 38,
+ "palmer": "LL8",
+ "arch": "lower",
+ "side": "left",
+ "designed_as": "mirror image of the right tooth of the same type (#32)",
+ "mirror_of": 32,
+ "mesial_axis": "+X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_17_display.glb",
+  "detail": "tooth_17_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 515464,
+   "dentin": 632932,
+   "pulp": 118300,
+   "surface": 638640
+  },
+  "display": {
+   "enamel": 128604,
+   "dentin": 158144,
+   "pulp": 29412,
+   "surface": 159396
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 7.254,
+  "root_length": 11.453,
+  "overall_length": 18.706,
+  "crown_md": 10.633,
+  "crown_fl": 9.832,
+  "cervix_md": 8.585,
+  "cervix_fl": 8.874,
+  "cej_curve_mesial": 0.628,
+  "cej_curve_distal": 0.118
+ },
+ "volumes_mm3": {
+  "enamel": 221.436,
+  "dentin": 700.132,
+  "pulp": 33.813,
+  "tooth": 955.381
+ },
+ "areas_mm2": {
+  "enamel_surface": 272.892,
+  "enamel_dentin_junction": 171.612,
+  "root_surface": 285.105,
+  "pulp_surface": 109.166
+ },
+ "form_designed": "Rounded four-cusp crown with a wrinkled table, roots fused and curved distally, two canals",
+ "form_chosen_where_teeth_vary": {
+  "form": "Crown like a smaller second molar with four cusps; roots fused into one tapering body, two canals",
+  "why": "Textbook description. Third molars vary more than any other tooth: fused roots were found in 31–37% of the samples read, and five cusps are about as common as four on the lower third molar in some samples"
+ },
+ "development_ages": {
+  "first_calcification": "8–10 years",
+  "crown_completed": "12–16 years",
+  "eruption": "17–21 years",
+  "root_completed": "18–25 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": "A variable terminal molar that may resemble either lower molar, with irregular cusps and roots that can be curved, close together or fused.",
+  "summary_source_ids": [
+   "Woelfel_M3",
+   "alqudah-third-2023",
+   "zhang-third-2018",
+   "Sidow2000_mand"
+  ],
+  "morphology": [
+   {
+    "title": "Crown form",
+    "text": "Four-, five- and additional-cusp forms occur. A rounded rectangular or irregular occlusal outline is more useful as a starting point than a fixed cusp template.",
+    "source_ids": [
+     "Woelfel_M3",
+     "Trinks2016",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Occlusal texture",
+    "text": "Supplemental grooves and small cusp variations are frequent. Major ridges and fossae should be identified before interpreting fine surface detail.",
+    "source_ids": [
+     "Woelfel_M3",
+     "magne-posterior"
+    ]
+   },
+   {
+    "title": "Roots",
+    "text": "Two roots are a common pattern, but one fused mass or additional roots also occur. Root curvature and fusion vary substantially between specimens.",
+    "source_ids": [
+     "Sidow2000_mand",
+     "alqudah-third-2023",
+     "zhang-third-2018",
+     "Woelfel_M3",
+     "Hadziabdic2023_mand"
+    ]
+   }
+  ],
+  "source_ids": [
+   "Hadziabdic2023_mand",
+   "Sidow2000_mand",
+   "Trinks2016",
+   "Woelfel_M3",
+   "alqudah-third-2023",
+   "magne-posterior",
+   "zhang-third-2018"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "Two- and three-canal patterns are common in several samples, but one, four or more canals and C-shaped systems are reported. Root number is an unreliable shortcut.",
+  "typical_canals": "Variable; commonly 2 or 3 in cited samples",
+  "configurations": [
+   {
+    "label": "Three canals",
+    "percentage": "55.7%",
+    "detail": "North Jordan study: 639 extracted mandibular third molars examined by staining and clearing.",
+    "source_ids": [
+     "alqudah-third-2023"
+    ]
+   },
+   {
+    "label": "Two canals",
+    "percentage": "29.4%",
+    "detail": "Same mandibular sample; rounded from 29.42%.",
+    "source_ids": [
+     "alqudah-third-2023"
+    ]
+   },
+   {
+    "label": "Four canals",
+    "percentage": "13.6%",
+    "detail": "Same sample; rounded from 13.61%.",
+    "source_ids": [
+     "alqudah-third-2023"
+    ]
+   },
+   {
+    "label": "One canal",
+    "percentage": "1.1%",
+    "detail": "Same sample; rounded from 1.09%.",
+    "source_ids": [
+     "alqudah-third-2023"
+    ]
+   },
+   {
+    "label": "Five canals",
+    "percentage": "0.2%",
+    "detail": "Same sample; rounded from 0.15%.",
+    "source_ids": [
+     "alqudah-third-2023"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "These regional extraction-sample percentages are not a global prediction. Chinese micro-CT data demonstrate different fusion and canal-system patterns.",
+   "One representative model does not cover the range of third-molar anatomy."
+  ],
+  "source_ids": [
+   "alqudah-third-2023",
+   "zhang-third-2018"
+  ]
+ },
+ "design_record": "../../designs/man_m3/man_m3_design.json",
+ "plate": "../../designs/man_m3/man_m3_plate.png",
+ "comparison": "../../literature/comparison/man_m3.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

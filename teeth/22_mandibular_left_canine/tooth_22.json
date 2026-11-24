@@ -1,0 +1,113 @@
+{
+ "name": "Mandibular left canine",
+ "tooth_type": "Mandibular canine",
+ "type_key": "man_canine",
+ "universal": 22,
+ "fdi": 33,
+ "palmer": "LL3",
+ "arch": "lower",
+ "side": "left",
+ "designed_as": "mirror image of the right tooth of the same type (#27)",
+ "mirror_of": 27,
+ "mesial_axis": "+X",
+ "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
+ "files": {
+  "display": "tooth_22_display.glb",
+  "detail": "tooth_22_detail.glb (in the detail release archive)"
+ },
+ "voxel_mm": {
+  "detail": 0.05,
+  "display": 0.1
+ },
+ "triangles": {
+  "detail": {
+   "enamel": 358568,
+   "dentin": 481468,
+   "pulp": 69524,
+   "surface": 479384
+  },
+  "display": {
+   "enamel": 89200,
+   "dentin": 120300,
+   "pulp": 17416,
+   "surface": 119816
+  }
+ },
+ "dimensions_mm": {
+  "crown_length": 11.048,
+  "root_length": 15.95,
+  "overall_length": 26.998,
+  "crown_md": 7.005,
+  "crown_fl": 7.66,
+  "cervix_md": 5.351,
+  "cervix_fl": 7.232,
+  "cej_curve_mesial": 2.33,
+  "cej_curve_distal": 1.322
+ },
+ "volumes_mm3": {
+  "enamel": 109.274,
+  "dentin": 400.458,
+  "pulp": 17.08,
+  "tooth": 526.812
+ },
+ "areas_mm2": {
+  "enamel_surface": 183.905,
+  "enamel_dentin_junction": 124.256,
+  "root_surface": 245.851,
+  "pulp_surface": 64.909
+ },
+ "form_designed": "Longer, narrower crown, straight mesial outline, faint cingulum, grooved root",
+ "form_chosen_where_teeth_vary": null,
+ "development_ages": {
+  "first_calcification": "4–5 months",
+  "crown_completed": "6–7 years",
+  "eruption": "9–10 years",
+  "root_completed": "12–14 years",
+  "source_ids": [
+   "wheeler-chronology",
+   "ada-eruption-2012"
+  ]
+ },
+ "anatomy": {
+  "summary": null,
+  "summary_source_ids": [],
+  "morphology": [
+   {
+    "title": "Lingual anatomy",
+    "text": "A cingulum, marginal ridges and lingual ridge may be recognized, but their relief is more subdued than in the maxillary canine.",
+    "source_ids": [
+     "unmc-tooth-identification"
+    ]
+   }
+  ],
+  "source_ids": [
+   "unmc-tooth-identification"
+  ]
+ },
+ "root_and_canals": {
+  "summary": "Most have one main canal. A second labial or lingual pathway, sometimes associated with root division, is a recognized variant.",
+  "typical_canals": "Usually 1 main canal",
+  "configurations": [
+   {
+    "label": "Second canal detected",
+    "percentage": "5.9%",
+    "detail": "Pooled CBCT prevalence; 95% CI 4.1–7.7%. Canine sample: 12,073 teeth within the 16-study review.",
+    "source_ids": [
+     "martins-anterior-2020"
+    ]
+   }
+  ],
+  "cautions": [
+   "Prevalence describes study samples, not an individual tooth. Canal count, root count and apical exits are different outcomes.",
+   "A second canal may exist within one root. A two-rooted canine is a separate anatomic finding, not a synonym for this prevalence estimate."
+  ],
+  "source_ids": [
+   "martins-anterior-2020"
+  ]
+ },
+ "design_record": "../../designs/man_canine/man_canine_design.json",
+ "plate": "../../designs/man_canine/man_canine_plate.png",
+ "comparison": "../../literature/comparison/man_canine.md",
+ "anatomy_sources": "../../anatomy/sources.json",
+ "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+}

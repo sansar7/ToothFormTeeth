@@ -1,0 +1,1153 @@
+tooth,universal_right,key,structure,designed,recorded,published_spread,source,verdict,difference,note
+max_central,8,crown_length,Crown length,10.87,10.5,,Wheeler,matches,0.37,
+max_central,8,crown_length,Crown length,10.87,11.2,8.6-14.7,Woelfel,inside the range,-0.33,
+max_central,8,crown_length,Crown length,10.87,10.73,SD 1.19,BaHattab2025,within 1 SD,0.14,CBCT
+max_central,8,crown_length,Crown length,10.87,11.69,,Magne2003,differs,-0.82,unworn crowns
+max_central,8,root_length,Root length,13.006,13.0,,Wheeler,matches,0.006,
+max_central,8,root_length,Root length,13.006,13.0,6.3-20.3,Woelfel,inside the range,0.006,
+max_central,8,overall_length,Overall length,23.876,23.5,,Wheeler,matches,0.376,
+max_central,8,overall_length,Overall length,23.876,23.6,16.5-32.6,Woelfel,inside the range,0.276,
+max_central,8,overall_length,Overall length,23.876,23.57,SD 2.55,BaHattab2025,within 1 SD,0.306,CBCT
+max_central,8,crown_md,"Crown, mesiodistal",8.493,8.5,,Wheeler,matches,-0.007,
+max_central,8,crown_md,"Crown, mesiodistal",8.493,8.6,7.1-10.5,Woelfel,inside the range,-0.107,
+max_central,8,crown_md,"Crown, mesiodistal",8.493,9.1,,Magne2003,differs,-0.607,unworn crowns
+max_central,8,crown_fl,"Crown, faciolingual",6.952,7.0,,Wheeler,matches,-0.048,
+max_central,8,crown_fl,"Crown, faciolingual",6.952,7.1,6.0-8.5,Woelfel,inside the range,-0.148,
+max_central,8,cervix_md,"Cervix, mesiodistal",6.747,7.0,,Wheeler,matches,-0.253,
+max_central,8,cervix_md,"Cervix, mesiodistal",6.747,6.4,5.0-8.0,Woelfel,inside the range,0.347,
+max_central,8,cervix_md,"Cervix, mesiodistal",6.747,6.54,,Sojcic2023,matches,0.207,"root width at the cervical line, radiographs"
+max_central,8,cervix_fl,"Cervix, faciolingual",6.103,6.0,,Wheeler,matches,0.103,
+max_central,8,cervix_fl,"Cervix, faciolingual",6.103,6.4,5.1-7.8,Woelfel,inside the range,-0.297,
+max_central,8,cej_curve_mesial,"Cervical line curvature, mesial",3.25,3.5,,Wheeler,differs,-0.25,
+max_central,8,cej_curve_mesial,"Cervical line curvature, mesial",3.25,2.8,1.4-4.8,Woelfel,inside the range,0.45,
+max_central,8,cej_curve_distal,"Cervical line curvature, distal",2.437,2.5,,Wheeler,matches,-0.063,
+max_central,8,cej_curve_distal,"Cervical line curvature, distal",2.437,2.3,0.7-4.0,Woelfel,inside the range,0.137,
+max_central,8,crown_to_root_ratio,Root-to-crown length ratio,1.196,1.16,,Woelfel,matches,0.036,root length over crown length
+max_central,8,incisal_thickness_1mm_below,"Incisal ridge thickness, 1 mm below the edge",1.797,1.8,IQR 0.6,AlZahawi2023,inside the interquartile range,-0.003,"incisal faciopalatal thickness, CBCT"
+max_central,8,incisal_thickness_1mm_below,"Incisal ridge thickness, 1 mm below the edge",1.797,1.75,1.5-2,Woelfel,inside the range,0.047,"incisal ridge, text"
+max_central,8,labial_surface_angle_deg,Labial surface angle (degrees),15.304,14.44,SD 4.06,Collum2019,within 1 SD,0.864,degrees
+max_central,8,labial_surface_angle_deg,Labial surface angle (degrees),15.304,15.5,SD 2.9,Wang2022,within 1 SD,-0.196,degrees
+max_central,8,enamel_labial_1mm,Labial enamel 1 mm above the cervical line,0.417,0.31,,Atsu2005,matches,0.107,ages 30-69
+max_central,8,enamel_labial_1mm,Labial enamel 1 mm above the cervical line,0.417,0.6,IQR 0.2,AlZahawi2023,within one interquartile range,-0.183,CBCT median
+max_central,8,enamel_labial_1mm,Labial enamel 1 mm above the cervical line,0.417,0.48,SD 0.09,Janosi2024,within 1 SD,-0.063,"CBCT, ages 18-40"
+max_central,8,enamel_labial_3mm,Labial enamel 3 mm above,0.678,0.54,,Atsu2005,matches,0.138,ages 30-69
+max_central,8,enamel_labial_3mm,Labial enamel 3 mm above,0.678,0.8,IQR 0.3,AlZahawi2023,inside the interquartile range,-0.122,CBCT median
+max_central,8,enamel_labial_3mm,Labial enamel 3 mm above,0.678,0.82,SD 0.16,Janosi2024,within 1 SD,-0.142,"CBCT, ages 18-40"
+max_central,8,enamel_labial_5mm,Labial enamel 5 mm above,0.834,0.75,,Atsu2005,matches,0.084,ages 30-69
+max_central,8,enamel_labial_5mm,Labial enamel 5 mm above,0.834,0.9,IQR 0.3,AlZahawi2023,inside the interquartile range,-0.066,CBCT median
+max_central,8,enamel_lingual_5mm,Lingual enamel 5 mm above the cervical line,0.621,0.7,IQR 0.3,AlZahawi2023,inside the interquartile range,-0.079,"palatal, CBCT median"
+max_central,8,enamel_over_dentin_tip,Enamel over the dentin tip,1.515,2.0,,Sturdevant,differs,-0.485,"enamel at the incisal ridge, about 2 mm"
+max_central,8,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.926,0.89,0.80-0.98,ProximalReview,inside the range,0.036,at the contact
+max_central,8,enamel_proximal_distal,Proximal enamel at the distal contact,0.845,0.95,0.81-1.10,ProximalReview,inside the range,-0.105,at the contact
+max_central,8,edge_to_pulp_roof,Incisal edge or cusp tip to pulp roof,5.357,5.02,SD 0.77,Kohok2025,within 1 SD,0.337,"CBCT, ages 18-25"
+max_central,8,pulp_volume_mm3,Pulp volume (mm³),12.179,8.4,SD 4.62,BOR2022,within 1 SD,3.779,"micro-CT canal volume, age unknown"
+max_central,8,pulp_volume_mm3,Pulp volume (mm³),12.179,5.61,SD 2.04,BaHattab2025,outside 2 SD,6.569,"CBCT, mean age 24"
+max_central,8,pulp_surface_area_mm2,Pulp surface area (mm²),52.201,42.29,SD 13.28,BOR2022,within 1 SD,9.911,micro-CT
+max_central,8,pulp_md_cej,"Pulp width at the cervical line, mesiodistal",1.363,2.25,,Sojcic2023,differs,-0.887,"young teeth, radiographs"
+max_central,8,canal_fl_1mm,"Canal faciolingual, 1 mm from the apex",0.343,0.34,,Wu2000,matches,0.003,median
+max_central,8,canal_fl_1mm,"Canal faciolingual, 1 mm from the apex",0.343,0.5,,BOR2022,differs,-0.157,major diameter
+max_central,8,canal_md_1mm,"Canal mesiodistal, 1 mm from the apex",0.291,0.3,,Wu2000,matches,-0.009,median
+max_central,8,canal_md_1mm,"Canal mesiodistal, 1 mm from the apex",0.291,0.41,,BOR2022,matches,-0.119,minor diameter
+max_central,8,canal_fl_2mm,"Canal faciolingual, 2 mm from the apex",0.457,0.47,,Wu2000,matches,-0.013,
+max_central,8,canal_fl_2mm,"Canal faciolingual, 2 mm from the apex",0.457,0.57,,BOR2022,matches,-0.113,major
+max_central,8,canal_md_2mm,"Canal mesiodistal, 2 mm from the apex",0.352,0.36,,Wu2000,matches,-0.008,
+max_central,8,canal_md_2mm,"Canal mesiodistal, 2 mm from the apex",0.352,0.46,,BOR2022,matches,-0.108,minor
+max_central,8,canal_fl_3mm,"Canal faciolingual, 3 mm from the apex",0.56,0.68,,BOR2022,matches,-0.12,major
+max_central,8,canal_md_3mm,"Canal mesiodistal, 3 mm from the apex",0.398,0.52,,BOR2022,matches,-0.122,minor
+max_central,8,canal_fl_5mm,"Canal faciolingual, 5 mm from the apex",0.637,0.76,,Wu2000,matches,-0.123,
+max_central,8,canal_fl_5mm,"Canal faciolingual, 5 mm from the apex",0.637,0.87,,BOR2022,differs,-0.233,major
+max_central,8,canal_md_5mm,"Canal mesiodistal, 5 mm from the apex",0.454,0.54,,Wu2000,matches,-0.086,
+max_central,8,canal_md_5mm,"Canal mesiodistal, 5 mm from the apex",0.454,0.67,,BOR2022,differs,-0.216,minor
+max_central,8,canal_end_to_apex,Canal end short of the apex,0.554,0.86,,Cohen,differs,-0.306,apex to the apical constriction
+max_central,8,wall_mesial_cej,"Dentin wall, mesial, at the cervical line",2.536,2.58,SD 0.4,Cureus2024,within 1 SD,-0.044,sectioned teeth
+max_central,8,wall_mesial_cej,"Dentin wall, mesial, at the cervical line",2.536,2.08,,Sojcic2023,differs,0.456,young teeth
+max_central,8,wall_distal_cej,"Dentin wall, distal, at the cervical line",2.781,2.48,SD 0.4,Cureus2024,within 1 SD,0.301,
+max_central,8,wall_distal_cej,"Dentin wall, distal, at the cervical line",2.781,2.2,,Sojcic2023,differs,0.581,young teeth
+max_central,8,wall_facial_cej,"Dentin wall, facial, at the cervical line",2.321,2.75,SD 0.3,Cureus2024,within 2 SD,-0.429,
+max_central,8,wall_lingual_cej,"Dentin wall, lingual, at the cervical line",2.376,3.0,SD 0.3,Cureus2024,outside 2 SD,-0.624,
+max_central,8,wall_mesial_mid_root,"Dentin wall, mesial, at mid-root",2.059,2.16,SD 0.2-0.3,Cureus2024,within 1 SD,-0.101,
+max_central,8,wall_distal_mid_root,"Dentin wall, distal, at mid-root",2.234,2.06,SD 0.2-0.3,Cureus2024,within 1 SD,0.174,
+max_central,8,wall_facial_mid_root,"Dentin wall, facial, at mid-root",2.057,2.45,SD 0.2-0.3,Cureus2024,within 2 SD,-0.393,
+max_central,8,wall_lingual_mid_root,"Dentin wall, lingual, at mid-root",2.331,2.58,SD 0.2-0.3,Cureus2024,within 1 SD,-0.249,
+max_central,8,root_md_4mm_from_apex,"Root mesiodistal, 4 mm from the apex",3.769,3.65,,Sojcic2023,matches,0.119,radiographs
+max_central,8,root_md_1mm_from_apex,"Root mesiodistal, 1 mm from the apex",2.144,1.83,,Sojcic2023,differs,0.314,radiographs
+max_central,8,root_surface_area_mm2,Root surface area (mm²),221.371,202.08,SD 33.31,Suteerapongpun2017,within 1 SD,19.291,CBCT
+max_central,8,root_surface_area_mm2,Root surface area (mm²),221.371,204.0,,Jepsen1963,differs,17.371,not read
+max_central,8,root_surface_area_mm2,Root surface area (mm²),221.371,204.0,SD 31.4,Jepsen1963_mand,within 1 SD,17.371,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 15.1%"
+max_central,8,root_surface_area_mm2,Root surface area (mm²),221.371,204.3,,Boyd1958,differs,17.071,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
+max_central,8,root_surface_area_mm2,Root surface area (mm²),221.371,139.0,,Tylman1960,differs,82.371,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+max_central,8,root_surface_area_mm2,Root surface area (mm²),221.371,203.0,,Oda1982,differs,18.371,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+max_central,8,root_surface_area_mm2,Root surface area (mm²),221.371,202.08,SD 33.31,Suteerapongpun2017_mand,within 1 SD,19.291,"CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled."
+max_central,8,root_surface_area_mm2,Root surface area (mm²),221.371,152.44,SD 29.27,Martin2008,outside 2 SD,68.931,"CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 81.24-213.72."
+max_central,8,pulp_volume_mm3,Pulp volume (mm³),12.179,15.54,,Biuki2017,differs,-3.361,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+max_central,8,tooth_volume_mm3,Tooth volume (mm³),554.882,467.18,,Biuki2017,differs,87.702,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+max_central,8,pulp_volume_mm3,Pulp volume (mm³),12.179,11.35,SD 3.3,Almarghlani2025,within 1 SD,0.829,"CBCT, Amira segmentation; Saudi patients, mean age 39.5 (20-70), healthy + periodontitis pooled; FDI right-side tooth shown, left in note. n=89 teeth; contralateral 12.63 (SD 3.9)."
+max_central,8,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.926,0.854,SD 0.174,VelliniFerreira2012,within 1 SD,0.072,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+max_central,8,enamel_proximal_distal,Proximal enamel at the distal contact,0.845,1.015,SD 0.173,VelliniFerreira2012,within 1 SD,-0.17,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+max_central,8,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.926,0.81,SD 0.06,Sarig2015_mand,within 2 SD,0.116,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_central,8,enamel_proximal_distal,Proximal enamel at the distal contact,0.845,0.81,SD 0.27,Sarig2015_mand,within 1 SD,0.035,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_central,8,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.926,0.9,SD 0.12,Harris1998,within 1 SD,0.026,"Values as tabulated in Arias Rivera 2022 Table 2. Harris 1998: periapicals, 115 US Caucasoids 13-17 y, right; left M 0.91 D 1.05."
+max_central,8,enamel_proximal_distal,Proximal enamel at the distal contact,0.845,1.05,SD 0.15,Harris1998,within 2 SD,-0.205,"Values as tabulated in Arias Rivera 2022 Table 2. Harris 1998: periapicals, 115 US Caucasoids 13-17 y, right; left M 0.91 D 1.05."
+max_central,8,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.926,1.15,SD 0.22,GonzalezGarcia2025_mand,within 2 SD,-0.224,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+max_central,8,enamel_proximal_distal,Proximal enamel at the distal contact,0.845,1.11,SD 0.26,GonzalezGarcia2025_mand,within 2 SD,-0.265,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+max_central,8,crown_length,Crown length,10.87,11.2,8.6-14.7,Woelfel_Incisors_Max,inside the range,-0.33,"average and range, n=398 teeth; annotated 'longest incisor crown'"
+max_central,8,root_length,Root length,13.006,13.0,6.3-20.3,Woelfel_Incisors_Max,inside the range,0.006,n=398
+max_central,8,overall_length,Overall length,23.876,23.6,16.5-32.6,Woelfel_Incisors_Max,inside the range,0.276,n=398
+max_central,8,crown_to_root_ratio,Root-to-crown length ratio,1.196,1.16,,Woelfel_Incisors_Max,matches,0.036,"table row 'Root-to-crown ratio' (root/crown), no range given"
+max_central,8,crown_md,"Crown, mesiodistal",8.493,8.6,7.1-10.5,Woelfel_Incisors_Max,inside the range,-0.107,n=398
+max_central,8,cervix_md,"Cervix, mesiodistal",6.747,6.4,5.0-8.0,Woelfel_Incisors_Max,inside the range,0.347,"'Root width (cervix)', n=398"
+max_central,8,crown_fl,"Crown, faciolingual",6.952,7.1,6.0-8.5,Woelfel_Incisors_Max,inside the range,-0.148,n=398
+max_central,8,cervix_fl,"Cervix, faciolingual",6.103,6.4,5.1-7.8,Woelfel_Incisors_Max,inside the range,-0.297,"'Faciolingual root (cervix)', n=398"
+max_central,8,cej_curve_mesial,"Cervical line curvature, mesial",3.25,2.8,1.4-4.8,Woelfel_Incisors_Max,inside the range,0.45,n=398; annotated 'greatest CEJ curve'
+max_central,8,cej_curve_distal,"Cervical line curvature, distal",2.437,2.3,0.7-4.0,Woelfel_Incisors_Max,inside the range,0.137,n=398
+max_lateral,7,crown_length,Crown length,9.479,9.0,,Grawish2017,differs,0.479,"Textbook average table (Table 4; Wheeler's values), cervicoincisal crown length."
+max_lateral,7,root_length,Root length,13.211,13.0,,Grawish2017,matches,0.211,Textbook average table (Wheeler's values).
+max_lateral,7,crown_md,"Crown, mesiodistal",6.623,6.5,,Grawish2017,matches,0.123,"MD diameter at contact areas, textbook table."
+max_lateral,7,cervix_md,"Cervix, mesiodistal",4.968,5.0,,Grawish2017,matches,-0.032,"MD diameter at cervical line, textbook table."
+max_lateral,7,crown_fl,"Crown, faciolingual",6.194,6.0,,Grawish2017,matches,0.194,"Labiopalatal diameter at crest of curvature, textbook table."
+max_lateral,7,cervix_fl,"Cervix, faciolingual",5.406,5.0,,Grawish2017,differs,0.406,"Labiopalatal diameter at cervical line, textbook table."
+max_lateral,7,cej_curve_mesial,"Cervical line curvature, mesial",2.853,3.0,,Grawish2017,matches,-0.147,"Curvature of cervical line, mesial, textbook table."
+max_lateral,7,cej_curve_distal,"Cervical line curvature, distal",1.894,2.0,,Grawish2017,matches,-0.106,"Curvature of cervical line, distal, textbook table."
+max_lateral,7,crown_to_root_ratio,Root-to-crown length ratio,1.394,1.44,,Grawish2017,matches,-0.046,Derived here: 13.0 / 9.0 from the textbook table (not stated in the source).
+max_lateral,7,overall_length,Overall length,22.691,22.5,17.7-28.9,Versiani2018_RootCanalAnatomy,inside the range,0.191,"Table 12.1 (adapted from Versiani 2018); these lengths match values usually attributed to Woelfel's measured teeth, but the chapter credits Versiani."
+max_lateral,7,root_length,Root length,13.211,13.4,9.6-19.4,Versiani2018_RootCanalAnatomy,inside the range,-0.189,Table 12.1.
+max_lateral,7,crown_md,"Crown, mesiodistal",6.623,7.2,7.07-7.38,Magne2003_ante,outside the range,-0.577,"Widest MD crown width on standardized photos of 41 extracted maxillary laterals, white subjects; value 7.2 is the midpoint of the two subgroup means given in the abstract. [published: 7.07-7.38 (range of unworn and worn subgroup means)]"
+max_lateral,7,crown_length,Crown length,9.479,9.45,9.34-9.55,Magne2003_ante,inside the range,0.029,Anatomic crown length (longest incisocervical distance) on extracted teeth; 9.45 is the midpoint of the reported subgroup range; wear did not change L for laterals. [published: 9.34-9.55 (range of worn and unworn subgroup means)]
+max_lateral,7,crown_md,"Crown, mesiodistal",6.623,7.0,SD 0.62,ZylfiuLatifi2026,within 1 SD,-0.377,"Dental casts, digital caliper, Kosovar adolescents 13-19 y, Angle Class I group n=212 (tooth 12)."
+max_lateral,7,crown_fl,"Crown, faciolingual",6.194,6.56,SD 0.54,ZylfiuLatifi2026,within 1 SD,-0.366,"Buccolingual on casts, Class I n=212."
+max_lateral,7,enamel_labial_1mm,Labial enamel 1 mm above the cervical line,0.354,0.3,SD 0.01,Cho2010,outside 2 SD,0.054,"Labial enamel 1 mm above CEJ, micro-CT, 11 maxillary laterals, Korean."
+max_lateral,7,enamel_labial_3mm,Labial enamel 3 mm above,0.554,0.55,SD 0.03,Cho2010,within 1 SD,0.004,"3 mm above CEJ, micro-CT, n=11."
+max_lateral,7,enamel_labial_5mm,Labial enamel 5 mm above,0.73,0.8,SD 0.02,Cho2010,outside 2 SD,-0.07,"5 mm above CEJ, micro-CT, n=11."
+max_lateral,7,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.743,0.7,SD 0.07,Iplinsky2024,within 1 SD,0.043,"Periapical and bitewing radiographs, 34 Brazilian subjects 13-24 y, magnification-corrected."
+max_lateral,7,enamel_proximal_distal,Proximal enamel at the distal contact,0.755,0.79,SD 0.07,Iplinsky2024,within 1 SD,-0.035,As above.
+max_lateral,7,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.743,1.07,SD 0.24,GonzalezGarcia2025,within 2 SD,-0.327,"CBCT 0.3 mm voxel, middle third, upper right lateral, n=95, Mexican adults 18-35 y. Thicker than micro-CT and radiographic values; resolution likely inflates it."
+max_lateral,7,enamel_proximal_distal,Proximal enamel at the distal contact,0.755,1.05,SD 0.25,GonzalezGarcia2025,within 2 SD,-0.295,"As above, upper right lateral."
+max_lateral,7,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.743,1.06,SD 0.21,GonzalezGarcia2025,within 2 SD,-0.317,"Upper left lateral, n=93."
+max_lateral,7,enamel_proximal_distal,Proximal enamel at the distal contact,0.755,1.01,SD 0.30,GonzalezGarcia2025,within 1 SD,-0.255,Upper left lateral.
+max_lateral,7,edge_to_pulp_roof,Incisal edge or cusp tip to pulp roof,4.747,4.52,SD 1.399,Kohok2025_ante,within 1 SD,0.227,"Incisal edge to pulp chamber roof, sagittal CBCT 0.4 mm voxel, 200 laterals, Indian adults 18-25 y."
+max_lateral,7,labial_surface_angle_deg,Labial surface angle (degrees),15.115,15.92,SD 3.50,Wang2022_ante,within 1 SD,-0.805,Angle between labial tangent at bracket site and crown long axis.
+max_lateral,7,root_surface_area_mm2,Root surface area (mm²),176.772,179.0,,Jepsen1963_ante,matches,-2.228,Membrane technique on extracted teeth (Denmark); smallest maxillary value. SD unreadable in the scan.
+max_lateral,7,root_surface_area_mm2,Root surface area (mm²),176.772,181.0,,Limsiriwong2024,matches,-4.228,"CBCT 3D models (Mimics/3-Matic), normal-overjet group n=12, Thai."
+max_lateral,7,root_surface_area_mm2,Root surface area (mm²),176.772,179.0,,Jepsen1963_mand,matches,-2.228,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; OCR SD '21.9' inconsistent with CV 13.9% (expected ~24.9), so SD omitted"
+max_lateral,7,root_surface_area_mm2,Root surface area (mm²),176.772,177.3,,Boyd1958,matches,-0.528,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
+max_lateral,7,root_surface_area_mm2,Root surface area (mm²),176.772,112.0,,Tylman1960,differs,64.772,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+max_lateral,7,root_surface_area_mm2,Root surface area (mm²),176.772,199.0,,Oda1982,differs,-22.228,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+max_lateral,7,root_surface_area_mm2,Root surface area (mm²),176.772,180.54,SD 32.54,Suteerapongpun2017_mand,within 1 SD,-3.768,"CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled."
+max_lateral,7,root_surface_area_mm2,Root surface area (mm²),176.772,130.33,SD 24.18,Martin2008,within 2 SD,46.442,"CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 75.32-189.98."
+max_lateral,7,pulp_volume_mm3,Pulp volume (mm³),10.319,9.66,,Biuki2017,differs,0.659,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+max_lateral,7,tooth_volume_mm3,Tooth volume (mm³),339.69,311.1,,Biuki2017,differs,28.59,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+max_lateral,7,pulp_volume_mm3,Pulp volume (mm³),10.319,10.21,SD 3.7,Almarghlani2025,within 1 SD,0.109,"CBCT, Amira segmentation; Saudi patients, mean age 39.5 (20-70), healthy + periodontitis pooled; FDI right-side tooth shown, left in note. n=98 teeth; contralateral 9.41 (SD 2.9)."
+max_lateral,7,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.743,0.86,SD 0.129,VelliniFerreira2012,within 1 SD,-0.117,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+max_lateral,7,enamel_proximal_distal,Proximal enamel at the distal contact,0.755,1.002,SD 0.176,VelliniFerreira2012,within 2 SD,-0.247,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+max_lateral,7,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.743,0.76,SD 0.14,Sarig2015_mand,within 1 SD,-0.017,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_lateral,7,enamel_proximal_distal,Proximal enamel at the distal contact,0.755,0.86,SD 0.28,Sarig2015_mand,within 1 SD,-0.105,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_lateral,7,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.743,0.91,SD 0.12,Harris1998,within 2 SD,-0.167,"Values as tabulated in Arias Rivera 2022 Table 2. Harris 1998, right; left M 0.91 D 1.02."
+max_lateral,7,enamel_proximal_distal,Proximal enamel at the distal contact,0.755,1.01,SD 0.12,Harris1998,outside 2 SD,-0.255,"Values as tabulated in Arias Rivera 2022 Table 2. Harris 1998, right; left M 0.91 D 1.02."
+max_lateral,7,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.743,1.07,SD 0.24,GonzalezGarcia2025_mand,within 2 SD,-0.327,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+max_lateral,7,enamel_proximal_distal,Proximal enamel at the distal contact,0.755,1.05,SD 0.25,GonzalezGarcia2025_mand,within 2 SD,-0.295,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+max_lateral,7,crown_length,Crown length,9.479,9.8,7.4-11.9,Woelfel_Incisors_Max,inside the range,-0.321,"average and range, n=295 teeth"
+max_lateral,7,root_length,Root length,13.211,13.4,9.6-19.4,Woelfel_Incisors_Max,inside the range,-0.189,n=295
+max_lateral,7,overall_length,Overall length,22.691,22.5,17.7-28.9,Woelfel_Incisors_Max,inside the range,0.191,n=295
+max_lateral,7,crown_to_root_ratio,Root-to-crown length ratio,1.394,1.37,,Woelfel_Incisors_Max,matches,0.024,"table row 'Root-to-crown ratio' (root/crown), no range given"
+max_lateral,7,crown_md,"Crown, mesiodistal",6.623,6.6,5.0-9.0,Woelfel_Incisors_Max,inside the range,0.023,n=295
+max_lateral,7,cervix_md,"Cervix, mesiodistal",4.968,4.7,3.4-6.4,Woelfel_Incisors_Max,inside the range,0.268,"'Root width (cervix)', n=295"
+max_lateral,7,crown_fl,"Crown, faciolingual",6.194,6.2,5.3-7.3,Woelfel_Incisors_Max,inside the range,-0.006,n=295
+max_lateral,7,cervix_fl,"Cervix, faciolingual",5.406,5.8,4.5-7.0,Woelfel_Incisors_Max,inside the range,-0.394,n=295
+max_lateral,7,cej_curve_mesial,"Cervical line curvature, mesial",2.853,2.5,1.3-4.0,Woelfel_Incisors_Max,inside the range,0.353,n=295
+max_lateral,7,cej_curve_distal,"Cervical line curvature, distal",1.894,1.9,0.8-3.7,Woelfel_Incisors_Max,inside the range,-0.006,n=295
+max_lateral,7,crown_length,Crown length,9.479,9.0,,Wheeler_MaxIncisors,differs,0.479,measurement table
+max_lateral,7,root_length,Root length,13.211,13.0,,Wheeler_MaxIncisors,matches,0.211,measurement table
+max_lateral,7,crown_md,"Crown, mesiodistal",6.623,6.5,,Wheeler_MaxIncisors,matches,0.123,measurement table
+max_lateral,7,cervix_md,"Cervix, mesiodistal",4.968,5.0,,Wheeler_MaxIncisors,matches,-0.032,measurement table
+max_lateral,7,crown_fl,"Crown, faciolingual",6.194,6.0,,Wheeler_MaxIncisors,matches,0.194,measurement table
+max_lateral,7,cervix_fl,"Cervix, faciolingual",5.406,5.0,,Wheeler_MaxIncisors,differs,0.406,measurement table
+max_lateral,7,cej_curve_mesial,"Cervical line curvature, mesial",2.853,3.0,,Wheeler_MaxIncisors,matches,-0.147,measurement table
+max_lateral,7,cej_curve_distal,"Cervical line curvature, distal",1.894,2.0,,Wheeler_MaxIncisors,matches,-0.106,measurement table
+max_canine,6,crown_length,Crown length,10.298,10.0,,Wheeler,matches,0.298,
+max_canine,6,crown_length,Crown length,10.298,10.6,8.2-13.6,Woelfel,inside the range,-0.302,
+max_canine,6,crown_length,Crown length,10.298,10.83,,Magne2003,matches,-0.532,unworn crowns
+max_canine,6,crown_length,Crown length,10.298,9.61,,Amardeep2014,differs,0.688,CBCT
+max_canine,6,root_length,Root length,16.667,17.0,,Wheeler,matches,-0.333,
+max_canine,6,root_length,Root length,16.667,16.5,10.8-28.5,Woelfel,inside the range,0.167,
+max_canine,6,root_length,Root length,16.667,16.32,SD 2.27,Plascencia2017,within 1 SD,0.347,micro-CT
+max_canine,6,root_length,Root length,16.667,16.82,,Amardeep2014,matches,-0.153,CBCT
+max_canine,6,overall_length,Overall length,26.965,27.0,,Wheeler,matches,-0.035,
+max_canine,6,overall_length,Overall length,26.965,26.4,20.0-38.4,Woelfel,inside the range,0.565,
+max_canine,6,crown_md,"Crown, mesiodistal",7.566,7.5,,Wheeler,matches,0.066,
+max_canine,6,crown_md,"Crown, mesiodistal",7.566,7.6,6.3-9.5,Woelfel,inside the range,-0.034,
+max_canine,6,crown_md,"Crown, mesiodistal",7.566,7.9,,Magne2003,matches,-0.334,unworn crowns
+max_canine,6,crown_fl,"Crown, faciolingual",8.039,8.0,,Wheeler,matches,0.039,
+max_canine,6,crown_fl,"Crown, faciolingual",8.039,8.1,6.7-10.7,Woelfel,inside the range,-0.061,
+max_canine,6,cervix_md,"Cervix, mesiodistal",5.523,5.5,,Wheeler,matches,0.023,
+max_canine,6,cervix_md,"Cervix, mesiodistal",5.523,5.6,3.6-7.3,Woelfel,inside the range,-0.077,
+max_canine,6,cervix_md,"Cervix, mesiodistal",5.523,4.79,SD 0.63,Amardeep2014,within 2 SD,0.733,"root at the cervical line, CBCT"
+max_canine,6,cervix_fl,"Cervix, faciolingual",7.293,7.0,,Wheeler,matches,0.293,
+max_canine,6,cervix_fl,"Cervix, faciolingual",7.293,7.6,6.1-10.4,Woelfel,inside the range,-0.307,
+max_canine,6,cervix_fl,"Cervix, faciolingual",7.293,7.26,SD 0.68,Amardeep2014,within 1 SD,0.033,"root at the cervical line, CBCT"
+max_canine,6,cej_curve_mesial,"Cervical line curvature, mesial",2.273,2.5,,Wheeler,differs,-0.227,
+max_canine,6,cej_curve_mesial,"Cervical line curvature, mesial",2.273,2.1,0.3-4.0,Woelfel,inside the range,0.173,
+max_canine,6,cej_curve_distal,"Cervical line curvature, distal",1.424,1.5,,Wheeler,matches,-0.076,
+max_canine,6,cej_curve_distal,"Cervical line curvature, distal",1.424,1.4,0.2-3.5,Woelfel,inside the range,0.024,
+max_canine,6,crown_to_root_ratio,Root-to-crown length ratio,1.619,1.56,,Woelfel,matches,0.059,root length over crown length
+max_canine,6,labial_surface_angle_deg,Labial surface angle (degrees),14.257,20.1,SD 3.7,Wang2022,within 2 SD,-5.843,degrees
+max_canine,6,enamel_average_thickness,Average enamel thickness (volume ÷ junction area),0.966,0.87,SD 0.13,BlascoMoreno2024,within 1 SD,0.096,"enamel volume over junction area, European"
+max_canine,6,enamel_average_thickness,Average enamel thickness (volume ÷ junction area),0.966,0.97,SD 0.15,BlascoMoreno2024,within 1 SD,-0.004,African
+max_canine,6,enamel_volume_mm3,Enamel volume (mm³),119.47,119.3,SD 31.67,BlascoMoreno2024,within 1 SD,0.17,European men
+max_canine,6,enamel_volume_mm3,Enamel volume (mm³),119.47,100.44,SD 19.48,BlascoMoreno2024,within 1 SD,19.03,European women
+max_canine,6,dej_area_mm2,Enamel–dentin junction area (mm²),123.62,140.16,SD 16.70,BlascoMoreno2024,within 1 SD,-16.54,European men
+max_canine,6,dej_area_mm2,Enamel–dentin junction area (mm²),123.62,111.65,SD 12.38,BlascoMoreno2024,within 1 SD,11.97,European women
+max_canine,6,enamel_surface_area_mm2,Outer enamel surface area (mm²),183.789,197.04,,BlascoMoreno2024,differs,-13.251,European men
+max_canine,6,enamel_surface_area_mm2,Outer enamel surface area (mm²),183.789,165.42,,BlascoMoreno2024,differs,18.369,European women
+max_canine,6,crown_dentin_pulp_volume_mm3,Crown dentin and pulp volume (mm³),168.647,150.26,SD 22.27,BlascoMoreno2024,within 1 SD,18.387,European men
+max_canine,6,crown_dentin_pulp_volume_mm3,Crown dentin and pulp volume (mm³),168.647,106.18,SD 20.06,BlascoMoreno2024,outside 2 SD,62.467,European women
+max_canine,6,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.899,0.98,0.86-1.10,ProximalReview,inside the range,-0.081,at the contact
+max_canine,6,enamel_proximal_distal,Proximal enamel at the distal contact,0.877,1.04,0.86-1.22,ProximalReview,inside the range,-0.163,at the contact
+max_canine,6,edge_to_pulp_roof,Incisal edge or cusp tip to pulp roof,5.072,4.9,SD 1.11,Kohok2025,within 1 SD,0.172,"CBCT, ages 18-25"
+max_canine,6,pulp_volume_mm3,Pulp volume (mm³),18.059,14.46,SD 5.27,BOR2022,within 1 SD,3.599,micro-CT canal volume
+max_canine,6,pulp_volume_mm3,Pulp volume (mm³),18.059,12.44,SD 6.60,Plascencia2017,within 1 SD,5.619,micro-CT
+max_canine,6,pulp_surface_area_mm2,Pulp surface area (mm²),65.831,66.2,SD 18.82,BOR2022,within 1 SD,-0.369,micro-CT
+max_canine,6,canal_fl_1mm,"Canal faciolingual, 1 mm from the apex",0.359,0.31,,Wu2000,matches,0.049,median
+max_canine,6,canal_fl_1mm,"Canal faciolingual, 1 mm from the apex",0.359,0.47,,BOR2022,matches,-0.111,major diameter
+max_canine,6,canal_md_1mm,"Canal mesiodistal, 1 mm from the apex",0.323,0.29,,Wu2000,matches,0.033,
+max_canine,6,canal_md_1mm,"Canal mesiodistal, 1 mm from the apex",0.323,0.37,,BOR2022,matches,-0.047,minor
+max_canine,6,canal_fl_2mm,"Canal faciolingual, 2 mm from the apex",0.578,0.58,,Wu2000,matches,-0.002,
+max_canine,6,canal_fl_2mm,"Canal faciolingual, 2 mm from the apex",0.578,0.55,,BOR2022,matches,0.028,major
+max_canine,6,canal_md_2mm,"Canal mesiodistal, 2 mm from the apex",0.45,0.44,,Wu2000,matches,0.01,
+max_canine,6,canal_md_2mm,"Canal mesiodistal, 2 mm from the apex",0.45,0.43,,BOR2022,matches,0.02,minor
+max_canine,6,canal_fl_3mm,"Canal faciolingual, 3 mm from the apex",0.621,0.63,,BOR2022,matches,-0.009,major
+max_canine,6,canal_md_3mm,"Canal mesiodistal, 3 mm from the apex",0.484,0.49,,BOR2022,matches,-0.006,minor
+max_canine,6,canal_fl_5mm,"Canal faciolingual, 5 mm from the apex",0.635,0.63,,Wu2000,matches,0.005,
+max_canine,6,canal_fl_5mm,"Canal faciolingual, 5 mm from the apex",0.635,0.89,,BOR2022,differs,-0.255,major
+max_canine,6,canal_md_5mm,"Canal mesiodistal, 5 mm from the apex",0.479,0.5,,Wu2000,matches,-0.021,
+max_canine,6,canal_md_5mm,"Canal mesiodistal, 5 mm from the apex",0.479,0.6,,BOR2022,matches,-0.121,minor
+max_canine,6,canal_end_to_apex,Canal end short of the apex,0.562,1.01,,Cohen,differs,-0.448,apex to the apical constriction
+max_canine,6,root_fl_5mm,"Root faciolingual, 5 mm below the cervical line",6.541,6.56,SD 0.75,Amardeep2014,within 1 SD,-0.019,"5 mm below the cervical line, CBCT"
+max_canine,6,root_md_5mm,"Root mesiodistal, 5 mm below the cervical line",4.267,3.9,SD 0.58,Amardeep2014,within 1 SD,0.367,
+max_canine,6,root_fl_10mm,"Root faciolingual, 10 mm below the cervical line",5.05,5.28,SD 0.73,Amardeep2014,within 1 SD,-0.23,10 mm below the cervical line
+max_canine,6,root_md_10mm,"Root mesiodistal, 10 mm below the cervical line",3.369,3.2,SD 0.58,Amardeep2014,within 1 SD,0.169,
+max_canine,6,wall_mesial_cej,"Dentin wall, mesial, at the cervical line",2.046,2.49,SD 0.3-0.5,Cureus2024,within 1 SD,-0.444,sectioned teeth
+max_canine,6,wall_distal_cej,"Dentin wall, distal, at the cervical line",2.118,2.38,SD 0.3-0.5,Cureus2024,within 1 SD,-0.262,
+max_canine,6,wall_facial_cej,"Dentin wall, facial, at the cervical line",2.764,3.12,SD 0.3-0.5,Cureus2024,within 1 SD,-0.356,
+max_canine,6,wall_lingual_cej,"Dentin wall, lingual, at the cervical line",2.7,3.39,SD 0.3-0.5,Cureus2024,within 2 SD,-0.69,
+max_canine,6,wall_mesial_mid_root,"Dentin wall, mesial, at mid-root",1.466,1.97,SD 0.3-0.5,Cureus2024,within 2 SD,-0.504,
+max_canine,6,wall_distal_mid_root,"Dentin wall, distal, at mid-root",1.606,1.86,SD 0.3-0.5,Cureus2024,within 1 SD,-0.254,
+max_canine,6,wall_facial_mid_root,"Dentin wall, facial, at mid-root",2.284,2.81,SD 0.3-0.5,Cureus2024,within 2 SD,-0.526,
+max_canine,6,wall_lingual_mid_root,"Dentin wall, lingual, at mid-root",2.371,3.17,SD 0.3-0.5,Cureus2024,within 2 SD,-0.799,
+max_canine,6,root_surface_area_mm2,Root surface area (mm²),257.158,259.59,SD 58.86,Suteerapongpun2017,within 1 SD,-2.432,CBCT
+max_canine,6,root_surface_area_mm2,Root surface area (mm²),257.158,273.0,,Jepsen1963,differs,-15.842,not read
+max_canine,6,root_surface_area_mm2,Root surface area (mm²),257.158,273.0,SD 43.9,Jepsen1963_mand,within 1 SD,-15.842,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; OCR printed '253'/'1.3.9'; 273 and 43.9 are the values consistent with CV 16.1% (273 x 0.161 = 44)"
+max_canine,6,root_surface_area_mm2,Root surface area (mm²),257.158,266.3,,Boyd1958,matches,-9.142,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
+max_canine,6,root_surface_area_mm2,Root surface area (mm²),257.158,204.0,,Tylman1960,differs,53.158,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+max_canine,6,root_surface_area_mm2,Root surface area (mm²),257.158,291.4,,Oda1982,differs,-34.242,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+max_canine,6,root_surface_area_mm2,Root surface area (mm²),257.158,259.59,SD 58.86,Suteerapongpun2017_mand,within 1 SD,-2.432,"CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled."
+max_canine,6,pulp_volume_mm3,Pulp volume (mm³),18.059,21.75,,Biuki2017,differs,-3.691,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+max_canine,6,tooth_volume_mm3,Tooth volume (mm³),567.768,523.72,,Biuki2017,differs,44.048,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+max_canine,6,pulp_volume_mm3,Pulp volume (mm³),18.059,15.24,SD 4.2,Almarghlani2025,within 1 SD,2.819,"CBCT, Amira segmentation; Saudi patients, mean age 39.5 (20-70), healthy + periodontitis pooled; FDI right-side tooth shown, left in note. n=101 teeth; contralateral 14.06 (SD 3.9)."
+max_canine,6,enamel_volume_mm3,Enamel volume (mm³),119.47,110.86,SD 25.2,Buti2017_mand,within 1 SD,8.61,"Micro-CT, recent modern humans (medieval Italian + clinical/ULAC), wear stages 1-2; crown only. n=15; crown enamel volume."
+max_canine,6,crown_dentin_pulp_volume_mm3,Crown dentin and pulp volume (mm³),168.647,137.9,SD 28.7,Buti2017_mand,within 2 SD,30.747,"Micro-CT, recent modern humans (medieval Italian + clinical/ULAC), wear stages 1-2; crown only. n=15."
+max_canine,6,dej_area_mm2,Enamel–dentin junction area (mm²),123.62,126.6,SD 18.2,Buti2017_mand,within 1 SD,-2.98,"Micro-CT, recent modern humans (medieval Italian + clinical/ULAC), wear stages 1-2; crown only."
+max_canine,6,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.899,1.027,SD 0.126,VelliniFerreira2012,within 2 SD,-0.128,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+max_canine,6,enamel_proximal_distal,Proximal enamel at the distal contact,0.877,1.22,SD 0.145,VelliniFerreira2012,outside 2 SD,-0.343,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+max_canine,6,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.899,1.1,SD 0.21,Sarig2015_mand,within 1 SD,-0.201,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_canine,6,enamel_proximal_distal,Proximal enamel at the distal contact,0.877,1.11,SD 0.26,Sarig2015_mand,within 1 SD,-0.233,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_canine,6,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.899,0.856,SD 0.183,Akli2020,within 1 SD,0.043,"Values as tabulated in Arias Rivera 2022 Table 2. Akli 2020: micro-CT, 32 extracted maxillary canines."
+max_canine,6,enamel_proximal_distal,Proximal enamel at the distal contact,0.877,0.861,SD 0.362,Akli2020,within 1 SD,0.016,"Values as tabulated in Arias Rivera 2022 Table 2. Akli 2020: micro-CT, 32 extracted maxillary canines."
+max_canine,6,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.899,1.18,SD 0.24,GonzalezGarcia2025_mand,within 2 SD,-0.281,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+max_canine,6,enamel_proximal_distal,Proximal enamel at the distal contact,0.877,1.25,SD 0.28,GonzalezGarcia2025_mand,within 2 SD,-0.373,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+max_canine,6,crown_length,Crown length,10.298,10.6,8.2-13.6,Woelfel_Canines,inside the range,-0.302,"average and range, n=321 teeth"
+max_canine,6,root_length,Root length,16.667,16.5,10.8-28.5,Woelfel_Canines,inside the range,0.167,n=321; annotated 'longest root in mouth'
+max_canine,6,overall_length,Overall length,26.965,26.4,20.0-38.4,Woelfel_Canines,inside the range,0.565,n=321; annotated 'longest tooth in mouth'
+max_canine,6,crown_md,"Crown, mesiodistal",7.566,7.6,6.3-9.5,Woelfel_Canines,inside the range,-0.034,n=321
+max_canine,6,cervix_md,"Cervix, mesiodistal",5.523,5.6,3.6-7.3,Woelfel_Canines,inside the range,-0.077,"'Root width (cervix)', n=321"
+max_canine,6,crown_fl,"Crown, faciolingual",8.039,8.1,6.7-10.7,Woelfel_Canines,inside the range,-0.061,n=321
+max_canine,6,cervix_fl,"Cervix, faciolingual",7.293,7.6,6.1-10.4,Woelfel_Canines,inside the range,-0.307,n=321
+max_canine,6,cej_curve_mesial,"Cervical line curvature, mesial",2.273,2.1,0.3-4.0,Woelfel_Canines,inside the range,0.173,"'Mesial cervical curve', n=321"
+max_canine,6,cej_curve_distal,"Cervical line curvature, distal",1.424,1.4,0.2-3.5,Woelfel_Canines,inside the range,0.024,"'Distal cervical curve', n=321"
+max_pm1,5,crown_length,Crown length,8.619,8.5,,Wheeler9_MaxPM,matches,0.119,"Table 9-1 'dimensions suggested for carving technique' (idealized textbook values, not a measured sample)."
+max_pm1,5,root_length,Root length,13.669,14.0,,Wheeler9_MaxPM,matches,-0.331,Table 9-1 carving dimensions.
+max_pm1,5,crown_md,"Crown, mesiodistal",7.047,7.0,,Wheeler9_MaxPM,matches,0.047,Table 9-1 carving dimensions.
+max_pm1,5,cervix_md,"Cervix, mesiodistal",4.813,5.0,,Wheeler9_MaxPM,matches,-0.187,Table 9-1 carving dimensions.
+max_pm1,5,crown_fl,"Crown, faciolingual",9.104,9.0,,Wheeler9_MaxPM,matches,0.104,Table 9-1 carving dimensions (buccolingual).
+max_pm1,5,cervix_fl,"Cervix, faciolingual",8.216,8.0,,Wheeler9_MaxPM,matches,0.216,Table 9-1 carving dimensions.
+max_pm1,5,cej_curve_mesial,"Cervical line curvature, mesial",1.041,1.0,,Wheeler9_MaxPM,matches,0.041,Table 9-1 carving dimensions.
+max_pm1,5,cej_curve_distal,"Cervical line curvature, distal",0.339,0.0,,Wheeler9_MaxPM,differs,0.339,Table 9-1 carving dimensions.
+max_pm1,5,crown_length,Crown length,8.619,8.6,7.1-11.1,Woelfel_ClassTraits,inside the range,0.019,"Table 4-5A, 234 first premolars measured 1974-1979 (extracted teeth, US dental hygiene programme)."
+max_pm1,5,root_length,Root length,13.669,13.4,8.3-19.0,Woelfel_ClassTraits,inside the range,0.269,"Table 4-5A, n=234."
+max_pm1,5,overall_length,Overall length,22.288,21.5,15.5-28.9,Woelfel_ClassTraits,inside the range,0.788,"Table 4-5A, n=234."
+max_pm1,5,crown_md,"Crown, mesiodistal",7.047,7.1,5.5-9.4,Woelfel_ClassTraits,inside the range,-0.053,"Table 4-5A, n=234."
+max_pm1,5,cervix_md,"Cervix, mesiodistal",4.813,4.8,3.6-8.5,Woelfel_ClassTraits,inside the range,0.013,"Table 4-5A 'root width (cervix)', n=234."
+max_pm1,5,crown_fl,"Crown, faciolingual",9.104,9.2,6.6-11.2,Woelfel_ClassTraits,inside the range,-0.096,"Table 4-5A faciolingual crown size, n=234."
+max_pm1,5,cervix_fl,"Cervix, faciolingual",8.216,8.2,5.0-9.4,Woelfel_ClassTraits,inside the range,0.016,"Table 4-5A faciolingual root (cervix), n=234."
+max_pm1,5,cej_curve_mesial,"Cervical line curvature, mesial",1.041,1.1,0.0-1.7,Woelfel_ClassTraits,inside the range,-0.059,"Table 4-5A, n=234."
+max_pm1,5,cej_curve_distal,"Cervical line curvature, distal",0.339,0.7,0.0-1.7,Woelfel_ClassTraits,inside the range,-0.361,"Table 4-5A, n=234."
+max_pm1,5,overall_length,Overall length,22.288,21.4,SD 1.8,Kulkarni2020,within 1 SD,0.888,"CBCT (0.2 mm voxel), North American adults (mean age 52.9 y), males n=43; buccal cusp tip to apex."
+max_pm1,5,overall_length,Overall length,22.288,20.1,SD 1.8,Kulkarni2020,within 2 SD,2.188,"CBCT, females n=54."
+max_pm1,5,crown_length,Crown length,8.619,8.1,SD 0.8,Kulkarni2020,within 1 SD,0.519,"CBCT, males n=43; buccal CEJ to buccal cusp tip (adult teeth, wear possible)."
+max_pm1,5,crown_length,Crown length,8.619,7.4,SD 0.8,Kulkarni2020,within 2 SD,1.219,"CBCT, females n=54."
+max_pm1,5,root_length,Root length,13.669,13.8,SD 1.8,Kulkarni2020,within 1 SD,-0.131,"CBCT, males n=43; buccal CEJ to apex."
+max_pm1,5,root_length,Root length,13.669,13.0,SD 0.5,Kulkarni2020,within 2 SD,0.669,"CBCT, females n=54."
+max_pm1,5,crown_fl,"Crown, faciolingual",9.104,9.6,SD 0.8,Kulkarni2020,within 1 SD,-0.496,"CBCT, males n=43, maximum buccolingual."
+max_pm1,5,crown_fl,"Crown, faciolingual",9.104,9.55,SD 0.8,Kulkarni2020,within 1 SD,-0.446,"CBCT, females n=54."
+max_pm1,5,crown_md,"Crown, mesiodistal",7.047,7.3,SD 0.5,Kulkarni2020,within 1 SD,-0.253,"CBCT panoramic reformat, males n=43."
+max_pm1,5,crown_md,"Crown, mesiodistal",7.047,7.2,SD 0.2,Kulkarni2020,within 1 SD,-0.153,"CBCT panoramic reformat, females n=54."
+max_pm1,5,crown_md,"Crown, mesiodistal",7.047,7.26,SD 0.43,ZylfiuLatifi2026_prem,within 1 SD,-0.213,"Dental casts, digital caliper, Kosovar adolescents 13-19 y, Angle Class I group n=212, tooth 14 (tooth 24: 7.28 SD 0.46)."
+max_pm1,5,crown_fl,"Crown, faciolingual",9.104,9.39,SD 0.58,ZylfiuLatifi2026_prem,within 1 SD,-0.286,"Casts, Class I n=212, tooth 14 (tooth 24: 9.37 SD 0.57)."
+max_pm1,5,crown_md,"Crown, mesiodistal",7.047,7.51,SD 0.54,Macha2010,within 1 SD,-0.463,"Extracted sound teeth, white adults 19-31 y, right side n=20 (left 7.53 SD 0.35)."
+max_pm1,5,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.142,1.08,SD 0.14,Macha2010,within 1 SD,0.062,"0.6 mm sections through proximal surfaces, stereomicroscope; right n=20 (left 1.19 SD 0.25)."
+max_pm1,5,enamel_proximal_distal,Proximal enamel at the distal contact,1.098,1.29,SD 0.12,Macha2010,within 2 SD,-0.192,"Right n=20 (left 1.29 SD 0.18); distal > mesial, p=0.0003."
+max_pm1,5,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.142,1.22,SD 0.17,Munhoz2012,within 1 SD,-0.078,"read=false: seen only in a search excerpt; 40 teeth, 1 mm sections, perfilometer."
+max_pm1,5,enamel_proximal_distal,Proximal enamel at the distal contact,1.098,1.28,SD 0.19,Munhoz2012,within 1 SD,-0.182,read=false: search excerpt only. [published: SD 0.19 (right); left 1.39 SD 0.17]
+max_pm1,5,cervix_md,"Cervix, mesiodistal",4.813,4.9,,HongGH_CervicalLine,matches,-0.087,"Caliper, extracted teeth, Korean (Chongjin) 19-25 y, n=296; width at cervical line. [published: SE 0.02]"
+max_pm1,5,cervix_fl,"Cervix, faciolingual",8.216,8.1,,HongGH_CervicalLine,matches,0.116,"Thickness at cervical line, n=296. [published: SE 0.05]"
+max_pm1,5,root_fl_cej,Root fl cej,8.141,8.23,SD 0.73,Beycioglu2024,within 1 SD,-0.089,"CBCT 0.2 mm voxel, Turkish adults 18-65 y, n=200 teeth; buccopalatal cervical root width. [published: SD 0.73; 6.2-9.8]"
+max_pm1,5,mesial_root_concavity,Mesial root concavity,0.85,0.96,SD 0.37,Beycioglu2024,within 1 SD,-0.11,"Depth of mesial concavity on CBCT axial slices, n=200; concavity present in 100%. [published: SD 0.37; 0.2-2.09]"
+max_pm1,5,buccal_root_length,Buccal root length,13.669,13.45,SD 1.71,Beycioglu2024,within 1 SD,0.219,"CBCT, n=200 (single-rooted teeth included). [published: SD 1.71; 7.22-17.6]"
+max_pm1,5,palatal_root_length,Palatal root length,12.871,12.56,SD 1.71,Beycioglu2024,within 1 SD,0.311,"CBCT, n=200. [published: SD 1.71; 7.77-15.88]"
+max_pm1,5,cuspmid_to_pulp_roof,Midpoint between the cusp tips to pulp roof,6.837,6.95,SD 0.64,Joshi2019,within 1 SD,-0.113,CBCT (200 um) of 50 extracted two-rooted teeth (Nepal); from the midpoint of the line joining buccal and lingual cusp tips to the lowest point of the chamber roof (not to a horn tip).
+max_pm1,5,cuspmid_to_pulp_roof,Midpoint between the cusp tips to pulp roof,6.837,7.44,SD 1.07,Joshi2019,within 1 SD,-0.603,Same teeth on periapical radiographs (overestimates vs CBCT).
+max_pm1,5,cuspmid_to_pulp_floor,Midpoint between the cusp tips to pulp floor,9.561,9.58,SD 0.84,Joshi2019,within 1 SD,-0.019,CBCT; to highest point of chamber floor (IOPA 10.23 SD 1.13).
+max_pm1,5,chamber_height,Pulp chamber height,2.723,2.63,SD 0.75,Joshi2019,within 1 SD,0.093,CBCT roof-to-floor (IOPA 2.79 SD 0.70).
+max_pm1,5,cuspmid_to_furcation,Midpoint between the cusp tips to furcation,14.769,14.03,SD 1.44,Joshi2019,within 1 SD,0.739,"CBCT, cusp-tip midpoint to point of complete root separation (IOPA 14.33 SD 1.34)."
+max_pm1,5,pulp_floor_to_furcation,Pulp floor to furcation,5.208,4.45,SD 1.64,Joshi2019,within 1 SD,0.758,CBCT (IOPA 4.10 SD 1.78).
+max_pm1,5,root_surface_area_mm2,Root surface area (mm²),265.752,234.0,SD 33.7,Jepsen1963_mand,within 1 SD,31.752,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 14.1%"
+max_pm1,5,root_surface_area_mm2,Root surface area (mm²),265.752,252.1,,Oda1982,differs,13.652,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+max_pm1,5,root_surface_area_mm2,Root surface area (mm²),265.752,236.92,SD 51.52,Suteerapongpun2017_mand,within 1 SD,28.832,"CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled."
+max_pm1,5,root_surface_area_mm2,Root surface area (mm²),265.752,175.69,SD 34.08,Martin2008,outside 2 SD,90.062,"CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 78.39-253.97; text gives SD 78.39 for max PM1 but Table 1 gives 34.08."
+max_pm1,5,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.142,1.22,SD 0.173,VelliniFerreira2012,within 1 SD,-0.078,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+max_pm1,5,enamel_proximal_distal,Proximal enamel at the distal contact,1.098,1.322,SD 0.195,VelliniFerreira2012,within 2 SD,-0.224,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+max_pm1,5,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.142,1.13,SD 0.15,Sarig2015_mand,within 1 SD,0.012,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_pm1,5,enamel_proximal_distal,Proximal enamel at the distal contact,1.098,1.25,SD 0.37,Sarig2015_mand,within 1 SD,-0.152,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_pm1,5,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.142,1.08,SD 0.14,Macha2010_mand,within 1 SD,0.062,"Values as tabulated in Arias Rivera 2022 Table 2. Macha 2010: cut sections, 40 teeth, white adults 19-31, right; left M 1.19 D 1.29."
+max_pm1,5,enamel_proximal_distal,Proximal enamel at the distal contact,1.098,1.29,SD 0.12,Macha2010_mand,within 2 SD,-0.192,"Values as tabulated in Arias Rivera 2022 Table 2. Macha 2010: cut sections, 40 teeth, white adults 19-31, right; left M 1.19 D 1.29."
+max_pm1,5,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.142,1.22,SD 0.17,Munhoz2012_mand,within 1 SD,-0.078,"Values as tabulated in Arias Rivera 2022 Table 2. Munhoz 2012: profilometer, 40 teeth, right; left M 1.22 D 1.39."
+max_pm1,5,enamel_proximal_distal,Proximal enamel at the distal contact,1.098,1.28,SD 0.19,Munhoz2012_mand,within 1 SD,-0.182,"Values as tabulated in Arias Rivera 2022 Table 2. Munhoz 2012: profilometer, 40 teeth, right; left M 1.22 D 1.39."
+max_pm1,5,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.142,1.05,SD 0.19,GonzalezGarcia2025_mand,within 1 SD,0.092,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+max_pm1,5,enamel_proximal_distal,Proximal enamel at the distal contact,1.098,0.99,SD 0.27,GonzalezGarcia2025_mand,within 1 SD,0.108,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+max_pm2,4,crown_length,Crown length,8.104,8.5,,Wheeler9_MaxPM,matches,-0.396,"Maxillary second premolar measurement table, carving dimensions (identical to first premolar)."
+max_pm2,4,root_length,Root length,14.037,14.0,,Wheeler9_MaxPM,matches,0.037,Carving dimensions.
+max_pm2,4,crown_md,"Crown, mesiodistal",6.832,7.0,,Wheeler9_MaxPM,matches,-0.168,Carving dimensions.
+max_pm2,4,cervix_md,"Cervix, mesiodistal",4.841,5.0,,Wheeler9_MaxPM,matches,-0.159,Carving dimensions.
+max_pm2,4,crown_fl,"Crown, faciolingual",9.041,9.0,,Wheeler9_MaxPM,matches,0.041,Carving dimensions.
+max_pm2,4,cervix_fl,"Cervix, faciolingual",8.091,8.0,,Wheeler9_MaxPM,matches,0.091,Carving dimensions.
+max_pm2,4,cej_curve_mesial,"Cervical line curvature, mesial",0.974,1.0,,Wheeler9_MaxPM,matches,-0.026,Carving dimensions.
+max_pm2,4,cej_curve_distal,"Cervical line curvature, distal",0.28,0.0,,Wheeler9_MaxPM,differs,0.28,Carving dimensions.
+max_pm2,4,crown_to_root_ratio,Root-to-crown length ratio,1.732,1.65,,Wheeler9_MaxPM,matches,0.082,Computed here: 14.0 / 8.5.
+max_pm2,4,crown_length,Crown length,8.104,7.7,5.2-10.5,Woelfel_ClassTraits,inside the range,0.404,"Table 4-5A, 224 second premolars."
+max_pm2,4,root_length,Root length,14.037,14.0,8.0-20.6,Woelfel_ClassTraits,inside the range,0.037,"Table 4-5A, n=224."
+max_pm2,4,overall_length,Overall length,22.141,21.2,15.2-28.4,Woelfel_ClassTraits,inside the range,0.941,"Table 4-5A, n=224."
+max_pm2,4,crown_md,"Crown, mesiodistal",6.832,6.6,5.5-8.9,Woelfel_ClassTraits,inside the range,0.232,"Table 4-5A, n=224."
+max_pm2,4,cervix_md,"Cervix, mesiodistal",4.841,4.7,4.0-5.8,Woelfel_ClassTraits,inside the range,0.141,"Table 4-5A root width (cervix), n=224."
+max_pm2,4,crown_fl,"Crown, faciolingual",9.041,9.0,6.9-11.6,Woelfel_ClassTraits,inside the range,0.041,"Table 4-5A, n=224."
+max_pm2,4,cervix_fl,"Cervix, faciolingual",8.091,8.1,5.8-10.5,Woelfel_ClassTraits,inside the range,-0.009,"Table 4-5A, n=224."
+max_pm2,4,cej_curve_mesial,"Cervical line curvature, mesial",0.974,0.9,0.4-1.9,Woelfel_ClassTraits,inside the range,0.074,"Table 4-5A, n=224."
+max_pm2,4,cej_curve_distal,"Cervical line curvature, distal",0.28,0.6,0.0-1.4,Woelfel_ClassTraits,inside the range,-0.32,"Table 4-5A, n=224."
+max_pm2,4,crown_to_root_ratio,Root-to-crown length ratio,1.732,1.82,,Woelfel_ClassTraits,matches,-0.088,Computed here: 14.0 / 7.7; Woelfel text states the root is 1.8 times longer than the crown.
+max_pm2,4,overall_length,Overall length,22.141,21.8,SD 1.6,Kulkarni2020,within 1 SD,0.341,"CBCT, North American adults, males n=30."
+max_pm2,4,overall_length,Overall length,22.141,19.8,SD 2.0,Kulkarni2020,within 2 SD,2.341,"CBCT, females n=42."
+max_pm2,4,crown_length,Crown length,8.104,7.7,SD 0.4,Kulkarni2020,within 2 SD,0.404,"CBCT, males n=30, buccal CEJ to cusp tip."
+max_pm2,4,crown_length,Crown length,8.104,7.0,SD 1.0,Kulkarni2020,within 2 SD,1.104,"CBCT, females n=42."
+max_pm2,4,root_length,Root length,14.037,14.6,SD 1.2,Kulkarni2020,within 1 SD,-0.563,"CBCT, males n=30."
+max_pm2,4,root_length,Root length,14.037,12.9,SD 0.8,Kulkarni2020,within 2 SD,1.137,"CBCT, females n=42."
+max_pm2,4,crown_fl,"Crown, faciolingual",9.041,9.7,SD 0.9,Kulkarni2020,within 1 SD,-0.659,"CBCT, males n=30 (females 9.7 SD 1.0, n=42)."
+max_pm2,4,crown_md,"Crown, mesiodistal",6.832,7.2,SD 0.6,Kulkarni2020,within 1 SD,-0.368,"CBCT, males n=30 (females 7.1 SD 0.5)."
+max_pm2,4,crown_md,"Crown, mesiodistal",6.832,6.95,SD 0.47,ZylfiuLatifi2026_prem,within 1 SD,-0.118,"Casts, Kosovar adolescents, Class I n=212, tooth 15 (tooth 25: 6.92 SD 0.50)."
+max_pm2,4,crown_fl,"Crown, faciolingual",9.041,9.55,SD 0.66,ZylfiuLatifi2026_prem,within 1 SD,-0.509,"Casts, Class I n=212, tooth 15 (tooth 25: 9.52 SD 0.62)."
+max_pm2,4,cervix_md,"Cervix, mesiodistal",4.841,4.8,,HongGH_CervicalLine,matches,0.041,"Caliper, extracted teeth, Korean 19-25 y, n=374. [published: SE 0.02]"
+max_pm2,4,cervix_fl,"Cervix, faciolingual",8.091,8.0,,HongGH_CervicalLine,matches,0.091,n=374. [published: SE 0.03]
+max_pm2,4,overall_length,Overall length,22.141,19.81,16.4-23.0,Hong2017,inside the range,2.331,"Micro-CT of 31 extracted single-rooted maxillary premolars (first and second pooled), Taiwan. [published: 16.4-23.0 (+-0.31 likely SE)]"
+max_pm2,4,root_length,Root length,14.037,12.63,10.8-14.4,Hong2017,inside the range,1.407,"Apex to averaged CEJ point; pooled single-rooted maxillary premolars, n=31."
+max_pm2,4,crown_to_root_ratio,Root-to-crown length ratio,1.732,1.83,1.38-3.57,Hong2017,inside the range,-0.098,"Anatomical CRR reported as 1:1.83 (root/crown), pooled single-rooted maxillary premolars."
+max_pm2,4,root_surface_area_mm2,Root surface area (mm²),222.348,226.16,173.1-299.5,Hong2017,inside the range,-3.812,"Whole root surface (micro-CT STL), pooled single-rooted maxillary premolars, n=31."
+max_pm2,4,root_surface_area_mm2,Root surface area (mm²),222.348,220.0,SD 39.0,Jepsen1963_mand,within 1 SD,2.348,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV OCR unclear"
+max_pm2,4,root_surface_area_mm2,Root surface area (mm²),222.348,216.7,,Boyd1958,matches,5.648,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
+max_pm2,4,root_surface_area_mm2,Root surface area (mm²),222.348,110.0,,Tylman1960,differs,112.348,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+max_pm2,4,root_surface_area_mm2,Root surface area (mm²),222.348,243.3,,Oda1982,differs,-20.952,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+max_pm2,4,root_surface_area_mm2,Root surface area (mm²),222.348,214.02,SD 49.45,Suteerapongpun2017_mand,within 1 SD,8.328,"CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled."
+max_pm2,4,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.156,1.101,SD 0.176,VelliniFerreira2012,within 1 SD,0.055,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+max_pm2,4,enamel_proximal_distal,Proximal enamel at the distal contact,1.072,1.155,SD 0.149,VelliniFerreira2012,within 1 SD,-0.083,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+max_pm2,4,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.156,1.41,SD 0.27,Sarig2015_mand,within 1 SD,-0.254,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_pm2,4,enamel_proximal_distal,Proximal enamel at the distal contact,1.072,1.36,SD 0.3,Sarig2015_mand,within 1 SD,-0.288,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_pm2,4,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.156,1.08,SD 0.17,GonzalezGarcia2025_mand,within 1 SD,0.076,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+max_pm2,4,enamel_proximal_distal,Proximal enamel at the distal contact,1.072,1.1,SD 0.25,GonzalezGarcia2025_mand,within 1 SD,-0.028,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+max_m1,3,crown_length,Crown length,7.488,7.5,,Wheeler9,matches,-0.012,"Cervico-occlusal crown length, 'dimensions suggested for carving technique' (not a measured mean)."
+max_m1,3,mb_root_length,Mb root length,12.401,12.0,,Wheeler9,matches,0.401,Wheeler gives one buccal root length (buccal = 12) for both buccal roots; carving dimension.
+max_m1,3,db_root_length,Db root length,12.073,12.0,,Wheeler9,matches,0.073,Same single 'buccal' value as the MB root; Wheeler text says the two buccal roots usually differ by about 1 mm.
+max_m1,3,palatal_root_length,Palatal root length,13.36,13.0,,Wheeler9,matches,0.36,Lingual root = 13; carving dimension.
+max_m1,3,crown_md,"Crown, mesiodistal",10.203,10.0,,Wheeler9,matches,0.203,Carving dimension.
+max_m1,3,cervix_md,"Cervix, mesiodistal",7.949,8.0,,Wheeler9,matches,-0.051,Carving dimension.
+max_m1,3,crown_fl,"Crown, faciolingual",11.258,11.0,,Wheeler9,matches,0.258,Labio- or buccolingual crown diameter; carving dimension.
+max_m1,3,cervix_fl,"Cervix, faciolingual",10.365,10.0,,Wheeler9,matches,0.365,Carving dimension.
+max_m1,3,cej_curve_mesial,"Cervical line curvature, mesial",0.786,1.0,,Wheeler9,differs,-0.214,"Curvature of cervical line, mesial; carving dimension."
+max_m1,3,cej_curve_distal,"Cervical line curvature, distal",0.175,0.0,,Wheeler9,differs,0.175,"Curvature of cervical line, distal; carving dimension."
+max_m1,3,furcation_below_facial_cej,Furcation below the buccal cervical line,3.868,4.0,,Wheeler9,matches,-0.132,Text: point of bifurcation of the two buccal roots about 4 mm above (apical to) the cervical line. [published: approx.]
+max_m1,3,crown_length,Crown length,7.488,7.5,6.3-9.6,Woelfel_maxi,inside the range,-0.012,"Measured average, n=308 extracted maxillary first molars (Woelfel and dental hygiene students, 1974-79)."
+max_m1,3,mb_root_length,Mb root length,12.401,12.9,8.5-18.8,Woelfel_maxi,inside the range,-0.499,"n=308, extracted teeth."
+max_m1,3,db_root_length,Db root length,12.073,12.2,8.9-15.5,Woelfel_maxi,inside the range,-0.127,n=308.
+max_m1,3,palatal_root_length,Palatal root length,13.36,13.7,10.6-17.5,Woelfel_maxi,inside the range,-0.34,"Lingual root, n=308."
+max_m1,3,overall_length,Overall length,20.849,20.1,17.0-27.4,Woelfel_maxi,inside the range,0.749,n=308.
+max_m1,3,crown_md,"Crown, mesiodistal",10.203,10.4,8.8-13.3,Woelfel_maxi,inside the range,-0.197,n=308.
+max_m1,3,cervix_md,"Cervix, mesiodistal",7.949,7.9,6.4-10.9,Woelfel_maxi,inside the range,0.049,"Root width at cervix, n=308."
+max_m1,3,crown_fl,"Crown, faciolingual",11.258,11.5,9.8-14.1,Woelfel_maxi,inside the range,-0.242,"Faciolingual crown size, n=308."
+max_m1,3,cervix_fl,"Cervix, faciolingual",10.365,10.7,7.4-14.0,Woelfel_maxi,inside the range,-0.335,"Faciolingual root at cervix, n=308."
+max_m1,3,cej_curve_mesial,"Cervical line curvature, mesial",0.786,0.7,0.0-2.1,Woelfel_maxi,inside the range,0.086,n=308.
+max_m1,3,cej_curve_distal,"Cervical line curvature, distal",0.175,0.3,0.0-1.4,Woelfel_maxi,inside the range,-0.125,n=308.
+max_m1,3,overall_length,Overall length,20.849,22.0,,MontgomeryHerbranson,differs,-1.151,"3D Tooth Atlas v9 table (secondary, IntechOpen 67177); crown length there 8 mm."
+max_m1,3,crown_length,Crown length,7.488,8.0,,MontgomeryHerbranson,differs,-0.512,Secondary table.
+max_m1,3,crown_md,"Crown, mesiodistal",10.203,10.8,,MontgomeryHerbranson,differs,-0.597,"'Crown width' (assumed MD), secondary table."
+max_m1,3,crown_fl,"Crown, faciolingual",11.258,11.6,,MontgomeryHerbranson,matches,-0.342,Secondary table.
+max_m1,3,mb_root_length,Mb root length,12.401,12.9,,MontgomeryHerbranson,matches,-0.499,Secondary table.
+max_m1,3,db_root_length,Db root length,12.073,12.7,,MontgomeryHerbranson,matches,-0.627,Secondary table.
+max_m1,3,palatal_root_length,Palatal root length,13.36,14.0,,MontgomeryHerbranson,matches,-0.64,Secondary table.
+max_m1,3,crown_md,"Crown, mesiodistal",10.203,10.51,SD 0.59,Satake1993,within 1 SD,-0.307,"Extracted teeth, Japanese males, n=206, sliding caliper."
+max_m1,3,crown_fl,"Crown, faciolingual",11.258,11.68,SD 0.56,Satake1993,within 1 SD,-0.422,"n=208, same sample."
+max_m1,3,crown_length,Crown length,7.488,6.76,SD 0.52,Satake1993,within 2 SD,0.728,"Anatomical crown height, n=203, same sample."
+max_m1,3,overall_length,Overall length,20.849,19.07,SD 1.47,Satake1993,within 2 SD,1.779,"Total tooth length, same sample."
+max_m1,3,crown_md,"Crown, mesiodistal",10.203,10.16,SD 0.69,Zylfiu2026,within 1 SD,0.043,"Tooth 16, Angle Class I subgroup (n=212) of 400 Kosovar adolescents 13-19 y, stone casts, digital caliper; tooth 26 = 10.24 (SD 0.70)."
+max_m1,3,crown_fl,"Crown, faciolingual",11.258,10.93,SD 0.70,Zylfiu2026,within 1 SD,0.328,"Tooth 16, same sample; tooth 26 = 10.96 (SD 0.68)."
+max_m1,3,intercusp_mb_ml,"Cusp tips, mesiobuccal to mesiolingual",6.721,6.53,SD 0.42,Kanazawa1988,within 1 SD,0.191,"Paracone-protocone horizontal distance in moire contourograms (tri-cuspal plane), Asian Indian males n=18. Other samples: Dutch 6.01 (n=21), Japanese males 6.91, San 6.24 (SD 0.51), Aboriginal Australian males 7.20, Inuit males 6.65."
+max_m1,3,intercusp_mb_db,"Cusp tips, mesiobuccal to distobuccal",5.106,5.13,SD 0.41,Kanazawa1988,within 1 SD,-0.024,"Paracone-metacone, Asian Indian males. Dutch 4.76, Japanese males 5.12, San 5.02, Aboriginal males 5.50, Sotho males 5.37 (SD 0.34)."
+max_m1,3,intercusp_db_ml,"Cusp tips, distobuccal to mesiolingual",7.012,6.84,SD 0.38,Kanazawa1988,within 1 SD,0.172,"Metacone-protocone, Asian Indian males. Dutch 6.15, Japanese males 6.88, San 6.50, Aboriginal males 7.64."
+max_m1,3,intercusp_mb_dl,"Cusp tips, mesiobuccal to distolingual",8.997,9.07,SD 0.39,Kanazawa1988,within 1 SD,-0.073,"Paracone-hypocone, Asian Indian males. Dutch 8.54, Japanese males 9.22, San 8.86, Aboriginal males 9.66."
+max_m1,3,intercusp_ml_dl,"Cusp tips, mesiolingual to distolingual",4.495,4.57,SD 0.35,Kanazawa1988,within 1 SD,-0.075,"Protocone-hypocone, Asian Indian males. Dutch 4.24, Japanese males 4.49, San 4.30, Aboriginal males 4.80."
+max_m1,3,intercusp_db_dl,"Cusp tips, distobuccal to distolingual",6.327,6.3,SD 0.38,Kanazawa1988,within 1 SD,0.027,"Metacone-hypocone, Asian Indian males. Dutch 5.88, Japanese males 6.24, San 6.25, Aboriginal males 6.88."
+max_m1,3,intercusp_mb_ml,"Cusp tips, mesiobuccal to mesiolingual",6.721,6.01,,Kanazawa1988,differs,0.711,"Dutch, n=21, moire horizontal distance (smallest occlusal table of the samples)."
+max_m1,3,intercusp_mb_ml,"Cusp tips, mesiobuccal to mesiolingual",6.721,7.77,,Jones2024,differs,-1.049,"Caliper tip-to-tip (3D) distance on casts, upper molars, Tezonteopan supplemented group n=34; paracone-metacone 5.61, metacone-hypocone 6.93, protocone-hypocone 5.22, paracone-hypocone 9.77, protocone-metacone 8.29. Larger than moire values because 3D, not projected; table may not be M1 only."
+max_m1,3,enamel_volume_mm3,Enamel volume (mm³),253.138,290.3,SD 47.8,Kono2004_maxi,within 1 SD,-37.162,"Micro-CT/laser scan of unworn molars, pooled Jomon, Edo-period and modern Asian samples, n=8."
+max_m1,3,crown_dentin_pulp_volume_mm3,Crown dentin and pulp volume (mm³),288.903,294.4,SD 57.5,Kono2004_maxi,within 1 SD,-5.497,"Coronal 'dentine' volume including the pulp cavity in the crown, n=8."
+max_m1,3,dej_area_mm2,Enamel–dentin junction area (mm²),198.332,207.2,SD 27.4,Kono2004_maxi,within 1 SD,-8.868,n=8.
+max_m1,3,enamel_average_thickness,Average enamel thickness (volume ÷ junction area),1.276,1.398,SD 0.113,Kono2004_maxi,within 2 SD,-0.122,"3D AET = enamel volume / EDJ area, n=8."
+max_m1,3,enamel_average_thickness,Average enamel thickness (volume ÷ junction area),1.276,1.14,SD 0.20,MartinFrances2020,within 1 SD,0.136,"3D AET, modern humans n=13 (partly compiled from literature). [published: SD 0.20 (0.84-1.58)]"
+max_m1,3,enamel_cusp_tip_mb,Enamel at the mesiobuccal cusp tip,0.858,0.85,SD 0.206,SuwaKono2005_maxi,within 1 SD,0.008,"Micro-CT 28 um, mesial cusp section, buccal (paracone) cusp-tip enamel, n=31 (mainly Libben, Ohio, plus Japanese). [published: SD 0.206 (0.45-1.25)]"
+max_m1,3,enamel_cusp_tip_ml,Enamel at the mesiolingual cusp tip,1.456,1.53,SD 0.221,SuwaKono2005_maxi,within 1 SD,-0.074,"Lingual (protocone) cusp-tip enamel, n=31. [published: SD 0.221 (0.96-2.00)]"
+max_m1,3,enamel_lateral_buccal_mesial_cusps,"Lateral enamel, buccal",1.596,1.47,SD 0.119,SuwaKono2005_maxi,within 2 SD,0.126,"Maximum lateral buccal enamel, mesial section, n=31."
+max_m1,3,enamel_lateral_lingual_mesial_cusps,"Lateral enamel, lingual",1.721,1.76,SD 0.153,SuwaKono2005_maxi,within 1 SD,-0.039,"Maximum lateral lingual enamel, mesial section, n=31."
+max_m1,3,enamel_occlusal_basin_mean,"Enamel over the occlusal basin, mean",1.229,1.358,SD 0.012,Kono2004_maxi,outside 2 SD,-0.129,3D occlusal basin mean thickness. [published: SD 0.012 (as printed)]
+max_m1,3,enamel_cusp_tip_mb,Enamel at the mesiobuccal cusp tip,0.858,1.17,IQR 0.22,Zhang2026,outside,-0.312,"CBCT 0.16 mm voxel, 45 unworn M1 of Chinese children (mean 5.6 y); row labelling partly inferred. ML 1.93, DB 1.56, DL 1.84; central fossa 0.96; marginal ridges mesial 1.46 / distal 1.52; oblique ridge 1.48. [published: IQR 0.22 (median)]"
+max_m1,3,enamel_cusp_tip_ml,Enamel at the mesiolingual cusp tip,1.456,1.93,IQR 0.13,Zhang2026,outside,-0.474,"As above (CBCT, children). [published: IQR 0.13 (median)]"
+max_m1,3,enamel_cusp_tip_db,Enamel cusp tip db,1.065,1.56,IQR 0.31,Zhang2026,outside,-0.495,"As above (CBCT, children). [published: IQR 0.31 (median)]"
+max_m1,3,enamel_cusp_tip_dl,Enamel cusp tip dl,1.465,1.84,IQR 0.30,Zhang2026,outside,-0.375,"As above (CBCT, children). [published: IQR 0.30 (median)]"
+max_m1,3,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.104,1.2,SD 0.09,Iplinsky2024_maxi,within 2 SD,-0.096,"Corrected bitewing radiographs at the contact, 34 Brazilian patients 13-24 y. [published: SD 0.09 (1.04-1.38)]"
+max_m1,3,enamel_proximal_distal,Proximal enamel at the distal contact,1.325,1.33,SD 0.11,Iplinsky2024_maxi,within 1 SD,-0.005,Same sample; distal minus mesial 0.13 (p<0.001). [published: SD 0.11 (1.07-1.59)]
+max_m1,3,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.104,1.35,SD 0.29,Sarig2015,within 1 SD,-0.246,Sectioned extracted teeth at contact areas; secondary (review table).
+max_m1,3,enamel_proximal_distal,Proximal enamel at the distal contact,1.325,1.48,SD 0.17,Sarig2015,within 1 SD,-0.155,Secondary (review table).
+max_m1,3,cusp_to_pulp_roof,Buccal cusp to pulp roof,6.212,6.24,SD 0.88,DeutschMusikant2004,within 1 SD,-0.028,"Buccal cusp to pulp chamber ceiling, radiographs of 100 random extracted maxillary molars (M1/M2 not separated), stereomicroscope to 0.5 mm."
+max_m1,3,cusp_to_pulp_floor,Buccal cusp to pulp floor,8.02,8.08,SD 0.88,DeutschMusikant2004,within 1 SD,-0.06,"Buccal cusp to chamber floor, same sample."
+max_m1,3,chamber_height,Pulp chamber height,1.808,1.88,SD 0.69,DeutschMusikant2004,within 1 SD,-0.072,Same sample.
+max_m1,3,pulp_floor_to_furcation,Pulp floor to furcation,3.358,3.05,SD 0.79,DeutschMusikant2004,within 1 SD,0.308,Same sample.
+max_m1,3,pulp_roof_to_furcation,Pulp roof to furcation,5.166,4.91,SD 1.06,DeutschMusikant2004,within 1 SD,0.256,Same sample.
+max_m1,3,cusp_to_furcation,Buccal cusp to furcation,11.378,11.15,SD 1.21,DeutschMusikant2004,within 1 SD,0.228,"Buccal cusp to furcation, same sample; chamber ceiling at the CEJ level in 98%."
+max_m1,3,cusp_to_pulp_roof,Buccal cusp to pulp roof,6.212,6.2,SD 0.66,Townsend2009,within 1 SD,0.012,"Palatal cusp to roof, Indian population; secondary (Mufadhal 2019)."
+max_m1,3,cusp_to_pulp_floor,Buccal cusp to pulp floor,8.02,8.86,SD 0.68,Townsend2009,within 2 SD,-0.84,Palatal cusp to floor; secondary.
+max_m1,3,pulp_floor_to_furcation,Pulp floor to furcation,3.358,2.7,SD 0.63,Townsend2009,within 2 SD,0.658,Secondary.
+max_m1,3,pulp_roof_to_furcation,Pulp roof to furcation,5.166,5.34,SD 0.90,Townsend2009,within 1 SD,-0.174,Secondary.
+max_m1,3,chamber_md_roof,Chamber mesiodistal width at the roof,3.466,3.95,SD 0.65,BaHattab2025_maxi,within 1 SD,-0.484,"CBCT 0.2 mm voxel, 184 Jordanian adults (mean 24 y), average-face group n=179 teeth, single sagittal slice; units not stated (presumably mm)."
+max_m1,3,chamber_md_floor,Chamber mesiodistal width at the floor,3.302,2.87,SD 0.60,BaHattab2025_maxi,within 1 SD,0.432,Same sample.
+max_m1,3,pulp_chamber_volume_mm3,Pulp chamber volume (mm³),29.62,7.75,SD 2.88,BaHattab2025_maxi,outside 2 SD,21.87,"CBCT, ITK-SNAP; volume falls with age, larger in males."
+max_m1,3,pulp_volume_mm3,Pulp volume (mm³),39.62,33.35,SD 2.95,Baltacioglu2018,outside 2 SD,6.27,"Whole pulp, micro-CT, 21 extracted teeth aged 20-30, Turkey. [published: SD 2.95 (27.84-38.65)]"
+max_m1,3,chamber_md,Chamber md,3.428,4.91,SD 0.42,Baltacioglu2018,outside 2 SD,-1.482,"Maximum chamber length, micro-CT n=21. [published: SD 0.42 (4.2-5.6)]"
+max_m1,3,chamber_bl,Chamber bl,4.984,3.14,SD 0.47,Baltacioglu2018,outside 2 SD,1.844,"Maximum chamber width, n=21. [published: SD 0.47 (2.5-4.1)]"
+max_m1,3,orifice_mb_mb2,"Canal orifices, mesiobuccal to second mesiobuccal",1.745,1.91,SD 0.59,Su2017,within 1 SD,-0.165,"CBCT, n=108, Taiwan."
+max_m1,3,orifice_mb_mb2,"Canal orifices, mesiobuccal to second mesiobuccal",1.745,2.1,SD 0.44,Lee2020,within 1 SD,-0.355,"CBCT, Korea, 1 mm below floor."
+max_m1,3,orifice_mb_mb2,"Canal orifices, mesiobuccal to second mesiobuccal",1.745,2.52,SD 0.76,AlHabib2021,within 2 SD,-0.775,"CBCT, n=106, Saudi."
+max_m1,3,orifice_mb_mb2,"Canal orifices, mesiobuccal to second mesiobuccal",1.745,2.31,,GillesReader1990,differs,-0.565,"SEM, n=21; MB2 orifice diameter 0.49 mm."
+max_m1,3,orifice_mb_mb2,"Canal orifices, mesiobuccal to second mesiobuccal",1.745,1.21,SD 0.50,Spagnuolo2012,within 2 SD,0.535,"Micro-CT, 7 teeth with MB2 orifice on the floor; in 10 others MB2 orifice 1.68 (SD 0.83) below the floor plane."
+max_m1,3,orifice_mb_p,"Canal orifices, mesiobuccal to palatal",5.636,5.73,SD 0.66,Su2017,within 1 SD,-0.094,"CBCT, n=108; MB2 to palatal 4.11 (SD 0.79)."
+max_m1,3,orifice_mb_p,"Canal orifices, mesiobuccal to palatal",5.636,5.39,SD 0.68,Tonelli2021,within 1 SD,0.246,"Micro-CT n=62, teeth with MB2 (5.12 without); text and table disagree."
+max_m1,3,orifice_db_p,"Canal orifices, distobuccal to palatal",4.494,3.88,SD 0.57,Tonelli2021,within 2 SD,0.614,With MB2 (4.16 without); text and table disagree.
+max_m1,3,orifice_mb_db,"Canal orifices, mesiobuccal to distobuccal",3.232,2.79,SD 0.51,Tonelli2021,within 1 SD,0.442,Micro-CT; same caveat.
+max_m1,3,orifice_db_p,"Canal orifices, distobuccal to palatal",4.494,5.14,5.06-5.22,Vhorkate2022,outside the range,-0.646,"CBCT, India; MB1-MB2 3.12-3.31. [published: 5.06-5.22 (reported range)]"
+max_m1,3,canal_mb_bl_1mm,"Mesiobuccal canal buccolingual, 1 mm from the apex",0.057,0.19,,Wu2000_maxi,matches,-0.133,"Secondary (credited to Vertucci in IntechOpen 67177); BL 0.37 at 2 mm, 0.46 at 5 mm."
+max_m1,3,canal_mb_bl_2mm,"Mesiobuccal canal buccolingual, 2 mm from the apex",0.268,0.37,,Wu2000_maxi,matches,-0.102,Secondary.
+max_m1,3,canal_mb_bl_5mm,"Mesiobuccal canal buccolingual, 5 mm from the apex",0.487,0.46,,Wu2000_maxi,matches,0.027,Secondary.
+max_m1,3,canal_mb_md_1mm,"Mesiobuccal canal mesiodistal, 1 mm from the apex",0.128,0.13,,Wu2000_maxi,matches,-0.002,"Secondary; MD 0.27 at 2 mm, 0.32 at 5 mm."
+max_m1,3,canal_mb_md_2mm,"Mesiobuccal canal mesiodistal, 2 mm from the apex",0.247,0.27,,Wu2000_maxi,matches,-0.023,Secondary.
+max_m1,3,canal_mb_md_5mm,"Mesiobuccal canal mesiodistal, 5 mm from the apex",0.215,0.32,,Wu2000_maxi,matches,-0.105,Secondary.
+max_m1,3,canal_db_bl_1mm,Canal db bl 1mm,0.233,0.22,,Wu2000_maxi,matches,0.013,Secondary.
+max_m1,3,canal_db_bl_2mm,Canal db bl 2mm,0.263,0.33,,Wu2000_maxi,matches,-0.067,Secondary.
+max_m1,3,canal_db_bl_5mm,Canal db bl 5mm,0.299,0.49,,Wu2000_maxi,differs,-0.191,Secondary.
+max_m1,3,canal_db_md_1mm,Canal db md 1mm,0.21,0.17,,Wu2000_maxi,matches,0.04,Secondary.
+max_m1,3,canal_db_md_2mm,Canal db md 2mm,0.222,0.25,,Wu2000_maxi,matches,-0.028,Secondary.
+max_m1,3,canal_db_md_5mm,Canal db md 5mm,0.251,0.31,,Wu2000_maxi,matches,-0.059,Secondary.
+max_m1,3,canal_p_bl_1mm,Canal p bl 1mm,0.327,0.29,,Wu2000_maxi,matches,0.037,Secondary.
+max_m1,3,canal_p_bl_2mm,Canal p bl 2mm,0.296,0.4,,Wu2000_maxi,matches,-0.104,Secondary.
+max_m1,3,canal_p_bl_5mm,Canal p bl 5mm,0.446,0.55,,Wu2000_maxi,matches,-0.104,Secondary.
+max_m1,3,canal_p_md_1mm,Canal p md 1mm,0.345,0.33,,Wu2000_maxi,matches,0.015,Secondary.
+max_m1,3,canal_p_md_2mm,Canal p md 2mm,0.392,0.4,,Wu2000_maxi,matches,-0.008,Secondary.
+max_m1,3,canal_p_md_5mm,Canal p md 5mm,0.744,0.74,,Wu2000_maxi,matches,0.004,Secondary.
+max_m1,3,root_trunk_mesial,Root trunk mesial,4.496,4.09,SD 0.71,BMC2024,within 1 SD,0.406,"Extracted teeth, n=50, India; CEJ to furcation with divider."
+max_m1,3,root_trunk_buccal,"Root trunk, buccal",3.819,3.65,SD 0.63,BMC2024,within 1 SD,0.169,Same sample.
+max_m1,3,root_trunk_distal,Root trunk distal,4.615,4.07,SD 0.98,BMC2024,within 1 SD,0.545,Same sample.
+max_m1,3,root_trunk_mesial,Root trunk mesial,4.496,3.6,,GherDunlap1985,differs,0.896,"Mesial furcation entrance from CEJ, n=20 extracted, serial 1 mm sections."
+max_m1,3,root_trunk_buccal,"Root trunk, buccal",3.819,4.2,,GherDunlap1985,differs,-0.381,"Buccal furcation entrance from CEJ, n=20."
+max_m1,3,root_trunk_distal,Root trunk distal,4.615,4.8,,GherDunlap1985,matches,-0.185,"Distal furcation entrance from CEJ, n=20; MB root separates at 5.0 mm, DB root at 5.5 mm."
+max_m1,3,root_divergence_mb_db_deg,Root divergence mb db (degrees),30.382,27.46,SD 8.23,BMC2024,within 1 SD,2.922,"Protractor, CEJ to apices, n=50."
+max_m1,3,root_divergence_mb_p_deg,Root divergence mb p (degrees),40.521,40.66,SD 6.36,BMC2024,within 1 SD,-0.139,n=50.
+max_m1,3,root_divergence_db_p_deg,Root divergence db p (degrees),43.43,43.78,SD 8.43,BMC2024,within 1 SD,-0.35,n=50.
+max_m1,3,mb_root_length,Mb root length,12.401,11.23,SD 1.22,Fujian2022,within 1 SD,1.171,"CBCT, tooth 16 without MB2 (12.05 with MB2), 1,000 M1, Fujian China, CEJ to apex."
+max_m1,3,mb_root_length,Mb root length,12.401,11.19,SD 1.35,JE2020,within 1 SD,1.211,"CBCT, Vertucci type II MB roots; type IV 9.13 (SD 0.52)."
+max_m1,3,root_surface_area_mm2,Root surface area (mm²),432.743,444.17,,Chan2025,matches,-11.427,Single digital tooth model (Japanese adult male).
+max_m1,3,root_surface_area_mm2,Root surface area (mm²),432.743,410.45,,Gu2017,differs,22.293,"Micro-CT, Chinese; secondary via Chan2025 Table 13 (Yamamoto 467.7, Lakhani 375.45 in the same table)."
+max_m1,3,mb_root_length,Mb root length,12.401,13.23,SD 1.60,Inv2023,within 1 SD,-0.829,"M1 and M2 pooled, 61 molars of 19 adults, pre-treatment CBCT, CEJ line to apex; root labels assigned from footnote order. [published: SD 1.60 (9.2-19.3)]"
+max_m1,3,db_root_length,Db root length,12.073,13.05,SD 1.88,Inv2023,within 1 SD,-0.977,"M1+M2 pooled, as above. [published: SD 1.88 (6.5-19.3)]"
+max_m1,3,palatal_root_length,Palatal root length,13.36,13.82,SD 1.99,Inv2023,within 1 SD,-0.46,"M1+M2 pooled, as above. [published: SD 1.99 (9.1-19.3)]"
+max_m1,3,root_divergence_db_p_deg,Root divergence db p (degrees),43.43,44.9,SD 10.5,Saudi2021,within 1 SD,-1.47,"M1+M2 pooled, 316 molars, Saudi CBCT, apex to pulp floor; MB-DB 21.3 (SD 8.5)."
+max_m1,3,root_surface_area_mm2,Root surface area (mm²),432.743,433.0,SD 40,Jepsen1963_mand,within 1 SD,-0.257,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 9.4% [published: SD ~40 (OCR '40.1)')]"
+max_m1,3,root_surface_area_mm2,Root surface area (mm²),432.743,434.8,,Boyd1958,matches,-2.057,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
+max_m1,3,root_surface_area_mm2,Root surface area (mm²),432.743,335.0,,Tylman1960,differs,97.743,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+max_m1,3,root_surface_area_mm2,Root surface area (mm²),432.743,494.5,,Oda1982,differs,-61.757,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+max_m1,3,root_surface_area_mm2,Root surface area (mm²),432.743,447.78,SD 66.31,Suteerapongpun2017_mand,within 1 SD,-15.037,"CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled."
+max_m1,3,root_surface_area_mm2,Root surface area (mm²),432.743,330.74,SD 57.53,Martin2008,within 2 SD,102.003,"CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 209.81-453.78."
+max_m1,3,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.104,1.35,SD 0.29,Sarig2015_mand,within 1 SD,-0.246,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_m1,3,enamel_proximal_distal,Proximal enamel at the distal contact,1.325,1.48,SD 0.17,Sarig2015_mand,within 1 SD,-0.155,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+max_m1,3,enamel_proximal_distal,Proximal enamel at the distal contact,1.325,1.45,,Kailasam2021_mand,matches,-0.125,"Pooled meta-analytic mean (11 studies), as quoted by GonzalezGarcia2025: thickest proximal value in the meta-analysis."
+max_m2,2,crown_length,Crown length,7.275,7.0,,Wheeler9,matches,0.275,Carving dimension.
+max_m2,2,mb_root_length,Mb root length,11.854,11.0,,Wheeler9,differs,0.854,Buccal = 11 (both buccal roots); carving dimension.
+max_m2,2,db_root_length,Db root length,11.582,11.0,,Wheeler9,differs,0.582,Same single buccal value.
+max_m2,2,palatal_root_length,Palatal root length,12.806,12.0,,Wheeler9,differs,0.806,Lingual = 12; carving dimension.
+max_m2,2,crown_md,"Crown, mesiodistal",9.454,9.0,,Wheeler9,differs,0.454,Carving dimension.
+max_m2,2,cervix_md,"Cervix, mesiodistal",7.343,7.0,,Wheeler9,matches,0.343,Carving dimension.
+max_m2,2,crown_fl,"Crown, faciolingual",11.248,11.0,,Wheeler9,matches,0.248,Carving dimension.
+max_m2,2,cervix_fl,"Cervix, faciolingual",10.326,10.0,,Wheeler9,matches,0.326,Carving dimension.
+max_m2,2,cej_curve_mesial,"Cervical line curvature, mesial",0.813,1.0,,Wheeler9,differs,-0.187,Carving dimension.
+max_m2,2,cej_curve_distal,"Cervical line curvature, distal",0.177,0.0,,Wheeler9,differs,0.177,Carving dimension.
+max_m2,2,crown_length,Crown length,7.275,7.6,6.1-9.4,Woelfel_maxi,inside the range,-0.325,n=309 extracted maxillary second molars.
+max_m2,2,mb_root_length,Mb root length,11.854,12.9,9.0-18.2,Woelfel_maxi,inside the range,-1.046,n=309.
+max_m2,2,db_root_length,Db root length,11.582,12.1,9.0-16.3,Woelfel_maxi,inside the range,-0.518,n=309.
+max_m2,2,palatal_root_length,Palatal root length,12.806,13.5,9.8-18.8,Woelfel_maxi,inside the range,-0.694,"Lingual root, n=309."
+max_m2,2,overall_length,Overall length,20.081,20.0,16.0-26.2,Woelfel_maxi,inside the range,0.081,n=309.
+max_m2,2,crown_md,"Crown, mesiodistal",9.454,9.8,8.5-11.7,Woelfel_maxi,inside the range,-0.346,n=309.
+max_m2,2,cervix_md,"Cervix, mesiodistal",7.343,7.6,6.2-8.4,Woelfel_maxi,inside the range,-0.257,n=309.
+max_m2,2,crown_fl,"Crown, faciolingual",11.248,11.4,9.9-14.3,Woelfel_maxi,inside the range,-0.152,n=309.
+max_m2,2,cervix_fl,"Cervix, faciolingual",10.326,10.7,8.9-12.7,Woelfel_maxi,inside the range,-0.374,n=309.
+max_m2,2,cej_curve_mesial,"Cervical line curvature, mesial",0.813,0.6,0.0-2.2,Woelfel_maxi,inside the range,0.213,n=309.
+max_m2,2,cej_curve_distal,"Cervical line curvature, distal",0.177,0.2,0.0-1.0,Woelfel_maxi,inside the range,-0.023,n=309.
+max_m2,2,overall_length,Overall length,20.081,21.4,,MontgomeryHerbranson,differs,-1.319,"Secondary table; crown length 7.7, crown width 9.7, BL 11.4, roots DB 12.5 / MB 13.1 / P 13.7."
+max_m2,2,crown_length,Crown length,7.275,7.7,,MontgomeryHerbranson,differs,-0.425,Secondary table.
+max_m2,2,palatal_root_length,Palatal root length,12.806,13.7,,MontgomeryHerbranson,differs,-0.894,Secondary table.
+max_m2,2,crown_md,"Crown, mesiodistal",9.454,9.71,SD 0.60,Satake1993,within 1 SD,-0.256,"Extracted teeth, Japanese males, n=200."
+max_m2,2,crown_fl,"Crown, faciolingual",11.248,11.79,SD 0.67,Satake1993,within 1 SD,-0.542,"n=203 (slightly larger than M1 in this sample, as printed)."
+max_m2,2,crown_length,Crown length,7.275,6.83,SD 0.57,Satake1993,within 1 SD,0.445,"Anatomical crown height, n=198; root 12.25 (SD 1.47), total 19.09 (SD 1.58)."
+max_m2,2,crown_md,"Crown, mesiodistal",9.454,9.56,SD 0.71,Zylfiu2026,within 1 SD,-0.106,"Tooth 17, Class I Kosovar adolescents n=212, casts; tooth 27 = 9.64."
+max_m2,2,crown_fl,"Crown, faciolingual",11.248,10.59,SD 0.84,Zylfiu2026,within 1 SD,0.658,Tooth 17; tooth 27 = 10.59 (SD 0.75).
+max_m2,2,enamel_volume_mm3,Enamel volume (mm³),244.991,236.9,SD 19.9,Kono2004_maxi,within 1 SD,8.091,n=7; smaller than M1 (p<0.05).
+max_m2,2,crown_dentin_pulp_volume_mm3,Crown dentin and pulp volume (mm³),234.635,243.1,SD 39.7,Kono2004_maxi,within 1 SD,-8.465,"Coronal dentine incl. pulp, n=7."
+max_m2,2,dej_area_mm2,Enamel–dentin junction area (mm²),166.319,177.3,SD 14.4,Kono2004_maxi,within 1 SD,-10.981,n=7.
+max_m2,2,enamel_average_thickness,Average enamel thickness (volume ÷ junction area),1.473,1.346,SD 0.180,Kono2004_maxi,within 1 SD,0.127,"3D AET, n=7."
+max_m2,2,enamel_average_thickness,Average enamel thickness (volume ÷ junction area),1.473,1.33,SD 0.19,MartinFrances2020,within 1 SD,0.143,3D AET modern humans n=14; RET 21.93 (SD 3.94); coronal dentine+pulp 51.03% of crown volume. [published: SD 0.19 (0.96-1.78)]
+max_m2,2,enamel_cusp_tip_mb,Enamel at the mesiobuccal cusp tip,1.2,1.35,SD 0.186,SuwaKono2005_maxi,within 1 SD,-0.15,"Micro-CT mesial section, n=23. [published: SD 0.186 (1.00-1.75)]"
+max_m2,2,enamel_cusp_tip_ml,Enamel at the mesiolingual cusp tip,2.006,1.8,SD 0.309,SuwaKono2005_maxi,within 1 SD,0.206,n=23. [published: SD 0.309 (1.13-2.40)]
+max_m2,2,enamel_lateral_buccal_mesial_cusps,"Lateral enamel, buccal",1.54,1.65,SD 0.119,SuwaKono2005_maxi,within 1 SD,-0.11,"Maximum lateral buccal, n=23."
+max_m2,2,enamel_lateral_lingual_mesial_cusps,"Lateral enamel, lingual",1.76,1.95,SD 0.143,SuwaKono2005_maxi,within 2 SD,-0.19,"Maximum lateral lingual, n=23."
+max_m2,2,enamel_occlusal_basin_mean,"Enamel over the occlusal basin, mean",1.418,1.435,SD 0.021,Kono2004_maxi,within 1 SD,-0.017,"3D occlusal basin mean; lateral mean 0.977, cervical region mean 0.556. [published: SD 0.021 (as printed)]"
+max_m2,2,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.209,1.28,SD 0.08,Iplinsky2024_maxi,within 1 SD,-0.071,"Bitewings, 34 Brazilian patients 13-24 y. [published: SD 0.08 (1.08-1.46)]"
+max_m2,2,enamel_proximal_distal,Proximal enamel at the distal contact,1.458,1.43,SD 0.10,Iplinsky2024_maxi,within 1 SD,0.028,Same sample. [published: SD 0.10 (1.17-1.61)]
+max_m2,2,orifice_db_p,"Canal orifices, distobuccal to palatal",4.642,5.35,4.9-5.8,Vhorkate2022,outside the range,-0.708,CBCT India; MB1-MB2 2.8-3.1; value is the range midpoint. [published: 4.9-5.8 (reported range)]
+max_m2,2,root_trunk_mesial,Root trunk mesial,5.034,4.85,SD 1.12,BMC2024,within 1 SD,0.184,"Extracted n=50, India; longer than M1 (p<0.01)."
+max_m2,2,root_trunk_buccal,"Root trunk, buccal",4.121,3.87,SD 0.91,BMC2024,within 1 SD,0.251,n=50.
+max_m2,2,root_trunk_distal,Root trunk distal,4.45,4.22,SD 0.99,BMC2024,within 1 SD,0.23,n=50.
+max_m2,2,root_divergence_mb_db_deg,Root divergence mb db (degrees),27.199,21.05,SD 6.19,BMC2024,within 1 SD,6.149,n=50.
+max_m2,2,root_divergence_mb_p_deg,Root divergence mb p (degrees),45.202,36.74,SD 7.97,BMC2024,within 2 SD,8.462,n=50.
+max_m2,2,root_divergence_db_p_deg,Root divergence db p (degrees),45.355,36.45,SD 7.82,BMC2024,within 2 SD,8.905,n=50.
+max_m2,2,mb_root_length,Mb root length,11.854,11.44,SD 1.22,Fujian2022,within 1 SD,0.414,"CBCT tooth 17 without MB2 (12.46 with MB2), 1,000 M2, Fujian."
+max_m2,2,root_surface_area_mm2,Root surface area (mm²),392.634,328.67,,Chan2025,differs,63.964,Single digital model.
+max_m2,2,root_surface_area_mm2,Root surface area (mm²),392.634,383.02,,Gu2017,matches,9.614,"Micro-CT Chinese, secondary via Chan2025 (Yamamoto 368.4, Lakhani 351.05)."
+max_m2,2,root_surface_area_mm2,Root surface area (mm²),392.634,431.0,SD 62.5,Jepsen1963_mand,within 1 SD,-38.366,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 14.5%"
+max_m2,2,root_surface_area_mm2,Root surface area (mm²),392.634,272.0,,Tylman1960,differs,120.634,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+max_m2,2,root_surface_area_mm2,Root surface area (mm²),392.634,421.3,,Oda1982,differs,-28.666,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+max_m2,2,root_surface_area_mm2,Root surface area (mm²),392.634,361.47,SD 69.85,Suteerapongpun2017_mand,within 1 SD,31.164,"CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled."
+max_m3,1,crown_length,Crown length,6.906,6.5,,Wheeler9,differs,0.406,Carving dimension.
+max_m3,1,root_length,Root length,11.115,11.0,,Wheeler9,matches,0.115,Single root length (roots usually fused); carving dimension.
+max_m3,1,crown_md,"Crown, mesiodistal",8.836,8.5,,Wheeler9,matches,0.336,Carving dimension.
+max_m3,1,cervix_md,"Cervix, mesiodistal",6.853,6.5,,Wheeler9,differs,0.353,Carving dimension.
+max_m3,1,crown_fl,"Crown, faciolingual",10.667,10.0,,Wheeler9,differs,0.667,Carving dimension.
+max_m3,1,cervix_fl,"Cervix, faciolingual",9.759,9.5,,Wheeler9,matches,0.259,Carving dimension.
+max_m3,1,cej_curve_mesial,"Cervical line curvature, mesial",0.631,1.0,,Wheeler9,differs,-0.369,Carving dimension.
+max_m3,1,cej_curve_distal,"Cervical line curvature, distal",0.172,0.0,,Wheeler9,differs,0.172,Carving dimension.
+max_m3,1,crown_length,Crown length,6.906,7.2,5.7-9.0,Woelfel_maxi,inside the range,-0.294,n=303 extracted maxillary third molars.
+max_m3,1,overall_length,Overall length,18.022,17.5,14.0-22.5,Woelfel_maxi,inside the range,0.522,n=303.
+max_m3,1,crown_md,"Crown, mesiodistal",8.836,9.2,7.0-11.1,Woelfel_maxi,inside the range,-0.364,n=303.
+max_m3,1,cervix_md,"Cervix, mesiodistal",6.853,7.2,5.3-9.4,Woelfel_maxi,inside the range,-0.347,n=303.
+max_m3,1,crown_fl,"Crown, faciolingual",10.667,11.1,8.9-13.2,Woelfel_maxi,inside the range,-0.433,n=303.
+max_m3,1,cervix_fl,"Cervix, faciolingual",9.759,10.4,7.5-12.5,Woelfel_maxi,inside the range,-0.641,n=303.
+max_m3,1,cej_curve_mesial,"Cervical line curvature, mesial",0.631,0.5,0.0-2.0,Woelfel_maxi,inside the range,0.131,n=303.
+max_m3,1,cej_curve_distal,"Cervical line curvature, distal",0.172,0.2,0.0-1.7,Woelfel_maxi,inside the range,-0.028,n=303.
+max_m3,1,crown_md,"Crown, mesiodistal",8.836,9.53,,Hadziabdic2023,differs,-0.694,"61 extracted impacted/partly impacted M3, Bosnia and Herzegovina, dental caliper (9.38 by digital caliper on photos)."
+max_m3,1,crown_fl,"Crown, faciolingual",10.667,8.61,,Hadziabdic2023,differs,2.057,Same sample (8.47 digital); notably smaller than Woelfel's 11.1 (impacted teeth).
+max_m3,1,crown_length,Crown length,6.906,7.23,,Hadziabdic2023,matches,-0.324,"Cusp crest to CEJ, same sample."
+max_m3,1,cervix_md,"Cervix, mesiodistal",6.853,9.07,,Hadziabdic2023,differs,-2.217,"Cervical MD, same sample (cervical BL 8.27)."
+max_m3,1,cervix_fl,"Cervix, faciolingual",9.759,8.27,,Hadziabdic2023,differs,1.489,Same sample.
+max_m3,1,overall_length,Overall length,18.022,17.86,,Hadziabdic2023,matches,0.162,"Total tooth length, same sample."
+max_m3,1,enamel_cusp_tip_mb,Enamel at the mesiobuccal cusp tip,1.285,1.49,SD 0.317,SuwaKono2005_maxi,within 1 SD,-0.205,"Micro-CT mesial section, n=19. [published: SD 0.317 (0.98-2.04)]"
+max_m3,1,enamel_cusp_tip_ml,Enamel at the mesiolingual cusp tip,1.89,1.84,SD 0.318,SuwaKono2005_maxi,within 1 SD,0.05,n=19. [published: SD 0.318 (1.26-2.39)]
+max_m3,1,enamel_lateral_buccal_mesial_cusps,"Lateral enamel, buccal",1.504,1.69,SD 0.170,SuwaKono2005_maxi,within 2 SD,-0.186,n=19.
+max_m3,1,enamel_lateral_lingual_mesial_cusps,"Lateral enamel, lingual",1.74,1.94,SD 0.258,SuwaKono2005_maxi,within 1 SD,-0.2,n=19.
+max_m3,1,enamel_average_thickness,Average enamel thickness (volume ÷ junction area),1.51,1.44,SD 0.24,MartinFrances2020,within 1 SD,0.07,"3D AET, modern humans n=22; RET 26.10 (SD 5.14); coronal dentine+pulp 46.44% of crown volume. [published: SD 0.24 (0.91-1.94)]"
+man_central,25,crown_length,Crown length,9.045,9.0,,Grawish2017,matches,0.045,Textbook average table (Table 6; Wheeler's values).
+man_central,25,root_length,Root length,12.602,12.5,,Grawish2017,matches,0.102,Textbook table.
+man_central,25,crown_md,"Crown, mesiodistal",5.172,5.0,,Grawish2017,matches,0.172,"MD at contact area, textbook table."
+man_central,25,cervix_md,"Cervix, mesiodistal",3.492,3.5,,Grawish2017,matches,-0.008,Textbook table.
+man_central,25,crown_fl,"Crown, faciolingual",5.936,6.0,,Grawish2017,matches,-0.064,"Labiolingual at crest of curvature, textbook table."
+man_central,25,cervix_fl,"Cervix, faciolingual",5.449,5.3,,Grawish2017,matches,0.149,Textbook table.
+man_central,25,cej_curve_mesial,"Cervical line curvature, mesial",2.5,3.0,,Grawish2017,differs,-0.5,Textbook table.
+man_central,25,cej_curve_distal,"Cervical line curvature, distal",1.847,2.0,,Grawish2017,differs,-0.153,Textbook table.
+man_central,25,crown_to_root_ratio,Root-to-crown length ratio,1.393,1.39,,Grawish2017,matches,0.003,Derived here: 12.5 / 9.0.
+man_central,25,crown_to_root_ratio,Root-to-crown length ratio,1.393,1.3,SD 0.1,Aldawla2019,within 1 SD,0.093,Root/crown ratio attributed to Choi et al. 2017 (secondary).
+man_central,25,overall_length,Overall length,21.648,20.8,16.9-26.7,Versiani2018_RootCanalAnatomy,inside the range,0.848,Table 12.1.
+man_central,25,root_length,Root length,12.602,12.6,7.7-17.9,Versiani2018_RootCanalAnatomy,inside the range,0.002,Table 12.1; the same 12.6 (7.7-17.9) is attributed to Scheid & Weiss 2012 (Woelfel's) by Aldawla2019.
+man_central,25,root_length,Root length,12.602,12.769,SD 1.128,Krishnan2024,within 1 SD,-0.167,"CBCT 0.18 mm voxel, 200 centrals, Indian adults over 20 y; CEJ to apex."
+man_central,25,overall_length,Overall length,21.648,20.71,SD 1.69,Leoni2014,within 1 SD,0.938,"Micro-CT 22.9 um, 50 centrals, Brazil; apex to incisal edge. [published: SD 1.69; 16.01-27.18]"
+man_central,25,pulp_volume_mm3,Pulp volume (mm³),6.448,27.31,SD 7.68,Lima2020,outside 2 SD,-20.862,"Root canal system volume, micro-CT 12.1 um, 40 lower centrals (Brazilian biobank)."
+man_central,25,pulp_surface_area_mm2,Pulp surface area (mm²),38.782,82.81,SD 15.04,Lima2020,outside 2 SD,-44.028,As above.
+man_central,25,crown_md,"Crown, mesiodistal",5.172,5.236,SD 0.322,Konstantinidou2023,within 1 SD,-0.064,"Maximum interproximal width by caliper, n=18."
+man_central,25,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.707,0.6,SD 0.06,Iplinsky2024,within 2 SD,0.107,"Radiographs, 34 subjects 13-24 y."
+man_central,25,enamel_proximal_distal,Proximal enamel at the distal contact,0.806,0.68,SD 0.06,Iplinsky2024,outside 2 SD,0.126,As above.
+man_central,25,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.707,0.98,SD 0.14,GonzalezGarcia2025,within 2 SD,-0.273,"CBCT 0.3 mm voxel, middle third, lower left central n=96, Mexican 18-35 y; lower right central 1.05 (SD 0.23)."
+man_central,25,enamel_proximal_distal,Proximal enamel at the distal contact,0.806,1.04,SD 0.21,GonzalezGarcia2025,within 2 SD,-0.234,Lower left central; lower right central 0.99 (SD 0.24).
+man_central,25,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.707,0.7,,Kailasam2021,matches,0.007,"Pooled meta-analysis value for mesial surfaces of lower central and lateral incisors, the lowest of all teeth, as quoted by GonzalezGarcia2025."
+man_central,25,crown_md,"Crown, mesiodistal",5.172,5.86,SD 0.44,ZylfiuLatifi2026,within 2 SD,-0.688,"Casts, Kosovar adolescents, Class I n=212 (tooth 31)."
+man_central,25,crown_fl,"Crown, faciolingual",5.936,6.24,SD 0.48,ZylfiuLatifi2026,within 1 SD,-0.304,As above.
+man_central,25,labial_surface_angle_deg,Labial surface angle (degrees),16.764,14.4,SD 3.20,Wang2022_ante,within 1 SD,2.364,As above.
+man_central,25,root_surface_area_mm2,Root surface area (mm²),151.495,154.0,SD 26.5,Jepsen1963_ante,within 1 SD,-2.505,"Membrane technique, n=10 extracted teeth; smallest mandibular value."
+man_central,25,wall_mesial_cej,"Dentin wall, mesial, at the cervical line",1.417,1.5,SD 0.2,AriliOzturk2024,within 1 SD,-0.083,"Sectioned extracted mandibular incisors (central and lateral pooled, n=25, Turkey), caliper; CEJ level."
+man_central,25,wall_distal_cej,"Dentin wall, distal, at the cervical line",1.443,1.6,SD 0.3,AriliOzturk2024,within 1 SD,-0.157,As above.
+man_central,25,wall_facial_cej,"Dentin wall, facial, at the cervical line",1.938,2.33,SD 0.2,AriliOzturk2024,within 2 SD,-0.392,Buccal wall.
+man_central,25,wall_lingual_cej,"Dentin wall, lingual, at the cervical line",2.054,2.4,SD 0.3,AriliOzturk2024,within 2 SD,-0.346,As above.
+man_central,25,wall_mesial_mid_root,"Dentin wall, mesial, at mid-root",0.961,1.2,SD 0.2,AriliOzturk2024,within 2 SD,-0.239,Midway between CEJ and 4 mm from apex.
+man_central,25,wall_distal_mid_root,"Dentin wall, distal, at mid-root",1.055,1.28,SD 0.2,AriliOzturk2024,within 2 SD,-0.225,As above.
+man_central,25,wall_facial_mid_root,"Dentin wall, facial, at mid-root",1.86,2.24,SD 0.3,AriliOzturk2024,within 2 SD,-0.38,As above.
+man_central,25,wall_lingual_mid_root,"Dentin wall, lingual, at mid-root",1.901,2.31,SD 0.2,AriliOzturk2024,outside 2 SD,-0.409,As above.
+man_central,25,wall_mesial_4mm_from_apex,Wall mesial 4mm from apex,0.812,0.89,SD 0.2,AriliOzturk2024,within 1 SD,-0.078,4 mm from apex.
+man_central,25,wall_distal_4mm_from_apex,Wall distal 4mm from apex,0.8,0.91,SD 0.2,AriliOzturk2024,within 1 SD,-0.11,4 mm from apex.
+man_central,25,wall_facial_4mm_from_apex,Wall facial 4mm from apex,1.555,1.75,SD 0.3,AriliOzturk2024,within 1 SD,-0.195,4 mm from apex.
+man_central,25,wall_lingual_4mm_from_apex,Wall lingual 4mm from apex,1.545,1.75,SD 0.3,AriliOzturk2024,within 1 SD,-0.205,4 mm from apex.
+man_central,25,root_surface_area_mm2,Root surface area (mm²),151.495,154.0,SD 26.5,Jepsen1963_mand,within 1 SD,-2.505,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 17.2%"
+man_central,25,root_surface_area_mm2,Root surface area (mm²),151.495,162.2,,Boyd1958,differs,-10.705,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
+man_central,25,root_surface_area_mm2,Root surface area (mm²),151.495,103.0,,Tylman1960,differs,48.495,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+man_central,25,root_surface_area_mm2,Root surface area (mm²),151.495,175.0,,Oda1982,differs,-23.505,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+man_central,25,root_surface_area_mm2,Root surface area (mm²),151.495,109.78,SD 20.0,Martin2008,outside 2 SD,41.715,"CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 65.25-147.23."
+man_central,25,pulp_volume_mm3,Pulp volume (mm³),6.448,4.89,,Biuki2017,differs,1.558,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+man_central,25,tooth_volume_mm3,Tooth volume (mm³),238.032,217.49,,Biuki2017,differs,20.542,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+man_central,25,pulp_volume_mm3,Pulp volume (mm³),6.448,9.15,SD 3.3,Almarghlani2025,within 1 SD,-2.702,"CBCT, Amira segmentation; Saudi patients, mean age 39.5 (20-70), healthy + periodontitis pooled; FDI right-side tooth shown, left in note. n=88 teeth; contralateral 9.28 (SD 4.1)."
+man_central,25,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.707,0.675,SD 0.144,VelliniFerreira2012,within 1 SD,0.032,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+man_central,25,enamel_proximal_distal,Proximal enamel at the distal contact,0.806,0.872,SD 0.267,VelliniFerreira2012,within 1 SD,-0.066,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+man_central,25,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.707,0.64,SD 0.19,Sarig2015_mand,within 1 SD,0.067,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+man_central,25,enamel_proximal_distal,Proximal enamel at the distal contact,0.806,0.6,SD 0.18,Sarig2015_mand,within 2 SD,0.206,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+man_central,25,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.707,0.72,SD 0.1,Hall2007,within 1 SD,-0.013,"Values as tabulated in Arias Rivera 2022 Table 2. Hall 2007: digital periapicals, 80 subjects (40 black, 40 white), right side; left M 0.71 D 0.77."
+man_central,25,enamel_proximal_distal,Proximal enamel at the distal contact,0.806,0.77,SD 0.11,Hall2007,within 1 SD,0.036,"Values as tabulated in Arias Rivera 2022 Table 2. Hall 2007: digital periapicals, 80 subjects (40 black, 40 white), right side; left M 0.71 D 0.77."
+man_central,25,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.707,1.05,SD 0.23,GonzalezGarcia2025_mand,within 2 SD,-0.343,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+man_central,25,enamel_proximal_distal,Proximal enamel at the distal contact,0.806,0.99,SD 0.24,GonzalezGarcia2025_mand,within 1 SD,-0.184,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+man_central,25,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.707,0.7,,Kailasam2021_mand,matches,0.007,"Pooled mean, quoted by GonzalezGarcia2025 as the thinnest value: mesial of lower central and lateral incisors."
+man_central,25,crown_length,Crown length,9.045,8.8,6.3-11.6,Woelfel_Incisors_Man,inside the range,0.245,"average and range, n=226 teeth"
+man_central,25,root_length,Root length,12.602,12.6,7.7-17.9,Woelfel_Incisors_Man,inside the range,0.002,n=226
+man_central,25,overall_length,Overall length,21.648,20.8,16.9-26.7,Woelfel_Incisors_Man,inside the range,0.848,n=226
+man_central,25,crown_md,"Crown, mesiodistal",5.172,5.3,4.4-6.7,Woelfel_Incisors_Man,inside the range,-0.128,n=226; annotated 'narrowest adult crown'
+man_central,25,cervix_md,"Cervix, mesiodistal",3.492,3.5,2.7-4.6,Woelfel_Incisors_Man,inside the range,-0.008,"'Root width (cervix)', n=226"
+man_central,25,crown_fl,"Crown, faciolingual",5.936,5.7,4.8-6.8,Woelfel_Incisors_Man,inside the range,0.236,n=226
+man_central,25,cervix_fl,"Cervix, faciolingual",5.449,5.4,4.3-6.5,Woelfel_Incisors_Man,inside the range,0.049,n=226
+man_central,25,cej_curve_mesial,"Cervical line curvature, mesial",2.5,2.0,1.0-3.3,Woelfel_Incisors_Man,inside the range,0.5,n=226
+man_central,25,cej_curve_distal,"Cervical line curvature, distal",1.847,1.6,0.6-2.8,Woelfel_Incisors_Man,inside the range,0.247,n=226
+man_central,25,crown_length,Crown length,9.045,9.5,,Wheeler_ManIncisors,matches,-0.455,measurement table
+man_central,25,root_length,Root length,12.602,12.5,,Wheeler_ManIncisors,matches,0.102,measurement table
+man_central,25,crown_md,"Crown, mesiodistal",5.172,5.0,,Wheeler_ManIncisors,matches,0.172,measurement table
+man_central,25,cervix_md,"Cervix, mesiodistal",3.492,3.5,,Wheeler_ManIncisors,matches,-0.008,measurement table
+man_central,25,crown_fl,"Crown, faciolingual",5.936,6.0,,Wheeler_ManIncisors,matches,-0.064,measurement table
+man_central,25,cervix_fl,"Cervix, faciolingual",5.449,5.3,,Wheeler_ManIncisors,matches,0.149,measurement table
+man_central,25,cej_curve_mesial,"Cervical line curvature, mesial",2.5,3.0,,Wheeler_ManIncisors,differs,-0.5,measurement table
+man_central,25,cej_curve_distal,"Cervical line curvature, distal",1.847,2.0,,Wheeler_ManIncisors,differs,-0.153,measurement table
+man_lateral,26,crown_length,Crown length,9.537,9.5,,Grawish2017,matches,0.037,Textbook average table (Table 8; Wheeler's values).
+man_lateral,26,root_length,Root length,13.703,14.0,,Grawish2017,matches,-0.297,Textbook table.
+man_lateral,26,crown_md,"Crown, mesiodistal",5.614,5.5,,Grawish2017,matches,0.114,Textbook table.
+man_lateral,26,cervix_md,"Cervix, mesiodistal",3.927,4.0,,Grawish2017,matches,-0.073,Textbook table.
+man_lateral,26,crown_fl,"Crown, faciolingual",6.334,6.5,,Grawish2017,matches,-0.166,Textbook table.
+man_lateral,26,cervix_fl,"Cervix, faciolingual",5.817,5.3,,Grawish2017,differs,0.517,Textbook table.
+man_lateral,26,cej_curve_mesial,"Cervical line curvature, mesial",2.513,3.0,,Grawish2017,differs,-0.487,Textbook table.
+man_lateral,26,cej_curve_distal,"Cervical line curvature, distal",1.677,2.0,,Grawish2017,differs,-0.323,Textbook table.
+man_lateral,26,crown_to_root_ratio,Root-to-crown length ratio,1.437,1.47,,Grawish2017,matches,-0.033,Derived here: 14.0 / 9.5.
+man_lateral,26,crown_to_root_ratio,Root-to-crown length ratio,1.437,1.4,SD 0.1,Aldawla2019,within 1 SD,0.037,Attributed to Choi et al. 2017 (secondary).
+man_lateral,26,overall_length,Overall length,23.24,22.1,18.5-26.6,Versiani2018_RootCanalAnatomy,inside the range,1.14,Table 12.1.
+man_lateral,26,root_length,Root length,13.703,13.5,9.4-18.1,Versiani2018_RootCanalAnatomy,inside the range,0.203,Table 12.1; same figures attributed to Scheid & Weiss 2012 by Aldawla2019.
+man_lateral,26,root_length,Root length,13.703,13.044,SD 1.235,Krishnan2024,within 1 SD,0.659,"CBCT, 200 laterals, Indian adults."
+man_lateral,26,overall_length,Overall length,23.24,21.56,SD 1.82,Leoni2014,within 1 SD,1.68,"Micro-CT, 50 laterals. [published: SD 1.82; 17.45-28.38]"
+man_lateral,26,pulp_volume_mm3,Pulp volume (mm³),8.995,35.88,SD 11.11,Lima2020,outside 2 SD,-26.885,"Root canal system volume, micro-CT, 49 lower laterals."
+man_lateral,26,pulp_surface_area_mm2,Pulp surface area (mm²),47.431,97.64,SD 18.83,Lima2020,outside 2 SD,-50.209,As above.
+man_lateral,26,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.736,0.58,SD 0.09,Konstantinidou2023,within 2 SD,0.156,"Micro-CT, 23 laterals pooled (right 0.59, left 0.57)."
+man_lateral,26,enamel_proximal_distal,Proximal enamel at the distal contact,0.667,0.56,SD 0.08,Konstantinidou2023,within 2 SD,0.107,"Right 0.55, left 0.58."
+man_lateral,26,crown_md,"Crown, mesiodistal",5.614,5.76,SD 0.39,Konstantinidou2023,within 1 SD,-0.146,"Caliper width of the micro-CT sample; value is the mean of the two side means. [published: right 5.824 (SD 0.39), left 5.705 (SD 0.437)]"
+man_lateral,26,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.736,0.68,SD 0.07,Iplinsky2024,within 1 SD,0.056,"Radiographs, 34 subjects 13-24 y."
+man_lateral,26,enamel_proximal_distal,Proximal enamel at the distal contact,0.667,0.77,SD 0.05,Iplinsky2024,outside 2 SD,-0.103,As above.
+man_lateral,26,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.736,0.99,SD 0.16,GonzalezGarcia2025,within 2 SD,-0.254,"CBCT 0.3 mm voxel, lower left lateral n=96; lower right lateral 1.04 (SD 0.21)."
+man_lateral,26,enamel_proximal_distal,Proximal enamel at the distal contact,0.667,1.01,SD 0.23,GonzalezGarcia2025,within 2 SD,-0.343,Lower left lateral; lower right 0.96 (SD 0.21).
+man_lateral,26,crown_md,"Crown, mesiodistal",5.614,6.38,SD 0.42,ZylfiuLatifi2026,within 2 SD,-0.766,"Casts, Class I n=212 (tooth 32)."
+man_lateral,26,crown_fl,"Crown, faciolingual",6.334,6.54,SD 0.46,ZylfiuLatifi2026,within 1 SD,-0.206,As above.
+man_lateral,26,labial_surface_angle_deg,Labial surface angle (degrees),17.403,14.76,SD 3.25,Wang2022_ante,within 1 SD,2.643,As above.
+man_lateral,26,root_surface_area_mm2,Root surface area (mm²),176.818,168.0,SD 21.3,Jepsen1963_ante,within 1 SD,8.818,"Membrane technique, n=10."
+man_lateral,26,wall_mesial_cej,"Dentin wall, mesial, at the cervical line",1.539,1.5,SD 0.2,AriliOzturk2024,within 1 SD,0.039,"Mandibular incisors pooled (central and lateral not separated), n=25; same values as man_central."
+man_lateral,26,wall_lingual_mid_root,"Dentin wall, lingual, at mid-root",1.952,2.31,SD 0.2,AriliOzturk2024,within 2 SD,-0.358,Pooled incisors; full set listed under man_central.
+man_lateral,26,wall_mesial_4mm_from_apex,Wall mesial 4mm from apex,0.941,0.89,SD 0.2,AriliOzturk2024,within 1 SD,0.051,"Pooled incisors, 4 mm from apex."
+man_lateral,26,root_surface_area_mm2,Root surface area (mm²),176.818,168.0,SD 21.3,Jepsen1963_mand,within 1 SD,8.818,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 12.8%"
+man_lateral,26,root_surface_area_mm2,Root surface area (mm²),176.818,174.8,,Boyd1958,matches,2.018,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
+man_lateral,26,root_surface_area_mm2,Root surface area (mm²),176.818,121.0,,Tylman1960,differs,55.818,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+man_lateral,26,root_surface_area_mm2,Root surface area (mm²),176.818,193.0,,Oda1982,differs,-16.182,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+man_lateral,26,pulp_volume_mm3,Pulp volume (mm³),8.995,7.44,,Biuki2017,differs,1.555,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+man_lateral,26,tooth_volume_mm3,Tooth volume (mm³),304.919,267.62,,Biuki2017,differs,37.299,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+man_lateral,26,pulp_volume_mm3,Pulp volume (mm³),8.995,10.44,SD 3.4,Almarghlani2025,within 1 SD,-1.445,"CBCT, Amira segmentation; Saudi patients, mean age 39.5 (20-70), healthy + periodontitis pooled; FDI right-side tooth shown, left in note. n=79 teeth; contralateral 9.34 (SD 3.6)."
+man_lateral,26,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.736,0.734,SD 0.139,VelliniFerreira2012,within 1 SD,0.002,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+man_lateral,26,enamel_proximal_distal,Proximal enamel at the distal contact,0.667,0.879,SD 0.158,VelliniFerreira2012,within 2 SD,-0.212,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+man_lateral,26,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.736,0.64,SD 0.19,Sarig2015_mand,within 1 SD,0.096,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y. Identical to mandibular central in the review table, possibly a transcription error."
+man_lateral,26,enamel_proximal_distal,Proximal enamel at the distal contact,0.667,0.6,SD 0.18,Sarig2015_mand,within 1 SD,0.067,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y. Identical to mandibular central in the review table, possibly a transcription error."
+man_lateral,26,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.736,0.79,SD 0.11,Hall2007,within 1 SD,-0.054,"Values as tabulated in Arias Rivera 2022 Table 2. Hall 2007, right side; left M 0.81 D 0.96."
+man_lateral,26,enamel_proximal_distal,Proximal enamel at the distal contact,0.667,0.95,SD 0.13,Hall2007,outside 2 SD,-0.283,"Values as tabulated in Arias Rivera 2022 Table 2. Hall 2007, right side; left M 0.81 D 0.96."
+man_lateral,26,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.736,1.04,SD 0.21,GonzalezGarcia2025_mand,within 2 SD,-0.304,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+man_lateral,26,enamel_proximal_distal,Proximal enamel at the distal contact,0.667,0.96,SD 0.21,GonzalezGarcia2025_mand,within 2 SD,-0.293,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+man_lateral,26,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.736,0.7,,Kailasam2021_mand,matches,0.036,"Pooled mean, quoted by GonzalezGarcia2025 (lower central and lateral incisors mesial, 0.70 mm)."
+man_lateral,26,crown_length,Crown length,9.537,9.4,7.3-12.6,Woelfel_Incisors_Man,inside the range,0.137,"average and range, n=234 teeth"
+man_lateral,26,root_length,Root length,13.703,13.5,9.4-18.1,Woelfel_Incisors_Man,inside the range,0.203,n=234
+man_lateral,26,overall_length,Overall length,23.24,22.1,18.5-26.6,Woelfel_Incisors_Man,inside the range,1.14,n=234
+man_lateral,26,crown_md,"Crown, mesiodistal",5.614,5.7,4.6-8.2,Woelfel_Incisors_Man,inside the range,-0.086,n=234
+man_lateral,26,cervix_md,"Cervix, mesiodistal",3.927,3.8,3.0-4.9,Woelfel_Incisors_Man,inside the range,0.127,"'Root width (cervix)', n=234"
+man_lateral,26,crown_fl,"Crown, faciolingual",6.334,6.1,5.2-7.4,Woelfel_Incisors_Man,inside the range,0.234,n=234
+man_lateral,26,cervix_fl,"Cervix, faciolingual",5.817,5.8,4.3-6.8,Woelfel_Incisors_Man,inside the range,0.017,n=234
+man_lateral,26,cej_curve_mesial,"Cervical line curvature, mesial",2.513,2.1,1.0-3.6,Woelfel_Incisors_Man,inside the range,0.413,n=234
+man_lateral,26,cej_curve_distal,"Cervical line curvature, distal",1.677,1.5,0.8-2.4,Woelfel_Incisors_Man,inside the range,0.177,n=234
+man_lateral,26,crown_length,Crown length,9.537,9.5,,Wheeler_ManIncisors,matches,0.037,measurement table
+man_lateral,26,root_length,Root length,13.703,14.0,,Wheeler_ManIncisors,matches,-0.297,measurement table
+man_lateral,26,crown_md,"Crown, mesiodistal",5.614,5.5,,Wheeler_ManIncisors,matches,0.114,measurement table
+man_lateral,26,cervix_md,"Cervix, mesiodistal",3.927,4.0,,Wheeler_ManIncisors,matches,-0.073,measurement table
+man_lateral,26,crown_fl,"Crown, faciolingual",6.334,6.5,,Wheeler_ManIncisors,matches,-0.166,measurement table
+man_lateral,26,cervix_fl,"Cervix, faciolingual",5.817,5.8,,Wheeler_ManIncisors,matches,0.017,measurement table
+man_lateral,26,cej_curve_mesial,"Cervical line curvature, mesial",2.513,3.0,,Wheeler_ManIncisors,differs,-0.487,measurement table
+man_lateral,26,cej_curve_distal,"Cervical line curvature, distal",1.677,2.0,,Wheeler_ManIncisors,differs,-0.323,measurement table
+man_canine,27,root_length,Root length,15.95,16.0,,Canines_StudySite,matches,-0.05,A quiz explanation citing Woelfel or Wheeler gives the mandibular canine a 16 mm root.
+man_canine,27,overall_length,Overall length,26.998,25.9,16.1-34.5,Versiani2018_RootCanalAnatomy,inside the range,1.098,Table 12.2.
+man_canine,27,root_length,Root length,15.95,15.9,9.5-22.2,Versiani2018_RootCanalAnatomy,inside the range,0.05,Table 12.2.
+man_canine,27,crown_length,Crown length,11.048,9.76,SD 0.93,Kumar2024,within 2 SD,1.288,"Digital caliper on 32 extracted mandibular canines, Tamil (South India); cusp tip to deepest CEJ point on facial."
+man_canine,27,root_length,Root length,15.95,15.54,SD 1.68,Kumar2024,within 1 SD,0.41,Deepest CEJ point to apex.
+man_canine,27,overall_length,Overall length,26.998,25.46,SD 1.87,Kumar2024,within 1 SD,1.538,As above.
+man_canine,27,crown_md,"Crown, mesiodistal",7.005,7.2,SD 0.14,Kumar2024,within 2 SD,-0.195,Maximum width.
+man_canine,27,crown_fl,"Crown, faciolingual",7.66,7.4,SD 0.32,Kumar2024,within 1 SD,0.26,Maximum labiolingual.
+man_canine,27,crown_to_root_ratio,Root-to-crown length ratio,1.444,1.607,SD 0.25,Kumar2024,within 1 SD,-0.163,Root/crown length.
+man_canine,27,crown_length,Crown length,11.048,8.7,,Amardeep2014_ante,differs,2.348,"CBCT 0.3 mm voxel of 250 extracted mandibular canines, India; anatomic crown length."
+man_canine,27,root_length,Root length,15.95,15.51,,Amardeep2014_ante,matches,0.44,As above.
+man_canine,27,root_fl_cej,Root fl cej,7.199,7.08,SD 0.641,Amardeep2014_ante,within 1 SD,0.119,"Buccolingual root diameter at CEJ, CBCT cross-section. [published: SD 0.641; 5.32-8.22]"
+man_canine,27,root_md_cej,Root md cej,5.332,4.74,SD 0.610,Amardeep2014_ante,within 1 SD,0.592,Mesiodistal at CEJ. [published: SD 0.610; 3.93-5.57]
+man_canine,27,root_fl_5mm,"Root faciolingual, 5 mm below the cervical line",6.542,6.21,SD 0.696,Amardeep2014_ante,within 1 SD,0.332,5 mm below CEJ. [published: SD 0.696; 3.25-6.98]
+man_canine,27,root_md_5mm,"Root mesiodistal, 5 mm below the cervical line",3.94,3.79,SD 0.586,Amardeep2014_ante,within 1 SD,0.15,5 mm below CEJ. [published: SD 0.586; 3.10-4.83]
+man_canine,27,root_fl_10mm,"Root faciolingual, 10 mm below the cervical line",5.062,5.51,SD 0.719,Amardeep2014_ante,within 1 SD,-0.448,10 mm below CEJ. [published: SD 0.719; 3.24-6.11]
+man_canine,27,root_md_10mm,"Root mesiodistal, 10 mm below the cervical line",2.856,3.13,SD 0.507,Amardeep2014_ante,within 1 SD,-0.274,10 mm below CEJ. [published: SD 0.507; 2.19-3.83]
+man_canine,27,wall_facial_cej,"Dentin wall, facial, at the cervical line",2.548,2.02,SD 0.327,Amardeep2014_ante,within 2 SD,0.528,"CBCT dentin thickness, buccal wall at CEJ. [published: SD 0.327; 1.31-2.42]"
+man_canine,27,wall_lingual_cej,"Dentin wall, lingual, at the cervical line",2.757,2.18,SD 0.347,Amardeep2014_ante,within 2 SD,0.577,Lingual wall at CEJ. [published: SD 0.347; 1.71-2.76]
+man_canine,27,wall_mesial_cej,"Dentin wall, mesial, at the cervical line",2.058,1.54,SD 0.321,Amardeep2014_ante,within 2 SD,0.518,Mesial wall at CEJ (thinnest wall). [published: SD 0.321; 1.11-1.92]
+man_canine,27,wall_distal_cej,"Dentin wall, distal, at the cervical line",2.091,1.75,SD 0.314,Amardeep2014_ante,within 2 SD,0.341,Distal wall at CEJ. [published: SD 0.314; 1.28-2.37]
+man_canine,27,wall_mesial_mid_root,"Dentin wall, mesial, at mid-root",1.282,1.31,SD 0.312,Amardeep2014_ante,within 1 SD,-0.028,5 mm below CEJ. [published: SD 0.312; 0.79-1.77]
+man_canine,27,wall_mesial_apical_third,Wall mesial apical third,0.906,0.92,SD 0.306,Amardeep2014_ante,within 1 SD,-0.014,"10 mm below CEJ. Several other middle/apical means in this table exceed their stated maxima (e.g. distal mid 2.72 with max 1.70), so those are omitted as unreliable. [published: SD 0.306; 0.54-1.89]"
+man_canine,27,wall_mesial_cej,"Dentin wall, mesial, at the cervical line",2.058,2.31,SD 0.3,AriliOzturk2024,within 1 SD,-0.252,"Sectioned extracted canines n=25, Turkey, caliper."
+man_canine,27,wall_distal_cej,"Dentin wall, distal, at the cervical line",2.091,2.33,SD 0.3,AriliOzturk2024,within 1 SD,-0.239,As above.
+man_canine,27,wall_facial_cej,"Dentin wall, facial, at the cervical line",2.548,2.9,SD 0.3,AriliOzturk2024,within 2 SD,-0.352,Buccal wall.
+man_canine,27,wall_lingual_cej,"Dentin wall, lingual, at the cervical line",2.757,3.17,SD 0.7,AriliOzturk2024,within 1 SD,-0.413,As above.
+man_canine,27,wall_mesial_mid_root,"Dentin wall, mesial, at mid-root",1.282,1.89,SD 0.4,AriliOzturk2024,within 2 SD,-0.608,Midway between CEJ and 4 mm from apex.
+man_canine,27,wall_distal_mid_root,"Dentin wall, distal, at mid-root",1.441,1.84,SD 0.3,AriliOzturk2024,within 2 SD,-0.399,As above.
+man_canine,27,wall_facial_mid_root,"Dentin wall, facial, at mid-root",2.323,2.76,SD 0.3,AriliOzturk2024,within 2 SD,-0.437,As above.
+man_canine,27,wall_lingual_mid_root,"Dentin wall, lingual, at mid-root",2.417,2.97,SD 0.3,AriliOzturk2024,within 2 SD,-0.553,As above.
+man_canine,27,wall_mesial_4mm_from_apex,Wall mesial 4mm from apex,1.021,1.38,SD 0.3,AriliOzturk2024,within 2 SD,-0.359,4 mm from apex.
+man_canine,27,wall_distal_4mm_from_apex,Wall distal 4mm from apex,1.039,1.31,SD 0.3,AriliOzturk2024,within 1 SD,-0.271,4 mm from apex.
+man_canine,27,wall_facial_4mm_from_apex,Wall facial 4mm from apex,1.851,2.04,SD 0.3,AriliOzturk2024,within 1 SD,-0.189,4 mm from apex.
+man_canine,27,wall_lingual_4mm_from_apex,Wall lingual 4mm from apex,1.81,2.11,SD 0.2,AriliOzturk2024,within 2 SD,-0.3,4 mm from apex.
+man_canine,27,enamel_volume_mm3,Enamel volume (mm³),109.274,89.02,SD 18.3,Buti2017,within 2 SD,20.254,"Micro-CT, recent modern human lower canines, wear stage 1-2, n=21; crown isolated by a non-planar surface fitted to the cervical line."
+man_canine,27,crown_dentin_pulp_volume_mm3,Crown dentin and pulp volume (mm³),161.512,116.6,SD 25.3,Buti2017,within 2 SD,44.912,"Coronal dentine plus pulp volume, same sample."
+man_canine,27,dej_area_mm2,Enamel–dentin junction area (mm²),124.256,119.5,SD 21.1,Buti2017,within 1 SD,4.756,EDJ surface area.
+man_canine,27,enamel_average_thickness,Average enamel thickness (volume ÷ junction area),0.879,0.75,SD 0.12,Buti2017,within 2 SD,0.129,3D AET = enamel volume / EDJ area.
+man_canine,27,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.921,0.9,SD 0.08,Iplinsky2024,within 1 SD,0.021,"Radiographs, 34 subjects 13-24 y."
+man_canine,27,enamel_proximal_distal,Proximal enamel at the distal contact,1.05,1.08,SD 0.09,Iplinsky2024,within 1 SD,-0.03,As above.
+man_canine,27,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.921,1.22,SD 0.26,GonzalezGarcia2025,within 2 SD,-0.299,"CBCT 0.3 mm voxel, tooth 33, n=96; mesial thicker than distal here, opposite to Iplinsky2024."
+man_canine,27,enamel_proximal_distal,Proximal enamel at the distal contact,1.05,1.1,SD 0.23,GonzalezGarcia2025,within 1 SD,-0.05,Tooth 33.
+man_canine,27,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.921,1.29,SD 0.24,GonzalezGarcia2025,within 2 SD,-0.369,Tooth 43.
+man_canine,27,enamel_proximal_distal,Proximal enamel at the distal contact,1.05,1.13,SD 0.20,GonzalezGarcia2025,within 1 SD,-0.08,Tooth 43.
+man_canine,27,crown_md,"Crown, mesiodistal",7.005,7.28,SD 0.54,ZylfiuLatifi2026,within 1 SD,-0.275,"Casts, Class I n=212 (tooth 33)."
+man_canine,27,crown_fl,"Crown, faciolingual",7.66,7.52,SD 0.66,ZylfiuLatifi2026,within 1 SD,0.14,As above.
+man_canine,27,root_length,Root length,15.95,15.57,SD 1.20,Versiani2013_Canines,within 1 SD,0.38,"Micro-CT, 100 single-rooted canines (Brazil). [published: SD 1.20; 12.53-18.08]"
+man_canine,27,canal_fl_1mm,"Canal faciolingual, 1 mm from the apex",0.397,0.43,0.26-0.52,Versiani2013_Canines,inside the range,-0.033,Buccolingual canal diameter 1 mm short of the major foramen.
+man_canine,27,canal_md_1mm,"Canal mesiodistal, 1 mm from the apex",0.305,0.31,0.19-0.41,Versiani2013_Canines,inside the range,-0.005,"Mesiodistal, 1 mm short of foramen."
+man_canine,27,canal_end_to_apex,Canal end short of the apex,0.649,0.27,SD 0.25,Versiani2013_Canines,within 2 SD,0.379,Major foramen to anatomic apex; foramen at the apex in only 5%. [published: SD 0.25; 0-1.06]
+man_canine,27,pulp_volume_mm3,Pulp volume (mm³),17.08,13.33,SD 4.98,Versiani2013_Canines,within 1 SD,3.75,Root canal volume (micro-CT).
+man_canine,27,pulp_surface_area_mm2,Pulp surface area (mm²),64.909,63.5,SD 16.4,Versiani2013_Canines,within 1 SD,1.409,Root canal surface area.
+man_canine,27,canal_fl_1mm,"Canal faciolingual, 1 mm from the apex",0.397,0.47,,Versiani2013_Canines,matches,-0.073,Wu et al. 2000 value as quoted in this paper (buccolingual 1 mm short of the foramen); Wu2000 table itself not read.
+man_canine,27,canal_md_1mm,"Canal mesiodistal, 1 mm from the apex",0.305,0.36,,Versiani2013_Canines,matches,-0.055,Wu et al. 2000 value as quoted (mesiodistal).
+man_canine,27,pulp_volume_mm3,Pulp volume (mm³),17.08,11.48,SD 4.41,MarcelianoAlves2018,within 2 SD,5.6,"Canal volume CEJ to apex, micro-CT 12.1 um, Brazilian canines (80 or 130 teeth; paper inconsistent)."
+man_canine,27,pulp_surface_area_mm2,Pulp surface area (mm²),64.909,67.29,SD 19.18,MarcelianoAlves2018,within 1 SD,-2.381,As above.
+man_canine,27,root_length,Root length,15.95,15.89,SD 1.96,MarcelianoAlves2018,within 1 SD,0.06,Pulp chamber to apical foramen as defined by the paper. [published: SD 1.96; 11.76-20.84]
+man_canine,27,pulp_volume_mm3,Pulp volume (mm³),17.08,50.0,SD 11,Kazmi2019,outside 2 SD,-32.92,"CBCT 0.2 mm voxel, Pakistani males aged 20-24 y, n=32 (0.050 cm3); whole pulp manually segmented."
+man_canine,27,pulp_volume_mm3,Pulp volume (mm³),17.08,35.0,SD 9,Kazmi2019,within 2 SD,-17.92,"Females aged 20-24 y, n=31 (0.035 cm3)."
+man_canine,27,pulp_volume_mm3,Pulp volume (mm³),17.08,58.0,SD 14,Kazmi2019,outside 2 SD,-40.92,"Males 15-19 y, n=27; females 15-19 y 43 (SD 11)."
+man_canine,27,labial_surface_angle_deg,Labial surface angle (degrees),16.726,18.27,SD 3.07,Wang2022_ante,within 1 SD,-1.544,Greater than incisors.
+man_canine,27,root_surface_area_mm2,Root surface area (mm²),245.851,268.0,SD 42.08,Jepsen1963_ante,within 1 SD,-22.149,"Membrane technique; SD not legible in the scan, coefficient of variation shown. [published: CV 15.7%]"
+man_canine,27,pulp_volume_mm3,Pulp volume (mm³),17.08,11.52,SD 3.44,Versiani2011_TwoRootedCanines,within 2 SD,5.56,"Two-rooted canines only, n=14; canal surface area 71.16 (SD 11.83)."
+man_canine,27,root_surface_area_mm2,Root surface area (mm²),245.851,268.0,,Jepsen1963_mand,differs,-22.149,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; OCR SD '13.2' inconsistent with CV 15.7% (expected ~42); SD omitted"
+man_canine,27,root_surface_area_mm2,Root surface area (mm²),245.851,272.2,,Boyd1958,differs,-26.349,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
+man_canine,27,root_surface_area_mm2,Root surface area (mm²),245.851,139.0,,Tylman1960,differs,106.851,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+man_canine,27,root_surface_area_mm2,Root surface area (mm²),245.851,246.0,,Oda1982,matches,-0.149,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+man_canine,27,root_surface_area_mm2,Root surface area (mm²),245.851,186.62,SD 38.93,Martin2008,within 2 SD,59.231,"CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 112.28-276.65."
+man_canine,27,pulp_volume_mm3,Pulp volume (mm³),17.08,19.2,,Biuki2017,differs,-2.12,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+man_canine,27,tooth_volume_mm3,Tooth volume (mm³),526.812,460.1,,Biuki2017,differs,66.712,"CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root."
+man_canine,27,pulp_volume_mm3,Pulp volume (mm³),17.08,13.46,SD 3.1,Almarghlani2025,within 2 SD,3.62,"CBCT, Amira segmentation; Saudi patients, mean age 39.5 (20-70), healthy + periodontitis pooled; FDI right-side tooth shown, left in note. n=81 teeth; contralateral 12.94 (SD 4.0)."
+man_canine,27,enamel_volume_mm3,Enamel volume (mm³),109.274,89.02,SD 18.3,Buti2017_mand,within 2 SD,20.254,"Micro-CT, recent modern humans (medieval Italian + clinical/ULAC), wear stages 1-2; crown only. n=21; crown enamel volume."
+man_canine,27,crown_dentin_pulp_volume_mm3,Crown dentin and pulp volume (mm³),161.512,116.6,SD 25.3,Buti2017_mand,within 2 SD,44.912,"Micro-CT, recent modern humans (medieval Italian + clinical/ULAC), wear stages 1-2; crown only. n=21; dentine + pulp cavity within the crown (above cervical plane)."
+man_canine,27,dej_area_mm2,Enamel–dentin junction area (mm²),124.256,119.5,SD 21.1,Buti2017_mand,within 1 SD,4.756,"Micro-CT, recent modern humans (medieval Italian + clinical/ULAC), wear stages 1-2; crown only."
+man_canine,27,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.921,0.781,SD 0.106,VelliniFerreira2012,within 2 SD,0.14,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+man_canine,27,enamel_proximal_distal,Proximal enamel at the distal contact,1.05,1.014,SD 0.118,VelliniFerreira2012,within 1 SD,0.036,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+man_canine,27,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.921,0.97,SD 0.21,Sarig2015_mand,within 1 SD,-0.049,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+man_canine,27,enamel_proximal_distal,Proximal enamel at the distal contact,1.05,1.3,SD 0.61,Sarig2015_mand,within 1 SD,-0.25,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+man_canine,27,enamel_proximal_mesial,Proximal enamel at the mesial contact,0.921,1.29,SD 0.24,GonzalezGarcia2025_mand,within 2 SD,-0.369,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+man_canine,27,enamel_proximal_distal,Proximal enamel at the distal contact,1.05,1.13,SD 0.2,GonzalezGarcia2025_mand,within 1 SD,-0.08,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+man_canine,27,crown_length,Crown length,11.048,11.0,6.8-16.4,Woelfel_Canines,inside the range,0.048,"average and range, n=316 teeth; a footnote credits Kraus and Ash with calling it the longest crown in the mouth"
+man_canine,27,root_length,Root length,15.95,15.9,9.5-22.2,Woelfel_Canines,inside the range,0.05,n=316
+man_canine,27,overall_length,Overall length,26.998,25.9,16.1-34.5,Woelfel_Canines,inside the range,1.098,n=316
+man_canine,27,crown_md,"Crown, mesiodistal",7.005,6.8,5.7-8.6,Woelfel_Canines,inside the range,0.205,n=316
+man_canine,27,cervix_md,"Cervix, mesiodistal",5.351,5.2,4.1-6.4,Woelfel_Canines,inside the range,0.151,"'Root width (cervix)', n=316"
+man_canine,27,crown_fl,"Crown, faciolingual",7.66,7.7,6.4-9.5,Woelfel_Canines,inside the range,-0.04,n=316
+man_canine,27,cervix_fl,"Cervix, faciolingual",7.232,7.5,5.8-9.4,Woelfel_Canines,inside the range,-0.268,n=316
+man_canine,27,cej_curve_mesial,"Cervical line curvature, mesial",2.33,2.4,0.2-4.8,Woelfel_Canines,inside the range,-0.07,"'Mesial cervical curve', n=316"
+man_canine,27,cej_curve_distal,"Cervical line curvature, distal",1.322,1.6,0.2-3.5,Woelfel_Canines,inside the range,-0.278,"'Distal cervical curve', n=316"
+man_canine,27,crown_length,Crown length,11.048,11.0,,Wheeler_Canines,matches,0.048,"measurement table, cervicoincisal length of crown"
+man_canine,27,crown_md,"Crown, mesiodistal",7.005,7.0,,Wheeler_Canines,matches,0.005,measurement table
+man_canine,27,cervix_md,"Cervix, mesiodistal",5.351,5.5,,Wheeler_Canines,matches,-0.149,measurement table
+man_canine,27,crown_fl,"Crown, faciolingual",7.66,7.5,,Wheeler_Canines,matches,0.16,"measurement table, labiolingual"
+man_canine,27,cervix_fl,"Cervix, faciolingual",7.232,7.0,,Wheeler_Canines,matches,0.232,measurement table
+man_canine,27,cej_curve_mesial,"Cervical line curvature, mesial",2.33,2.5,,Wheeler_Canines,differs,-0.17,measurement table
+man_canine,27,cej_curve_distal,"Cervical line curvature, distal",1.322,1.0,,Wheeler_Canines,differs,0.322,measurement table
+man_pm1,28,crown_length,Crown length,8.713,8.5,,Wheeler9_MandPM,matches,0.213,Table 10-1 carving dimensions.
+man_pm1,28,root_length,Root length,14.271,14.0,,Wheeler9_MandPM,matches,0.271,Table 10-1.
+man_pm1,28,crown_md,"Crown, mesiodistal",7.009,7.0,,Wheeler9_MandPM,matches,0.009,Table 10-1.
+man_pm1,28,cervix_md,"Cervix, mesiodistal",4.938,5.0,,Wheeler9_MandPM,matches,-0.062,Table 10-1.
+man_pm1,28,crown_fl,"Crown, faciolingual",7.609,7.5,,Wheeler9_MandPM,matches,0.109,Table 10-1.
+man_pm1,28,cervix_fl,"Cervix, faciolingual",6.829,6.5,,Wheeler9_MandPM,differs,0.329,Table 10-1.
+man_pm1,28,cej_curve_mesial,"Cervical line curvature, mesial",0.897,1.0,,Wheeler9_MandPM,matches,-0.103,Table 10-1.
+man_pm1,28,cej_curve_distal,"Cervical line curvature, distal",0.253,0.0,,Wheeler9_MandPM,differs,0.253,Table 10-1.
+man_pm1,28,crown_to_root_ratio,Root-to-crown length ratio,1.638,1.65,,Wheeler9_MandPM,matches,-0.012,Computed here: 14.0 / 8.5.
+man_pm1,28,crown_length,Crown length,8.713,8.8,5.9-10.9,Woelfel_ClassTraits,inside the range,-0.087,"Table 4-5B, 238 first premolars."
+man_pm1,28,root_length,Root length,14.271,14.4,9.7-20.2,Woelfel_ClassTraits,inside the range,-0.129,"Table 4-5B, n=238."
+man_pm1,28,overall_length,Overall length,22.984,22.4,17.0-28.5,Woelfel_ClassTraits,inside the range,0.584,"Table 4-5B, n=238."
+man_pm1,28,crown_md,"Crown, mesiodistal",7.009,7.0,5.9-8.8,Woelfel_ClassTraits,inside the range,0.009,"Table 4-5B, n=238."
+man_pm1,28,cervix_md,"Cervix, mesiodistal",4.938,4.8,3.9-7.3,Woelfel_ClassTraits,inside the range,0.138,Table 4-5B root width (cervix).
+man_pm1,28,crown_fl,"Crown, faciolingual",7.609,7.7,6.2-10.5,Woelfel_ClassTraits,inside the range,-0.091,Table 4-5B.
+man_pm1,28,cervix_fl,"Cervix, faciolingual",6.829,7.0,5.5-8.5,Woelfel_ClassTraits,inside the range,-0.171,Table 4-5B.
+man_pm1,28,cej_curve_mesial,"Cervical line curvature, mesial",0.897,0.9,0.0-2.0,Woelfel_ClassTraits,inside the range,-0.003,Table 4-5B.
+man_pm1,28,cej_curve_distal,"Cervical line curvature, distal",0.253,0.6,0.0-1.6,Woelfel_ClassTraits,inside the range,-0.347,Table 4-5B.
+man_pm1,28,crown_to_root_ratio,Root-to-crown length ratio,1.638,1.64,,Woelfel_ClassTraits,matches,-0.002,Computed here: 14.4 / 8.8.
+man_pm1,28,overall_length,Overall length,22.984,22.2,SD 1.6,Kulkarni2020,within 1 SD,0.784,"CBCT, North American adults, males n=78."
+man_pm1,28,overall_length,Overall length,22.984,21.1,SD 1.5,Kulkarni2020,within 2 SD,1.884,"CBCT, females n=129."
+man_pm1,28,crown_length,Crown length,8.713,7.9,SD 0.7,Kulkarni2020,within 2 SD,0.813,"CBCT, males n=78 (adult wear possible)."
+man_pm1,28,crown_length,Crown length,8.713,7.6,SD 0.7,Kulkarni2020,within 2 SD,1.113,"CBCT, females n=129."
+man_pm1,28,root_length,Root length,14.271,15.2,SD 1.5,Kulkarni2020,within 1 SD,-0.929,"CBCT, males n=78."
+man_pm1,28,root_length,Root length,14.271,14.3,SD 1.3,Kulkarni2020,within 1 SD,-0.029,"CBCT, females n=129."
+man_pm1,28,crown_fl,"Crown, faciolingual",7.609,8.2,SD 0.7,Kulkarni2020,within 1 SD,-0.591,"CBCT, males n=78 (females 7.9 SD 0.6)."
+man_pm1,28,crown_md,"Crown, mesiodistal",7.009,7.2,SD 0.6,Kulkarni2020,within 1 SD,-0.191,"CBCT, males n=78 (females 7.2 SD 0.5)."
+man_pm1,28,crown_md,"Crown, mesiodistal",7.009,7.36,SD 0.50,ZylfiuLatifi2026_prem,within 1 SD,-0.351,"Casts, Kosovar adolescents, Class I n=212, tooth 34 (tooth 44: 7.36 SD 0.48)."
+man_pm1,28,crown_fl,"Crown, faciolingual",7.609,8.07,SD 0.61,ZylfiuLatifi2026_prem,within 1 SD,-0.461,"Casts, Class I n=212, tooth 34 (tooth 44: 8.14 SD 0.60)."
+man_pm1,28,overall_length,Overall length,22.984,22.3,,Llena2014,matches,0.684,"CBCT, Spanish adults (mean 45 y), 126 mandibular premolars in total. [published: 95% CI 21.83-22.97]"
+man_pm1,28,root_length,Root length,14.271,15.6,,Llena2014,differs,-1.329,"CBCT, Spanish. [published: 95% CI 15.18-16.14]"
+man_pm1,28,root_length,Root length,14.271,13.43,SD 1.42,Boschetti2017,within 1 SD,0.841,"Micro-CT, grooved teeth n=70."
+man_pm1,28,overall_length,Overall length,22.984,20.53,17.3-24.2,Hong2017,inside the range,2.454,"Micro-CT, 35 single-rooted mandibular premolars (first and second pooled)."
+man_pm1,28,root_length,Root length,14.271,13.28,10.3-17.0,Hong2017,inside the range,0.991,"Pooled mandibular premolars, n=35."
+man_pm1,28,crown_to_root_ratio,Root-to-crown length ratio,1.638,1.88,1.28-3.11,Hong2017,inside the range,-0.242,"Reported as 1:1.88 (root/crown), pooled mandibular premolars."
+man_pm1,28,root_surface_area_mm2,Root surface area (mm²),199.951,202.43,161.2-277.1,Hong2017,inside the range,-2.479,"Micro-CT whole root surface, pooled mandibular premolars, n=35."
+man_pm1,28,root_surface_area_mm2,Root surface area (mm²),199.951,180.0,SD 27.2,Jepsen1963_mand,within 1 SD,19.951,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 15.1%"
+man_pm1,28,root_surface_area_mm2,Root surface area (mm²),199.951,130.0,,Tylman1960,differs,69.951,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+man_pm1,28,root_surface_area_mm2,Root surface area (mm²),199.951,221.6,,Oda1982,differs,-21.649,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+man_pm1,28,root_surface_area_mm2,Root surface area (mm²),199.951,158.2,SD 27.74,Martin2008,within 2 SD,41.751,"CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 95.33-224.11."
+man_pm1,28,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.012,1.051,SD 0.166,VelliniFerreira2012,within 1 SD,-0.039,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+man_pm1,28,enamel_proximal_distal,Proximal enamel at the distal contact,1.19,1.266,SD 0.187,VelliniFerreira2012,within 1 SD,-0.076,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+man_pm1,28,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.012,1.16,SD 0.13,Sarig2015_mand,within 2 SD,-0.148,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+man_pm1,28,enamel_proximal_distal,Proximal enamel at the distal contact,1.19,1.05,SD 0.24,Sarig2015_mand,within 1 SD,0.14,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+man_pm1,28,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.012,0.99,SD 0.21,Stroud1998_mand,within 1 SD,0.022,"Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2)."
+man_pm1,28,enamel_proximal_distal,Proximal enamel at the distal contact,1.19,1.07,SD 0.23,Stroud1998_mand,within 1 SD,0.12,"Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2)."
+man_pm1,28,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.012,1.06,SD 0.18,GonzalezGarcia2025_mand,within 1 SD,-0.048,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+man_pm1,28,enamel_proximal_distal,Proximal enamel at the distal contact,1.19,1.01,SD 0.16,GonzalezGarcia2025_mand,within 2 SD,0.18,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+man_pm2,29,crown_length,Crown length,8.156,8.0,,Wheeler9_MandPM,matches,0.156,"Mandibular second premolar table, carving dimensions."
+man_pm2,29,root_length,Root length,14.573,14.5,,Wheeler9_MandPM,matches,0.073,Carving dimensions.
+man_pm2,29,crown_md,"Crown, mesiodistal",7.052,7.0,,Wheeler9_MandPM,matches,0.052,Carving dimensions.
+man_pm2,29,cervix_md,"Cervix, mesiodistal",4.986,5.0,,Wheeler9_MandPM,matches,-0.014,Carving dimensions.
+man_pm2,29,crown_fl,"Crown, faciolingual",8.1,8.0,,Wheeler9_MandPM,matches,0.1,Carving dimensions.
+man_pm2,29,cervix_fl,"Cervix, faciolingual",7.275,7.0,,Wheeler9_MandPM,matches,0.275,Carving dimensions.
+man_pm2,29,cej_curve_mesial,"Cervical line curvature, mesial",0.92,1.0,,Wheeler9_MandPM,matches,-0.08,Carving dimensions.
+man_pm2,29,cej_curve_distal,"Cervical line curvature, distal",0.283,0.0,,Wheeler9_MandPM,differs,0.283,Carving dimensions.
+man_pm2,29,crown_to_root_ratio,Root-to-crown length ratio,1.787,1.81,,Wheeler9_MandPM,matches,-0.023,Computed here: 14.5 / 8.0.
+man_pm2,29,crown_length,Crown length,8.156,8.2,6.7-10.2,Woelfel_ClassTraits,inside the range,-0.044,"Table 4-5B, 227 second premolars."
+man_pm2,29,root_length,Root length,14.573,14.7,9.2-21.2,Woelfel_ClassTraits,inside the range,-0.127,"Table 4-5B, n=227."
+man_pm2,29,overall_length,Overall length,22.729,22.1,16.8-28.1,Woelfel_ClassTraits,inside the range,0.629,"Table 4-5B, n=227."
+man_pm2,29,crown_md,"Crown, mesiodistal",7.052,7.1,5.2-9.5,Woelfel_ClassTraits,inside the range,-0.048,Table 4-5B.
+man_pm2,29,cervix_md,"Cervix, mesiodistal",4.986,5.0,4.0-6.8,Woelfel_ClassTraits,inside the range,-0.014,Table 4-5B root width (cervix).
+man_pm2,29,crown_fl,"Crown, faciolingual",8.1,8.2,7.0-10.5,Woelfel_ClassTraits,inside the range,-0.1,Table 4-5B.
+man_pm2,29,cervix_fl,"Cervix, faciolingual",7.275,7.3,6.1-8.4,Woelfel_ClassTraits,inside the range,-0.025,Table 4-5B.
+man_pm2,29,cej_curve_mesial,"Cervical line curvature, mesial",0.92,0.8,0.0-2.0,Woelfel_ClassTraits,inside the range,0.12,Table 4-5B.
+man_pm2,29,cej_curve_distal,"Cervical line curvature, distal",0.283,0.5,0.0-1.3,Woelfel_ClassTraits,inside the range,-0.217,Table 4-5B.
+man_pm2,29,crown_to_root_ratio,Root-to-crown length ratio,1.787,1.79,,Woelfel_ClassTraits,matches,-0.003,Computed here: 14.7 / 8.2; Woelfel text: roots nearly twice as long as crowns.
+man_pm2,29,overall_length,Overall length,22.729,22.0,SD 1.6,Kulkarni2020,within 1 SD,0.729,"CBCT, North American adults, males n=53."
+man_pm2,29,overall_length,Overall length,22.729,20.0,SD 1.3,Kulkarni2020,outside 2 SD,2.729,"CBCT, females n=93."
+man_pm2,29,crown_length,Crown length,8.156,7.7,SD 0.7,Kulkarni2020,within 1 SD,0.456,"CBCT, males n=53."
+man_pm2,29,crown_length,Crown length,8.156,7.5,SD 0.7,Kulkarni2020,within 1 SD,0.656,"CBCT, females n=93."
+man_pm2,29,root_length,Root length,14.573,15.0,SD 1.5,Kulkarni2020,within 1 SD,-0.427,"CBCT, males n=53."
+man_pm2,29,root_length,Root length,14.573,14.0,SD 1.1,Kulkarni2020,within 1 SD,0.573,"CBCT, females n=93."
+man_pm2,29,crown_fl,"Crown, faciolingual",8.1,8.4,SD 0.8,Kulkarni2020,within 1 SD,-0.3,"CBCT, males n=53 (females 8.1 SD 0.8)."
+man_pm2,29,crown_md,"Crown, mesiodistal",7.052,7.2,SD 0.5,Kulkarni2020,within 1 SD,-0.148,"CBCT, males n=53 (females 7.2 SD 0.6)."
+man_pm2,29,crown_md,"Crown, mesiodistal",7.052,7.3,SD 0.53,ZylfiuLatifi2026_prem,within 1 SD,-0.248,"Casts, Kosovar adolescents, Class I n=212, tooth 35 (tooth 45: 7.25 SD 0.51)."
+man_pm2,29,crown_fl,"Crown, faciolingual",8.1,8.68,SD 0.59,ZylfiuLatifi2026_prem,within 1 SD,-0.58,"Casts, Class I n=212, tooth 35 (tooth 45: 8.74 SD 0.62)."
+man_pm2,29,overall_length,Overall length,22.729,21.8,,Llena2014,matches,0.929,"CBCT, Spanish adults. [published: 95% CI 21.23-22.51]"
+man_pm2,29,root_length,Root length,14.573,15.0,,Llena2014,matches,-0.427,"CBCT, Spanish. [published: 95% CI 14.62-16.11]"
+man_pm2,29,overall_length,Overall length,22.729,20.53,17.3-24.2,Hong2017,inside the range,2.199,"Micro-CT, pooled single-rooted mandibular premolars (first and second), n=35."
+man_pm2,29,root_surface_area_mm2,Root surface area (mm²),221.21,202.43,161.2-277.1,Hong2017,inside the range,18.78,"Pooled mandibular premolars, n=35."
+man_pm2,29,crown_to_root_ratio,Root-to-crown length ratio,1.787,1.88,1.28-3.11,Hong2017,inside the range,-0.093,Pooled mandibular premolars (root/crown).
+man_pm2,29,root_surface_area_mm2,Root surface area (mm²),221.21,207.0,SD 26.6,Jepsen1963_mand,within 1 SD,14.21,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 12.9%"
+man_pm2,29,root_surface_area_mm2,Root surface area (mm²),221.21,204.3,,Boyd1958,differs,16.91,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
+man_pm2,29,root_surface_area_mm2,Root surface area (mm²),221.21,135.0,,Tylman1960,differs,86.21,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+man_pm2,29,root_surface_area_mm2,Root surface area (mm²),221.21,234.1,,Oda1982,differs,-12.89,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+man_pm2,29,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.236,1.376,SD 0.198,VelliniFerreira2012,within 1 SD,-0.14,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+man_pm2,29,enamel_proximal_distal,Proximal enamel at the distal contact,1.414,1.45,SD 0.172,VelliniFerreira2012,within 1 SD,-0.036,"Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
+man_pm2,29,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.236,1.23,SD 0.1,Sarig2015_mand,within 1 SD,0.006,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+man_pm2,29,enamel_proximal_distal,Proximal enamel at the distal contact,1.414,1.3,SD 0.2,Sarig2015_mand,within 1 SD,0.114,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+man_pm2,29,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.236,1.4,SD 0.17,Fernandes2011,within 1 SD,-0.164,"Values as tabulated in Arias Rivera 2022 Table 2. Fernandes 2011: profilometer, 40 teeth, right; left M 1.35 D 1.44."
+man_pm2,29,enamel_proximal_distal,Proximal enamel at the distal contact,1.414,1.46,SD 0.12,Fernandes2011,within 1 SD,-0.046,"Values as tabulated in Arias Rivera 2022 Table 2. Fernandes 2011: profilometer, 40 teeth, right; left M 1.35 D 1.44."
+man_pm2,29,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.236,1.19,SD 0.21,Stroud1998_mand,within 1 SD,0.046,"Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2)."
+man_pm2,29,enamel_proximal_distal,Proximal enamel at the distal contact,1.414,1.22,SD 0.22,Stroud1998_mand,within 1 SD,0.194,"Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2)."
+man_pm2,29,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.236,1.03,SD 0.2,GonzalezGarcia2025_mand,within 2 SD,0.206,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+man_pm2,29,enamel_proximal_distal,Proximal enamel at the distal contact,1.414,1.12,SD 0.27,GonzalezGarcia2025_mand,within 2 SD,0.294,"In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
+man_m1,30,crown_length,Crown length,7.545,7.5,,Wheeler,matches,0.045,
+man_m1,30,crown_length,Crown length,7.545,7.7,6.1-9.6,Woelfel,inside the range,-0.155,
+man_m1,30,crown_length,Crown length,7.545,7.88,SD 1.08,BaHattab2025,within 1 SD,-0.335,"CBCT, mesial"
+man_m1,30,mesial_root_length,Mesial root length,14.0,14.0,,Wheeler,matches,0.0,
+man_m1,30,mesial_root_length,Mesial root length,14.0,14.0,10.6-20.0,Woelfel,inside the range,0.0,
+man_m1,30,distal_root_length,Distal root length,13.036,13.0,,Wheeler,matches,0.036,
+man_m1,30,distal_root_length,Distal root length,13.036,13.0,8.1-17.7,Woelfel,inside the range,0.036,
+man_m1,30,overall_length,Overall length,21.545,21.5,,Wheeler,matches,0.045,
+man_m1,30,overall_length,Overall length,21.545,20.9,17.0-27.7,Woelfel,inside the range,0.645,
+man_m1,30,crown_md,"Crown, mesiodistal",11.018,11.0,,Wheeler,matches,0.018,
+man_m1,30,crown_md,"Crown, mesiodistal",11.018,11.4,9.8-14.5,Woelfel,inside the range,-0.382,
+man_m1,30,crown_md,"Crown, mesiodistal",11.018,11.13,SD 0.40,Lee2016,within 1 SD,-0.112,casts
+man_m1,30,crown_md,"Crown, mesiodistal",11.018,11.64,SD 0.63,IOS2024,within 1 SD,-0.622,intraoral scans
+man_m1,30,crown_fl,"Crown, faciolingual",10.509,10.5,,Wheeler,matches,0.009,
+man_m1,30,crown_fl,"Crown, faciolingual",10.509,10.2,8.9-13.7,Woelfel,inside the range,0.309,
+man_m1,30,crown_fl,"Crown, faciolingual",10.509,10.47,SD 0.27,Lee2016,within 1 SD,0.039,casts
+man_m1,30,crown_fl,"Crown, faciolingual",10.509,10.94,SD 0.54,IOS2024,within 1 SD,-0.431,
+man_m1,30,cervix_md,"Cervix, mesiodistal",8.977,9.0,,Wheeler,matches,-0.023,
+man_m1,30,cervix_md,"Cervix, mesiodistal",8.977,9.2,7.7-12.4,Woelfel,inside the range,-0.223,
+man_m1,30,cervix_fl,"Cervix, faciolingual",8.901,9.0,,Wheeler,matches,-0.099,
+man_m1,30,cervix_fl,"Cervix, faciolingual",8.901,9.0,7.3-11.6,Woelfel,inside the range,-0.099,
+man_m1,30,cej_curve_mesial,"Cervical line curvature, mesial",0.986,1.0,,Wheeler,matches,-0.014,
+man_m1,30,cej_curve_mesial,"Cervical line curvature, mesial",0.986,0.5,0.0-1.6,Woelfel,inside the range,0.486,
+man_m1,30,cej_curve_distal,"Cervical line curvature, distal",0.301,0.0,,Wheeler,differs,0.301,
+man_m1,30,cej_curve_distal,"Cervical line curvature, distal",0.301,0.2,0.0-1.2,Woelfel,inside the range,0.101,
+man_m1,30,intercusp_mb_ml,"Cusp tips, mesiobuccal to mesiolingual",5.65,5.47,SD 0.45,Lee2016,within 1 SD,0.18,cusp tip to cusp tip
+man_m1,30,intercusp_db_dl,"Cusp tips, distobuccal to distolingual",5.905,6.22,SD 0.47,Lee2016,within 1 SD,-0.315,
+man_m1,30,intercusp_mb_db,"Cusp tips, mesiobuccal to distobuccal",3.957,4.27,SD 0.38,Lee2016,within 1 SD,-0.313,
+man_m1,30,intercusp_ml_dl,"Cusp tips, mesiolingual to distolingual",5.411,5.49,SD 0.51,Lee2016,within 1 SD,-0.079,
+man_m1,30,intercusp_db_d,"Cusp tips, distobuccal to distal",3.525,3.48,SD 0.42,Lee2016,within 1 SD,0.045,
+man_m1,30,intercusp_mb_dl,"Cusp tips, mesiobuccal to distolingual",7.894,7.89,SD 0.45,Lee2016,within 1 SD,0.004,
+man_m1,30,intercusp_db_ml,"Cusp tips, distobuccal to mesiolingual",6.877,7.05,SD 0.44,Lee2016,within 1 SD,-0.173,
+man_m1,30,central_fossa_below_ml_cusp,Central fossa below the highest cusp,2.686,2.27,SD 0.66,IOS2024,within 1 SD,0.416,deepest groove below the highest cusp tip
+man_m1,30,lingual_cusp_above_buccal,Lingual cusp above the buccal cusp,0.734,1.0,,Wheeler,differs,-0.266,"about 1 mm, text"
+man_m1,30,enamel_volume_mm3,Enamel volume (mm³),266.39,279.4,SD 37.7,Kono2004,within 1 SD,-13.01,"micro-CT, unworn"
+man_m1,30,dej_area_mm2,Enamel–dentin junction area (mm²),189.936,211.9,SD 23.7,Kono2004,within 1 SD,-21.964,
+man_m1,30,enamel_average_thickness,Average enamel thickness (volume ÷ junction area),1.403,1.32,SD 0.122,Kono2004,within 1 SD,0.083,enamel volume over junction area
+man_m1,30,crown_dentin_pulp_volume_mm3,Crown dentin and pulp volume (mm³),263.736,304.6,SD 47.3,Kono2004,within 1 SD,-40.864,
+man_m1,30,enamel_cusp_tip_mb,Enamel at the mesiobuccal cusp tip,1.381,0.94,SD 0.16,SuwaKono2005,outside 2 SD,0.441,"linear, mesial cusp section"
+man_m1,30,enamel_cusp_tip_mb,Enamel at the mesiobuccal cusp tip,1.381,1.58,SD 0.26,BaHattab2025,within 1 SD,-0.199,"junction to cusp tip, CBCT"
+man_m1,30,enamel_cusp_tip_ml,Enamel at the mesiolingual cusp tip,1.168,1.12,SD 0.16,SuwaKono2005,within 1 SD,0.048,"linear, mesial cusp section"
+man_m1,30,enamel_lateral_buccal_mesial_cusps,"Lateral enamel, buccal",1.509,1.62,SD 0.13,SuwaKono2005,within 1 SD,-0.111,greatest lateral thickness
+man_m1,30,enamel_lateral_lingual_mesial_cusps,"Lateral enamel, lingual",1.547,1.44,SD 0.11,SuwaKono2005,within 1 SD,0.107,greatest lateral thickness
+man_m1,30,enamel_occlusal_basin_mean,"Enamel over the occlusal basin, mean",1.344,1.39,SD 0.13,Kono2004,within 1 SD,-0.046,"occlusal basin, first and second molars"
+man_m1,30,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.289,1.37,1.28-1.46,ProximalReview,inside the range,-0.081,at the contact
+man_m1,30,enamel_proximal_distal,Proximal enamel at the distal contact,1.424,1.44,1.40-1.47,ProximalReview,inside the range,-0.016,at the contact
+man_m1,30,cusp_to_pulp_roof,Buccal cusp to pulp roof,6.221,6.36,SD 0.93,Deutsch2004,within 1 SD,-0.139,
+man_m1,30,cusp_to_pulp_floor,Buccal cusp to pulp floor,7.946,7.95,SD 0.79,Deutsch2004,within 1 SD,-0.004,
+man_m1,30,chamber_height,Pulp chamber height,1.725,1.57,SD 0.68,Deutsch2004,within 1 SD,0.155,
+man_m1,30,chamber_height,Pulp chamber height,1.725,1.92,SD 0.59,BaHattab2025,within 1 SD,-0.195,"CBCT, mid-chamber"
+man_m1,30,pulp_floor_to_furcation,Pulp floor to furcation,2.875,2.96,SD 0.78,Deutsch2004,within 1 SD,-0.085,
+man_m1,30,pulp_floor_to_furcation,Pulp floor to furcation,2.875,2.66,,Meyer2026,differs,0.215,micro-CT
+man_m1,30,pulp_roof_to_furcation,Pulp roof to furcation,4.6,4.55,SD 0.91,Deutsch2004,within 1 SD,0.05,
+man_m1,30,cusp_to_furcation,Buccal cusp to furcation,10.821,10.9,SD 1.21,Deutsch2004,within 1 SD,-0.079,
+man_m1,30,chamber_md_roof,Chamber mesiodistal width at the roof,4.846,4.92,SD 0.70,BaHattab2025,within 1 SD,-0.074,CBCT
+man_m1,30,chamber_md_floor,Chamber mesiodistal width at the floor,4.635,4.09,SD 0.57,BaHattab2025,within 1 SD,0.545,CBCT
+man_m1,30,floor_to_mesial_horn,Chamber floor to the mesial pulp horn,3.963,3.81,SD 0.79,BaHattab2025,within 1 SD,0.153,CBCT
+man_m1,30,floor_to_distal_horn,Chamber floor to the distal pulp horn,3.168,2.91,SD 0.69,BaHattab2025,within 1 SD,0.258,CBCT
+man_m1,30,pulp_chamber_volume_mm3,Pulp chamber volume (mm³),26.885,7.77,SD 2.76,BaHattab2025,outside 2 SD,19.115,"CBCT, ages 18-40"
+man_m1,30,orifice_mb_ml,Mesiobuccal to mesiolingual orifice,2.896,2.35,,OrificeReview2023,differs,0.546,at the pulp floor (Gu)
+man_m1,30,orifice_mb_ml,Mesiobuccal to mesiolingual orifice,2.896,2.6,SD 0.41,OrificeReview2023,within 1 SD,0.296,1.5 mm above the furcation (Moe)
+man_m1,30,orifice_mb_ml,Mesiobuccal to mesiolingual orifice,2.896,3.62,SD 0.51,WangD2025,within 2 SD,-0.724,CBCT
+man_m1,30,orifice_mb_ml,Mesiobuccal to mesiolingual orifice,2.896,3.76,SD 0.89,OrificeReview2023,within 1 SD,-0.864,at the cervical line (De-Deus)
+man_m1,30,canal_length_mb,Mesiobuccal canal length,12.967,13.15,SD 1.21,Gambarini2018,within 1 SD,-0.183,orifice to foramen
+man_m1,30,canal_mb_bl_1mm,"Mesiobuccal canal buccolingual, 1 mm from the apex",0.378,0.4,,Wu2000,matches,-0.022,median
+man_m1,30,canal_mb_bl_2mm,"Mesiobuccal canal buccolingual, 2 mm from the apex",0.508,0.42,,Wu2000,matches,0.088,
+man_m1,30,canal_mb_bl_5mm,"Mesiobuccal canal buccolingual, 5 mm from the apex",0.563,0.64,,Wu2000,matches,-0.077,
+man_m1,30,canal_mb_md_1mm,"Mesiobuccal canal mesiodistal, 1 mm from the apex",0.204,0.21,,Wu2000,matches,-0.006,
+man_m1,30,canal_mb_md_2mm,"Mesiobuccal canal mesiodistal, 2 mm from the apex",0.311,0.26,,Wu2000,matches,0.051,
+man_m1,30,canal_mb_md_5mm,"Mesiobuccal canal mesiodistal, 5 mm from the apex",0.284,0.32,,Wu2000,matches,-0.036,
+man_m1,30,canal_ml_bl_1mm,"Mesiolingual canal buccolingual, 1 mm from the apex",0.386,0.38,,Wu2000,matches,0.006,
+man_m1,30,canal_ml_bl_2mm,"Mesiolingual canal buccolingual, 2 mm from the apex",0.461,0.44,,Wu2000,matches,0.021,
+man_m1,30,canal_ml_bl_5mm,"Mesiolingual canal buccolingual, 5 mm from the apex",0.693,0.61,,Wu2000,matches,0.083,
+man_m1,30,canal_ml_md_1mm,"Mesiolingual canal mesiodistal, 1 mm from the apex",0.214,0.28,,Wu2000,matches,-0.066,
+man_m1,30,canal_ml_md_2mm,"Mesiolingual canal mesiodistal, 2 mm from the apex",0.251,0.24,,Wu2000,matches,0.011,
+man_m1,30,canal_ml_md_5mm,"Mesiolingual canal mesiodistal, 5 mm from the apex",0.389,0.35,,Wu2000,matches,0.039,
+man_m1,30,canal_distal_bl_1mm,"Distal canal buccolingual, 1 mm from the apex",0.41,0.46,,Wu2000,matches,-0.05,
+man_m1,30,canal_distal_bl_2mm,"Distal canal buccolingual, 2 mm from the apex",0.526,0.5,,Wu2000,matches,0.026,
+man_m1,30,canal_distal_bl_5mm,"Distal canal buccolingual, 5 mm from the apex",1.059,1.07,,Wu2000,matches,-0.011,
+man_m1,30,canal_distal_md_1mm,"Distal canal mesiodistal, 1 mm from the apex",0.287,0.35,,Wu2000,matches,-0.063,
+man_m1,30,canal_distal_md_2mm,"Distal canal mesiodistal, 2 mm from the apex",0.384,0.34,,Wu2000,matches,0.044,
+man_m1,30,canal_distal_md_5mm,"Distal canal mesiodistal, 5 mm from the apex",0.594,0.59,,Wu2000,matches,0.004,
+man_m1,30,root_trunk_buccal,"Root trunk, buccal",2.691,3.0,,Wheeler,differs,-0.309,about 3 mm
+man_m1,30,root_trunk_lingual,"Root trunk, lingual",3.669,4.0,,Wheeler,differs,-0.331,about 4 mm
+man_m1,30,furcation_below_facial_cej,Furcation below the buccal cervical line,3.145,2.99,SD 0.53,Qiu2024,within 1 SD,0.155,"root trunk length, micro-CT"
+man_m1,30,mesial_root_md_greatest_2mm_below_furcation,"Mesial root mesiodistal, 2 mm below the furcation",2.6,2.81,SD 0.31,WangD2025,within 1 SD,-0.21,at furcation level
+man_m1,30,mesial_root_bl_2mm_below_furcation,"Mesial root buccolingual, 2 mm below the furcation",7.829,8.03,SD 0.41,WangD2025,within 1 SD,-0.201,at furcation level
+man_m1,30,mesial_root_md_3mm_above_apex,"Mesial root mesiodistal, 3 mm above its apex",2.25,2.78,SD 0.64,Wang2019,within 1 SD,-0.53,CBCT
+man_m1,30,mesial_root_bl_3mm_above_apex,"Mesial root buccolingual, 3 mm above its apex",5.7,5.66,SD 0.91,Wang2019,within 1 SD,0.04,
+man_m1,30,distal_root_md_3mm_above_apex,"Distal root mesiodistal, 3 mm above its apex",2.55,2.99,SD 0.68,Wang2019,within 1 SD,-0.44,
+man_m1,30,distal_root_bl_3mm_above_apex,"Distal root buccolingual, 3 mm above its apex",5.2,5.39,SD 0.94,Wang2019,within 1 SD,-0.19,
+man_m1,30,mesial_root_distal_concavity,Hollow on the furcation side of the mesial root,0.5,0.7,SD 0.16,Qiu2024,within 2 SD,-0.2,"greatest depth, micro-CT"
+man_m1,30,dentin_mb_furcal_wall_1mm_below_furcation,"Dentin towards the furcation, mesiobuccal canal, 1 mm below the furcation",1.298,1.03,SD 0.14-0.26,Tang2025,within 2 SD,0.268,thinnest wall towards the furcation
+man_m1,30,dentin_mb_furcal_wall_2mm_below_furcation,"Dentin towards the furcation, mesiobuccal canal, 2 mm below the furcation",0.953,0.95,SD 0.14-0.26,Tang2025,within 1 SD,0.003,
+man_m1,30,dentin_mb_furcal_wall_3mm_below_furcation,"Dentin towards the furcation, mesiobuccal canal, 3 mm below the furcation",0.887,0.96,SD 0.14-0.26,Tang2025,within 1 SD,-0.073,
+man_m1,30,dentin_mb_furcal_wall_4mm_below_furcation,"Dentin towards the furcation, mesiobuccal canal, 4 mm below the furcation",0.843,0.91,SD 0.14-0.26,Tang2025,within 1 SD,-0.067,
+man_m1,30,dentin_mb_furcal_wall_5mm_below_furcation,"Dentin towards the furcation, mesiobuccal canal, 5 mm below the furcation",0.839,0.95,SD 0.14-0.26,Tang2025,within 1 SD,-0.111,
+man_m1,30,dentin_ml_furcal_wall_2mm_below_furcation,"Dentin towards the furcation, mesiolingual canal, 2 mm below the furcation",0.95,1.01,SD 0.14-0.26,Tang2025,within 1 SD,-0.06,
+man_m1,30,dentin_ml_furcal_wall_4mm_below_furcation,"Dentin towards the furcation, mesiolingual canal, 4 mm below the furcation",0.844,0.91,SD 0.14-0.26,Tang2025,within 1 SD,-0.066,
+man_m1,30,dentin_mb_outer_wall_2mm_below_furcation,"Dentin on the outer side, mesiobuccal canal, 2 mm below the furcation",1.183,1.22,SD 0.14-0.26,Tang2025,within 1 SD,-0.037,mesial wall
+man_m1,30,dentin_mb_outer_wall_4mm_below_furcation,"Dentin on the outer side, mesiobuccal canal, 4 mm below the furcation",0.944,1.04,SD 0.14-0.26,Tang2025,within 1 SD,-0.096,mesial wall
+man_m1,30,danger_zone_min_mb,Thinnest furcal dentin beside the mesiobuccal canal,0.839,0.89,SD 0.26,Bolbolian2023,within 1 SD,-0.051,"thinnest furcal wall, 0-5 mm below the furcation"
+man_m1,30,root_surface_area_mm2,Root surface area (mm²),436.096,431.0,,Jepsen1963,matches,5.096,not read
+man_m1,30,root_surface_area_mm2,Root surface area (mm²),436.096,431.0,SD 59.3,Jepsen1963_mand,within 1 SD,5.096,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 13.8%"
+man_m1,30,root_surface_area_mm2,Root surface area (mm²),436.096,450.3,,Boyd1958,matches,-14.204,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
+man_m1,30,root_surface_area_mm2,Root surface area (mm²),436.096,390.9,,Oda1982,differs,45.196,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+man_m1,30,root_surface_area_mm2,Root surface area (mm²),436.096,330.6,SD 65.22,Martin2008,within 2 SD,105.496,"CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 231.19-493.82."
+man_m1,30,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.289,1.37,SD 0.12,Sarig2015_mand,within 1 SD,-0.081,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+man_m1,30,enamel_proximal_distal,Proximal enamel at the distal contact,1.424,1.4,SD 0.2,Sarig2015_mand,within 1 SD,0.024,"Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
+man_m1,30,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.289,1.28,SD 0.23,Stroud1998_mand,within 1 SD,0.009,"Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2)."
+man_m1,30,enamel_proximal_distal,Proximal enamel at the distal contact,1.424,1.4,SD 0.25,Stroud1998_mand,within 1 SD,0.024,"Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2)."
+man_m1,30,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.289,1.379,,Daubert2016,matches,-0.09,"Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Males. [published: s.e. 0.023]"
+man_m1,30,enamel_proximal_distal,Proximal enamel at the distal contact,1.424,1.434,,Daubert2016,matches,-0.01,"Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Males. [published: s.e. 0.026]"
+man_m1,30,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.289,1.406,,Daubert2016,matches,-0.117,"Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Females. [published: s.e. 0.016]"
+man_m1,30,enamel_proximal_distal,Proximal enamel at the distal contact,1.424,1.487,,Daubert2016,matches,-0.063,"Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Females (distal significantly thicker than males). [published: s.e. 0.017]"
+man_m1,30,crown_length,Crown length,7.545,7.7,6.1-9.6,Woelfel_Mandibular_Molars,inside the range,-0.155,"average and range, n=281 teeth; carries footnote a (text not readable)"
+man_m1,30,mesial_root_length,Mesial root length,14.0,14.0,10.6-20.0,Woelfel_Mandibular_Molars,inside the range,0.0,n=281; carries footnote a
+man_m1,30,distal_root_length,Distal root length,13.036,13.0,8.1-17.7,Woelfel_Mandibular_Molars,inside the range,0.036,n=281
+man_m1,30,overall_length,Overall length,21.545,20.9,17.0-27.7,Woelfel_Mandibular_Molars,inside the range,0.645,n=281; carries footnote a
+man_m1,30,crown_md,"Crown, mesiodistal",11.018,11.4,9.8-14.5,Woelfel_Mandibular_Molars,inside the range,-0.382,n=281
+man_m1,30,cervix_md,"Cervix, mesiodistal",8.977,9.2,7.7-12.4,Woelfel_Mandibular_Molars,inside the range,-0.223,"'Root width (cervix)', n=281"
+man_m1,30,crown_fl,"Crown, faciolingual",10.509,10.2,8.9-13.7,Woelfel_Mandibular_Molars,inside the range,0.309,n=281
+man_m1,30,cervix_fl,"Cervix, faciolingual",8.901,9.0,7.3-11.6,Woelfel_Mandibular_Molars,inside the range,-0.099,n=281
+man_m1,30,cej_curve_mesial,"Cervical line curvature, mesial",0.986,0.5,0.0-1.6,Woelfel_Mandibular_Molars,inside the range,0.486,n=281
+man_m1,30,cej_curve_distal,"Cervical line curvature, distal",0.301,0.2,0.0-1.2,Woelfel_Mandibular_Molars,inside the range,0.101,n=281
+man_m2,31,crown_length,Crown length,7.303,7.0,,Wheeler2019_excerpt,matches,0.303,"Wheeler textbook average cervico-occlusal crown length (idealised table value, not a measured sample statistic)."
+man_m2,31,crown_md,"Crown, mesiodistal",10.649,10.297,SD 0.693,Rakhshan2022,within 1 SD,0.352,"Right mandibular second molar, dental casts with calipers, n=326 Iranian orthodontic patients aged 12-35 (255 F, 71 M). Left side 10.298 (SD 0.692, n=325)."
+man_m2,31,crown_md,"Crown, mesiodistal",10.649,10.554,SD 0.697,Rakhshan2022,within 1 SD,0.095,"Right side, males only (n=71); females 10.226 (SD 0.676, n=255)."
+man_m2,31,crown_fl,"Crown, faciolingual",9.961,10.577,SD 0.641,Rakhshan2022,within 1 SD,-0.616,"Right mandibular second molar buccolingual width, casts, n=326 Iranian; left side 10.544 (SD 0.632, n=325)."
+man_m2,31,crown_fl,"Crown, faciolingual",9.961,10.822,SD 0.608,Rakhshan2022,within 2 SD,-0.861,"Right side, males only (n=71); females 10.509 (SD 0.635, n=255)."
+man_m2,31,crown_length,Crown length,7.303,5.74,SD 0.86,Ho2022,within 2 SD,1.563,"CBCT crown 'height' (i-CAT, 0.3 mm voxel), 201 mandibular second molars, Malaysian adults (mean age 36 y); landmark definition not stated beyond the figure; M1 5.65 (SD 0.90). Lower than textbook values, probably including wear and CBCT landmarking."
+man_m2,31,crown_md,"Crown, mesiodistal",10.649,10.22,SD 0.77,Ho2022,within 1 SD,0.429,"CBCT, 201 M2, Malaysia; M1 10.45 (SD 0.76), significantly larger."
+man_m2,31,crown_fl,"Crown, faciolingual",9.961,9.44,SD 0.76,Ho2022,within 1 SD,0.521,"CBCT, 201 M2, Malaysia; M1 9.41 (SD 0.86), not different."
+man_m2,31,mesial_root_length,Mesial root length,13.45,11.61,SD 1.76,Ho2022,within 2 SD,1.84,"CBCT, 201 M2, Malaysia; M1 12.83 (SD 1.64)."
+man_m2,31,distal_root_length,Distal root length,13.004,11.04,SD 1.56,Ho2022,within 2 SD,1.964,"CBCT, 201 M2, Malaysia; M1 12.31 (SD 1.54)."
+man_m2,31,crown_length,Crown length,7.303,6.41,SD 0.81,John2025,within 2 SD,0.893,"CBCT anatomical crown length (CEJ as reference), Malay adults (61 scans, mean age 29.8 y), averaged over sides."
+man_m2,31,crown_length,Crown length,7.303,6.63,SD 0.74,John2025,within 1 SD,0.673,"CBCT anatomical crown length, Han Chinese adults (60 scans, mean age 34.1 y)."
+man_m2,31,overall_length,Overall length,20.753,18.15,SD 1.77,John2025,within 2 SD,2.603,"CBCT anatomical tooth length, Malay; M1 19.41 (SD 1.54)."
+man_m2,31,overall_length,Overall length,20.753,17.81,SD 2.08,John2025,within 2 SD,2.943,"CBCT anatomical tooth length, Han Chinese; M1 17.87 (SD 1.97)."
+man_m2,31,enamel_volume_mm3,Enamel volume (mm³),238.388,252.4,SD 36.1,Kono2004_mand,within 1 SD,-14.012,"micro-CT (50-80 um voxels), whole-crown 3D; Homo pooled Jomon, Edo-period Japanese and modern Asian; unworn or slightest wear, mostly juveniles (roots incomplete, so 'dentine' includes pulp); lower M2 n=13 (Appendix 2, Evol)."
+man_m2,31,crown_dentin_pulp_volume_mm3,Crown dentin and pulp volume (mm³),252.026,272.1,SD 59.0,Kono2004_mand,within 1 SD,-20.074,"micro-CT (50-80 um voxels), whole-crown 3D; Homo pooled Jomon, Edo-period Japanese and modern Asian; unworn or slightest wear, mostly juveniles (roots incomplete, so 'dentine' includes pulp); lower M2 n=13 (Appendix 2, Dvol: crown 'dentine' enclosed by enamel cap, including coronal pulp)."
+man_m2,31,dej_area_mm2,Enamel–dentin junction area (mm²),182.724,194.8,SD 27.1,Kono2004_mand,within 1 SD,-12.076,"micro-CT (50-80 um voxels), whole-crown 3D; Homo pooled Jomon, Edo-period Japanese and modern Asian; unworn or slightest wear, mostly juveniles (roots incomplete, so 'dentine' includes pulp); lower M2 n=13 (Appendix 2, Dsa = EDJ surface area)."
+man_m2,31,enamel_average_thickness,Average enamel thickness (volume ÷ junction area),1.305,1.302,SD 0.132,Kono2004_mand,within 1 SD,0.003,"micro-CT (50-80 um voxels), whole-crown 3D; Homo pooled Jomon, Edo-period Japanese and modern Asian; unworn or slightest wear, mostly juveniles (roots incomplete, so 'dentine' includes pulp); lower M2 n=13; 3D AET = enamel volume / EDJ area (Table 4). Lower M1 1.320, not significantly different."
+man_m2,31,enamel_occlusal_basin_mean,"Enamel over the occlusal basin, mean",1.204,1.456,SD 0.017,Kono2004_mand,outside 2 SD,-0.252,"micro-CT (50-80 um voxels), whole-crown 3D; Homo pooled Jomon, Edo-period Japanese and modern Asian; unworn or slightest wear, mostly juveniles (roots incomplete, so 'dentine' includes pulp); lower M2 n=13; OAMT = average minimum thickness over the occlusal region enclosed by cusp tips and marginal ridges (Appendix 2); significantly thicker than lower M1 (1.320). SD as printed."
+man_m2,31,enamel_cusp_tip_mb,Enamel at the mesiobuccal cusp tip,1.558,1.55,SD 0.234,SuwaKono2005_mand,within 1 SD,0.008,"micro-CT 28 um voxels, mesial cusp section through the two mesial dentine horn tips; completely unworn molars; Libben (Ohio, 800-1100 AD), Jomon and Edo Japanese; lower M2 n=34; BCTTIP: buccal (protoconid) cusp tip thickness, EDJ tip to OES in the MCS (Table 1). [published: SD 0.234; range 0.99-1.97]"
+man_m2,31,enamel_lateral_buccal_mesial_cusps,"Lateral enamel, buccal",1.581,1.86,SD 0.172,SuwaKono2005_mand,within 2 SD,-0.279,"micro-CT 28 um voxels, mesial cusp section through the two mesial dentine horn tips; completely unworn molars; Libben (Ohio, 800-1100 AD), Jomon and Edo Japanese; lower M2 n=34; BLATMAX: maximum lateral (radial, perpendicular to OES) thickness of the buccal face in the MCS (Table 1). [published: SD 0.172; range 1.54-2.23]"
+man_m2,31,enamel_cusp_tip_ml,Enamel at the mesiolingual cusp tip,1.23,1.33,SD 0.243,SuwaKono2005_mand,within 1 SD,-0.1,"micro-CT 28 um voxels, mesial cusp section through the two mesial dentine horn tips; completely unworn molars; Libben (Ohio, 800-1100 AD), Jomon and Edo Japanese; lower M2 n=34; LCTTIP: lingual (metaconid) cusp tip thickness (Table 1). [published: SD 0.243; range 0.76-1.89]"
+man_m2,31,enamel_lateral_lingual_mesial_cusps,"Lateral enamel, lingual",1.489,1.5,SD 0.139,SuwaKono2005_mand,within 1 SD,-0.011,"micro-CT 28 um voxels, mesial cusp section through the two mesial dentine horn tips; completely unworn molars; Libben (Ohio, 800-1100 AD), Jomon and Edo Japanese; lower M2 n=34; LLATMAX: maximum lateral thickness of the lingual face in the MCS (Table 1). [published: SD 0.139; range 1.16-1.78]"
+man_m2,31,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.216,1.32,SD 0.10,Iplinsky2024_mand,within 2 SD,-0.104,"standardized right-side periapical/bitewing radiographs, magnification corrected with 2 mm metal spheres; contact point to DEJ; Brazilian, 34 individuals (21 F, 13 M) aged 13-24 (mean 16), intact non-crowded dentitions; lower M2 mesial (Table 1); lower M1 mesial 1.26. [published: SD 0.10; range 1.06-1.57]"
+man_m2,31,enamel_proximal_distal,Proximal enamel at the distal contact,1.264,1.44,SD 0.12,Iplinsky2024_mand,within 2 SD,-0.176,"standardized right-side periapical/bitewing radiographs, magnification corrected with 2 mm metal spheres; contact point to DEJ; Brazilian, 34 individuals (21 F, 13 M) aged 13-24 (mean 16), intact non-crowded dentitions; lower M2 distal (Table 1); distal > mesial by 0.12 mm (significant). [published: SD 0.12; range 1.17-1.68]"
+man_m2,31,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.216,1.3443,SD 0.1397,Firincioglulari2025,within 1 SD,-0.128,"CBCT (Anatomage InVivo, voxel not reported), shortest line from contact point to DEJ perpendicular to long axis; orthodontic patients aged 12-18; second molar quadrant not specified; Caucasian males (n=34 patients); mandibular second molar mesial (Table 4)."
+man_m2,31,enamel_proximal_distal,Proximal enamel at the distal contact,1.264,1.5815,SD 0.226,Firincioglulari2025,within 2 SD,-0.317,"CBCT (Anatomage InVivo, voxel not reported), shortest line from contact point to DEJ perpendicular to long axis; orthodontic patients aged 12-18; second molar quadrant not specified; Caucasian males (n=34 patients); mandibular second molar distal (Table 4)."
+man_m2,31,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.216,1.3185,SD 0.15253,Firincioglulari2025,within 1 SD,-0.103,"CBCT (Anatomage InVivo, voxel not reported), shortest line from contact point to DEJ perpendicular to long axis; orthodontic patients aged 12-18; second molar quadrant not specified; Caucasian females (n=17 patients); mandibular second molar mesial (Table 4)."
+man_m2,31,enamel_proximal_distal,Proximal enamel at the distal contact,1.264,1.5268,SD 0.22461,Firincioglulari2025,within 2 SD,-0.263,"CBCT (Anatomage InVivo, voxel not reported), shortest line from contact point to DEJ perpendicular to long axis; orthodontic patients aged 12-18; second molar quadrant not specified; Caucasian females (n=17 patients); mandibular second molar distal (Table 4)."
+man_m2,31,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.216,1.2171,SD 0.11001,Firincioglulari2025,within 1 SD,-0.001,"CBCT (Anatomage InVivo, voxel not reported), shortest line from contact point to DEJ perpendicular to long axis; orthodontic patients aged 12-18; second molar quadrant not specified; Somali-descent males (n=26 patients); mandibular second molar mesial (Table 4)."
+man_m2,31,enamel_proximal_distal,Proximal enamel at the distal contact,1.264,1.3765,SD 0.20887,Firincioglulari2025,within 1 SD,-0.113,"CBCT (Anatomage InVivo, voxel not reported), shortest line from contact point to DEJ perpendicular to long axis; orthodontic patients aged 12-18; second molar quadrant not specified; Somali-descent males (n=26 patients); mandibular second molar distal (Table 4)."
+man_m2,31,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.216,1.2283,SD 0.17115,Firincioglulari2025,within 1 SD,-0.012,"CBCT (Anatomage InVivo, voxel not reported), shortest line from contact point to DEJ perpendicular to long axis; orthodontic patients aged 12-18; second molar quadrant not specified; Somali-descent females (n=23 patients); mandibular second molar mesial (Table 4)."
+man_m2,31,enamel_proximal_distal,Proximal enamel at the distal contact,1.264,1.3833,SD 0.21062,Firincioglulari2025,within 1 SD,-0.119,"CBCT (Anatomage InVivo, voxel not reported), shortest line from contact point to DEJ perpendicular to long axis; orthodontic patients aged 12-18; second molar quadrant not specified; Somali-descent females (n=23 patients); mandibular second molar distal (Table 4)."
+man_m2,31,pulp_floor_to_furcation,Pulp floor to furcation,3.181,3.95,SD 0.86,Barsness2011,within 1 SD,-0.769,"Micro-CT (12.2 um voxel), 18 extracted mandibular second molars (non-C-shaped), US (Minneapolis VA); most coronal point of pulp floor to most coronal point of furcation. [published: SD 0.86 (text 0.87); 2.63-5.89]"
+man_m2,31,pulp_floor_to_furcation,Pulp floor to furcation,3.181,2.96,SD 0.78,DeutschMusikant2004_mand,within 1 SD,0.221,"Mandibular molars pooled (first and second not separated), 100 extracted teeth, mesiodistal radiograph on mm grid + stereomicroscope."
+man_m2,31,pulp_floor_to_furcation,Pulp floor to furcation,3.181,2.24,SD 0.47,Azim2014,outside 2 SD,0.941,"CBCT in vivo, 104 mandibular molars pooled (first/second not separated in abstract)."
+man_m2,31,pulp_roof_to_furcation,Pulp roof to furcation,4.632,4.55,SD 0.91,DeutschMusikant2004_mand,within 1 SD,0.082,"Mandibular molars pooled, extracted teeth radiographs."
+man_m2,31,pulp_roof_to_furcation,Pulp roof to furcation,4.632,3.78,SD 0.70,Azim2014,within 2 SD,0.852,"CBCT, mandibular molars pooled."
+man_m2,31,cusp_to_furcation,Buccal cusp to furcation,10.941,10.9,SD 1.21,DeutschMusikant2004_mand,within 1 SD,0.041,"Buccal cusp tip to furcation, mandibular molars pooled."
+man_m2,31,fossa_to_furcation,Fossa to furcation,8.761,8.53,SD 0.65,Azim2014,within 1 SD,0.231,"Central fossa (not cusp tip) to furcation, CBCT, mandibular molars pooled."
+man_m2,31,cusp_to_pulp_floor,Buccal cusp to pulp floor,7.76,7.95,SD 0.79,DeutschMusikant2004_mand,within 1 SD,-0.19,"Buccal cusp to chamber floor, mandibular molars pooled."
+man_m2,31,fossa_to_pulp_floor,Fossa to pulp floor,5.58,6.29,SD 0.65,Azim2014,within 2 SD,-0.71,"Central fossa to chamber floor, CBCT, mandibular molars pooled."
+man_m2,31,cusp_to_pulp_roof,Buccal cusp to pulp roof,6.309,6.36,SD 0.93,DeutschMusikant2004_mand,within 1 SD,-0.051,"Buccal cusp to chamber ceiling, mandibular molars pooled; ceiling at CEJ level in 97% of mandibular specimens."
+man_m2,31,fossa_to_pulp_roof,Fossa to pulp roof,4.129,4.75,SD 0.56,Azim2014,within 2 SD,-0.621,"Central fossa to chamber ceiling, CBCT, mandibular molars pooled."
+man_m2,31,chamber_height,Pulp chamber height,1.45,1.57,SD 0.68,DeutschMusikant2004_mand,within 1 SD,-0.12,"Mandibular molars pooled, extracted teeth."
+man_m2,31,chamber_height,Pulp chamber height,1.45,1.53,SD 0.68,Azim2014,within 1 SD,-0.08,"CBCT, mandibular molars pooled."
+man_m2,31,pulp_floor_to_furcation,Pulp floor to furcation,3.181,2.23,,LeitePinto2018,differs,0.951,"CBCT of 50 extracted mandibular molars (first/second pooled), Brazil; mean distance pulp chamber floor to furcation."
+man_m2,31,canal_mb_md_1mm,"Mesiobuccal canal mesiodistal, 1 mm from the apex",0.207,0.22,,VillasBoas2011,matches,-0.013,"Micro-CT (18 um), 60 extracted mandibular first AND second molars pooled, Brazil; 1 mm from apex. 2 mm: 0.27; 3 mm: 0.30; 4 mm: 0.36. [published: median]"
+man_m2,31,canal_ml_md_1mm,"Mesiolingual canal mesiodistal, 1 mm from the apex",0.271,0.23,,VillasBoas2011,matches,0.041,"As above, ML canal; 2 mm 0.27, 3 mm 0.30, 4 mm 0.35. [published: median]"
+man_m2,31,canal_mb_bl_1mm,"Mesiobuccal canal buccolingual, 1 mm from the apex",0.378,0.37,,VillasBoas2011,matches,0.008,"Micro-CT, M1+M2 pooled; buccolingual at 1 mm from apex (ML 0.35). [published: median]"
+man_m2,31,canal_mb_bl_2mm,"Mesiobuccal canal buccolingual, 2 mm from the apex",0.403,0.55,,VillasBoas2011,matches,-0.147,"Micro-CT, M1+M2 pooled; 2 mm from apex (ML 0.41). [published: median]"
+man_m2,31,canal_ml_bl_2mm,"Mesiolingual canal buccolingual, 2 mm from the apex",0.425,0.41,,VillasBoas2011,matches,0.015,"Micro-CT, M1+M2 pooled; 2 mm from apex. [published: median]"
+man_m2,31,mesial_root_length,Mesial root length,13.45,15.14,SD 2.51,Madi2021,within 1 SD,-1.69,"CBCT, Saudi (Eastern Province), 149 M2, CEJ to apex on panoramic reconstruction; adults mean age 29.8."
+man_m2,31,distal_root_length,Distal root length,13.004,13.89,SD 2.58,Madi2021,within 1 SD,-0.886,As above.
+man_m2,31,mesial_root_length,Mesial root length,13.45,12.98,,Chung1993,matches,0.47,"Sectioned extracted M2 (periodontally involved), n=36, Korea."
+man_m2,31,distal_root_length,Distal root length,13.004,11.84,,Chung1993,differs,1.164,As above.
+man_m2,31,root_trunk_buccal,"Root trunk, buccal",3.027,3.55,SD 0.88,Mukherjee2024,within 1 SD,-0.523,"50 extracted M2, India, divider CEJ to furcation."
+man_m2,31,root_trunk_lingual,"Root trunk, lingual",4.114,3.79,SD 0.71,Mukherjee2024,within 1 SD,0.324,As above.
+man_m2,31,root_trunk_buccal,"Root trunk, buccal",3.027,3.09,,DeLosRios2002,matches,-0.063,"100 extracted lower second molars, Brazil, Contracer profile tracing."
+man_m2,31,root_trunk_lingual,"Root trunk, lingual",4.114,3.91,,DeLosRios2002,differs,0.204,As above.
+man_m2,31,root_trunk_buccal,"Root trunk, buccal",3.027,3.82,,Chung1993,differs,-0.793,"CEJ to buccal furcation, 36 extracted M2, Korea."
+man_m2,31,root_trunk_lingual,"Root trunk, lingual",4.114,4.75,,Chung1993,differs,-0.636,CEJ to lingual furcation.
+man_m2,31,root_surface_area_mm2,Root surface area (mm²),412.51,317.78,,Chung1993,differs,94.73,"Total root surface area, 36 sectioned M2 (1.5 mm serial sections), Korea; root trunk 150.06 mm2 (42.54%), mesial root 88.79, distal 78.93 mm2."
+man_m2,31,root_surface_area_mm2,Root surface area (mm²),412.51,426.0,SD 69.9,Jepsen1963_mand,within 1 SD,-13.49,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; OCR printed '126'; 426 is consistent with SD 69.x and CV 16.4% (also listed under teeth.all) [published: SD ~69.9]"
+man_m2,31,root_surface_area_mm2,Root surface area (mm²),412.51,399.7,,Boyd1958,matches,12.81,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. (also listed under teeth.all)"
+man_m2,31,root_surface_area_mm2,Root surface area (mm²),412.51,282.0,,Tylman1960,differs,130.51,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. (also listed under teeth.all)
+man_m2,31,root_surface_area_mm2,Root surface area (mm²),412.51,347.1,,Oda1982,differs,65.41,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. (also listed under teeth.all)"
+man_m2,31,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.216,1.29,SD 0.2,Stroud1998_mand,within 1 SD,-0.074,"Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2). (also listed under teeth.all)"
+man_m2,31,enamel_proximal_distal,Proximal enamel at the distal contact,1.264,1.48,SD 0.26,Stroud1998_mand,within 1 SD,-0.216,"Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2). (also listed under teeth.all)"
+man_m2,31,root_surface_area_mm2,Root surface area (mm²),412.51,426.0,SD 69.9,Jepsen1963_mand,within 1 SD,-13.49,"Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; OCR printed '126'; 426 is consistent with SD 69.x and CV 16.4% [published: SD ~69.9]"
+man_m2,31,root_surface_area_mm2,Root surface area (mm²),412.51,399.7,,Boyd1958,matches,12.81,"Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
+man_m2,31,root_surface_area_mm2,Root surface area (mm²),412.51,282.0,,Tylman1960,differs,130.51,Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order.
+man_m2,31,root_surface_area_mm2,Root surface area (mm²),412.51,347.1,,Oda1982,differs,65.41,"Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
+man_m2,31,enamel_proximal_mesial,Proximal enamel at the mesial contact,1.216,1.29,SD 0.2,Stroud1998_mand,within 1 SD,-0.074,"Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2)."
+man_m2,31,enamel_proximal_distal,Proximal enamel at the distal contact,1.264,1.48,SD 0.26,Stroud1998_mand,within 1 SD,-0.216,"Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2)."
+man_m2,31,crown_length,Crown length,7.303,7.7,6.1-9.8,Woelfel_Mandibular_Molars,inside the range,-0.397,"average and range, n=296 teeth; carries footnote a (text not readable)"
+man_m2,31,mesial_root_length,Mesial root length,13.45,13.9,9.3-18.3,Woelfel_Mandibular_Molars,inside the range,-0.45,n=296; carries footnote a
+man_m2,31,distal_root_length,Distal root length,13.004,13.0,8.5-18.3,Woelfel_Mandibular_Molars,inside the range,0.004,n=296
+man_m2,31,overall_length,Overall length,20.753,20.6,15.0-25.5,Woelfel_Mandibular_Molars,inside the range,0.153,n=296; carries footnote a
+man_m2,31,crown_md,"Crown, mesiodistal",10.649,10.8,9.6-13.0,Woelfel_Mandibular_Molars,inside the range,-0.151,n=296
+man_m2,31,cervix_md,"Cervix, mesiodistal",8.534,9.1,7.4-10.6,Woelfel_Mandibular_Molars,inside the range,-0.566,"'Root width (cervix)', n=296"
+man_m2,31,crown_fl,"Crown, faciolingual",9.961,9.9,7.6-11.8,Woelfel_Mandibular_Molars,inside the range,0.061,n=296
+man_m2,31,cervix_fl,"Cervix, faciolingual",8.844,8.8,7.1-10.9,Woelfel_Mandibular_Molars,inside the range,0.044,n=296
+man_m2,31,cej_curve_mesial,"Cervical line curvature, mesial",0.756,0.5,0.0-1.4,Woelfel_Mandibular_Molars,inside the range,0.256,n=296
+man_m2,31,cej_curve_distal,"Cervical line curvature, distal",0.262,0.2,0.0-1.2,Woelfel_Mandibular_Molars,inside the range,0.062,n=296
+man_m2,31,crown_md,"Crown, mesiodistal",10.649,10.5,,Wheeler_ManMolars,matches,0.149,measurement table
+man_m2,31,cervix_md,"Cervix, mesiodistal",8.534,8.0,,Wheeler_ManMolars,differs,0.534,measurement table
+man_m2,31,crown_fl,"Crown, faciolingual",9.961,10.0,,Wheeler_ManMolars,matches,-0.039,"measurement table, buccolingual"
+man_m2,31,cervix_fl,"Cervix, faciolingual",8.844,9.0,,Wheeler_ManMolars,matches,-0.156,measurement table
+man_m2,31,cej_curve_mesial,"Cervical line curvature, mesial",0.756,1.0,,Wheeler_ManMolars,differs,-0.244,measurement table
+man_m2,31,cej_curve_distal,"Cervical line curvature, distal",0.262,0.0,,Wheeler_ManMolars,differs,0.262,measurement table
+man_m3,32,crown_length,Crown length,7.254,7.0,,Wheeler2019_excerpt,matches,0.254,Wheeler textbook average crown length (idealised table value).
+man_m3,32,crown_length,Crown length,7.254,7.65,,Hadziabdic2023_mand,differs,-0.396,"Extracted impacted/partially impacted mandibular third molars, n=115, Sarajevo (patients 14-59 y, mean 22.8); calipers, buccal cusp crest to CEJ curvature crest; means only."
+man_m3,32,overall_length,Overall length,18.706,18.11,,Hadziabdic2023_mand,matches,0.596,"Total tooth length, calipers, n=115 extracted MTMs, Bosnia."
+man_m3,32,crown_md,"Crown, mesiodistal",10.633,9.7,,Hadziabdic2023_mand,differs,0.933,"Dental caliper, n=115 extracted MTMs; digital caliper 9.57."
+man_m3,32,cervix_md,"Cervix, mesiodistal",8.585,8.97,,Hadziabdic2023_mand,matches,-0.385,"MD diameter at the cervix, n=115 extracted MTMs."
+man_m3,32,crown_fl,"Crown, faciolingual",9.832,8.63,,Hadziabdic2023_mand,differs,1.202,"Buccolingual crown diameter, dental caliper, n=115; digital caliper 8.50."
+man_m3,32,cervix_fl,"Cervix, faciolingual",8.874,7.93,,Hadziabdic2023_mand,differs,0.944,"BL diameter at the cervix, n=115 extracted MTMs."
+man_m3,32,enamel_cusp_tip_mb,Enamel at the mesiobuccal cusp tip,1.448,1.55,SD 0.231,SuwaKono2005_mand,within 1 SD,-0.102,"micro-CT 28 um voxels, mesial cusp section through the two mesial dentine horn tips; completely unworn molars; Libben (Ohio, 800-1100 AD), Jomon and Edo Japanese; lower M3 n=23; BCTTIP: buccal (protoconid) cusp tip thickness, EDJ tip to OES in the MCS (Table 1). [published: SD 0.231; range 0.92-1.96]"
+man_m3,32,enamel_lateral_buccal_mesial_cusps,"Lateral enamel, buccal",1.596,1.78,SD 0.162,SuwaKono2005_mand,within 2 SD,-0.184,"micro-CT 28 um voxels, mesial cusp section through the two mesial dentine horn tips; completely unworn molars; Libben (Ohio, 800-1100 AD), Jomon and Edo Japanese; lower M3 n=23; BLATMAX: maximum lateral (radial, perpendicular to OES) thickness of the buccal face in the MCS (Table 1). [published: SD 0.162; range 1.53-2.19]"
+man_m3,32,enamel_cusp_tip_ml,Enamel at the mesiolingual cusp tip,1.4,1.25,SD 0.221,SuwaKono2005_mand,within 1 SD,0.15,"micro-CT 28 um voxels, mesial cusp section through the two mesial dentine horn tips; completely unworn molars; Libben (Ohio, 800-1100 AD), Jomon and Edo Japanese; lower M3 n=23; LCTTIP: lingual (metaconid) cusp tip thickness (Table 1). [published: SD 0.221; range 0.8-1.63]"
+man_m3,32,enamel_lateral_lingual_mesial_cusps,"Lateral enamel, lingual",1.433,1.46,SD 0.154,SuwaKono2005_mand,within 1 SD,-0.027,"micro-CT 28 um voxels, mesial cusp section through the two mesial dentine horn tips; completely unworn molars; Libben (Ohio, 800-1100 AD), Jomon and Edo Japanese; lower M3 n=23; LLATMAX: maximum lateral thickness of the lingual face in the MCS (Table 1). [published: SD 0.154; range 1.16-1.81]"
+man_m3,32,crown_length,Crown length,7.254,7.5,6.1-9.2,Woelfel_Mandibular_Molars,inside the range,-0.246,"average and range, n=262 teeth; carries footnote a (text not readable)"
+man_m3,32,overall_length,Overall length,18.706,18.2,14.8-22.0,Woelfel_Mandibular_Molars,inside the range,0.506,n=262; carries footnote a
+man_m3,32,crown_md,"Crown, mesiodistal",10.633,11.3,8.5-14.2,Woelfel_Mandibular_Molars,inside the range,-0.667,n=262
+man_m3,32,cervix_md,"Cervix, mesiodistal",8.585,9.2,6.4-10.7,Woelfel_Mandibular_Molars,inside the range,-0.615,"'Root width (cervix)', n=262"
+man_m3,32,crown_fl,"Crown, faciolingual",9.832,10.1,8.2-13.2,Woelfel_Mandibular_Molars,inside the range,-0.268,n=262
+man_m3,32,cervix_fl,"Cervix, faciolingual",8.874,8.9,7.0-11.5,Woelfel_Mandibular_Molars,inside the range,-0.026,n=262
+man_m3,32,cej_curve_mesial,"Cervical line curvature, mesial",0.628,0.4,0.0-1.4,Woelfel_Mandibular_Molars,inside the range,0.228,n=262
+man_m3,32,cej_curve_distal,"Cervical line curvature, distal",0.118,0.2,0.0-1.0,Woelfel_Mandibular_Molars,inside the range,-0.082,n=262
+man_m3,32,crown_md,"Crown, mesiodistal",10.633,10.0,,Wheeler_ManMolars,differs,0.633,measurement table
+man_m3,32,cervix_md,"Cervix, mesiodistal",8.585,7.5,,Wheeler_ManMolars,differs,1.085,measurement table
+man_m3,32,crown_fl,"Crown, faciolingual",9.832,9.5,,Wheeler_ManMolars,matches,0.332,"measurement table, buccolingual"
+man_m3,32,cervix_fl,"Cervix, faciolingual",8.874,9.0,,Wheeler_ManMolars,matches,-0.126,measurement table
+man_m3,32,cej_curve_mesial,"Cervical line curvature, mesial",0.628,1.0,,Wheeler_ManMolars,differs,-0.372,measurement table
+man_m3,32,cej_curve_distal,"Cervical line curvature, distal",0.118,0.0,,Wheeler_ManMolars,matches,0.118,measurement table
