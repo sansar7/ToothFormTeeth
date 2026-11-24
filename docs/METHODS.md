@@ -13,6 +13,7 @@ This record is engineering evidence. It sets each designed dimension beside the 
 
 ## The sixteen tooth types
 
+<!-- generated:tooth-types -->
 | Type (right / left Universal number; FDI) | Built in | Form designed |
 |---|---|---|
 | Maxillary central incisor (#8 / #9; 11 / 21) | `design_incisor.py` | Fan-shaped pulp with three horns, one canal |
@@ -31,11 +32,13 @@ This record is engineering evidence. It sets each designed dimension beside the 
 | Mandibular first molar (#30 / #19; 46 / 36) | `design_molar.py` | Five cusps, two roots, three canals |
 | Mandibular second molar (#31 / #18; 47 / 37) | `design_molars.py` | Four cusps with a cross-shaped groove pattern, roots closer and more parallel, three canals |
 | Mandibular third molar (#32 / #17; 48 / 38) | `design_molars.py` | Rounded four-cusp crown with a wrinkled table, roots fused and curved distally, two canals |
+<!-- /generated:tooth-types -->
 
 ## Forms chosen where teeth vary
 
 Real teeth vary; each type here shows one common form. The prevalences behind each choice are recorded with the tooth (the section "Recorded values with nothing measured against them" of its comparison table in `literature/comparison/`).
 
+<!-- generated:forms-chosen -->
 | Tooth | Form designed | Why |
 |---|---|---|
 | Maxillary first premolar | Two roots (buccal and palatal) dividing in the middle third, two canals | The commonest form in most samples (53–66% two-rooted outside East Asian samples) and the textbook form |
@@ -46,6 +49,7 @@ Real teeth vary; each type here shows one common form. The prevalences behind ea
 | Maxillary second molar | Four cusps, three separate roots, three canals | Second mesiobuccal canal in the minority (23–39% in most samples) |
 | Mandibular second molar | Four cusps with a cross-shaped groove pattern, two separate roots, three canals | Four cusps in 72–94%; C-shaped canals are the minority outside East Asian samples |
 | Third molars (all four) | Crown like a smaller second molar with four cusps; roots fused into one tapering body, three canals (upper) or two (lower) | Textbook description. Third molars vary more than any other tooth: fused roots were found in 31–37% of the samples read, and five cusps are about as common as four on the lower third molar in some samples |
+<!-- /generated:forms-chosen -->
 
 Third molars are the least certain forms here.
 
@@ -58,12 +62,12 @@ Third molars are the least certain forms here.
 - **Natural irregularity and texture.** Each layer carries a very slight seeded irregularity, and each surface its own relief: enamel with perikymata whose depth follows the measured medians, a finer matte roughness on the root, a finely scalloped junction and a slightly uneven pulp wall. Occlusal tables are laid out on gently warped coordinates so the fissures wander. The seeds are fixed, so a rebuild gives the same teeth.
 - **Meshes.** All four tissue interfaces are meshed in one pass (surface nets on a 0.05 mm grid for the detail level and 0.10 mm for the display level), so enamel, dentin and pulp share their boundaries exactly. The left tooth of each type is the right tooth mirrored across the plane x = 0, with the triangle winding reversed. [`DATA.md`](DATA.md) describes the files.
 
-<!-- RESULTS -->
+<!-- generated:results -->
 ## Designed against recorded dimensions
 
-Built and measured 2026-11-18. Each tooth's full table (designed value, recorded value, published spread, source, verdict) is in `literature/comparison/<tooth>.md`; every row is also in `literature/comparison/comparison_all.csv`.
+Built and measured 2026-11-18. Each tooth type's full table (designed value, recorded value, published spread, source, verdict) is in `literature/comparison/<type>.md`; every row is also in `literature/comparison/comparison_all.csv`.
 
-| Tooth | Comparisons | Inside the published spread | Outside it | No spread: match | No spread: differ |
+| Tooth type | Comparisons | Inside the published spread | Outside it | No spread: match | No spread: differ |
 |---|---|---|---|---|---|
 | Maxillary central incisor | 101 | 54 | 3 | 26 | 18 |
 | Maxillary lateral incisor | 63 | 33 | 4 | 18 | 8 |
@@ -81,13 +85,13 @@ Built and measured 2026-11-18. Each tooth's full table (designed value, recorded
 | Mandibular first molar | 125 | 83 | 2 | 33 | 7 |
 | Mandibular second molar | 91 | 63 | 2 | 13 | 13 |
 | Mandibular third molar | 25 | 12 | 0 | 6 | 7 |
-| **All 16 teeth** | **1152** | **730** | **37** | **246** | **139** |
+| **All 16 types** | **1152** | **730** | **37** | **246** | **139** |
 
-"Inside" means within two standard deviations, one interquartile range or the published range of that source. "Match" means within 0.15 mm or 5% of a value published without a spread.
+"Inside" means within two standard deviations, one interquartile range or the published range of that source. "Match" means within 0.15 mm or 5% (whichever is larger) of a value published without a spread.
 
 ### Rows outside a published spread
 
-| Tooth | Structure | Designed | Recorded | Published spread | Source |
+| Tooth type | Structure | Designed | Recorded | Published spread | Source |
 |---|---|---|---|---|---|
 | Maxillary central incisor | Pulp volume (mm³) | 12.18 | 5.61 | SD 2.04 | BaHattab2025 |
 | Maxillary central incisor | Dentin wall, lingual, at the cervical line | 2.38 | 3.00 | SD 0.3 | Cureus2024 |
@@ -126,7 +130,7 @@ Built and measured 2026-11-18. Each tooth's full table (designed value, recorded
 | Mandibular first molar | Pulp chamber volume (mm³) | 26.89 | 7.77 | SD 2.76 | BaHattab2025 |
 | Mandibular second molar | Enamel over the occlusal basin, mean | 1.20 | 1.46 | SD 0.017 | Kono2004_mand |
 | Mandibular second molar | Pulp floor to furcation | 3.18 | 2.24 | SD 0.47 | Azim2014 |
-<!-- /RESULTS -->
+<!-- /generated:results -->
 
 ## How the comparison was made
 

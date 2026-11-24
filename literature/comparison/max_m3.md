@@ -1,17 +1,17 @@
 # Maxillary third molar (#1 right, #16 left): designed against recorded dimensions
 
-Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread; rows with no published spread are marked "matches" within 0.15 mm or 5%, otherwise "differs".
+Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5% of the recorded value, whichever is larger.
 
 | Structure | Designed | Recorded | Published spread | Source | Designed value is |
 |---|---|---|---|---|---|
-| Crown length | 6.91 | 6.50 | – | Wheeler9 — Carving dimension. | differs (+0.41) |
-| Root length | 11.12 | 11.00 | – | Wheeler9 — Single root length (roots usually fused); carving dimension. | matches (+0.12) |
-| Crown, mesiodistal | 8.84 | 8.50 | – | Wheeler9 — Carving dimension. | matches (+0.34) |
-| Cervix, mesiodistal | 6.85 | 6.50 | – | Wheeler9 — Carving dimension. | differs (+0.35) |
-| Crown, faciolingual | 10.67 | 10.00 | – | Wheeler9 — Carving dimension. | differs (+0.67) |
-| Cervix, faciolingual | 9.76 | 9.50 | – | Wheeler9 — Carving dimension. | matches (+0.26) |
-| Cervical line curvature, mesial | 0.63 | 1.00 | – | Wheeler9 — Carving dimension. | differs (-0.37) |
-| Cervical line curvature, distal | 0.17 | 0.00 | – | Wheeler9 — Carving dimension. | differs (+0.17) |
+| Crown length | 6.91 | 6.50 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (+0.41) |
+| Root length | 11.12 | 11.00 | – | Wheeler9 — Single root length (roots usually fused); carving dimension. | within 0.15 mm or 5% (+0.12) |
+| Crown, mesiodistal | 8.84 | 8.50 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.34) |
+| Cervix, mesiodistal | 6.85 | 6.50 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (+0.35) |
+| Crown, faciolingual | 10.67 | 10.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (+0.67) |
+| Cervix, faciolingual | 9.76 | 9.50 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.26) |
+| Cervical line curvature, mesial | 0.63 | 1.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (-0.37) |
+| Cervical line curvature, distal | 0.17 | 0.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (+0.17) |
 | Crown length | 6.91 | 7.20 | 5.7-9.0 | Woelfel_maxi — n=303 extracted maxillary third molars. | inside the range (-0.29) |
 | Overall length | 18.02 | 17.50 | 14.0-22.5 | Woelfel_maxi — n=303. | inside the range (+0.52) |
 | Crown, mesiodistal | 8.84 | 9.20 | 7.0-11.1 | Woelfel_maxi — n=303. | inside the range (-0.36) |
@@ -20,12 +20,12 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Cervix, faciolingual | 9.76 | 10.40 | 7.5-12.5 | Woelfel_maxi — n=303. | inside the range (-0.64) |
 | Cervical line curvature, mesial | 0.63 | 0.50 | 0.0-2.0 | Woelfel_maxi — n=303. | inside the range (+0.13) |
 | Cervical line curvature, distal | 0.17 | 0.20 | 0.0-1.7 | Woelfel_maxi — n=303. | inside the range (-0.03) |
-| Crown, mesiodistal | 8.84 | 9.53 | – | Hadziabdic2023 — 61 extracted impacted/partly impacted M3, Bosnia and Herzegovina, dental caliper (9.38 by digital caliper on photos). | differs (-0.69) |
-| Crown, faciolingual | 10.67 | 8.61 | – | Hadziabdic2023 — Same sample (8.47 digital); notably smaller than Woelfel's 11.1 (impacted teeth). | differs (+2.06) |
-| Crown length | 6.91 | 7.23 | – | Hadziabdic2023 — Cusp crest to CEJ, same sample. | matches (-0.32) |
-| Cervix, mesiodistal | 6.85 | 9.07 | – | Hadziabdic2023 — Cervical MD, same sample (cervical BL 8.27). | differs (-2.22) |
-| Cervix, faciolingual | 9.76 | 8.27 | – | Hadziabdic2023 — Same sample. | differs (+1.49) |
-| Overall length | 18.02 | 17.86 | – | Hadziabdic2023 — Total tooth length, same sample. | matches (+0.16) |
+| Crown, mesiodistal | 8.84 | 9.53 | – | Hadziabdic2023 — 61 extracted impacted/partly impacted M3, Bosnia and Herzegovina, dental caliper (9.38 by digital caliper on photos). | beyond 0.15 mm and 5% (-0.69) |
+| Crown, faciolingual | 10.67 | 8.61 | – | Hadziabdic2023 — Same sample (8.47 digital); notably smaller than Woelfel's 11.1 (impacted teeth). | beyond 0.15 mm and 5% (+2.06) |
+| Crown length | 6.91 | 7.23 | – | Hadziabdic2023 — Cusp crest to CEJ, same sample. | within 0.15 mm or 5% (-0.32) |
+| Cervix, mesiodistal | 6.85 | 9.07 | – | Hadziabdic2023 — Cervical MD, same sample (cervical BL 8.27). | beyond 0.15 mm and 5% (-2.22) |
+| Cervix, faciolingual | 9.76 | 8.27 | – | Hadziabdic2023 — Same sample. | beyond 0.15 mm and 5% (+1.49) |
+| Overall length | 18.02 | 17.86 | – | Hadziabdic2023 — Total tooth length, same sample. | within 0.15 mm or 5% (+0.16) |
 | Enamel at the mesiobuccal cusp tip | 1.28 | 1.49 | SD 0.317 | SuwaKono2005_maxi — Micro-CT mesial section, n=19. [published: SD 0.317 (0.98-2.04)] | within 1 SD (-0.21) |
 | Enamel at the mesiolingual cusp tip | 1.89 | 1.84 | SD 0.318 | SuwaKono2005_maxi — n=19. [published: SD 0.318 (1.26-2.39)] | within 1 SD (+0.05) |
 | Lateral enamel, buccal | 1.50 | 1.69 | SD 0.170 | SuwaKono2005_maxi — n=19. | within 2 SD (-0.19) |

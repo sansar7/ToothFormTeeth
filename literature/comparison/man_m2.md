@@ -1,10 +1,10 @@
 # Mandibular second molar (#31 right, #18 left): designed against recorded dimensions
 
-Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread; rows with no published spread are marked "matches" within 0.15 mm or 5%, otherwise "differs".
+Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5% of the recorded value, whichever is larger.
 
 | Structure | Designed | Recorded | Published spread | Source | Designed value is |
 |---|---|---|---|---|---|
-| Crown length | 7.30 | 7.00 | – | Wheeler2019_excerpt — Wheeler textbook average cervico-occlusal crown length (idealised table value, not a measured sample statistic). | matches (+0.30) |
+| Crown length | 7.30 | 7.00 | – | Wheeler2019_excerpt — Wheeler textbook average cervico-occlusal crown length (idealised table value, not a measured sample statistic). | within 0.15 mm or 5% (+0.30) |
 | Crown, mesiodistal | 10.65 | 10.30 | SD 0.693 | Rakhshan2022 — Right mandibular second molar, dental casts with calipers, n=326 Iranian orthodontic patients aged 12-35 (255 F, 71 M). Left side 10.298 (SD 0.692, n=325). | within 1 SD (+0.35) |
 | Crown, mesiodistal | 10.65 | 10.55 | SD 0.697 | Rakhshan2022 — Right side, males only (n=71); females 10.226 (SD 0.676, n=255). | within 1 SD (+0.09) |
 | Crown, faciolingual | 9.96 | 10.58 | SD 0.641 | Rakhshan2022 — Right mandibular second molar buccolingual width, casts, n=326 Iranian; left side 10.544 (SD 0.632, n=325). | within 1 SD (-0.62) |
@@ -50,33 +50,33 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Fossa to pulp roof | 4.13 | 4.75 | SD 0.56 | Azim2014 — Central fossa to chamber ceiling, CBCT, mandibular molars pooled. | within 2 SD (-0.62) |
 | Pulp chamber height | 1.45 | 1.57 | SD 0.68 | DeutschMusikant2004_mand — Mandibular molars pooled, extracted teeth. | within 1 SD (-0.12) |
 | Pulp chamber height | 1.45 | 1.53 | SD 0.68 | Azim2014 — CBCT, mandibular molars pooled. | within 1 SD (-0.08) |
-| Pulp floor to furcation | 3.18 | 2.23 | – | LeitePinto2018 — CBCT of 50 extracted mandibular molars (first/second pooled), Brazil; mean distance pulp chamber floor to furcation. | differs (+0.95) |
-| Mesiobuccal canal mesiodistal, 1 mm from the apex | 0.21 | 0.22 | – | VillasBoas2011 — Micro-CT (18 um), 60 extracted mandibular first AND second molars pooled, Brazil; 1 mm from apex. 2 mm: 0.27; 3 mm: 0.30; 4 mm: 0.36. [published: median] | matches (-0.01) |
-| Mesiolingual canal mesiodistal, 1 mm from the apex | 0.27 | 0.23 | – | VillasBoas2011 — As above, ML canal; 2 mm 0.27, 3 mm 0.30, 4 mm 0.35. [published: median] | matches (+0.04) |
-| Mesiobuccal canal buccolingual, 1 mm from the apex | 0.38 | 0.37 | – | VillasBoas2011 — Micro-CT, M1+M2 pooled; buccolingual at 1 mm from apex (ML 0.35). [published: median] | matches (+0.01) |
-| Mesiobuccal canal buccolingual, 2 mm from the apex | 0.40 | 0.55 | – | VillasBoas2011 — Micro-CT, M1+M2 pooled; 2 mm from apex (ML 0.41). [published: median] | matches (-0.15) |
-| Mesiolingual canal buccolingual, 2 mm from the apex | 0.42 | 0.41 | – | VillasBoas2011 — Micro-CT, M1+M2 pooled; 2 mm from apex. [published: median] | matches (+0.02) |
+| Pulp floor to furcation | 3.18 | 2.23 | – | LeitePinto2018 — CBCT of 50 extracted mandibular molars (first/second pooled), Brazil; mean distance pulp chamber floor to furcation. | beyond 0.15 mm and 5% (+0.95) |
+| Mesiobuccal canal mesiodistal, 1 mm from the apex | 0.21 | 0.22 | – | VillasBoas2011 — Micro-CT (18 um), 60 extracted mandibular first AND second molars pooled, Brazil; 1 mm from apex. 2 mm: 0.27; 3 mm: 0.30; 4 mm: 0.36. [published: median] | within 0.15 mm or 5% (-0.01) |
+| Mesiolingual canal mesiodistal, 1 mm from the apex | 0.27 | 0.23 | – | VillasBoas2011 — As above, ML canal; 2 mm 0.27, 3 mm 0.30, 4 mm 0.35. [published: median] | within 0.15 mm or 5% (+0.04) |
+| Mesiobuccal canal buccolingual, 1 mm from the apex | 0.38 | 0.37 | – | VillasBoas2011 — Micro-CT, M1+M2 pooled; buccolingual at 1 mm from apex (ML 0.35). [published: median] | within 0.15 mm or 5% (+0.01) |
+| Mesiobuccal canal buccolingual, 2 mm from the apex | 0.40 | 0.55 | – | VillasBoas2011 — Micro-CT, M1+M2 pooled; 2 mm from apex (ML 0.41). [published: median] | within 0.15 mm or 5% (-0.15) |
+| Mesiolingual canal buccolingual, 2 mm from the apex | 0.42 | 0.41 | – | VillasBoas2011 — Micro-CT, M1+M2 pooled; 2 mm from apex. [published: median] | within 0.15 mm or 5% (+0.02) |
 | Mesial root length | 13.45 | 15.14 | SD 2.51 | Madi2021 — CBCT, Saudi (Eastern Province), 149 M2, CEJ to apex on panoramic reconstruction; adults mean age 29.8. | within 1 SD (-1.69) |
 | Distal root length | 13.00 | 13.89 | SD 2.58 | Madi2021 — As above. | within 1 SD (-0.89) |
-| Mesial root length | 13.45 | 12.98 | – | Chung1993 — Sectioned extracted M2 (periodontally involved), n=36, Korea. | matches (+0.47) |
-| Distal root length | 13.00 | 11.84 | – | Chung1993 — As above. | differs (+1.16) |
+| Mesial root length | 13.45 | 12.98 | – | Chung1993 — Sectioned extracted M2 (periodontally involved), n=36, Korea. | within 0.15 mm or 5% (+0.47) |
+| Distal root length | 13.00 | 11.84 | – | Chung1993 — As above. | beyond 0.15 mm and 5% (+1.16) |
 | Root trunk, buccal | 3.03 | 3.55 | SD 0.88 | Mukherjee2024 — 50 extracted M2, India, divider CEJ to furcation. | within 1 SD (-0.52) |
 | Root trunk, lingual | 4.11 | 3.79 | SD 0.71 | Mukherjee2024 — As above. | within 1 SD (+0.32) |
-| Root trunk, buccal | 3.03 | 3.09 | – | DeLosRios2002 — 100 extracted lower second molars, Brazil, Contracer profile tracing. | matches (-0.06) |
-| Root trunk, lingual | 4.11 | 3.91 | – | DeLosRios2002 — As above. | differs (+0.20) |
-| Root trunk, buccal | 3.03 | 3.82 | – | Chung1993 — CEJ to buccal furcation, 36 extracted M2, Korea. | differs (-0.79) |
-| Root trunk, lingual | 4.11 | 4.75 | – | Chung1993 — CEJ to lingual furcation. | differs (-0.64) |
-| Root surface area (mm²) | 412.51 | 317.78 | – | Chung1993 — Total root surface area, 36 sectioned M2 (1.5 mm serial sections), Korea; root trunk 150.06 mm2 (42.54%), mesial root 88.79, distal 78.93 mm2. | differs (+94.73) |
+| Root trunk, buccal | 3.03 | 3.09 | – | DeLosRios2002 — 100 extracted lower second molars, Brazil, Contracer profile tracing. | within 0.15 mm or 5% (-0.06) |
+| Root trunk, lingual | 4.11 | 3.91 | – | DeLosRios2002 — As above. | beyond 0.15 mm and 5% (+0.20) |
+| Root trunk, buccal | 3.03 | 3.82 | – | Chung1993 — CEJ to buccal furcation, 36 extracted M2, Korea. | beyond 0.15 mm and 5% (-0.79) |
+| Root trunk, lingual | 4.11 | 4.75 | – | Chung1993 — CEJ to lingual furcation. | beyond 0.15 mm and 5% (-0.64) |
+| Root surface area (mm²) | 412.51 | 317.78 | – | Chung1993 — Total root surface area, 36 sectioned M2 (1.5 mm serial sections), Korea; root trunk 150.06 mm2 (42.54%), mesial root 88.79, distal 78.93 mm2. | beyond 0.15 mm and 5% (+94.73) |
 | Root surface area (mm²) | 412.51 | 426.00 | SD 69.9 | Jepsen1963_mand — Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; OCR printed '126'; 426 is consistent with SD 69.x and CV 16.4% (also listed under teeth.all) [published: SD ~69.9] | within 1 SD (-13.49) |
-| Root surface area (mm²) | 412.51 | 399.70 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. (also listed under teeth.all) | matches (+12.81) |
-| Root surface area (mm²) | 412.51 | 282.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. (also listed under teeth.all) | differs (+130.51) |
-| Root surface area (mm²) | 412.51 | 347.10 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. (also listed under teeth.all) | differs (+65.41) |
+| Root surface area (mm²) | 412.51 | 399.70 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. (also listed under teeth.all) | within 0.15 mm or 5% (+12.81) |
+| Root surface area (mm²) | 412.51 | 282.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. (also listed under teeth.all) | beyond 0.15 mm and 5% (+130.51) |
+| Root surface area (mm²) | 412.51 | 347.10 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. (also listed under teeth.all) | beyond 0.15 mm and 5% (+65.41) |
 | Proximal enamel at the mesial contact | 1.22 | 1.29 | SD 0.2 | Stroud1998_mand — Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2). (also listed under teeth.all) | within 1 SD (-0.07) |
 | Proximal enamel at the distal contact | 1.26 | 1.48 | SD 0.26 | Stroud1998_mand — Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2). (also listed under teeth.all) | within 1 SD (-0.22) |
 | Root surface area (mm²) | 412.51 | 426.00 | SD 69.9 | Jepsen1963_mand — Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; OCR printed '126'; 426 is consistent with SD 69.x and CV 16.4% [published: SD ~69.9] | within 1 SD (-13.49) |
-| Root surface area (mm²) | 412.51 | 399.70 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. | matches (+12.81) |
-| Root surface area (mm²) | 412.51 | 282.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | differs (+130.51) |
-| Root surface area (mm²) | 412.51 | 347.10 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | differs (+65.41) |
+| Root surface area (mm²) | 412.51 | 399.70 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. | within 0.15 mm or 5% (+12.81) |
+| Root surface area (mm²) | 412.51 | 282.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | beyond 0.15 mm and 5% (+130.51) |
+| Root surface area (mm²) | 412.51 | 347.10 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | beyond 0.15 mm and 5% (+65.41) |
 | Proximal enamel at the mesial contact | 1.22 | 1.29 | SD 0.2 | Stroud1998_mand — Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2). | within 1 SD (-0.07) |
 | Proximal enamel at the distal contact | 1.26 | 1.48 | SD 0.26 | Stroud1998_mand — Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2). | within 1 SD (-0.22) |
 | Crown length | 7.30 | 7.70 | 6.1-9.8 | Woelfel_Mandibular_Molars — average and range, n=296 teeth; carries footnote a (text not readable) | inside the range (-0.40) |
@@ -89,12 +89,12 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Cervix, faciolingual | 8.84 | 8.80 | 7.1-10.9 | Woelfel_Mandibular_Molars — n=296 | inside the range (+0.04) |
 | Cervical line curvature, mesial | 0.76 | 0.50 | 0.0-1.4 | Woelfel_Mandibular_Molars — n=296 | inside the range (+0.26) |
 | Cervical line curvature, distal | 0.26 | 0.20 | 0.0-1.2 | Woelfel_Mandibular_Molars — n=296 | inside the range (+0.06) |
-| Crown, mesiodistal | 10.65 | 10.50 | – | Wheeler_ManMolars — measurement table | matches (+0.15) |
-| Cervix, mesiodistal | 8.53 | 8.00 | – | Wheeler_ManMolars — measurement table | differs (+0.53) |
-| Crown, faciolingual | 9.96 | 10.00 | – | Wheeler_ManMolars — measurement table, buccolingual | matches (-0.04) |
-| Cervix, faciolingual | 8.84 | 9.00 | – | Wheeler_ManMolars — measurement table | matches (-0.16) |
-| Cervical line curvature, mesial | 0.76 | 1.00 | – | Wheeler_ManMolars — measurement table | differs (-0.24) |
-| Cervical line curvature, distal | 0.26 | 0.00 | – | Wheeler_ManMolars — measurement table | differs (+0.26) |
+| Crown, mesiodistal | 10.65 | 10.50 | – | Wheeler_ManMolars — measurement table | within 0.15 mm or 5% (+0.15) |
+| Cervix, mesiodistal | 8.53 | 8.00 | – | Wheeler_ManMolars — measurement table | beyond 0.15 mm and 5% (+0.53) |
+| Crown, faciolingual | 9.96 | 10.00 | – | Wheeler_ManMolars — measurement table, buccolingual | within 0.15 mm or 5% (-0.04) |
+| Cervix, faciolingual | 8.84 | 9.00 | – | Wheeler_ManMolars — measurement table | within 0.15 mm or 5% (-0.16) |
+| Cervical line curvature, mesial | 0.76 | 1.00 | – | Wheeler_ManMolars — measurement table | beyond 0.15 mm and 5% (-0.24) |
+| Cervical line curvature, distal | 0.26 | 0.00 | – | Wheeler_ManMolars — measurement table | beyond 0.15 mm and 5% (+0.26) |
 
 ## Other measurements of this build
 

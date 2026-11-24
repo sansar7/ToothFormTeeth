@@ -2,10 +2,11 @@
 import json, struct
 import numpy as np
 import multimesh as MM
+from common import GLTF_MATERIALS
 
 # Native frame: right-handed, millimetres, +Y facial, +Z occlusal, origin on the root axis at the
 # facial cervical line. +X is mesial for upper-right and lower-left teeth and distal for the others.
-COLORS = {'enamel_surface': (0.93, 0.92, 0.88), 'root_surface': (0.86, 0.78, 0.60), 'dej': (0.90, 0.76, 0.50), 'pulp_wall': (0.72, 0.20, 0.20)}
+# The colour, roughness and index of refraction of each interface are in common.GLTF_MATERIALS.
 
 
 def mesial_sign(info):
@@ -45,10 +46,10 @@ def write_glb(path, patches, extras):
         nrm = add(p['n'].astype('<f4'), 34962, 5126, 'VEC3')
         dep = add(p['depth'].astype('<f4'), 34962, 5126, 'SCALAR')
         idx = add(p['f'].astype('<u4').ravel(), 34963, 5125, 'SCALAR')
-        c = COLORS[name]
+        gm = GLTF_MATERIALS[name]; c = gm['color']
         materials.append(dict(name=name, doubleSided=True, pbrMetallicRoughness=dict(
-            baseColorFactor=[c[0], c[1], c[2], 1.0], metallicFactor=0.0, roughnessFactor=0.25 if name == 'enamel_surface' else 0.7),
-            extensions=dict(KHR_materials_ior=dict(ior={'enamel_surface': 1.631, 'root_surface': 1.582, 'dej': 1.540, 'pulp_wall': 1.39}[name]))))
+            baseColorFactor=[c[0], c[1], c[2], 1.0], metallicFactor=0.0, roughnessFactor=gm['roughness']),
+            extensions=dict(KHR_materials_ior=dict(ior=gm['ior']))))
         meshes.append(dict(name=name, primitives=[dict(attributes=dict(POSITION=pos, NORMAL=nrm, _DEPTH=dep), indices=idx, material=len(materials) - 1)],
                            extras=dict(outer_tissue=name and {'enamel_surface': 'air', 'root_surface': 'air', 'dej': 'enamel', 'pulp_wall': 'dentin'}[name],
                                        inner_tissue={'enamel_surface': 'enamel', 'root_surface': 'dentin', 'dej': 'dentin', 'pulp_wall': 'pulp'}[name])))

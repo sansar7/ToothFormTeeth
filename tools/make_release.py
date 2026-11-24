@@ -1,6 +1,7 @@
 """Builds the two release archives of the designed teeth and checks them against SHA256SUMS.
 
-    python3 -B tools/make_release.py --build BUILD_DIR --out OUT_DIR [--version X.Y.Z] [--write-checksums]
+    python3 -B tools/make_release.py --build BUILD_DIR --out OUT_DIR [--version X.Y.Z]
+    python3 -B tools/make_release.py --build BUILD_DIR --write-checksums
 
 BUILD_DIR is a generator build, as generator/build_designed.py writes it (<type>/tooth_NN_detail.glb and
 tooth_NN_display.glb). OUT_DIR receives:
@@ -16,17 +17,19 @@ Checks: the build's display models must be byte for byte the repository's; every
 is checked against SHA256SUMS before it is written and again when read back from the finished archive; every
 STL file must be closed and consistently oriented with a positive volume; an archive of 2 GB or more is refused.
 --write-checksums only rewrites SHA256SUMS from the build and the repository, and writes no archive (for a
-maintainer, after the teeth have been rebuilt on purpose). Only NumPy is needed. The staging folder in OUT_DIR
-is removed at the end.
+maintainer, after the teeth have been rebuilt on purpose); it needs no --out. Every archive member is dated with
+the build date recorded in the design records (2026-11-18 for records built before it was recorded), so that the
+same files give the same archive. The version is --version or the one in CITATION.cff; without either the
+script stops. Only NumPy is needed. The staging folder is removed at the end.
 """
-import os, re, sys, json, shutil, hashlib, zipfile, argparse
+import os, re, sys, json, shutil, hashlib, zipfile, argparse, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import export_stl as STL
+import common as C                         # (export_stl puts generator/ on the path)
 
 LIMIT = 2 * 1024 ** 3
-STAMP = (2026, 11, 18, 0, 0, 0)            # fixed member dates, so that the same files give the same archive
 README = """ToothForm Designed Teeth {version}: {what}
 
 Thirty-two permanent teeth designed by a generator from textbook descriptions and published average
@@ -85,7 +88,7 @@ def check_archive(path, sums):
 
 def read_sums(path):
     sums = {}
-    with open(path) as fh:
+    with open(path, encoding='utf-8') as fh:
         lines = fh.read().splitlines()
     for line in lines:
         m = re.match(r'([0-9a-f]{64})  (\S.*)$', line.rstrip('\n'))
@@ -95,31 +98,43 @@ def read_sums(path):
 
 
 def version_from_citation():
-    with open(os.path.join(REPO, 'CITATION.cff')) as fh:
+    """The version in CITATION.cff, or None."""
+    path = os.path.join(REPO, 'CITATION.cff')
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding='utf-8') as fh:
         lines = fh.read().splitlines()
     for line in lines:
         m = re.match(r'version:\s*"?([^"\s]+)', line)
         if m:
             return m.group(1)
-    return '0.0.0'
+    return None
+
+
+def stamp():
+    """The archive members' date: the build date of the design records in designs/ (one date, the latest if the
+    types were built on different days)."""
+    dates = [C.build_date(C.read_json(os.path.join(REPO, 'designs', k, '%s_design.json' % k))) for k in C.TYPES]
+    y, m, d = (int(x) for x in max(dates).split('-'))
+    return (y, m, d, 0, 0, 0)
 
 
 def teeth():
     """[(number, folder, type key)] from the repository's tooth folders and tooth_NN.json."""
     out = []
     for num, folder in sorted(STL.tooth_folders(REPO).items()):
-        with open(os.path.join(REPO, folder, 'tooth_%02d.json' % num)) as fh:
+        with open(os.path.join(REPO, folder, 'tooth_%02d.json' % num), encoding='utf-8') as fh:
             ident = json.load(fh)
         out.append((num, folder, ident['type_key']))
     return out
 
 
-def write_zip(path, members):
+def write_zip(path, members, date):
     """members: [(archive name with forward slashes, bytes or a file path)], written in order with fixed dates;
     files are streamed, not held in memory."""
     with zipfile.ZipFile(path, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for name, data in members:
-            info = zipfile.ZipInfo(name, STAMP)
+            info = zipfile.ZipInfo(name, date)
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
             if isinstance(data, bytes):
@@ -130,18 +145,32 @@ def write_zip(path, members):
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
+    ap = argparse.ArgumentParser(description='Builds the two release archives of the designed teeth (the detail-level glTF models '
+                                 'and the whole-tooth STL files, each in the repository\'s teeth/ layout) and checks every model '
+                                 'file against SHA256SUMS; or, with --write-checksums, rewrites SHA256SUMS from the build and the '
+                                 'repository without writing any archive. Needs only NumPy.')
     ap.add_argument('--build', required=True, help='generator build folder (<type>/tooth_NN_detail.glb)')
-    ap.add_argument('--out', required=True, help='folder for the archives')
+    ap.add_argument('--out', help='folder for the archives (required unless --write-checksums); outside the repository')
     ap.add_argument('--version', default=None, help='release version (default: the version in CITATION.cff)')
     ap.add_argument('--write-checksums', action='store_true', help='rewrite SHA256SUMS and stop, writing no archive')
     a = ap.parse_args()
+    if not a.write_checksums and not a.out:
+        ap.error('--out is required to write the archives')
+    if a.out and (os.path.abspath(a.out) + os.sep).startswith(os.path.join(REPO, '')):
+        ap.error('--out must be outside the repository (%s)' % REPO)
+    if not os.path.isdir(a.build):
+        ap.error('no such build folder: %s' % a.build)
     version = a.version or version_from_citation()
+    if not version and not a.write_checksums:
+        ap.error('no version: give --version, or a version line in CITATION.cff')
     sums_path = os.path.join(REPO, 'SHA256SUMS')
     sums = {} if a.write_checksums else read_sums(sums_path)
-    os.makedirs(a.out, exist_ok=True)
-    staging = os.path.join(a.out, 'staging-%s' % version)
-    shutil.rmtree(staging, ignore_errors=True)
+    if a.out:
+        os.makedirs(a.out, exist_ok=True)
+        staging = os.path.join(a.out, 'staging-%s' % version)
+        shutil.rmtree(staging, ignore_errors=True)
+    else:
+        staging = tempfile.mkdtemp(prefix='toothform-release-')
     found, problems = {}, []
 
     def expect(rel, digest):
@@ -175,11 +204,11 @@ def main():
         shutil.rmtree(staging, ignore_errors=True)
         sys.exit('stopped before writing any archive:\n  ' + '\n  '.join(problems))
     if a.write_checksums:
-        with open(sums_path, 'w') as fh:
-            fh.write(''.join('%s  %s\n' % (found[r], r) for r in sorted(found)))
+        C.write_bytes(sums_path, ''.join('%s  %s\n' % (found[r], r) for r in sorted(found)).encode('utf-8'))
         shutil.rmtree(staging, ignore_errors=True)
         print('wrote SHA256SUMS: %d model files; no archive written' % len(found))
         return
+    date = stamp()
     extras = []
     for name, path in (('LICENSE-DATA', os.path.join(REPO, 'LICENSE-DATA')), ('SHA256SUMS', sums_path)):
         with open(path, 'rb') as fh:
@@ -188,7 +217,7 @@ def main():
     for tag, members, what in (('detail-glb', detail, 'detail-level models (0.05 mm glTF)'), ('stl', stl, 'whole-tooth STL files (display level, 0.10 mm)')):
         path = os.path.join(a.out, 'ToothFormTeeth-%s-%s.zip' % (version, tag))
         readme = README.format(version=version, what=what, units=UNITS[tag]).encode()
-        write_zip(path, [('RELEASE-README.txt', readme)] + extras + sorted(members))
+        write_zip(path, [('RELEASE-README.txt', readme)] + extras + sorted(members), date)
         size = os.path.getsize(path)
         if size >= LIMIT:
             os.remove(path)

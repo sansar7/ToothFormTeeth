@@ -1,8 +1,10 @@
-# Generator builds, STL exports and Python caches
+# Generator builds, STL exports, Python caches and local environments
 build/
 stl/
 __pycache__/
 *.pyc
+.venv/
+venv/
 
 # Release archives and the files they carry (published as release assets, not tracked)
 dist/

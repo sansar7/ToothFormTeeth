@@ -140,13 +140,6 @@
    "read": true,
    "kind": "journal article"
   },
-  "Jepsen1963_prem": {
-   "citation": "Jepsen A. Root surface measurement and a method for x-ray determination of root surface area. Acta Odontol Scand. 1963;21(1):35-46.",
-   "link": "https://doi.org/10.3109/00016356309019777",
-   "how": "scanned full text obtained but its text could not be extracted; not read, no values used",
-   "read": false,
-   "kind": "journal article"
-  },
   "Vertucci1979": {
    "citation": "Vertucci FJ, Gegauff A. Root canal morphology of the maxillary first premolar. J Am Dent Assoc. 1979;99(2):194-198.",
    "link": "https://doi.org/10.14219/jada.archive.1979.0255",
@@ -159,13 +152,6 @@
    "link": "https://doi.org/10.14219/jada.archive.1978.0443",
    "how": "abstract, read",
    "read": true,
-   "kind": "journal article"
-  },
-  "Vertucci1974": {
-   "citation": "Vertucci F, Seelig A, Gillis R. Root canal morphology of the human maxillary second premolar. Oral Surg Oral Med Oral Pathol. 1974;38(3):456-464.",
-   "link": "https://doi.org/10.1016/0030-4220(74)90374-0",
-   "how": "no abstract available; cited only as the source of the Vertucci classification, not read",
-   "read": false,
    "kind": "journal article"
   },
   "Mashyakhy2022": {

@@ -1,9 +1,86 @@
 {
- "date": "2026-11-18",
- "teeth": [
+ "build_date": "2026-11-18",
+ "generator_sha256": "built before provenance was recorded",
+ "types_compared": 16,
+ "totals": {
+  "comparisons": 1152,
+  "inside": 730,
+  "outside": 37,
+  "matches": 246,
+  "differs": 139,
+  "with_published_spread": 767
+ },
+ "repeated_rows": {
+  "rule": "a row repeats an earlier one of the same tooth type and measurement with the same value from the same published work (same link, or the same citation up to its publication statement when there is no link)",
+  "rows": 58,
+  "under_another_source_key": 52,
+  "under_the_same_source_key": 6,
+  "each_value_counted_once": {
+   "comparisons": 1094,
+   "with_published_spread": 716,
+   "inside": 679,
+   "outside": 37,
+   "matches": 242,
+   "differs": 136
+  }
+ },
+ "verdicts": [
   {
-   "tooth": "max_central",
-   "name": "Maxillary central incisor",
+   "verdict": "within 1 SD",
+   "counted_as": "inside",
+   "meaning": "the designed value is within one standard deviation of the recorded mean"
+  },
+  {
+   "verdict": "within 2 SD",
+   "counted_as": "inside",
+   "meaning": "within two standard deviations, but not one"
+  },
+  {
+   "verdict": "outside 2 SD",
+   "counted_as": "outside",
+   "meaning": "more than two standard deviations from the recorded mean"
+  },
+  {
+   "verdict": "within half an interquartile range",
+   "counted_as": "inside",
+   "meaning": "within half the interquartile range of the recorded value (usually a median)"
+  },
+  {
+   "verdict": "within one interquartile range",
+   "counted_as": "inside",
+   "meaning": "within one interquartile range of it, but not half of one"
+  },
+  {
+   "verdict": "outside one interquartile range",
+   "counted_as": "outside",
+   "meaning": "more than one interquartile range from it"
+  },
+  {
+   "verdict": "inside the range",
+   "counted_as": "inside",
+   "meaning": "inside the published range (lowest to highest)"
+  },
+  {
+   "verdict": "outside the range",
+   "counted_as": "outside",
+   "meaning": "outside the published range"
+  },
+  {
+   "verdict": "within 0.15 mm or 5%",
+   "counted_as": "match",
+   "meaning": "no published spread: within 0.15 mm or 5% of the recorded value, whichever is larger"
+  },
+  {
+   "verdict": "beyond 0.15 mm and 5%",
+   "counted_as": "differ",
+   "meaning": "no published spread: further from the recorded value than that"
+  }
+ ],
+ "types": [
+  {
+   "type_key": "max_central",
+   "type_name": "Maxillary central incisor",
+   "build_date": "2026-11-18",
    "comparisons": 101,
    "structures": 44,
    "inside": 54,
@@ -13,8 +90,9 @@
    "measurements": 152
   },
   {
-   "tooth": "max_lateral",
-   "name": "Maxillary lateral incisor",
+   "type_key": "max_lateral",
+   "type_name": "Maxillary lateral incisor",
+   "build_date": "2026-11-18",
    "comparisons": 63,
    "structures": 20,
    "inside": 33,
@@ -24,8 +102,9 @@
    "measurements": 152
   },
   {
-   "tooth": "max_canine",
-   "name": "Maxillary canine",
+   "type_key": "max_canine",
+   "type_name": "Maxillary canine",
+   "build_date": "2026-11-18",
    "comparisons": 100,
    "structures": 44,
    "inside": 61,
@@ -35,8 +114,9 @@
    "measurements": 154
   },
   {
-   "tooth": "max_pm1",
-   "name": "Maxillary first premolar",
+   "type_key": "max_pm1",
+   "type_name": "Maxillary first premolar",
+   "build_date": "2026-11-18",
    "comparisons": 60,
    "structures": 21,
    "inside": 48,
@@ -46,8 +126,9 @@
    "measurements": 116
   },
   {
-   "tooth": "max_pm2",
-   "name": "Maxillary second premolar",
+   "type_key": "max_pm2",
+   "type_name": "Maxillary second premolar",
+   "build_date": "2026-11-18",
    "comparisons": 46,
    "structures": 13,
    "inside": 31,
@@ -57,8 +138,9 @@
    "measurements": 176
   },
   {
-   "tooth": "max_m1",
-   "name": "Maxillary first molar",
+   "type_key": "max_m1",
+   "type_name": "Maxillary first molar",
+   "build_date": "2026-11-18",
    "comparisons": 131,
    "structures": 72,
    "inside": 73,
@@ -68,8 +150,9 @@
    "measurements": 159
   },
   {
-   "tooth": "max_m2",
-   "name": "Maxillary second molar",
+   "type_key": "max_m2",
+   "type_name": "Maxillary second molar",
+   "build_date": "2026-11-18",
    "comparisons": 55,
    "structures": 30,
    "inside": 37,
@@ -79,8 +162,9 @@
    "measurements": 156
   },
   {
-   "tooth": "max_m3",
-   "name": "Maxillary third molar",
+   "type_key": "max_m3",
+   "type_name": "Maxillary third molar",
+   "build_date": "2026-11-18",
    "comparisons": 27,
    "structures": 14,
    "inside": 13,
@@ -90,8 +174,9 @@
    "measurements": 121
   },
   {
-   "tooth": "man_central",
-   "name": "Mandibular central incisor",
+   "type_key": "man_central",
+   "type_name": "Mandibular central incisor",
+   "build_date": "2026-11-18",
    "comparisons": 72,
    "structures": 29,
    "inside": 43,
@@ -101,8 +186,9 @@
    "measurements": 152
   },
   {
-   "tooth": "man_lateral",
-   "name": "Mandibular lateral incisor",
+   "type_key": "man_lateral",
+   "type_name": "Mandibular lateral incisor",
+   "build_date": "2026-11-18",
    "comparisons": 63,
    "structures": 20,
    "inside": 36,
@@ -112,8 +198,9 @@
    "measurements": 152
   },
   {
-   "tooth": "man_canine",
-   "name": "Mandibular canine",
+   "type_key": "man_canine",
+   "type_name": "Mandibular canine",
+   "build_date": "2026-11-18",
    "comparisons": 97,
    "structures": 43,
    "inside": 77,
@@ -123,8 +210,9 @@
    "measurements": 154
   },
   {
-   "tooth": "man_pm1",
-   "name": "Mandibular first premolar",
+   "type_key": "man_pm1",
+   "type_name": "Mandibular first premolar",
+   "build_date": "2026-11-18",
    "comparisons": 48,
    "structures": 13,
    "inside": 34,
@@ -134,8 +222,9 @@
    "measurements": 176
   },
   {
-   "tooth": "man_pm2",
-   "name": "Mandibular second premolar",
+   "type_key": "man_pm2",
+   "type_name": "Mandibular second premolar",
+   "build_date": "2026-11-18",
    "comparisons": 48,
    "structures": 13,
    "inside": 32,
@@ -145,8 +234,9 @@
    "measurements": 185
   },
   {
-   "tooth": "man_m1",
-   "name": "Mandibular first molar",
+   "type_key": "man_m1",
+   "type_name": "Mandibular first molar",
+   "build_date": "2026-11-18",
    "comparisons": 125,
    "structures": 82,
    "inside": 83,
@@ -156,8 +246,9 @@
    "measurements": 206
   },
   {
-   "tooth": "man_m2",
-   "name": "Mandibular second molar",
+   "type_key": "man_m2",
+   "type_name": "Mandibular second molar",
+   "build_date": "2026-11-18",
    "comparisons": 91,
    "structures": 38,
    "inside": 63,
@@ -167,8 +258,9 @@
    "measurements": 146
   },
   {
-   "tooth": "man_m3",
-   "name": "Mandibular third molar",
+   "type_key": "man_m3",
+   "type_name": "Mandibular third molar",
+   "build_date": "2026-11-18",
    "comparisons": 25,
    "structures": 12,
    "inside": 12,
@@ -180,372 +272,372 @@
  ],
  "outside_published_spread": [
   {
-   "tooth": "max_central",
-   "key": "pulp_volume_mm3",
+   "type_key": "max_central",
+   "measurement": "pulp_volume_mm3",
    "structure": "Pulp volume (mm\u00b3)",
    "designed": 12.179,
    "recorded": 5.61,
-   "spread": "SD 2.04",
+   "published_spread": "SD 2.04",
    "source": "BaHattab2025",
    "note": "CBCT, mean age 24"
   },
   {
-   "tooth": "max_central",
-   "key": "wall_lingual_cej",
+   "type_key": "max_central",
+   "measurement": "wall_lingual_cej",
    "structure": "Dentin wall, lingual, at the cervical line",
    "designed": 2.376,
    "recorded": 3.0,
-   "spread": "SD 0.3",
+   "published_spread": "SD 0.3",
    "source": "Cureus2024",
    "note": ""
   },
   {
-   "tooth": "max_central",
-   "key": "root_surface_area_mm2",
+   "type_key": "max_central",
+   "measurement": "root_surface_area_mm2",
    "structure": "Root surface area (mm\u00b2)",
    "designed": 221.371,
    "recorded": 152.44,
-   "spread": "SD 29.27",
+   "published_spread": "SD 29.27",
    "source": "Martin2008",
    "note": "CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 81.24-213.72."
   },
   {
-   "tooth": "max_lateral",
-   "key": "crown_md",
+   "type_key": "max_lateral",
+   "measurement": "crown_md",
    "structure": "Crown, mesiodistal",
    "designed": 6.623,
    "recorded": 7.2,
-   "spread": "7.07-7.38",
+   "published_spread": "7.07-7.38",
    "source": "Magne2003_ante",
    "note": "Widest MD crown width on standardized photos of 41 extracted maxillary laterals, white subjects; value 7.2 is the midpoint of the two subgroup means given in the abstract. [published: 7.07-7.38 (range of unworn and worn subgroup means)]"
   },
   {
-   "tooth": "max_lateral",
-   "key": "enamel_labial_1mm",
+   "type_key": "max_lateral",
+   "measurement": "enamel_labial_1mm",
    "structure": "Labial enamel 1 mm above the cervical line",
    "designed": 0.354,
    "recorded": 0.3,
-   "spread": "SD 0.01",
+   "published_spread": "SD 0.01",
    "source": "Cho2010",
    "note": "Labial enamel 1 mm above CEJ, micro-CT, 11 maxillary laterals, Korean."
   },
   {
-   "tooth": "max_lateral",
-   "key": "enamel_labial_5mm",
+   "type_key": "max_lateral",
+   "measurement": "enamel_labial_5mm",
    "structure": "Labial enamel 5 mm above",
    "designed": 0.73,
    "recorded": 0.8,
-   "spread": "SD 0.02",
+   "published_spread": "SD 0.02",
    "source": "Cho2010",
    "note": "5 mm above CEJ, micro-CT, n=11."
   },
   {
-   "tooth": "max_lateral",
-   "key": "enamel_proximal_distal",
+   "type_key": "max_lateral",
+   "measurement": "enamel_proximal_distal",
    "structure": "Proximal enamel at the distal contact",
    "designed": 0.755,
    "recorded": 1.01,
-   "spread": "SD 0.12",
+   "published_spread": "SD 0.12",
    "source": "Harris1998",
    "note": "Values as tabulated in Arias Rivera 2022 Table 2. Harris 1998, right; left M 0.91 D 1.02."
   },
   {
-   "tooth": "max_canine",
-   "key": "crown_dentin_pulp_volume_mm3",
+   "type_key": "max_canine",
+   "measurement": "crown_dentin_pulp_volume_mm3",
    "structure": "Crown dentin and pulp volume (mm\u00b3)",
    "designed": 168.647,
    "recorded": 106.18,
-   "spread": "SD 20.06",
+   "published_spread": "SD 20.06",
    "source": "BlascoMoreno2024",
    "note": "European women"
   },
   {
-   "tooth": "max_canine",
-   "key": "enamel_proximal_distal",
+   "type_key": "max_canine",
+   "measurement": "enamel_proximal_distal",
    "structure": "Proximal enamel at the distal contact",
    "designed": 0.877,
    "recorded": 1.22,
-   "spread": "SD 0.145",
+   "published_spread": "SD 0.145",
    "source": "VelliniFerreira2012",
    "note": "Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
   },
   {
-   "tooth": "max_pm1",
-   "key": "root_surface_area_mm2",
+   "type_key": "max_pm1",
+   "measurement": "root_surface_area_mm2",
    "structure": "Root surface area (mm\u00b2)",
    "designed": 265.752,
    "recorded": 175.69,
-   "spread": "SD 34.08",
+   "published_spread": "SD 34.08",
    "source": "Martin2008",
    "note": "CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 78.39-253.97; text gives SD 78.39 for max PM1 but Table 1 gives 34.08."
   },
   {
-   "tooth": "max_m1",
-   "key": "enamel_occlusal_basin_mean",
+   "type_key": "max_m1",
+   "measurement": "enamel_occlusal_basin_mean",
    "structure": "Enamel over the occlusal basin, mean",
    "designed": 1.229,
    "recorded": 1.358,
-   "spread": "SD 0.012",
+   "published_spread": "SD 0.012",
    "source": "Kono2004_maxi",
    "note": "3D occlusal basin mean thickness. [published: SD 0.012 (as printed)]"
   },
   {
-   "tooth": "max_m1",
-   "key": "enamel_cusp_tip_mb",
+   "type_key": "max_m1",
+   "measurement": "enamel_cusp_tip_mb",
    "structure": "Enamel at the mesiobuccal cusp tip",
    "designed": 0.858,
    "recorded": 1.17,
-   "spread": "IQR 0.22",
+   "published_spread": "IQR 0.22",
    "source": "Zhang2026",
    "note": "CBCT 0.16 mm voxel, 45 unworn M1 of Chinese children (mean 5.6 y); row labelling partly inferred. ML 1.93, DB 1.56, DL 1.84; central fossa 0.96; marginal ridges mesial 1.46 / distal 1.52; oblique ridge 1.48. [published: IQR 0.22 (median)]"
   },
   {
-   "tooth": "max_m1",
-   "key": "enamel_cusp_tip_ml",
+   "type_key": "max_m1",
+   "measurement": "enamel_cusp_tip_ml",
    "structure": "Enamel at the mesiolingual cusp tip",
    "designed": 1.456,
    "recorded": 1.93,
-   "spread": "IQR 0.13",
+   "published_spread": "IQR 0.13",
    "source": "Zhang2026",
    "note": "As above (CBCT, children). [published: IQR 0.13 (median)]"
   },
   {
-   "tooth": "max_m1",
-   "key": "enamel_cusp_tip_db",
+   "type_key": "max_m1",
+   "measurement": "enamel_cusp_tip_db",
    "structure": "Enamel cusp tip db",
    "designed": 1.065,
    "recorded": 1.56,
-   "spread": "IQR 0.31",
+   "published_spread": "IQR 0.31",
    "source": "Zhang2026",
    "note": "As above (CBCT, children). [published: IQR 0.31 (median)]"
   },
   {
-   "tooth": "max_m1",
-   "key": "enamel_cusp_tip_dl",
+   "type_key": "max_m1",
+   "measurement": "enamel_cusp_tip_dl",
    "structure": "Enamel cusp tip dl",
    "designed": 1.465,
    "recorded": 1.84,
-   "spread": "IQR 0.30",
+   "published_spread": "IQR 0.30",
    "source": "Zhang2026",
    "note": "As above (CBCT, children). [published: IQR 0.30 (median)]"
   },
   {
-   "tooth": "max_m1",
-   "key": "pulp_chamber_volume_mm3",
+   "type_key": "max_m1",
+   "measurement": "pulp_chamber_volume_mm3",
    "structure": "Pulp chamber volume (mm\u00b3)",
    "designed": 29.62,
    "recorded": 7.75,
-   "spread": "SD 2.88",
+   "published_spread": "SD 2.88",
    "source": "BaHattab2025_maxi",
    "note": "CBCT, ITK-SNAP; volume falls with age, larger in males."
   },
   {
-   "tooth": "max_m1",
-   "key": "pulp_volume_mm3",
+   "type_key": "max_m1",
+   "measurement": "pulp_volume_mm3",
    "structure": "Pulp volume (mm\u00b3)",
    "designed": 39.62,
    "recorded": 33.35,
-   "spread": "SD 2.95",
+   "published_spread": "SD 2.95",
    "source": "Baltacioglu2018",
    "note": "Whole pulp, micro-CT, 21 extracted teeth aged 20-30, Turkey. [published: SD 2.95 (27.84-38.65)]"
   },
   {
-   "tooth": "max_m1",
-   "key": "chamber_md",
+   "type_key": "max_m1",
+   "measurement": "chamber_md",
    "structure": "Chamber md",
    "designed": 3.428,
    "recorded": 4.91,
-   "spread": "SD 0.42",
+   "published_spread": "SD 0.42",
    "source": "Baltacioglu2018",
    "note": "Maximum chamber length, micro-CT n=21. [published: SD 0.42 (4.2-5.6)]"
   },
   {
-   "tooth": "max_m1",
-   "key": "chamber_bl",
+   "type_key": "max_m1",
+   "measurement": "chamber_bl",
    "structure": "Chamber bl",
    "designed": 4.984,
    "recorded": 3.14,
-   "spread": "SD 0.47",
+   "published_spread": "SD 0.47",
    "source": "Baltacioglu2018",
    "note": "Maximum chamber width, n=21. [published: SD 0.47 (2.5-4.1)]"
   },
   {
-   "tooth": "max_m1",
-   "key": "orifice_db_p",
+   "type_key": "max_m1",
+   "measurement": "orifice_db_p",
    "structure": "Canal orifices, distobuccal to palatal",
    "designed": 4.494,
    "recorded": 5.14,
-   "spread": "5.06-5.22",
+   "published_spread": "5.06-5.22",
    "source": "Vhorkate2022",
    "note": "CBCT, India; MB1-MB2 3.12-3.31. [published: 5.06-5.22 (reported range)]"
   },
   {
-   "tooth": "max_m2",
-   "key": "orifice_db_p",
+   "type_key": "max_m2",
+   "measurement": "orifice_db_p",
    "structure": "Canal orifices, distobuccal to palatal",
    "designed": 4.642,
    "recorded": 5.35,
-   "spread": "4.9-5.8",
+   "published_spread": "4.9-5.8",
    "source": "Vhorkate2022",
    "note": "CBCT India; MB1-MB2 2.8-3.1; value is the range midpoint. [published: 4.9-5.8 (reported range)]"
   },
   {
-   "tooth": "man_central",
-   "key": "pulp_volume_mm3",
+   "type_key": "man_central",
+   "measurement": "pulp_volume_mm3",
    "structure": "Pulp volume (mm\u00b3)",
    "designed": 6.448,
    "recorded": 27.31,
-   "spread": "SD 7.68",
+   "published_spread": "SD 7.68",
    "source": "Lima2020",
    "note": "Root canal system volume, micro-CT 12.1 um, 40 lower centrals (Brazilian biobank)."
   },
   {
-   "tooth": "man_central",
-   "key": "pulp_surface_area_mm2",
+   "type_key": "man_central",
+   "measurement": "pulp_surface_area_mm2",
    "structure": "Pulp surface area (mm\u00b2)",
    "designed": 38.782,
    "recorded": 82.81,
-   "spread": "SD 15.04",
+   "published_spread": "SD 15.04",
    "source": "Lima2020",
    "note": "As above."
   },
   {
-   "tooth": "man_central",
-   "key": "enamel_proximal_distal",
+   "type_key": "man_central",
+   "measurement": "enamel_proximal_distal",
    "structure": "Proximal enamel at the distal contact",
    "designed": 0.806,
    "recorded": 0.68,
-   "spread": "SD 0.06",
+   "published_spread": "SD 0.06",
    "source": "Iplinsky2024",
    "note": "As above."
   },
   {
-   "tooth": "man_central",
-   "key": "wall_lingual_mid_root",
+   "type_key": "man_central",
+   "measurement": "wall_lingual_mid_root",
    "structure": "Dentin wall, lingual, at mid-root",
    "designed": 1.901,
    "recorded": 2.31,
-   "spread": "SD 0.2",
+   "published_spread": "SD 0.2",
    "source": "AriliOzturk2024",
    "note": "As above."
   },
   {
-   "tooth": "man_central",
-   "key": "root_surface_area_mm2",
+   "type_key": "man_central",
+   "measurement": "root_surface_area_mm2",
    "structure": "Root surface area (mm\u00b2)",
    "designed": 151.495,
    "recorded": 109.78,
-   "spread": "SD 20.0",
+   "published_spread": "SD 20.0",
    "source": "Martin2008",
    "note": "CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 65.25-147.23."
   },
   {
-   "tooth": "man_lateral",
-   "key": "pulp_volume_mm3",
+   "type_key": "man_lateral",
+   "measurement": "pulp_volume_mm3",
    "structure": "Pulp volume (mm\u00b3)",
    "designed": 8.995,
    "recorded": 35.88,
-   "spread": "SD 11.11",
+   "published_spread": "SD 11.11",
    "source": "Lima2020",
    "note": "Root canal system volume, micro-CT, 49 lower laterals."
   },
   {
-   "tooth": "man_lateral",
-   "key": "pulp_surface_area_mm2",
+   "type_key": "man_lateral",
+   "measurement": "pulp_surface_area_mm2",
    "structure": "Pulp surface area (mm\u00b2)",
    "designed": 47.431,
    "recorded": 97.64,
-   "spread": "SD 18.83",
+   "published_spread": "SD 18.83",
    "source": "Lima2020",
    "note": "As above."
   },
   {
-   "tooth": "man_lateral",
-   "key": "enamel_proximal_distal",
+   "type_key": "man_lateral",
+   "measurement": "enamel_proximal_distal",
    "structure": "Proximal enamel at the distal contact",
    "designed": 0.667,
    "recorded": 0.77,
-   "spread": "SD 0.05",
+   "published_spread": "SD 0.05",
    "source": "Iplinsky2024",
    "note": "As above."
   },
   {
-   "tooth": "man_lateral",
-   "key": "enamel_proximal_distal",
+   "type_key": "man_lateral",
+   "measurement": "enamel_proximal_distal",
    "structure": "Proximal enamel at the distal contact",
    "designed": 0.667,
    "recorded": 0.95,
-   "spread": "SD 0.13",
+   "published_spread": "SD 0.13",
    "source": "Hall2007",
    "note": "Values as tabulated in Arias Rivera 2022 Table 2. Hall 2007, right side; left M 0.81 D 0.96."
   },
   {
-   "tooth": "man_canine",
-   "key": "pulp_volume_mm3",
+   "type_key": "man_canine",
+   "measurement": "pulp_volume_mm3",
    "structure": "Pulp volume (mm\u00b3)",
    "designed": 17.08,
    "recorded": 50.0,
-   "spread": "SD 11",
+   "published_spread": "SD 11",
    "source": "Kazmi2019",
    "note": "CBCT 0.2 mm voxel, Pakistani males aged 20-24 y, n=32 (0.050 cm3); whole pulp manually segmented."
   },
   {
-   "tooth": "man_canine",
-   "key": "pulp_volume_mm3",
+   "type_key": "man_canine",
+   "measurement": "pulp_volume_mm3",
    "structure": "Pulp volume (mm\u00b3)",
    "designed": 17.08,
    "recorded": 58.0,
-   "spread": "SD 14",
+   "published_spread": "SD 14",
    "source": "Kazmi2019",
    "note": "Males 15-19 y, n=27; females 15-19 y 43 (SD 11)."
   },
   {
-   "tooth": "man_pm2",
-   "key": "overall_length",
+   "type_key": "man_pm2",
+   "measurement": "overall_length",
    "structure": "Overall length",
    "designed": 22.729,
    "recorded": 20.0,
-   "spread": "SD 1.3",
+   "published_spread": "SD 1.3",
    "source": "Kulkarni2020",
    "note": "CBCT, females n=93."
   },
   {
-   "tooth": "man_m1",
-   "key": "enamel_cusp_tip_mb",
+   "type_key": "man_m1",
+   "measurement": "enamel_cusp_tip_mb",
    "structure": "Enamel at the mesiobuccal cusp tip",
    "designed": 1.381,
    "recorded": 0.94,
-   "spread": "SD 0.16",
+   "published_spread": "SD 0.16",
    "source": "SuwaKono2005",
    "note": "linear, mesial cusp section"
   },
   {
-   "tooth": "man_m1",
-   "key": "pulp_chamber_volume_mm3",
+   "type_key": "man_m1",
+   "measurement": "pulp_chamber_volume_mm3",
    "structure": "Pulp chamber volume (mm\u00b3)",
    "designed": 26.885,
    "recorded": 7.77,
-   "spread": "SD 2.76",
+   "published_spread": "SD 2.76",
    "source": "BaHattab2025",
    "note": "CBCT, ages 18-40"
   },
   {
-   "tooth": "man_m2",
-   "key": "enamel_occlusal_basin_mean",
+   "type_key": "man_m2",
+   "measurement": "enamel_occlusal_basin_mean",
    "structure": "Enamel over the occlusal basin, mean",
    "designed": 1.204,
    "recorded": 1.456,
-   "spread": "SD 0.017",
+   "published_spread": "SD 0.017",
    "source": "Kono2004_mand",
    "note": "micro-CT (50-80 um voxels), whole-crown 3D; Homo pooled Jomon, Edo-period Japanese and modern Asian; unworn or slightest wear, mostly juveniles (roots incomplete, so 'dentine' includes pulp); lower M2 n=13; OAMT = average minimum thickness over the occlusal region enclosed by cusp tips and marginal ridges (Appendix 2); significantly thicker than lower M1 (1.320). SD as printed."
   },
   {
-   "tooth": "man_m2",
-   "key": "pulp_floor_to_furcation",
+   "type_key": "man_m2",
+   "measurement": "pulp_floor_to_furcation",
    "structure": "Pulp floor to furcation",
    "designed": 3.181,
    "recorded": 2.24,
-   "spread": "SD 0.47",
+   "published_spread": "SD 0.47",
    "source": "Azim2014",
    "note": "CBCT in vivo, 104 mandibular molars pooled (first/second not separated in abstract)."
   }

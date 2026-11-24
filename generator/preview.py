@@ -1,19 +1,20 @@
 """Quick look at a design: five views of the surface, layered views and sections.
 
-    python3 -B generator/preview.py <tooth key> [voxel mm] [out.png] [crown]
+    python3 -B generator/preview.py KEY VOXEL_MM OUT.png [crown] [--font FILE]
 """
-import sys, os, time, importlib
+import sys, os, time, argparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 import multimesh as MM
 import render as R
 import teeth as TEETH
+import common as C
 
 
 def sheet(result, out, px=0.035, title=None):
     g, F, info = result['grid'], result['fields'], result['info']
     views = R.VIEWS_UPPER if info['arch'] == 'upper' else R.VIEWS_LOWER
-    patches = MM.build(g, F['outer'], F['dej'], F['pulp'])
+    patches = checked_patches(result)
     meshes = {k: MM.tissue_mesh(patches, k) for k in ('enamel', 'dentin', 'pulp', 'surface')}
     meshes['outer'] = meshes['surface']
     order = ('facial', 'mesial', 'lingual', 'distal', 'incisal')
@@ -47,7 +48,7 @@ def occlusal_sheet(result, out, px=0.011):
     g, F, info = result['grid'], result['fields'], result['info']
     upper = info['arch'] == 'upper'
     views = R.VIEWS_UPPER if upper else R.VIEWS_LOWER
-    patches = MM.build(g, F['outer'], F['dej'], F['pulp'])
+    patches = checked_patches(result)
     m = MM.tissue_mesh(patches, 'surface')
     keep = (m['v'][m['f']][:, :, 2] > 1.0).all(axis=1)                 # the crown only
     m = dict(m, f=m['f'][keep])
@@ -90,17 +91,37 @@ def measure(result, meshes):
     return out
 
 
-if __name__ == '__main__':
-    name = sys.argv[1]; h = float(sys.argv[2]) if len(sys.argv) > 2 else 0.1
-    out = sys.argv[3] if len(sys.argv) > 3 else '/tmp/%s.png' % name
+def checked_patches(result):
+    from build_designed import patches
+    return patches(result)
+
+
+def main():
+    ap = argparse.ArgumentParser(description='Quick look at a design while editing it: builds one tooth type at a coarse voxel '
+                                 'size and draws five views of the surface, oblique views, layered views and sections into one '
+                                 'picture (or, with "crown", an occlusal close-up with contour lines), then prints its main '
+                                 'dimensions against the design targets.')
+    ap.add_argument('key', help='tooth-type key of teeth.py, for example man_pm1')
+    ap.add_argument('voxel', type=float, help='voxel size in mm (0.1 takes a few seconds; the published detail level is 0.05)')
+    ap.add_argument('out', help='PNG file to write')
+    ap.add_argument('mode', nargs='?', choices=('crown',), help='crown: the occlusal close-up instead of the full sheet')
+    ap.add_argument('--font', help='TrueType font for the labels (default: Helvetica on macOS; required elsewhere)')
+    a = ap.parse_args()
+    if a.key not in TEETH.TYPES:
+        ap.error('unknown tooth key %r (known: %s)' % (a.key, ', '.join(TEETH.ORDER)))
+    C.use_font(R, C.find_font(a.font))
     t0 = time.time()
-    res = TEETH.build(name, h)
+    res = TEETH.build(a.key, a.voxel)
     t1 = time.time()
-    if len(sys.argv) > 4 and sys.argv[4] == 'crown':
-        occlusal_sheet(res, out)
-        sys.exit(0)
-    meshes = sheet(res, out)
+    if a.mode == 'crown':
+        occlusal_sheet(res, a.out)
+        return
+    meshes = sheet(res, a.out)
     for k, v in measure(res, meshes).items():
         print('%-14s %s' % (k, ('%.2f' % v) if isinstance(v, float) else v))
     print('targets', res['info']['targets'])
     print('build %.1fs, render %.1fs' % (t1 - t0, time.time() - t1))
+
+
+if __name__ == '__main__':
+    main()

@@ -1,6 +1,6 @@
 {
  "name": "Maxillary right second premolar",
- "tooth_type": "Maxillary second premolar",
+ "type_name": "Maxillary second premolar",
  "type_key": "max_pm2",
  "universal": 4,
  "fdi": 15,
@@ -13,7 +13,8 @@
  "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
  "files": {
   "display": "tooth_04_display.glb",
-  "detail": "tooth_04_detail.glb (in the detail release archive)"
+  "detail": "tooth_04_detail.glb",
+  "detail_location": "release archive"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -170,5 +171,5 @@
  "plate": "../../designs/max_pm2/max_pm2_plate.png",
  "comparison": "../../literature/comparison/max_pm2.md",
  "anatomy_sources": "../../anatomy/sources.json",
- "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+ "note": "Idealised tooth designed by this project's generator from textbook descriptions and published average dimensions: not a scan, not a specimen and not measured from any real tooth. Not reviewed by a dental anatomist, not validated and not a medical device."
 }

@@ -1,18 +1,18 @@
 # Mandibular second premolar (#29 right, #20 left): designed against recorded dimensions
 
-Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread; rows with no published spread are marked "matches" within 0.15 mm or 5%, otherwise "differs".
+Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5% of the recorded value, whichever is larger.
 
 | Structure | Designed | Recorded | Published spread | Source | Designed value is |
 |---|---|---|---|---|---|
-| Crown length | 8.16 | 8.00 | – | Wheeler9_MandPM — Mandibular second premolar table, carving dimensions. | matches (+0.16) |
-| Root length | 14.57 | 14.50 | – | Wheeler9_MandPM — Carving dimensions. | matches (+0.07) |
-| Crown, mesiodistal | 7.05 | 7.00 | – | Wheeler9_MandPM — Carving dimensions. | matches (+0.05) |
-| Cervix, mesiodistal | 4.99 | 5.00 | – | Wheeler9_MandPM — Carving dimensions. | matches (-0.01) |
-| Crown, faciolingual | 8.10 | 8.00 | – | Wheeler9_MandPM — Carving dimensions. | matches (+0.10) |
-| Cervix, faciolingual | 7.28 | 7.00 | – | Wheeler9_MandPM — Carving dimensions. | matches (+0.28) |
-| Cervical line curvature, mesial | 0.92 | 1.00 | – | Wheeler9_MandPM — Carving dimensions. | matches (-0.08) |
-| Cervical line curvature, distal | 0.28 | 0.00 | – | Wheeler9_MandPM — Carving dimensions. | differs (+0.28) |
-| Root-to-crown length ratio | 1.79 | 1.81 | – | Wheeler9_MandPM — Computed here: 14.5 / 8.0. | matches (-0.02) |
+| Crown length | 8.16 | 8.00 | – | Wheeler9_MandPM — Mandibular second premolar table, carving dimensions. | within 0.15 mm or 5% (+0.16) |
+| Root length | 14.57 | 14.50 | – | Wheeler9_MandPM — Carving dimensions. | within 0.15 mm or 5% (+0.07) |
+| Crown, mesiodistal | 7.05 | 7.00 | – | Wheeler9_MandPM — Carving dimensions. | within 0.15 mm or 5% (+0.05) |
+| Cervix, mesiodistal | 4.99 | 5.00 | – | Wheeler9_MandPM — Carving dimensions. | within 0.15 mm or 5% (-0.01) |
+| Crown, faciolingual | 8.10 | 8.00 | – | Wheeler9_MandPM — Carving dimensions. | within 0.15 mm or 5% (+0.10) |
+| Cervix, faciolingual | 7.28 | 7.00 | – | Wheeler9_MandPM — Carving dimensions. | within 0.15 mm or 5% (+0.28) |
+| Cervical line curvature, mesial | 0.92 | 1.00 | – | Wheeler9_MandPM — Carving dimensions. | within 0.15 mm or 5% (-0.08) |
+| Cervical line curvature, distal | 0.28 | 0.00 | – | Wheeler9_MandPM — Carving dimensions. | beyond 0.15 mm and 5% (+0.28) |
+| Root-to-crown length ratio | 1.79 | 1.81 | – | Wheeler9_MandPM — Computed here: 14.5 / 8.0. | within 0.15 mm or 5% (-0.02) |
 | Crown length | 8.16 | 8.20 | 6.7-10.2 | Woelfel_ClassTraits — Table 4-5B, 227 second premolars. | inside the range (-0.04) |
 | Root length | 14.57 | 14.70 | 9.2-21.2 | Woelfel_ClassTraits — Table 4-5B, n=227. | inside the range (-0.13) |
 | Overall length | 22.73 | 22.10 | 16.8-28.1 | Woelfel_ClassTraits — Table 4-5B, n=227. | inside the range (+0.63) |
@@ -22,7 +22,7 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Cervix, faciolingual | 7.28 | 7.30 | 6.1-8.4 | Woelfel_ClassTraits — Table 4-5B. | inside the range (-0.02) |
 | Cervical line curvature, mesial | 0.92 | 0.80 | 0.0-2.0 | Woelfel_ClassTraits — Table 4-5B. | inside the range (+0.12) |
 | Cervical line curvature, distal | 0.28 | 0.50 | 0.0-1.3 | Woelfel_ClassTraits — Table 4-5B. | inside the range (-0.22) |
-| Root-to-crown length ratio | 1.79 | 1.79 | – | Woelfel_ClassTraits — Computed here: 14.7 / 8.2; Woelfel text: roots nearly twice as long as crowns. | matches (-0.00) |
+| Root-to-crown length ratio | 1.79 | 1.79 | – | Woelfel_ClassTraits — Computed here: 14.7 / 8.2; Woelfel text: roots nearly twice as long as crowns. | within 0.15 mm or 5% (-0.00) |
 | Overall length | 22.73 | 22.00 | SD 1.6 | Kulkarni2020 — CBCT, North American adults, males n=53. | within 1 SD (+0.73) |
 | Overall length | 22.73 | 20.00 | SD 1.3 | Kulkarni2020 — CBCT, females n=93. | outside 2 SD (+2.73) |
 | Crown length | 8.16 | 7.70 | SD 0.7 | Kulkarni2020 — CBCT, males n=53. | within 1 SD (+0.46) |
@@ -33,15 +33,15 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Crown, mesiodistal | 7.05 | 7.20 | SD 0.5 | Kulkarni2020 — CBCT, males n=53 (females 7.2 SD 0.6). | within 1 SD (-0.15) |
 | Crown, mesiodistal | 7.05 | 7.30 | SD 0.53 | ZylfiuLatifi2026_prem — Casts, Kosovar adolescents, Class I n=212, tooth 35 (tooth 45: 7.25 SD 0.51). | within 1 SD (-0.25) |
 | Crown, faciolingual | 8.10 | 8.68 | SD 0.59 | ZylfiuLatifi2026_prem — Casts, Class I n=212, tooth 35 (tooth 45: 8.74 SD 0.62). | within 1 SD (-0.58) |
-| Overall length | 22.73 | 21.80 | – | Llena2014 — CBCT, Spanish adults. [published: 95% CI 21.23-22.51] | matches (+0.93) |
-| Root length | 14.57 | 15.00 | – | Llena2014 — CBCT, Spanish. [published: 95% CI 14.62-16.11] | matches (-0.43) |
+| Overall length | 22.73 | 21.80 | – | Llena2014 — CBCT, Spanish adults. [published: 95% CI 21.23-22.51] | within 0.15 mm or 5% (+0.93) |
+| Root length | 14.57 | 15.00 | – | Llena2014 — CBCT, Spanish. [published: 95% CI 14.62-16.11] | within 0.15 mm or 5% (-0.43) |
 | Overall length | 22.73 | 20.53 | 17.3-24.2 | Hong2017 — Micro-CT, pooled single-rooted mandibular premolars (first and second), n=35. | inside the range (+2.20) |
 | Root surface area (mm²) | 221.21 | 202.43 | 161.2-277.1 | Hong2017 — Pooled mandibular premolars, n=35. | inside the range (+18.78) |
 | Root-to-crown length ratio | 1.79 | 1.88 | 1.28-3.11 | Hong2017 — Pooled mandibular premolars (root/crown). | inside the range (-0.09) |
 | Root surface area (mm²) | 221.21 | 207.00 | SD 26.6 | Jepsen1963_mand — Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 12.9% | within 1 SD (+14.21) |
-| Root surface area (mm²) | 221.21 | 204.30 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. | differs (+16.91) |
-| Root surface area (mm²) | 221.21 | 135.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | differs (+86.21) |
-| Root surface area (mm²) | 221.21 | 234.10 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | differs (-12.89) |
+| Root surface area (mm²) | 221.21 | 204.30 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. | beyond 0.15 mm and 5% (+16.91) |
+| Root surface area (mm²) | 221.21 | 135.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | beyond 0.15 mm and 5% (+86.21) |
+| Root surface area (mm²) | 221.21 | 234.10 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | beyond 0.15 mm and 5% (-12.89) |
 | Proximal enamel at the mesial contact | 1.24 | 1.38 | SD 0.198 | VelliniFerreira2012 — Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil. | within 1 SD (-0.14) |
 | Proximal enamel at the distal contact | 1.41 | 1.45 | SD 0.172 | VelliniFerreira2012 — Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil. | within 1 SD (-0.04) |
 | Proximal enamel at the mesial contact | 1.24 | 1.23 | SD 0.1 | Sarig2015_mand — Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y. | within 1 SD (+0.01) |

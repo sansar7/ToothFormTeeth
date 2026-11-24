@@ -1,7 +1,8 @@
 """The form designed for each tooth type and, where real teeth vary, the form chosen and why.
 
-The texts are those of the design record (docs/METHODS.md); the prevalences behind each choice are recorded
-with the tooth (references.py and research/*.json) and listed in its comparison table."""
+These texts are the single source of the form descriptions: make_library.py writes them into each tooth_NN.json and
+update_docs.py into the tables of docs/METHODS.md. The prevalences behind each choice are recorded with the tooth
+(references.py and research/*.json) and listed in its comparison table."""
 
 DESIGNED = {
     'max_central': 'Fan-shaped pulp with three horns, one canal',

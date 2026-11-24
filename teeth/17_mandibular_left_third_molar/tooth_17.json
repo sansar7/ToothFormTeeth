@@ -1,6 +1,6 @@
 {
  "name": "Mandibular left third molar",
- "tooth_type": "Mandibular third molar",
+ "type_name": "Mandibular third molar",
  "type_key": "man_m3",
  "universal": 17,
  "fdi": 38,
@@ -13,7 +13,8 @@
  "frame": "millimetres, right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line; the glTF root node converts to metres and Y-up",
  "files": {
   "display": "tooth_17_display.glb",
-  "detail": "tooth_17_detail.glb (in the detail release archive)"
+  "detail": "tooth_17_detail.glb",
+  "detail_location": "release archive"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -178,5 +179,5 @@
  "plate": "../../designs/man_m3/man_m3_plate.png",
  "comparison": "../../literature/comparison/man_m3.md",
  "anatomy_sources": "../../anatomy/sources.json",
- "note": "Idealised tooth designed by a generator from textbook descriptions and published average dimensions. Not a scan, not a specimen, not measured from any real tooth, not reviewed by a dental anatomist and not validated."
+ "note": "Idealised tooth designed by this project's generator from textbook descriptions and published average dimensions: not a scan, not a specimen and not measured from any real tooth. Not reviewed by a dental anatomist, not validated and not a medical device."
 }

@@ -1,4 +1,4 @@
-tissue,property,tooth,value,unit,published_spread,source,note
+tissue,property,type_key,value,unit,published_spread,source,note
 enamel,mineral_content_wt,,95,wt%,,Lacruz2017,"mature enamel, approximate ('~95% mineral')"
 enamel,organic_content_wt,,1.5,wt%,1-2,Lacruz2017,mature enamel; stated as ~1-2%; value is midpoint
 enamel,water_content_wt,,3,wt%,2-4,Lacruz2017,mature enamel; stated as ~2-4%; value is midpoint

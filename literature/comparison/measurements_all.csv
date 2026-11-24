@@ -1,4 +1,4 @@
-tooth,universal_right,key,measurement,value
+type_key,universal_right,measurement,structure,value
 max_central,8,crown_length,Crown length,10.87
 max_central,8,root_length,Root length,13.006
 max_central,8,overall_length,Overall length,23.876

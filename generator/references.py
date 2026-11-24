@@ -276,12 +276,19 @@ import json as _json, os as _os, re as _re
 
 R['max_central'] = R.pop('incisor'); R['max_canine'] = R.pop('canine'); R['man_m1'] = R.pop('molar')
 RESEARCH = ('anterior', 'premolars', 'maxillary_molars', 'mandibular_molars_and_all', 'woelfel_tables', 'wheeler_tables')
-KEYMAP = {'furcation_below_cej': 'furcation_below_facial_cej', 'orifice_mb_d': 'orifice_mb_distal', 'orifice_ml_d': 'orifice_ml_distal',
-          'orifice_b_p': 'orifice_buccal_palatal', 'edj_surface_area_mm2': 'dej_area_mm2', 'canal_p_bl_1mm': 'canal_p_bl_1mm'}
+# Measurement keys of the research records renamed to the keys measure.py uses. Every entry must be used by some
+# recorded value (checked when the records are loaded), so that a key that disappears is noticed.
+KEYMAP = {'furcation_below_cej': 'furcation_below_facial_cej', 'edj_surface_area_mm2': 'dej_area_mm2'}
 MIDPOINT_SOURCES = {   # studies that measured from another landmark than the one their key names
     'Joshi2019': {'cusp_to_pulp_roof': 'cuspmid_to_pulp_roof', 'cusp_to_pulp_floor': 'cuspmid_to_pulp_floor', 'cusp_to_furcation': 'cuspmid_to_furcation'},   # midpoint between the cusp tips
     'Azim2014': {'cusp_to_pulp_roof': 'fossa_to_pulp_roof', 'cusp_to_pulp_floor': 'fossa_to_pulp_floor', 'cusp_to_furcation': 'fossa_to_furcation'},          # central fossa
     'AriliOzturk2024': {'wall_%s_apical_third' % w_: 'wall_%s_4mm_from_apex' % w_ for w_ in ('mesial', 'distal', 'facial', 'lingual')}}                     # 4 mm from the apex
+# Source keys are global: a key may appear in more than one research file only if it is listed here and every file
+# gives it the same citation, link, reading and kind. Any other repeated key stops the loading.
+SHARED_SOURCES = {'Park2017': ('premolars', 'mandibular_molars_and_all')}
+# Where two works would otherwise share a key, the research file's key is given another one here:
+# {(research file, key in that file): key used everywhere else}. Empty: every key is unique as recorded.
+ALIASES = {}
 MORPHOLOGY = {}          # tooth key -> [(fact, source)]: form facts the designs follow
 MATERIAL_ENTRIES = []    # recorded material and optical properties gathered for every tissue
 UNREAD = set(OWN_UNREAD)           # sources quoted from another publication rather than read
@@ -311,28 +318,45 @@ def normal_spread(spread, value):
 
 def _load_research():
     here = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'research')
+    origin = {sk: 'references.py' for sk in SOURCES}
+    keymap_used, midpoint_used, aliases_used, seen_in = set(), set(), set(), {}
     for name in RESEARCH:
         path = _os.path.join(here, name + '.json')
         if not _os.path.exists(path):
-            continue
-        d = _json.load(open(path))
+            raise FileNotFoundError('research record missing: %s (references.RESEARCH lists it)' % path)
+        with open(path, encoding='utf-8') as fh:
+            d = _json.load(fh)
         local = {}
         for sk, sv in d['sources'].items():
             title = sv.get('citation', sk); url = sv.get('link', sv.get('url', '')) or ''
-            gk = sk
-            if gk in SOURCES and SOURCES[gk][0] != title:
-                gk = '%s_%s' % (sk, name[:4])
-            SOURCES[gk] = (title + ('' if sv.get('read', True) else ' (not read; quoted)'), url)
+            gk = ALIASES.get((name, sk), sk)
+            if (name, sk) in ALIASES:
+                aliases_used.add((name, sk))
+            entry = (title + ('' if sv.get('read', True) else ' (not read; quoted)'), url)
+            if gk in SOURCES:
+                shared = SHARED_SOURCES.get(gk, ())
+                same = SOURCES[gk] == entry and HOW.get(gk) == sv.get('how', '') and KIND.get(gk) == sv.get('kind', '')
+                if not (name in shared and origin[gk] in shared and same):
+                    raise ValueError('source key %r of research/%s.json is already used by %s%s; give one of them another key '
+                                     '(references.ALIASES) or list it in references.SHARED_SOURCES'
+                                     % (gk, name, origin[gk], '' if same else ' for a different citation'))
+            SOURCES[gk] = entry
             HOW[gk] = sv.get('how', ''); KIND[gk] = sv.get('kind', '')
+            origin.setdefault(gk, name)
             if not sv.get('read', True):
                 UNREAD.add(gk)
             local[sk] = gk
+            seen_in.setdefault(gk, []).append(name)
         for tooth, block in d['teeth'].items():
             for e in block.get('dimensions', []):
                 tk = e.get('tooth', tooth)
                 if tk == 'all' or not isinstance(e.get('value'), (int, float)):
                     continue
+                if e['key'] in KEYMAP:
+                    keymap_used.add(e['key'])
                 key = KEYMAP.get(e['key'], e['key'])
+                if key in MIDPOINT_SOURCES.get(e['source'], {}):
+                    midpoint_used.add((e['source'], key))
                 key = MIDPOINT_SOURCES.get(e['source'], {}).get(key, key)
                 if name == 'wheeler_tables':
                     # Wheeler's chapter tables as read on 2026-11-18. A mandibular molar's table gives one root length
@@ -355,6 +379,30 @@ def _load_research():
                 MORPHOLOGY.setdefault(f.get('tooth', tooth), []).append((f['fact'], local.get(f.get('source'), f.get('source'))))
             for e in block.get('materials', []):
                 MATERIAL_ENTRIES.append(dict(e, source=local.get(e.get('source'), e.get('source'))))
+    unused = sorted(set(KEYMAP) - keymap_used)
+    unused += sorted('%s: %s' % (s_, k_) for s_, m_ in MIDPOINT_SOURCES.items() for k_ in m_ if (s_, k_) not in midpoint_used)
+    unused += sorted('alias %s/%s' % a_ for a_ in set(ALIASES) - aliases_used)
+    unused += sorted('shared %s' % k_ for k_, files in SHARED_SOURCES.items() if tuple(seen_in.get(k_, ())) != tuple(files))
+    if unused:
+        raise ValueError('entries of references.py that no research record uses any more: %s' % ', '.join(unused))
+
+
+def orphaned_sources():
+    """Source keys that nothing uses: no recorded value, form fact or material entry cites them and no note, fact or
+    other source's reading names them. Should be empty (the tests and make_library.py check it)."""
+    cited = {s_ for rows in R.values() for *_, s_, _n in rows}
+    cited |= {s_ for facts in MORPHOLOGY.values() for _f, s_ in facts}
+    cited |= {e.get('source') for e in MATERIAL_ENTRIES}
+    text = '\n'.join([n for rows in R.values() for *_, n in rows] + [f for facts in MORPHOLOGY.values() for f, _s in facts] +
+                     [str(e.get('note', '')) for e in MATERIAL_ENTRIES])
+    out = []
+    for sk in sorted(SOURCES):
+        if sk in cited or _re.search(r'\b%s\b' % _re.escape(sk), text):
+            continue
+        if any(_re.search(r'\b%s\b' % _re.escape(sk), h) for k_, h in HOW.items() if k_ != sk):
+            continue
+        out.append(sk)
+    return out
 
 
 _load_research()

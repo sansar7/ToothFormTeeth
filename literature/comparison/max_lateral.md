@@ -1,18 +1,18 @@
 # Maxillary lateral incisor (#7 right, #10 left): designed against recorded dimensions
 
-Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread; rows with no published spread are marked "matches" within 0.15 mm or 5%, otherwise "differs".
+Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5% of the recorded value, whichever is larger.
 
 | Structure | Designed | Recorded | Published spread | Source | Designed value is |
 |---|---|---|---|---|---|
-| Crown length | 9.48 | 9.00 | – | Grawish2017 — Textbook average table (Table 4; Wheeler's values), cervicoincisal crown length. | differs (+0.48) |
-| Root length | 13.21 | 13.00 | – | Grawish2017 — Textbook average table (Wheeler's values). | matches (+0.21) |
-| Crown, mesiodistal | 6.62 | 6.50 | – | Grawish2017 — MD diameter at contact areas, textbook table. | matches (+0.12) |
-| Cervix, mesiodistal | 4.97 | 5.00 | – | Grawish2017 — MD diameter at cervical line, textbook table. | matches (-0.03) |
-| Crown, faciolingual | 6.19 | 6.00 | – | Grawish2017 — Labiopalatal diameter at crest of curvature, textbook table. | matches (+0.19) |
-| Cervix, faciolingual | 5.41 | 5.00 | – | Grawish2017 — Labiopalatal diameter at cervical line, textbook table. | differs (+0.41) |
-| Cervical line curvature, mesial | 2.85 | 3.00 | – | Grawish2017 — Curvature of cervical line, mesial, textbook table. | matches (-0.15) |
-| Cervical line curvature, distal | 1.89 | 2.00 | – | Grawish2017 — Curvature of cervical line, distal, textbook table. | matches (-0.11) |
-| Root-to-crown length ratio | 1.39 | 1.44 | – | Grawish2017 — Derived here: 13.0 / 9.0 from the textbook table (not stated in the source). | matches (-0.05) |
+| Crown length | 9.48 | 9.00 | – | Grawish2017 — Textbook average table (Table 4; Wheeler's values), cervicoincisal crown length. | beyond 0.15 mm and 5% (+0.48) |
+| Root length | 13.21 | 13.00 | – | Grawish2017 — Textbook average table (Wheeler's values). | within 0.15 mm or 5% (+0.21) |
+| Crown, mesiodistal | 6.62 | 6.50 | – | Grawish2017 — MD diameter at contact areas, textbook table. | within 0.15 mm or 5% (+0.12) |
+| Cervix, mesiodistal | 4.97 | 5.00 | – | Grawish2017 — MD diameter at cervical line, textbook table. | within 0.15 mm or 5% (-0.03) |
+| Crown, faciolingual | 6.19 | 6.00 | – | Grawish2017 — Labiopalatal diameter at crest of curvature, textbook table. | within 0.15 mm or 5% (+0.19) |
+| Cervix, faciolingual | 5.41 | 5.00 | – | Grawish2017 — Labiopalatal diameter at cervical line, textbook table. | beyond 0.15 mm and 5% (+0.41) |
+| Cervical line curvature, mesial | 2.85 | 3.00 | – | Grawish2017 — Curvature of cervical line, mesial, textbook table. | within 0.15 mm or 5% (-0.15) |
+| Cervical line curvature, distal | 1.89 | 2.00 | – | Grawish2017 — Curvature of cervical line, distal, textbook table. | within 0.15 mm or 5% (-0.11) |
+| Root-to-crown length ratio | 1.39 | 1.44 | – | Grawish2017 — Derived here: 13.0 / 9.0 from the textbook table (not stated in the source). | within 0.15 mm or 5% (-0.05) |
 | Overall length | 22.69 | 22.50 | 17.7-28.9 | Versiani2018_RootCanalAnatomy — Table 12.1 (adapted from Versiani 2018); these lengths match values usually attributed to Woelfel's measured teeth, but the chapter credits Versiani. | inside the range (+0.19) |
 | Root length | 13.21 | 13.40 | 9.6-19.4 | Versiani2018_RootCanalAnatomy — Table 12.1. | inside the range (-0.19) |
 | Crown, mesiodistal | 6.62 | 7.20 | 7.07-7.38 | Magne2003_ante — Widest MD crown width on standardized photos of 41 extracted maxillary laterals, white subjects; value 7.2 is the midpoint of the two subgroup means given in the abstract. [published: 7.07-7.38 (range of unworn and worn subgroup means)] | outside the range (-0.58) |
@@ -30,16 +30,16 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Proximal enamel at the distal contact | 0.76 | 1.01 | SD 0.30 | GonzalezGarcia2025 — Upper left lateral. | within 1 SD (-0.26) |
 | Incisal edge or cusp tip to pulp roof | 4.75 | 4.52 | SD 1.399 | Kohok2025_ante — Incisal edge to pulp chamber roof, sagittal CBCT 0.4 mm voxel, 200 laterals, Indian adults 18-25 y. | within 1 SD (+0.23) |
 | Labial surface angle (degrees) | 15.12 | 15.92 | SD 3.50 | Wang2022_ante — Angle between labial tangent at bracket site and crown long axis. | within 1 SD (-0.80) |
-| Root surface area (mm²) | 176.77 | 179.00 | – | Jepsen1963_ante — Membrane technique on extracted teeth (Denmark); smallest maxillary value. SD unreadable in the scan. | matches (-2.23) |
-| Root surface area (mm²) | 176.77 | 181.00 | – | Limsiriwong2024 — CBCT 3D models (Mimics/3-Matic), normal-overjet group n=12, Thai. | matches (-4.23) |
-| Root surface area (mm²) | 176.77 | 179.00 | – | Jepsen1963_mand — Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; OCR SD '21.9' inconsistent with CV 13.9% (expected ~24.9), so SD omitted | matches (-2.23) |
-| Root surface area (mm²) | 176.77 | 177.30 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. | matches (-0.53) |
-| Root surface area (mm²) | 176.77 | 112.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | differs (+64.77) |
-| Root surface area (mm²) | 176.77 | 199.00 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | differs (-22.23) |
+| Root surface area (mm²) | 176.77 | 179.00 | – | Jepsen1963_ante — Membrane technique on extracted teeth (Denmark); smallest maxillary value. SD unreadable in the scan. | within 0.15 mm or 5% (-2.23) |
+| Root surface area (mm²) | 176.77 | 181.00 | – | Limsiriwong2024 — CBCT 3D models (Mimics/3-Matic), normal-overjet group n=12, Thai. | within 0.15 mm or 5% (-4.23) |
+| Root surface area (mm²) | 176.77 | 179.00 | – | Jepsen1963_mand — Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; OCR SD '21.9' inconsistent with CV 13.9% (expected ~24.9), so SD omitted | within 0.15 mm or 5% (-2.23) |
+| Root surface area (mm²) | 176.77 | 177.30 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. | within 0.15 mm or 5% (-0.53) |
+| Root surface area (mm²) | 176.77 | 112.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | beyond 0.15 mm and 5% (+64.77) |
+| Root surface area (mm²) | 176.77 | 199.00 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | beyond 0.15 mm and 5% (-22.23) |
 | Root surface area (mm²) | 176.77 | 180.54 | SD 32.54 | Suteerapongpun2017_mand — CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled. | within 1 SD (-3.77) |
 | Root surface area (mm²) | 176.77 | 130.33 | SD 24.18 | Martin2008 — CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 75.32-189.98. | within 2 SD (+46.44) |
-| Pulp volume (mm³) | 10.32 | 9.66 | – | Biuki2017 — CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root. | differs (+0.66) |
-| Tooth volume (mm³) | 339.69 | 311.10 | – | Biuki2017 — CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root. | differs (+28.59) |
+| Pulp volume (mm³) | 10.32 | 9.66 | – | Biuki2017 — CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root. | beyond 0.15 mm and 5% (+0.66) |
+| Tooth volume (mm³) | 339.69 | 311.10 | – | Biuki2017 — CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root. | beyond 0.15 mm and 5% (+28.59) |
 | Pulp volume (mm³) | 10.32 | 10.21 | SD 3.7 | Almarghlani2025 — CBCT, Amira segmentation; Saudi patients, mean age 39.5 (20-70), healthy + periodontitis pooled; FDI right-side tooth shown, left in note. n=98 teeth; contralateral 9.41 (SD 2.9). | within 1 SD (+0.11) |
 | Proximal enamel at the mesial contact | 0.74 | 0.86 | SD 0.129 | VelliniFerreira2012 — Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil. | within 1 SD (-0.12) |
 | Proximal enamel at the distal contact | 0.76 | 1.00 | SD 0.176 | VelliniFerreira2012 — Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil. | within 2 SD (-0.25) |
@@ -52,21 +52,21 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Crown length | 9.48 | 9.80 | 7.4-11.9 | Woelfel_Incisors_Max — average and range, n=295 teeth | inside the range (-0.32) |
 | Root length | 13.21 | 13.40 | 9.6-19.4 | Woelfel_Incisors_Max — n=295 | inside the range (-0.19) |
 | Overall length | 22.69 | 22.50 | 17.7-28.9 | Woelfel_Incisors_Max — n=295 | inside the range (+0.19) |
-| Root-to-crown length ratio | 1.39 | 1.37 | – | Woelfel_Incisors_Max — table row 'Root-to-crown ratio' (root/crown), no range given | matches (+0.02) |
+| Root-to-crown length ratio | 1.39 | 1.37 | – | Woelfel_Incisors_Max — table row 'Root-to-crown ratio' (root/crown), no range given | within 0.15 mm or 5% (+0.02) |
 | Crown, mesiodistal | 6.62 | 6.60 | 5.0-9.0 | Woelfel_Incisors_Max — n=295 | inside the range (+0.02) |
 | Cervix, mesiodistal | 4.97 | 4.70 | 3.4-6.4 | Woelfel_Incisors_Max — 'Root width (cervix)', n=295 | inside the range (+0.27) |
 | Crown, faciolingual | 6.19 | 6.20 | 5.3-7.3 | Woelfel_Incisors_Max — n=295 | inside the range (-0.01) |
 | Cervix, faciolingual | 5.41 | 5.80 | 4.5-7.0 | Woelfel_Incisors_Max — n=295 | inside the range (-0.39) |
 | Cervical line curvature, mesial | 2.85 | 2.50 | 1.3-4.0 | Woelfel_Incisors_Max — n=295 | inside the range (+0.35) |
 | Cervical line curvature, distal | 1.89 | 1.90 | 0.8-3.7 | Woelfel_Incisors_Max — n=295 | inside the range (-0.01) |
-| Crown length | 9.48 | 9.00 | – | Wheeler_MaxIncisors — measurement table | differs (+0.48) |
-| Root length | 13.21 | 13.00 | – | Wheeler_MaxIncisors — measurement table | matches (+0.21) |
-| Crown, mesiodistal | 6.62 | 6.50 | – | Wheeler_MaxIncisors — measurement table | matches (+0.12) |
-| Cervix, mesiodistal | 4.97 | 5.00 | – | Wheeler_MaxIncisors — measurement table | matches (-0.03) |
-| Crown, faciolingual | 6.19 | 6.00 | – | Wheeler_MaxIncisors — measurement table | matches (+0.19) |
-| Cervix, faciolingual | 5.41 | 5.00 | – | Wheeler_MaxIncisors — measurement table | differs (+0.41) |
-| Cervical line curvature, mesial | 2.85 | 3.00 | – | Wheeler_MaxIncisors — measurement table | matches (-0.15) |
-| Cervical line curvature, distal | 1.89 | 2.00 | – | Wheeler_MaxIncisors — measurement table | matches (-0.11) |
+| Crown length | 9.48 | 9.00 | – | Wheeler_MaxIncisors — measurement table | beyond 0.15 mm and 5% (+0.48) |
+| Root length | 13.21 | 13.00 | – | Wheeler_MaxIncisors — measurement table | within 0.15 mm or 5% (+0.21) |
+| Crown, mesiodistal | 6.62 | 6.50 | – | Wheeler_MaxIncisors — measurement table | within 0.15 mm or 5% (+0.12) |
+| Cervix, mesiodistal | 4.97 | 5.00 | – | Wheeler_MaxIncisors — measurement table | within 0.15 mm or 5% (-0.03) |
+| Crown, faciolingual | 6.19 | 6.00 | – | Wheeler_MaxIncisors — measurement table | within 0.15 mm or 5% (+0.19) |
+| Cervix, faciolingual | 5.41 | 5.00 | – | Wheeler_MaxIncisors — measurement table | beyond 0.15 mm and 5% (+0.41) |
+| Cervical line curvature, mesial | 2.85 | 3.00 | – | Wheeler_MaxIncisors — measurement table | within 0.15 mm or 5% (-0.15) |
+| Cervical line curvature, distal | 1.89 | 2.00 | – | Wheeler_MaxIncisors — measurement table | within 0.15 mm or 5% (-0.11) |
 
 ## Other measurements of this build
 

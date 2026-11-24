@@ -1,16 +1,16 @@
 # Mandibular third molar (#32 right, #17 left): designed against recorded dimensions
 
-Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread; rows with no published spread are marked "matches" within 0.15 mm or 5%, otherwise "differs".
+Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5% of the recorded value, whichever is larger.
 
 | Structure | Designed | Recorded | Published spread | Source | Designed value is |
 |---|---|---|---|---|---|
-| Crown length | 7.25 | 7.00 | – | Wheeler2019_excerpt — Wheeler textbook average crown length (idealised table value). | matches (+0.25) |
-| Crown length | 7.25 | 7.65 | – | Hadziabdic2023_mand — Extracted impacted/partially impacted mandibular third molars, n=115, Sarajevo (patients 14-59 y, mean 22.8); calipers, buccal cusp crest to CEJ curvature crest; means only. | differs (-0.40) |
-| Overall length | 18.71 | 18.11 | – | Hadziabdic2023_mand — Total tooth length, calipers, n=115 extracted MTMs, Bosnia. | matches (+0.60) |
-| Crown, mesiodistal | 10.63 | 9.70 | – | Hadziabdic2023_mand — Dental caliper, n=115 extracted MTMs; digital caliper 9.57. | differs (+0.93) |
-| Cervix, mesiodistal | 8.59 | 8.97 | – | Hadziabdic2023_mand — MD diameter at the cervix, n=115 extracted MTMs. | matches (-0.38) |
-| Crown, faciolingual | 9.83 | 8.63 | – | Hadziabdic2023_mand — Buccolingual crown diameter, dental caliper, n=115; digital caliper 8.50. | differs (+1.20) |
-| Cervix, faciolingual | 8.87 | 7.93 | – | Hadziabdic2023_mand — BL diameter at the cervix, n=115 extracted MTMs. | differs (+0.94) |
+| Crown length | 7.25 | 7.00 | – | Wheeler2019_excerpt — Wheeler textbook average crown length (idealised table value). | within 0.15 mm or 5% (+0.25) |
+| Crown length | 7.25 | 7.65 | – | Hadziabdic2023_mand — Extracted impacted/partially impacted mandibular third molars, n=115, Sarajevo (patients 14-59 y, mean 22.8); calipers, buccal cusp crest to CEJ curvature crest; means only. | beyond 0.15 mm and 5% (-0.40) |
+| Overall length | 18.71 | 18.11 | – | Hadziabdic2023_mand — Total tooth length, calipers, n=115 extracted MTMs, Bosnia. | within 0.15 mm or 5% (+0.60) |
+| Crown, mesiodistal | 10.63 | 9.70 | – | Hadziabdic2023_mand — Dental caliper, n=115 extracted MTMs; digital caliper 9.57. | beyond 0.15 mm and 5% (+0.93) |
+| Cervix, mesiodistal | 8.59 | 8.97 | – | Hadziabdic2023_mand — MD diameter at the cervix, n=115 extracted MTMs. | within 0.15 mm or 5% (-0.38) |
+| Crown, faciolingual | 9.83 | 8.63 | – | Hadziabdic2023_mand — Buccolingual crown diameter, dental caliper, n=115; digital caliper 8.50. | beyond 0.15 mm and 5% (+1.20) |
+| Cervix, faciolingual | 8.87 | 7.93 | – | Hadziabdic2023_mand — BL diameter at the cervix, n=115 extracted MTMs. | beyond 0.15 mm and 5% (+0.94) |
 | Enamel at the mesiobuccal cusp tip | 1.45 | 1.55 | SD 0.231 | SuwaKono2005_mand — micro-CT 28 um voxels, mesial cusp section through the two mesial dentine horn tips; completely unworn molars; Libben (Ohio, 800-1100 AD), Jomon and Edo Japanese; lower M3 n=23; BCTTIP: buccal (protoconid) cusp tip thickness, EDJ tip to OES in the MCS (Table 1). [published: SD 0.231; range 0.92-1.96] | within 1 SD (-0.10) |
 | Lateral enamel, buccal | 1.60 | 1.78 | SD 0.162 | SuwaKono2005_mand — micro-CT 28 um voxels, mesial cusp section through the two mesial dentine horn tips; completely unworn molars; Libben (Ohio, 800-1100 AD), Jomon and Edo Japanese; lower M3 n=23; BLATMAX: maximum lateral (radial, perpendicular to OES) thickness of the buccal face in the MCS (Table 1). [published: SD 0.162; range 1.53-2.19] | within 2 SD (-0.18) |
 | Enamel at the mesiolingual cusp tip | 1.40 | 1.25 | SD 0.221 | SuwaKono2005_mand — micro-CT 28 um voxels, mesial cusp section through the two mesial dentine horn tips; completely unworn molars; Libben (Ohio, 800-1100 AD), Jomon and Edo Japanese; lower M3 n=23; LCTTIP: lingual (metaconid) cusp tip thickness (Table 1). [published: SD 0.221; range 0.8-1.63] | within 1 SD (+0.15) |
@@ -23,12 +23,12 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Cervix, faciolingual | 8.87 | 8.90 | 7.0-11.5 | Woelfel_Mandibular_Molars — n=262 | inside the range (-0.03) |
 | Cervical line curvature, mesial | 0.63 | 0.40 | 0.0-1.4 | Woelfel_Mandibular_Molars — n=262 | inside the range (+0.23) |
 | Cervical line curvature, distal | 0.12 | 0.20 | 0.0-1.0 | Woelfel_Mandibular_Molars — n=262 | inside the range (-0.08) |
-| Crown, mesiodistal | 10.63 | 10.00 | – | Wheeler_ManMolars — measurement table | differs (+0.63) |
-| Cervix, mesiodistal | 8.59 | 7.50 | – | Wheeler_ManMolars — measurement table | differs (+1.09) |
-| Crown, faciolingual | 9.83 | 9.50 | – | Wheeler_ManMolars — measurement table, buccolingual | matches (+0.33) |
-| Cervix, faciolingual | 8.87 | 9.00 | – | Wheeler_ManMolars — measurement table | matches (-0.13) |
-| Cervical line curvature, mesial | 0.63 | 1.00 | – | Wheeler_ManMolars — measurement table | differs (-0.37) |
-| Cervical line curvature, distal | 0.12 | 0.00 | – | Wheeler_ManMolars — measurement table | matches (+0.12) |
+| Crown, mesiodistal | 10.63 | 10.00 | – | Wheeler_ManMolars — measurement table | beyond 0.15 mm and 5% (+0.63) |
+| Cervix, mesiodistal | 8.59 | 7.50 | – | Wheeler_ManMolars — measurement table | beyond 0.15 mm and 5% (+1.09) |
+| Crown, faciolingual | 9.83 | 9.50 | – | Wheeler_ManMolars — measurement table, buccolingual | within 0.15 mm or 5% (+0.33) |
+| Cervix, faciolingual | 8.87 | 9.00 | – | Wheeler_ManMolars — measurement table | within 0.15 mm or 5% (-0.13) |
+| Cervical line curvature, mesial | 0.63 | 1.00 | – | Wheeler_ManMolars — measurement table | beyond 0.15 mm and 5% (-0.37) |
+| Cervical line curvature, distal | 0.12 | 0.00 | – | Wheeler_ManMolars — measurement table | within 0.15 mm or 5% (+0.12) |
 
 ## Other measurements of this build
 

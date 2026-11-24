@@ -1,12 +1,12 @@
 """Verification pass over the designed teeth: a generator build, or the published dataset.
 
-    python3 -B generator/verify_designed.py [--src BUILD_DIR] [--library DIR] [--relief] [--json OUT]
+    python3 -B generator/verify_designed.py --src BUILD_DIR [--relief] [--json OUT]
     python3 -B generator/verify_designed.py --dataset REPO_DIR [--detail DIR] [--relief] [--json OUT]
 
---src reads a build folder as build_designed.py writes it (<key>/<key>_design.json, tooth_NN_<level>.glb;
-default build/ in the repository root). --dataset reads the published layout instead (designs/<key>/ and
-teeth/NN_<name>/); the detail files may sit in the tooth folders or, with --detail, in another folder with the
-same teeth/ layout, such as an unpacked release archive.
+--src reads a build folder as build_designed.py writes it (<key>/<key>_design.json, tooth_NN_<level>.glb).
+--dataset reads the published layout instead (designs/<key>/ and teeth/NN_<name>/); the detail files may sit in
+the tooth folders or, with --detail, in another folder with the same teeth/ layout, such as an unpacked release
+archive.
 
 Checks, for each tooth type (the mesh, thickness, mirror and relief checks read the model files themselves; the
 dimension, form and canal checks use the measurements that measure.py recorded in each design record, and the
@@ -26,33 +26,36 @@ open-edge count is the builder's closure report):
                end, so the first half of this check does not test those teeth
   mirror       the left tooth is the right tooth mirrored exactly, with the mesial axis recorded
   materials    the material block is attached to the model file
-  library      with --library and --src: the library holds the same files as the build (SHA-256)
   occlusal     premolars and molars: the fine relief of the occlusal table (grooves, pits, wrinkling) is
                between 0.75 and 1.6 times that of the mandibular first molar, the approved reference
+  checksums    with --dataset only: every model file present (the display models, and the detail models where
+               they are found) matches SHA256SUMS
 With --relief each type is also built twice at 0.1 mm, with and without its seeded irregularity, and the
-difference is measured on each layer. Prints a table and writes verification.json (to --json; by default
-<src>/comparison/verification.json for a build, nothing for a dataset).
-The limits are this script's own working rules, not published standards.
+difference is measured on each layer. Prints a table and writes verification.json: to --json, or by default to
+<src>/comparison/verification.json for a build (make_library.py publishes it from there) and nowhere for a
+dataset. The published literature/comparison/verification.json is the --src --relief run over the build.
+Exits 1 when a check fails. The limits are this script's own working rules, not published standards.
 """
-import os, sys, json, re, struct, hashlib
+import os, sys, json, re, struct, argparse
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import numpy as np
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import connected_components
 import teeth as TEETH
 import references as REFS
+import common as C
+from common import DIMS
 
-SRC = os.path.join(REPO, 'build')
 INTERFACES = ('enamel_surface', 'root_surface', 'dej', 'pulp_wall')
-DIMS = ('crown_length', 'root_length', 'mesial_root_length', 'distal_root_length', 'mb_root_length', 'db_root_length',
-        'palatal_root_length', 'crown_md', 'crown_fl', 'cervix_md', 'cervix_fl', 'cej_curve_mesial', 'cej_curve_distal')
 
 
 def load_glb(path):
-    b = open(path, 'rb').read()
-    magic, _, total = struct.unpack('<4sII', b[:12]); assert magic == b'glTF' and total == len(b), path
+    with open(path, 'rb') as fh:
+        b = fh.read()
+    magic, _, total = struct.unpack('<4sII', b[:12])
+    if magic != b'glTF' or total != len(b):
+        raise SystemExit('%s is not a complete glTF binary file' % path)
     jl, _ = struct.unpack('<I4s', b[12:20]); doc = json.loads(b[20:20 + jl]); off = 20 + jl
     bl, _ = struct.unpack('<I4s', b[off:off + 8]); blob = b[off + 8:off + 8 + bl]
 
@@ -70,20 +73,12 @@ def load_glb(path):
 
 
 def pieces(m):
-    """Connected pieces of a mesh, and the triangle count of the largest."""
+    """Number of connected pieces of a mesh (triangles joined through shared vertices)."""
     f = m['f'].astype(np.int64); nv = len(m['v'])
     e = np.concatenate([f[:, [0, 1]], f[:, [1, 2]]])
     n, lab = connected_components(coo_matrix((np.ones(len(e)), (e[:, 0], e[:, 1])), shape=(nv, nv)), directed=False)
     used = np.unique(lab[f[:, 0]])
     return int(len(used))
-
-
-def sha(path):
-    h = hashlib.sha256()
-    with open(path, 'rb') as fh:
-        for chunk in iter(lambda: fh.read(1 << 20), b''):
-            h.update(chunk)
-    return h.hexdigest()
 
 
 def table_range(key, m):
@@ -157,13 +152,6 @@ def occlusal_relief(es, cell=0.15):
                 deepest=round(float(-hp.min()), 3), table_mm2=round(float(table.sum() * cell * cell), 1))
 
 
-def tooth_folder(key, num):
-    """teeth/NN_<name>, as make_library.py names a tooth's folder."""
-    info = TEETH.info(key); arch, rest = info['type_name'].split(' ', 1)
-    side = 'right' if num == info['universal'] else 'left'
-    return os.path.join('teeth', '%02d_%s' % (num, ('%s %s %s' % (arch, side, rest)).lower().replace(' ', '_')))
-
-
 class Build:
     """A build folder as build_designed.py writes it."""
     def __init__(self, src):
@@ -188,15 +176,44 @@ class Dataset:
     def design(self, key):
         return os.path.join(self.root, 'designs', key, '%s_design.json' % key)
 
+    def rel(self, num, lod):
+        return C.tooth_folder(num) + '/tooth_%02d_%s.glb' % (num, lod)
+
     def glb(self, key, num, lod):
         base = self.detail if lod == 'detail' and self.detail else self.root
-        return os.path.join(base, tooth_folder(key, num), 'tooth_%02d_%s.glb' % (num, lod))
+        return C.local(base, self.rel(num, lod))
 
 
-def check_type(key, layout, library):
+def read_sums(path):
+    """{relative path: SHA-256} from a SHA256SUMS file."""
+    sums = {}
+    with open(path, encoding='utf-8') as fh:
+        for line in fh.read().splitlines():
+            m = re.match(r'([0-9a-f]{64})  (\S.*)$', line)
+            if m:
+                sums[m.group(2)] = m.group(1)
+    return sums
+
+
+def checksum_check(key, layout, sums, note):
+    """The type's display models, and its detail models where present, against SHA256SUMS."""
+    info = TEETH.info(key); ok = True
+    for num in (info['universal'], info['universal_left']):
+        for lod in ('display', 'detail'):
+            rel, path = layout.rel(num, lod), layout.glb(key, num, lod)
+            if not os.path.exists(path):
+                if lod == 'display':
+                    ok = False; note('missing: ' + rel)
+                continue
+            if sums.get(rel) != C.sha256(path):
+                ok = False; note('%s: %s' % (rel, 'not listed in SHA256SUMS' if rel not in sums else 'SHA-256 differs from SHA256SUMS'))
+    return ok
+
+
+def check_type(key, layout, sums=None):
     info = TEETH.info(key)
-    rep = json.load(open(layout.design(key))); m = rep['measurements_mm']
-    res = dict(key=key, name=info['type_name'], notes=[])
+    rep = C.upgrade(C.read_json(layout.design(key))); m = rep['measurements_mm']
+    res = dict(type_key=key, type_name=info['type_name'], notes=[])
     note = res['notes'].append
     # ---- dimensions against the two standard tables
     bad = []
@@ -234,7 +251,7 @@ def check_type(key, layout, library):
     res['overshared_edges_detail'] = {t: c['overshared_edges'] for t, c in rep['detail']['tissues'].items()}
     doc, M = glb['detail']
     # ---- enamel: thinnest place in the occlusal or incisal half of the crown
-    es = M['enamel_surface']; top = float(es['v'][:, 2].max())
+    es = M['enamel_surface']
     half = es['v'][:, 2] > 0.5 * m['crown_length']
     i = int(np.argmin(np.where(half, es['depth'], 9.0)))
     res['enamel_min_occlusal_half'] = round(float(es['depth'][i]), 3); res['enamel_min_at'] = [round(float(c), 2) for c in es['v'][i]]
@@ -292,24 +309,10 @@ def check_type(key, layout, library):
     res['mirror'] = bool(mirror)
     if not mirror:
         note('left tooth is not an exact mirror, or its side record is wrong')
-    # the contact that stands higher on the crown is the mesial one on every tooth type except where both are level
     res['materials'] = all(t in ex.get('materials', {}) for t in ('enamel', 'dentin', 'cementum', 'pulp', 'whole_tooth')) and 'modelled_relief_mm' in ex
-    # ---- library copy
-    if library:
-        ok = True
-        for num in (info['universal'], info['universal_left']):
-            folder = os.path.join(library, tooth_folder(key, num))
-            for lod in ('detail', 'display'):
-                a = layout.glb(key, num, lod); b = os.path.join(folder, 'tooth_%02d_%s.glb' % (num, lod))
-                if not os.path.exists(b) or sha(a) != sha(b):
-                    ok = False; note('library file differs or is missing: ' + os.path.relpath(b, library))
-            ok &= os.path.exists(os.path.join(folder, 'tooth_%02d.json' % num))
-        for f in ('%s_design.json' % key, '%s_plate.png' % key):
-            b = os.path.join(library, 'designs', key, f)
-            if not os.path.exists(b) or sha(layout.file(key, f)) != sha(b):
-                ok = False; note('library file differs or is missing: designs/%s/%s' % (key, f))
-        ok &= os.path.exists(os.path.join(library, 'literature', 'comparison', key + '.md'))
-        res['library'] = bool(ok)
+    # ---- the published model files against SHA256SUMS (dataset only)
+    if sums is not None:
+        res['checksums'] = checksum_check(key, layout, sums, note)
     res['volumes_mm3'] = {t: round(m['%s_volume_mm3' % t], 1) for t in ('enamel', 'dentin', 'pulp')}
     return res
 
@@ -352,48 +355,79 @@ def relief(key, h=0.1):
     return out
 
 
-if __name__ == '__main__':
-    arg = lambda name: sys.argv[sys.argv.index(name) + 1] if name in sys.argv else None
-    library, dataset = arg('--library'), arg('--dataset')
-    if dataset:
-        if library:
-            sys.exit('--library compares a library with a build; use it with --src, not --dataset')
-        layout, out_json = Dataset(dataset, arg('--detail')), arg('--json')
+def main():
+    ap = argparse.ArgumentParser(description='Verification pass over the sixteen designed tooth types, read back from a build '
+                                 'folder (--src) or from the published dataset (--dataset): dimensions against the two '
+                                 'standard tables, textbook thirds, closed and connected meshes, enamel and dentin '
+                                 'thickness, canals, mirror pairs, the material block, occlusal relief and, for a dataset, '
+                                 'the checksums. Exits 1 when any check fails.')
+    where = ap.add_mutually_exclusive_group(required=True)
+    where.add_argument('--src', help='build folder written by build_designed.py')
+    where.add_argument('--dataset', help='the published dataset (the repository folder)')
+    ap.add_argument('--detail', help='with --dataset: folder the detail release archive was unpacked into, if not the dataset')
+    ap.add_argument('--relief', action='store_true', help='also measure the seeded irregularity of each layer (builds every type twice at 0.1 mm; minutes)')
+    ap.add_argument('--json', help='write the result here (default: BUILD_DIR/comparison/verification.json with --src; not written with --dataset)')
+    a = ap.parse_args()
+    if a.detail and not a.dataset:
+        ap.error('--detail goes with --dataset')
+    if a.dataset:
+        layout, out_json, cols = Dataset(a.dataset, a.detail), a.json, C.DATASET_CHECKS
+        sums_path = os.path.join(a.dataset, 'SHA256SUMS')
+        if not os.path.exists(sums_path):
+            ap.error('%s has no SHA256SUMS' % a.dataset)
+        sums = read_sums(sums_path)
     else:
-        src = arg('--src') or SRC
-        layout, out_json = Build(src), arg('--json') or os.path.join(src, 'comparison', 'verification.json')
+        layout, out_json, cols, sums = Build(a.src), a.json or os.path.join(a.src, 'comparison', 'verification.json'), C.BUILD_CHECKS, None
+    missing = [k for k in TEETH.ORDER if not os.path.exists(layout.design(k))]
+    if missing:
+        ap.error('design record(s) missing for %s' % ', '.join(missing))
+    absent = [layout.glb(k, n, lod) for k in TEETH.ORDER for n in (TEETH.info(k)['universal'], TEETH.info(k)['universal_left'])
+              for lod in ('detail', 'display') if not os.path.exists(layout.glb(k, n, lod))]
+    if absent:
+        ap.error('%d model file(s) missing, for example %s%s' % (len(absent), absent[0], '' if not a.dataset else
+                 '; the detail models are published as a release archive: unpack it into the dataset or give its folder with --detail'))
+    records = {k: C.read_json(layout.design(k)) for k in TEETH.ORDER}
+    state, text = C.provenance_report(records)
+    if state != 'current':
+        print('%s: %s' % ('NOTE' if state == 'none' else 'WARNING', text), file=sys.stderr, flush=True)
     results = []
-    cols = ('dimensions', 'form', 'meshes', 'enamel', 'dentin', 'canals', 'mirror', 'materials') + (('library',) if library else ())
-    print('%-12s ' % 'tooth' + ' '.join('%-10s' % c for c in cols) + ' enamel min / dentin min (root, junction)')
+    first = [c for c in cols if c != 'occlusal']
+    print('%-12s ' % 'tooth' + ' '.join('%-10s' % c for c in first) + ' enamel min / dentin min (root, junction)')
     for key in TEETH.ORDER:
-        r = check_type(key, layout, library); results.append(r)
-        print('%-12s ' % key + ' '.join('%-10s' % ('ok' if r[c] else 'CHECK') for c in cols) +
+        r = check_type(key, layout, sums); results.append(r)
+        print('%-12s ' % key + ' '.join('%-10s' % ('ok' if r[c] else 'CHECK') for c in first) +
               ' %.2f / %.2f, %.2f' % (r['enamel_min_occlusal_half'], r['dentin_min_pulp_to_root_surface'], r['dentin_min_junction_to_pulp']), flush=True)
         for n in r['notes']:
             print('      - ' + n)
     # ---- occlusal anatomy: every cusped tooth beside the mandibular first molar, the approved reference
-    ref = next(r for r in results if r['key'] == 'man_m1')['occlusal_relief_mm']
+    ref = next(r for r in results if r['type_key'] == 'man_m1')['occlusal_relief_mm']
     print('\nfine relief of the occlusal table, mm (rms, 95th percentile, deepest), and rms against the mandibular first molar')
     for r in results:
         o = r.get('occlusal_relief_mm')
         if o:
             o['rms_against_man_m1'] = round(o['rms'] / ref['rms'], 2)
             r['occlusal'] = 0.75 <= o['rms_against_man_m1'] <= 1.6
-            print('%-12s %.3f  %.2f  %.2f   x%.2f%s' % (r['key'], o['rms'], o['p95'], o['deepest'], o['rms_against_man_m1'], '' if r['occlusal'] else '   CHECK'))
+            print('%-12s %.3f  %.2f  %.2f   x%.2f%s' % (r['type_key'], o['rms'], o['p95'], o['deepest'], o['rms_against_man_m1'], '' if r['occlusal'] else '   CHECK'))
             if not r['occlusal']:
                 r['notes'].append('occlusal relief %.2f times the mandibular first molar\'s' % o['rms_against_man_m1'])
         else:
             r['occlusal'] = True
-    cols = cols + ('occlusal',)
-    if '--relief' in sys.argv:
+    if a.relief:
         layers = ('root_surface', 'crown_walls', 'occlusal', 'junction', 'pulp_wall')
         print('\nseeded irregularity, mm (rms / largest): root surface, crown walls, occlusal or incisal 2.2 mm, junction, pulp wall')
         for r in results:
-            r['relief_mm'] = relief(r['key'])
-            print('%-12s ' % r['key'] + '   '.join('%.3f / %.2f' % (r['relief_mm'][k]['rms'], r['relief_mm'][k]['largest']) for k in layers), flush=True)
+            r['relief_mm'] = relief(r['type_key'])
+            print('%-12s ' % r['type_key'] + '   '.join('%.3f / %.2f' % (r['relief_mm'][k]['rms'], r['relief_mm'][k]['largest']) for k in layers), flush=True)
     if out_json:
-        os.makedirs(os.path.dirname(os.path.abspath(out_json)), exist_ok=True)
-        json.dump(dict(checks=list(cols), teeth=results), open(out_json, 'w'), indent=1)
-    failed = [(r['key'], c) for r in results for c in cols if not r[c]]
+        hashes = sorted({(rec.get('provenance') or {}).get('generator_sha256') or C.NO_PROVENANCE for rec in records.values()})
+        out = dict(checks=list(cols), build_date=C.build_dates_text(records.values()),
+                   generator_sha256=hashes[0] if len(hashes) == 1 else hashes, teeth=results)
+        C.write_bytes(out_json, C.json_bytes(out))
+        print('\nwrote ' + out_json)
+    failed = [(r['type_key'], c) for r in results for c in cols if not r[c]]
     print('\n%d tooth types, %d checks each: %s' % (len(results), len(cols), 'all pass' if not failed else '%d to look at: %s' % (len(failed), failed)))
     sys.exit(1 if failed else 0)
+
+
+if __name__ == '__main__':
+    main()

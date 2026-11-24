@@ -1,19 +1,19 @@
 # Maxillary second molar (#2 right, #15 left): designed against recorded dimensions
 
-Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread; rows with no published spread are marked "matches" within 0.15 mm or 5%, otherwise "differs".
+Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5% of the recorded value, whichever is larger.
 
 | Structure | Designed | Recorded | Published spread | Source | Designed value is |
 |---|---|---|---|---|---|
-| Crown length | 7.28 | 7.00 | – | Wheeler9 — Carving dimension. | matches (+0.28) |
-| Mb root length | 11.85 | 11.00 | – | Wheeler9 — Buccal = 11 (both buccal roots); carving dimension. | differs (+0.85) |
-| Db root length | 11.58 | 11.00 | – | Wheeler9 — Same single buccal value. | differs (+0.58) |
-| Palatal root length | 12.81 | 12.00 | – | Wheeler9 — Lingual = 12; carving dimension. | differs (+0.81) |
-| Crown, mesiodistal | 9.45 | 9.00 | – | Wheeler9 — Carving dimension. | differs (+0.45) |
-| Cervix, mesiodistal | 7.34 | 7.00 | – | Wheeler9 — Carving dimension. | matches (+0.34) |
-| Crown, faciolingual | 11.25 | 11.00 | – | Wheeler9 — Carving dimension. | matches (+0.25) |
-| Cervix, faciolingual | 10.33 | 10.00 | – | Wheeler9 — Carving dimension. | matches (+0.33) |
-| Cervical line curvature, mesial | 0.81 | 1.00 | – | Wheeler9 — Carving dimension. | differs (-0.19) |
-| Cervical line curvature, distal | 0.18 | 0.00 | – | Wheeler9 — Carving dimension. | differs (+0.18) |
+| Crown length | 7.28 | 7.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.28) |
+| Mb root length | 11.85 | 11.00 | – | Wheeler9 — Buccal = 11 (both buccal roots); carving dimension. | beyond 0.15 mm and 5% (+0.85) |
+| Db root length | 11.58 | 11.00 | – | Wheeler9 — Same single buccal value. | beyond 0.15 mm and 5% (+0.58) |
+| Palatal root length | 12.81 | 12.00 | – | Wheeler9 — Lingual = 12; carving dimension. | beyond 0.15 mm and 5% (+0.81) |
+| Crown, mesiodistal | 9.45 | 9.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (+0.45) |
+| Cervix, mesiodistal | 7.34 | 7.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.34) |
+| Crown, faciolingual | 11.25 | 11.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.25) |
+| Cervix, faciolingual | 10.33 | 10.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.33) |
+| Cervical line curvature, mesial | 0.81 | 1.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (-0.19) |
+| Cervical line curvature, distal | 0.18 | 0.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (+0.18) |
 | Crown length | 7.28 | 7.60 | 6.1-9.4 | Woelfel_maxi — n=309 extracted maxillary second molars. | inside the range (-0.32) |
 | Mb root length | 11.85 | 12.90 | 9.0-18.2 | Woelfel_maxi — n=309. | inside the range (-1.05) |
 | Db root length | 11.58 | 12.10 | 9.0-16.3 | Woelfel_maxi — n=309. | inside the range (-0.52) |
@@ -25,9 +25,9 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Cervix, faciolingual | 10.33 | 10.70 | 8.9-12.7 | Woelfel_maxi — n=309. | inside the range (-0.37) |
 | Cervical line curvature, mesial | 0.81 | 0.60 | 0.0-2.2 | Woelfel_maxi — n=309. | inside the range (+0.21) |
 | Cervical line curvature, distal | 0.18 | 0.20 | 0.0-1.0 | Woelfel_maxi — n=309. | inside the range (-0.02) |
-| Overall length | 20.08 | 21.40 | – | MontgomeryHerbranson — Secondary table; crown length 7.7, crown width 9.7, BL 11.4, roots DB 12.5 / MB 13.1 / P 13.7. | differs (-1.32) |
-| Crown length | 7.28 | 7.70 | – | MontgomeryHerbranson — Secondary table. | differs (-0.42) |
-| Palatal root length | 12.81 | 13.70 | – | MontgomeryHerbranson — Secondary table. | differs (-0.89) |
+| Overall length | 20.08 | 21.40 | – | MontgomeryHerbranson — Secondary table; crown length 7.7, crown width 9.7, BL 11.4, roots DB 12.5 / MB 13.1 / P 13.7. | beyond 0.15 mm and 5% (-1.32) |
+| Crown length | 7.28 | 7.70 | – | MontgomeryHerbranson — Secondary table. | beyond 0.15 mm and 5% (-0.42) |
+| Palatal root length | 12.81 | 13.70 | – | MontgomeryHerbranson — Secondary table. | beyond 0.15 mm and 5% (-0.89) |
 | Crown, mesiodistal | 9.45 | 9.71 | SD 0.60 | Satake1993 — Extracted teeth, Japanese males, n=200. | within 1 SD (-0.26) |
 | Crown, faciolingual | 11.25 | 11.79 | SD 0.67 | Satake1993 — n=203 (slightly larger than M1 in this sample, as printed). | within 1 SD (-0.54) |
 | Crown length | 7.28 | 6.83 | SD 0.57 | Satake1993 — Anatomical crown height, n=198; root 12.25 (SD 1.47), total 19.09 (SD 1.58). | within 1 SD (+0.45) |
@@ -53,11 +53,11 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Root divergence mb p (degrees) | 45.20 | 36.74 | SD 7.97 | BMC2024 — n=50. | within 2 SD (+8.46) |
 | Root divergence db p (degrees) | 45.35 | 36.45 | SD 7.82 | BMC2024 — n=50. | within 2 SD (+8.90) |
 | Mb root length | 11.85 | 11.44 | SD 1.22 | Fujian2022 — CBCT tooth 17 without MB2 (12.46 with MB2), 1,000 M2, Fujian. | within 1 SD (+0.41) |
-| Root surface area (mm²) | 392.63 | 328.67 | – | Chan2025 — Single digital model. | differs (+63.96) |
-| Root surface area (mm²) | 392.63 | 383.02 | – | Gu2017 — Micro-CT Chinese, secondary via Chan2025 (Yamamoto 368.4, Lakhani 351.05). | matches (+9.61) |
+| Root surface area (mm²) | 392.63 | 328.67 | – | Chan2025 — Single digital model. | beyond 0.15 mm and 5% (+63.96) |
+| Root surface area (mm²) | 392.63 | 383.02 | – | Gu2017 — Micro-CT Chinese, secondary via Chan2025 (Yamamoto 368.4, Lakhani 351.05). | within 0.15 mm or 5% (+9.61) |
 | Root surface area (mm²) | 392.63 | 431.00 | SD 62.5 | Jepsen1963_mand — Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 14.5% | within 1 SD (-38.37) |
-| Root surface area (mm²) | 392.63 | 272.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | differs (+120.63) |
-| Root surface area (mm²) | 392.63 | 421.30 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | differs (-28.67) |
+| Root surface area (mm²) | 392.63 | 272.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | beyond 0.15 mm and 5% (+120.63) |
+| Root surface area (mm²) | 392.63 | 421.30 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | beyond 0.15 mm and 5% (-28.67) |
 | Root surface area (mm²) | 392.63 | 361.47 | SD 69.85 | Suteerapongpun2017_mand — CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled. | within 1 SD (+31.16) |
 
 ## Other measurements of this build

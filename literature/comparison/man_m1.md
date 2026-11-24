@@ -1,33 +1,33 @@
 # Mandibular first molar (#30 right, #19 left): designed against recorded dimensions
 
-Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread; rows with no published spread are marked "matches" within 0.15 mm or 5%, otherwise "differs".
+Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5% of the recorded value, whichever is larger.
 
 | Structure | Designed | Recorded | Published spread | Source | Designed value is |
 |---|---|---|---|---|---|
-| Crown length | 7.54 | 7.50 | – | Wheeler | matches (+0.04) |
+| Crown length | 7.54 | 7.50 | – | Wheeler | within 0.15 mm or 5% (+0.04) |
 | Crown length | 7.54 | 7.70 | 6.1-9.6 | Woelfel | inside the range (-0.16) |
 | Crown length | 7.54 | 7.88 | SD 1.08 | BaHattab2025 — CBCT, mesial | within 1 SD (-0.33) |
-| Mesial root length | 14.00 | 14.00 | – | Wheeler | matches (+0.00) |
+| Mesial root length | 14.00 | 14.00 | – | Wheeler | within 0.15 mm or 5% (+0.00) |
 | Mesial root length | 14.00 | 14.00 | 10.6-20.0 | Woelfel | inside the range (+0.00) |
-| Distal root length | 13.04 | 13.00 | – | Wheeler | matches (+0.04) |
+| Distal root length | 13.04 | 13.00 | – | Wheeler | within 0.15 mm or 5% (+0.04) |
 | Distal root length | 13.04 | 13.00 | 8.1-17.7 | Woelfel | inside the range (+0.04) |
-| Overall length | 21.55 | 21.50 | – | Wheeler | matches (+0.05) |
+| Overall length | 21.55 | 21.50 | – | Wheeler | within 0.15 mm or 5% (+0.05) |
 | Overall length | 21.55 | 20.90 | 17.0-27.7 | Woelfel | inside the range (+0.65) |
-| Crown, mesiodistal | 11.02 | 11.00 | – | Wheeler | matches (+0.02) |
+| Crown, mesiodistal | 11.02 | 11.00 | – | Wheeler | within 0.15 mm or 5% (+0.02) |
 | Crown, mesiodistal | 11.02 | 11.40 | 9.8-14.5 | Woelfel | inside the range (-0.38) |
 | Crown, mesiodistal | 11.02 | 11.13 | SD 0.40 | Lee2016 — casts | within 1 SD (-0.11) |
 | Crown, mesiodistal | 11.02 | 11.64 | SD 0.63 | IOS2024 — intraoral scans | within 1 SD (-0.62) |
-| Crown, faciolingual | 10.51 | 10.50 | – | Wheeler | matches (+0.01) |
+| Crown, faciolingual | 10.51 | 10.50 | – | Wheeler | within 0.15 mm or 5% (+0.01) |
 | Crown, faciolingual | 10.51 | 10.20 | 8.9-13.7 | Woelfel | inside the range (+0.31) |
 | Crown, faciolingual | 10.51 | 10.47 | SD 0.27 | Lee2016 — casts | within 1 SD (+0.04) |
 | Crown, faciolingual | 10.51 | 10.94 | SD 0.54 | IOS2024 | within 1 SD (-0.43) |
-| Cervix, mesiodistal | 8.98 | 9.00 | – | Wheeler | matches (-0.02) |
+| Cervix, mesiodistal | 8.98 | 9.00 | – | Wheeler | within 0.15 mm or 5% (-0.02) |
 | Cervix, mesiodistal | 8.98 | 9.20 | 7.7-12.4 | Woelfel | inside the range (-0.22) |
-| Cervix, faciolingual | 8.90 | 9.00 | – | Wheeler | matches (-0.10) |
+| Cervix, faciolingual | 8.90 | 9.00 | – | Wheeler | within 0.15 mm or 5% (-0.10) |
 | Cervix, faciolingual | 8.90 | 9.00 | 7.3-11.6 | Woelfel | inside the range (-0.10) |
-| Cervical line curvature, mesial | 0.99 | 1.00 | – | Wheeler | matches (-0.01) |
+| Cervical line curvature, mesial | 0.99 | 1.00 | – | Wheeler | within 0.15 mm or 5% (-0.01) |
 | Cervical line curvature, mesial | 0.99 | 0.50 | 0.0-1.6 | Woelfel | inside the range (+0.49) |
-| Cervical line curvature, distal | 0.30 | 0.00 | – | Wheeler | differs (+0.30) |
+| Cervical line curvature, distal | 0.30 | 0.00 | – | Wheeler | beyond 0.15 mm and 5% (+0.30) |
 | Cervical line curvature, distal | 0.30 | 0.20 | 0.0-1.2 | Woelfel | inside the range (+0.10) |
 | Cusp tips, mesiobuccal to mesiolingual | 5.65 | 5.47 | SD 0.45 | Lee2016 — cusp tip to cusp tip | within 1 SD (+0.18) |
 | Cusp tips, distobuccal to distolingual | 5.91 | 6.22 | SD 0.47 | Lee2016 | within 1 SD (-0.31) |
@@ -37,7 +37,7 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Cusp tips, mesiobuccal to distolingual | 7.89 | 7.89 | SD 0.45 | Lee2016 | within 1 SD (+0.00) |
 | Cusp tips, distobuccal to mesiolingual | 6.88 | 7.05 | SD 0.44 | Lee2016 | within 1 SD (-0.17) |
 | Central fossa below the highest cusp | 2.69 | 2.27 | SD 0.66 | IOS2024 — deepest groove below the highest cusp tip | within 1 SD (+0.42) |
-| Lingual cusp above the buccal cusp | 0.73 | 1.00 | – | Wheeler — about 1 mm, text | differs (-0.27) |
+| Lingual cusp above the buccal cusp | 0.73 | 1.00 | – | Wheeler — about 1 mm, text | beyond 0.15 mm and 5% (-0.27) |
 | Enamel volume (mm³) | 266.39 | 279.40 | SD 37.7 | Kono2004 — micro-CT, unworn | within 1 SD (-13.01) |
 | Enamel–dentin junction area (mm²) | 189.94 | 211.90 | SD 23.7 | Kono2004 | within 1 SD (-21.96) |
 | Average enamel thickness (volume ÷ junction area) | 1.40 | 1.32 | SD 0.122 | Kono2004 — enamel volume over junction area | within 1 SD (+0.08) |
@@ -55,7 +55,7 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Pulp chamber height | 1.73 | 1.57 | SD 0.68 | Deutsch2004 | within 1 SD (+0.16) |
 | Pulp chamber height | 1.73 | 1.92 | SD 0.59 | BaHattab2025 — CBCT, mid-chamber | within 1 SD (-0.19) |
 | Pulp floor to furcation | 2.88 | 2.96 | SD 0.78 | Deutsch2004 | within 1 SD (-0.08) |
-| Pulp floor to furcation | 2.88 | 2.66 | – | Meyer2026 — micro-CT | differs (+0.21) |
+| Pulp floor to furcation | 2.88 | 2.66 | – | Meyer2026 — micro-CT | beyond 0.15 mm and 5% (+0.21) |
 | Pulp roof to furcation | 4.60 | 4.55 | SD 0.91 | Deutsch2004 | within 1 SD (+0.05) |
 | Buccal cusp to furcation | 10.82 | 10.90 | SD 1.21 | Deutsch2004 | within 1 SD (-0.08) |
 | Chamber mesiodistal width at the roof | 4.85 | 4.92 | SD 0.70 | BaHattab2025 — CBCT | within 1 SD (-0.07) |
@@ -63,31 +63,31 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Chamber floor to the mesial pulp horn | 3.96 | 3.81 | SD 0.79 | BaHattab2025 — CBCT | within 1 SD (+0.15) |
 | Chamber floor to the distal pulp horn | 3.17 | 2.91 | SD 0.69 | BaHattab2025 — CBCT | within 1 SD (+0.26) |
 | Pulp chamber volume (mm³) | 26.89 | 7.77 | SD 2.76 | BaHattab2025 — CBCT, ages 18-40 | outside 2 SD (+19.12) |
-| Mesiobuccal to mesiolingual orifice | 2.90 | 2.35 | – | OrificeReview2023 — at the pulp floor (Gu) | differs (+0.55) |
+| Mesiobuccal to mesiolingual orifice | 2.90 | 2.35 | – | OrificeReview2023 — at the pulp floor (Gu) | beyond 0.15 mm and 5% (+0.55) |
 | Mesiobuccal to mesiolingual orifice | 2.90 | 2.60 | SD 0.41 | OrificeReview2023 — 1.5 mm above the furcation (Moe) | within 1 SD (+0.30) |
 | Mesiobuccal to mesiolingual orifice | 2.90 | 3.62 | SD 0.51 | WangD2025 — CBCT | within 2 SD (-0.72) |
 | Mesiobuccal to mesiolingual orifice | 2.90 | 3.76 | SD 0.89 | OrificeReview2023 — at the cervical line (De-Deus) | within 1 SD (-0.86) |
 | Mesiobuccal canal length | 12.97 | 13.15 | SD 1.21 | Gambarini2018 — orifice to foramen | within 1 SD (-0.18) |
-| Mesiobuccal canal buccolingual, 1 mm from the apex | 0.38 | 0.40 | – | Wu2000 — median | matches (-0.02) |
-| Mesiobuccal canal buccolingual, 2 mm from the apex | 0.51 | 0.42 | – | Wu2000 | matches (+0.09) |
-| Mesiobuccal canal buccolingual, 5 mm from the apex | 0.56 | 0.64 | – | Wu2000 | matches (-0.08) |
-| Mesiobuccal canal mesiodistal, 1 mm from the apex | 0.20 | 0.21 | – | Wu2000 | matches (-0.01) |
-| Mesiobuccal canal mesiodistal, 2 mm from the apex | 0.31 | 0.26 | – | Wu2000 | matches (+0.05) |
-| Mesiobuccal canal mesiodistal, 5 mm from the apex | 0.28 | 0.32 | – | Wu2000 | matches (-0.04) |
-| Mesiolingual canal buccolingual, 1 mm from the apex | 0.39 | 0.38 | – | Wu2000 | matches (+0.01) |
-| Mesiolingual canal buccolingual, 2 mm from the apex | 0.46 | 0.44 | – | Wu2000 | matches (+0.02) |
-| Mesiolingual canal buccolingual, 5 mm from the apex | 0.69 | 0.61 | – | Wu2000 | matches (+0.08) |
-| Mesiolingual canal mesiodistal, 1 mm from the apex | 0.21 | 0.28 | – | Wu2000 | matches (-0.07) |
-| Mesiolingual canal mesiodistal, 2 mm from the apex | 0.25 | 0.24 | – | Wu2000 | matches (+0.01) |
-| Mesiolingual canal mesiodistal, 5 mm from the apex | 0.39 | 0.35 | – | Wu2000 | matches (+0.04) |
-| Distal canal buccolingual, 1 mm from the apex | 0.41 | 0.46 | – | Wu2000 | matches (-0.05) |
-| Distal canal buccolingual, 2 mm from the apex | 0.53 | 0.50 | – | Wu2000 | matches (+0.03) |
-| Distal canal buccolingual, 5 mm from the apex | 1.06 | 1.07 | – | Wu2000 | matches (-0.01) |
-| Distal canal mesiodistal, 1 mm from the apex | 0.29 | 0.35 | – | Wu2000 | matches (-0.06) |
-| Distal canal mesiodistal, 2 mm from the apex | 0.38 | 0.34 | – | Wu2000 | matches (+0.04) |
-| Distal canal mesiodistal, 5 mm from the apex | 0.59 | 0.59 | – | Wu2000 | matches (+0.00) |
-| Root trunk, buccal | 2.69 | 3.00 | – | Wheeler — about 3 mm | differs (-0.31) |
-| Root trunk, lingual | 3.67 | 4.00 | – | Wheeler — about 4 mm | differs (-0.33) |
+| Mesiobuccal canal buccolingual, 1 mm from the apex | 0.38 | 0.40 | – | Wu2000 — median | within 0.15 mm or 5% (-0.02) |
+| Mesiobuccal canal buccolingual, 2 mm from the apex | 0.51 | 0.42 | – | Wu2000 | within 0.15 mm or 5% (+0.09) |
+| Mesiobuccal canal buccolingual, 5 mm from the apex | 0.56 | 0.64 | – | Wu2000 | within 0.15 mm or 5% (-0.08) |
+| Mesiobuccal canal mesiodistal, 1 mm from the apex | 0.20 | 0.21 | – | Wu2000 | within 0.15 mm or 5% (-0.01) |
+| Mesiobuccal canal mesiodistal, 2 mm from the apex | 0.31 | 0.26 | – | Wu2000 | within 0.15 mm or 5% (+0.05) |
+| Mesiobuccal canal mesiodistal, 5 mm from the apex | 0.28 | 0.32 | – | Wu2000 | within 0.15 mm or 5% (-0.04) |
+| Mesiolingual canal buccolingual, 1 mm from the apex | 0.39 | 0.38 | – | Wu2000 | within 0.15 mm or 5% (+0.01) |
+| Mesiolingual canal buccolingual, 2 mm from the apex | 0.46 | 0.44 | – | Wu2000 | within 0.15 mm or 5% (+0.02) |
+| Mesiolingual canal buccolingual, 5 mm from the apex | 0.69 | 0.61 | – | Wu2000 | within 0.15 mm or 5% (+0.08) |
+| Mesiolingual canal mesiodistal, 1 mm from the apex | 0.21 | 0.28 | – | Wu2000 | within 0.15 mm or 5% (-0.07) |
+| Mesiolingual canal mesiodistal, 2 mm from the apex | 0.25 | 0.24 | – | Wu2000 | within 0.15 mm or 5% (+0.01) |
+| Mesiolingual canal mesiodistal, 5 mm from the apex | 0.39 | 0.35 | – | Wu2000 | within 0.15 mm or 5% (+0.04) |
+| Distal canal buccolingual, 1 mm from the apex | 0.41 | 0.46 | – | Wu2000 | within 0.15 mm or 5% (-0.05) |
+| Distal canal buccolingual, 2 mm from the apex | 0.53 | 0.50 | – | Wu2000 | within 0.15 mm or 5% (+0.03) |
+| Distal canal buccolingual, 5 mm from the apex | 1.06 | 1.07 | – | Wu2000 | within 0.15 mm or 5% (-0.01) |
+| Distal canal mesiodistal, 1 mm from the apex | 0.29 | 0.35 | – | Wu2000 | within 0.15 mm or 5% (-0.06) |
+| Distal canal mesiodistal, 2 mm from the apex | 0.38 | 0.34 | – | Wu2000 | within 0.15 mm or 5% (+0.04) |
+| Distal canal mesiodistal, 5 mm from the apex | 0.59 | 0.59 | – | Wu2000 | within 0.15 mm or 5% (+0.00) |
+| Root trunk, buccal | 2.69 | 3.00 | – | Wheeler — about 3 mm | beyond 0.15 mm and 5% (-0.31) |
+| Root trunk, lingual | 3.67 | 4.00 | – | Wheeler — about 4 mm | beyond 0.15 mm and 5% (-0.33) |
 | Furcation below the buccal cervical line | 3.15 | 2.99 | SD 0.53 | Qiu2024 — root trunk length, micro-CT | within 1 SD (+0.15) |
 | Mesial root mesiodistal, 2 mm below the furcation | 2.60 | 2.81 | SD 0.31 | WangD2025 — at furcation level | within 1 SD (-0.21) |
 | Mesial root buccolingual, 2 mm below the furcation | 7.83 | 8.03 | SD 0.41 | WangD2025 — at furcation level | within 1 SD (-0.20) |
@@ -106,19 +106,19 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Dentin on the outer side, mesiobuccal canal, 2 mm below the furcation | 1.18 | 1.22 | SD 0.14-0.26 | Tang2025 — mesial wall | within 1 SD (-0.04) |
 | Dentin on the outer side, mesiobuccal canal, 4 mm below the furcation | 0.94 | 1.04 | SD 0.14-0.26 | Tang2025 — mesial wall | within 1 SD (-0.10) |
 | Thinnest furcal dentin beside the mesiobuccal canal | 0.84 | 0.89 | SD 0.26 | Bolbolian2023 — thinnest furcal wall, 0-5 mm below the furcation | within 1 SD (-0.05) |
-| Root surface area (mm²) | 436.10 | 431.00 | – | Jepsen1963 — not read | matches (+5.10) |
+| Root surface area (mm²) | 436.10 | 431.00 | – | Jepsen1963 — not read | within 0.15 mm or 5% (+5.10) |
 | Root surface area (mm²) | 436.10 | 431.00 | SD 59.3 | Jepsen1963_mand — Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 13.8% | within 1 SD (+5.10) |
-| Root surface area (mm²) | 436.10 | 450.30 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. | matches (-14.20) |
-| Root surface area (mm²) | 436.10 | 390.90 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | differs (+45.20) |
+| Root surface area (mm²) | 436.10 | 450.30 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. | within 0.15 mm or 5% (-14.20) |
+| Root surface area (mm²) | 436.10 | 390.90 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | beyond 0.15 mm and 5% (+45.20) |
 | Root surface area (mm²) | 436.10 | 330.60 | SD 65.22 | Martin2008 — CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 231.19-493.82. | within 2 SD (+105.50) |
 | Proximal enamel at the mesial contact | 1.29 | 1.37 | SD 0.12 | Sarig2015_mand — Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y. | within 1 SD (-0.08) |
 | Proximal enamel at the distal contact | 1.42 | 1.40 | SD 0.2 | Sarig2015_mand — Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y. | within 1 SD (+0.02) |
 | Proximal enamel at the mesial contact | 1.29 | 1.28 | SD 0.23 | Stroud1998_mand — Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2). | within 1 SD (+0.01) |
 | Proximal enamel at the distal contact | 1.42 | 1.40 | SD 0.25 | Stroud1998_mand — Values as tabulated in Arias Rivera 2022 Table 2. Stroud 1998: calibrated bitewings, 59 M + 39 F Caucasian adults 20-39 y (review labels it 1997 in Table 2). | within 1 SD (+0.02) |
-| Proximal enamel at the mesial contact | 1.29 | 1.38 | – | Daubert2016 — Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Males. [published: s.e. 0.023] | matches (-0.09) |
-| Proximal enamel at the distal contact | 1.42 | 1.43 | – | Daubert2016 — Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Males. [published: s.e. 0.026] | matches (-0.01) |
-| Proximal enamel at the mesial contact | 1.29 | 1.41 | – | Daubert2016 — Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Females. [published: s.e. 0.016] | matches (-0.12) |
-| Proximal enamel at the distal contact | 1.42 | 1.49 | – | Daubert2016 — Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Females (distal significantly thicker than males). [published: s.e. 0.017] | matches (-0.06) |
+| Proximal enamel at the mesial contact | 1.29 | 1.38 | – | Daubert2016 — Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Males. [published: s.e. 0.023] | within 0.15 mm or 5% (-0.09) |
+| Proximal enamel at the distal contact | 1.42 | 1.43 | – | Daubert2016 — Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Males. [published: s.e. 0.026] | within 0.15 mm or 5% (-0.01) |
+| Proximal enamel at the mesial contact | 1.29 | 1.41 | – | Daubert2016 — Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Females. [published: s.e. 0.016] | within 0.15 mm or 5% (-0.12) |
+| Proximal enamel at the distal contact | 1.42 | 1.49 | – | Daubert2016 — Bitewings, African-American adults 18-75 (133 subjects, 244 mandibular molars, mostly first molars; second/third substituted when M1 absent); mean (s.e., not SD). Females (distal significantly thicker than males). [published: s.e. 0.017] | within 0.15 mm or 5% (-0.06) |
 | Crown length | 7.54 | 7.70 | 6.1-9.6 | Woelfel_Mandibular_Molars — average and range, n=281 teeth; carries footnote a (text not readable) | inside the range (-0.16) |
 | Mesial root length | 14.00 | 14.00 | 10.6-20.0 | Woelfel_Mandibular_Molars — n=281; carries footnote a | inside the range (+0.00) |
 | Distal root length | 13.04 | 13.00 | 8.1-17.7 | Woelfel_Mandibular_Molars — n=281 | inside the range (+0.04) |

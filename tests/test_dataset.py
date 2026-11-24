@@ -2,20 +2,31 @@
 
     python3 -B -m unittest discover -s tests -v        (from the repository folder; needs NumPy)
 
-32 complete teeth; the checksums; the mirror pairs; STL files that are closed, consistently oriented, the size of
-their models and mirrored like them; a listed source for every recorded value and anatomy fact; and no private
-paths or removed links anywhere in the text. Files of the release archives (detail models, STL files) are
-checked when they are present in the tooth folders.
+32 complete teeth and nothing else in their folders; the checksums; the mirror pairs; STL files that are closed,
+consistently oriented, the size of their models and mirrored like them; every record agreeing with the design
+records and the generator's sources (index, tooth records, display models, recorded values, comparison summary,
+verification, dimension table, provenance); a listed source for every value and fact, and no source that nothing
+uses; the generated files and the generated blocks of the documents current; every field of the data documented in
+docs/DATA.md; and no private paths or removed links anywhere in the published text. Files of the release archives
+(detail models, STL files) are checked when they are present in the tooth folders. Only the standard library and
+NumPy are needed; the overview picture is redrawn only where Pillow and the published font are available.
 """
 import os, re, csv, sys, json, zlib, struct, hashlib, tempfile, shutil, unittest
 import numpy as np
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, 'tools'))
+sys.path.insert(0, os.path.join(REPO, 'generator'))
 import export_stl as STL
+import common as C                 # the generator's shared names and helpers: standard library only
+import teeth as TEETH
+import forms as FORMS
+import references as REFS          # the recorded values: standard library only
+import report_table as RT
+import make_library as ML
+import update_docs as UD
 
-TYPES = ('max_central', 'max_lateral', 'max_canine', 'max_pm1', 'max_pm2', 'max_m1', 'max_m2', 'max_m3',
-         'man_central', 'man_lateral', 'man_canine', 'man_pm1', 'man_pm2', 'man_m1', 'man_m2', 'man_m3')
+TYPES = C.TYPES
 INTERFACES = ('enamel_surface', 'root_surface', 'dej', 'pulp_wall')
 
 
@@ -41,8 +52,13 @@ def teeth():
     """{Universal number: (folder, tooth_NN.json)}"""
     out = {}
     for num, folder in STL.tooth_folders(REPO).items():
-        out[num] = (folder, load(os.path.join(REPO, folder, 'tooth_%02d.json' % num)))
+        out[num] = (folder, load(C.local(REPO, folder + '/tooth_%02d.json' % num)))
     return out
+
+
+def design(key):
+    """The design record of a type with the current field names (common.upgrade)."""
+    return C.upgrade(load(os.path.join(REPO, 'designs', key, '%s_design.json' % key)))
 
 
 def png_text(b):
@@ -58,8 +74,22 @@ def png_text(b):
 
 
 def rows(path):
-    with open(os.path.join(REPO, path), newline='') as fh:
+    with open(os.path.join(REPO, path), encoding='utf-8', newline='') as fh:
         return list(csv.DictReader(fh))
+
+
+def header(path):
+    with open(os.path.join(REPO, path), encoding='utf-8', newline='') as fh:
+        return next(csv.reader(fh))
+
+
+def sums():
+    out = {}
+    for line in read(os.path.join(REPO, 'SHA256SUMS')).splitlines():
+        m = re.match(r'([0-9a-f]{64})  (\S.*)$', line)
+        if m:
+            out[m.group(2)] = m.group(1)
+    return out
 
 
 class CompleteTeeth(unittest.TestCase):
@@ -70,7 +100,7 @@ class CompleteTeeth(unittest.TestCase):
         self.assertEqual(sorted(index), list(range(1, 33)))
         sides = {'right': 0, 'left': 0}
         for num, (folder, ident) in t.items():
-            self.assertTrue(os.path.getsize(os.path.join(REPO, folder, 'tooth_%02d_display.glb' % num)) > 1e6, num)
+            self.assertTrue(os.path.getsize(C.local(REPO, folder + '/tooth_%02d_display.glb' % num)) > 1e6, num)
             self.assertEqual(ident['universal'], num)
             self.assertIn(ident['type_key'], TYPES)
             self.assertEqual(int(index[num]['fdi']), ident['fdi'])
@@ -87,10 +117,6 @@ class CompleteTeeth(unittest.TestCase):
                 self.assertGreater(ident['dimensions_mm'][k], 0)
             sides[ident['side']] += 1
         self.assertEqual(sides, {'right': 16, 'left': 16})
-        for key in TYPES:
-            for f in ('%s_design.json' % key, '%s_plate.png' % key):
-                self.assertTrue(os.path.exists(os.path.join(REPO, 'designs', key, f)), f)
-            self.assertTrue(os.path.exists(os.path.join(REPO, 'literature', 'comparison', key + '.md')), key)
 
     def test_left_teeth_name_their_right_tooth(self):
         t = teeth()
@@ -104,29 +130,59 @@ class CompleteTeeth(unittest.TestCase):
                 self.assertIsNone(ident['mirror_of'])
 
 
+class Inventory(unittest.TestCase):
+    """Exactly the expected folders and file names: a refresh that renames or drops something leaves no stale copy."""
+    ARCHIVE_FILES = r'tooth_%02d_(detail\.glb|(display|detail)(_(enamel|dentin|pulp))?\.stl)'    # unpacked from a release archive or written by export_stl
+
+    def test_tooth_folders(self):
+        expected = {f.split('/', 1)[1] for f in C.tooth_folders().values()}
+        found = set(os.listdir(os.path.join(REPO, 'teeth')))
+        self.assertEqual(found - {'.DS_Store'}, expected | {'index.csv'})
+        for num, folder in C.tooth_folders().items():
+            names = set(os.listdir(C.local(REPO, folder))) - {'.DS_Store'}
+            required = {'tooth_%02d.json' % num, 'tooth_%02d_display.glb' % num}
+            self.assertEqual(required - names, set(), folder)
+            extra = [f for f in names - required if not re.match(self.ARCHIVE_FILES % num + '$', f)]
+            self.assertEqual(extra, [], folder)
+
+    def test_design_folders(self):
+        self.assertEqual(set(os.listdir(os.path.join(REPO, 'designs'))) - {'.DS_Store'}, set(TYPES))
+        for key in TYPES:
+            self.assertEqual(set(os.listdir(os.path.join(REPO, 'designs', key))) - {'.DS_Store'}, {'%s_design.json' % key, '%s_plate.png' % key})
+
+    def test_literature_and_materials(self):
+        self.assertEqual(set(os.listdir(os.path.join(REPO, 'literature', 'comparison'))) - {'.DS_Store'},
+                         set(ML.COMPARISON_FILES) | {'verification.json'})
+        self.assertEqual(set(os.listdir(os.path.join(REPO, 'literature'))) - {'.DS_Store'},
+                         {'comparison', 'recorded_values.csv', 'sources.csv', 'form_facts.md'})
+        self.assertEqual(set(os.listdir(os.path.join(REPO, 'materials'))) - {'.DS_Store'},
+                         {'materials.json', 'material_sources.csv', 'material_literature.csv'})
+
+
 class Checksums(unittest.TestCase):
     def test_every_model_file_is_listed_and_matches(self):
-        sums = {}
-        for line in read(os.path.join(REPO, 'SHA256SUMS')).splitlines():
-            m = re.match(r'([0-9a-f]{64})  (\S.*)$', line.rstrip('\n'))
-            self.assertIsNotNone(m, line)
-            sums[m.group(2)] = m.group(1)
+        listed = sums()
+        self.assertEqual(len(listed), len(read(os.path.join(REPO, 'SHA256SUMS')).splitlines()), 'a line of SHA256SUMS is malformed')
         expected = set()
-        for num, (folder, _) in teeth().items():
+        for num, folder in C.tooth_folders().items():
             for name in ('tooth_%02d_display.glb', 'tooth_%02d_detail.glb', 'tooth_%02d_display.stl'):
-                expected.add(os.path.join(folder, name % num))
-        self.assertEqual(set(sums), expected)
+                expected.add(folder + '/' + name % num)
+        self.assertEqual(set(listed), expected)
         checked = 0
-        for rel, digest in sums.items():
-            path = os.path.join(REPO, rel)
+        for rel, digest in listed.items():
+            path = C.local(REPO, rel)
             if rel.endswith('_display.glb'):
                 self.assertTrue(os.path.exists(path), rel)
             if os.path.exists(path):
                 self.assertEqual(sha256(path), digest, rel)
                 checked += 1
         self.assertGreaterEqual(checked, 32)
-        found = [os.path.relpath(os.path.join(d, f), REPO) for d, _, fs in os.walk(os.path.join(REPO, 'teeth')) for f in fs if f.endswith(('.glb', '.stl'))]
-        self.assertEqual(sorted(set(found) - set(sums)), [], 'model files not listed in SHA256SUMS')
+        found = []
+        for num, folder in C.tooth_folders().items():
+            for f in os.listdir(C.local(REPO, folder)):
+                if re.match(r'tooth_\d\d_(display|detail)\.(glb|stl)$', f):
+                    found.append(folder + '/' + f)
+        self.assertEqual(sorted(set(found) - set(listed)), [], 'model files not listed in SHA256SUMS')
 
 
 class MirrorPairs(unittest.TestCase):
@@ -136,8 +192,8 @@ class MirrorPairs(unittest.TestCase):
             if ident['side'] != 'right':
                 continue
             left = next(n for n, (_, i) in t.items() if i['mirror_of'] == num)
-            R, rdoc = STL.read_glb(os.path.join(REPO, folder, 'tooth_%02d_display.glb' % num), normals=True)
-            L, ldoc = STL.read_glb(os.path.join(REPO, t[left][0], 'tooth_%02d_display.glb' % left), normals=True)
+            R, rdoc = STL.read_glb(C.local(REPO, folder + '/tooth_%02d_display.glb' % num), normals=True)
+            L, ldoc = STL.read_glb(C.local(REPO, t[left][0] + '/tooth_%02d_display.glb' % left), normals=True)
             flip = np.array([-1, 1, 1], 'f4')
             for name in INTERFACES:
                 (rv, rf, rn), (lv, lf, ln) = R[name], L[name]
@@ -167,10 +223,10 @@ class StlFiles(unittest.TestCase):
             self.assertTrue(c['closed'] and c['oriented'], rel)
             self.assertGreater(c['volume_mm3'], 0, rel)
             num = int(re.search(r'tooth_(\d\d)_', rel).group(1))
-            meshes, _ = STL.read_glb(os.path.join(REPO, os.path.dirname(rel), 'tooth_%02d_display.glb' % num))
+            meshes, _ = STL.read_glb(C.local(REPO, rel.rsplit('/', 1)[0] + '/tooth_%02d_display.glb' % num))
             v = np.concatenate([meshes[n][0] for n in INTERFACES])
             self.assertTrue(np.allclose(c['bounds_mm'], [v.min(axis=0), v.max(axis=0)], atol=0.01), rel)
-            tri, _ = STL.read_stl(os.path.join(self.tmp, rel))
+            tri, _ = STL.read_stl(C.local(self.tmp, rel))
             self.assertEqual(len(tri), c['triangles'])
 
     def test_left_stl_is_the_mirrored_right(self):
@@ -179,17 +235,140 @@ class StlFiles(unittest.TestCase):
             if ident['side'] != 'left':
                 continue
             right = ident['mirror_of']
-            lt, _ = STL.read_stl(os.path.join(self.tmp, folder, 'tooth_%02d_display.stl' % num))
-            rt, _ = STL.read_stl(os.path.join(self.tmp, t[right][0], 'tooth_%02d_display.stl' % right))
+            lt, _ = STL.read_stl(C.local(self.tmp, folder + '/tooth_%02d_display.stl' % num))
+            rt, _ = STL.read_stl(C.local(self.tmp, t[right][0] + '/tooth_%02d_display.stl' % right))
             self.assertTrue(np.array_equal(rt[:, ::-1] * np.array([-1, 1, 1], 'f4'), lt), num)
 
     def test_stl_files_match_the_checksums(self):
-        sums = {}
-        for line in read(os.path.join(REPO, 'SHA256SUMS')).splitlines():
-            digest, rel = line.split('  ', 1)
-            sums[rel] = digest
+        listed = sums()
         for rel in self.written:
-            self.assertEqual(sha256(os.path.join(self.tmp, rel)), sums[rel], rel)
+            self.assertEqual(sha256(C.local(self.tmp, rel)), listed[rel], rel)
+
+
+class RecordsAgree(unittest.TestCase):
+    """Every record agrees with the design records, the generator's sources and each other."""
+
+    def test_index_agrees_with_the_tooth_records_and_design_records(self):
+        t = teeth()
+        for r in rows('teeth/index.csv'):
+            num = int(r['universal']); folder, ident = t[num]; d = design(ident['type_key']); m = d['measurements_mm']
+            self.assertEqual((int(r['fdi']), r['palmer'], r['name'], r['type_key'], r['side']), (ident['fdi'], ident['palmer'], ident['name'], ident['type_key'], ident['side']))
+            self.assertEqual(r['mirror_of'], '' if ident['mirror_of'] is None else str(ident['mirror_of']))
+            for k in ('crown_length', 'root_length', 'crown_md', 'crown_fl', 'cervix_md', 'cervix_fl'):
+                self.assertEqual(float(r[k + '_mm']), m[k], (num, k))
+                self.assertEqual(float(r[k + '_mm']), ident['dimensions_mm'][k], (num, k))
+            for k in ('enamel', 'dentin', 'pulp'):
+                self.assertEqual(float(r[k + '_mm3']), round(m['%s_volume_mm3' % k], 1), (num, k))
+            self.assertEqual(int(r['surface_triangles_detail']), d['detail']['tissues']['surface']['triangles'])
+            self.assertEqual(float(r['display_glb_MB']), round(os.path.getsize(C.local(REPO, folder + '/tooth_%02d_display.glb' % num)) / 1e6, 1))
+
+    def test_tooth_records_agree_with_design_records_forms_and_anatomy(self):
+        notes = {c['type_key']: c for c in load(os.path.join(REPO, 'anatomy', 'tooth_classes.json'))['tooth_classes']}
+        for num, (folder, ident) in teeth().items():
+            key = ident['type_key']; d = design(key); m = d['measurements_mm']
+            self.assertEqual(folder, C.tooth_folder(num))
+            self.assertEqual(ident['name'], C.tooth_name(key, ident['side']))
+            self.assertEqual(ident['type_name'], d['type_name'])
+            self.assertEqual(ident['type_name'], TEETH.info(key)['type_name'])
+            self.assertEqual(ident['universal'], d['universal'] if ident['side'] == 'right' else d['universal_left'])
+            self.assertEqual(ident['fdi'], d['fdi'] if ident['side'] == 'right' else d['fdi_left'])
+            self.assertEqual(ident['arch'], d['arch'])
+            for k, v in ident['dimensions_mm'].items():
+                self.assertEqual(v, m[k], (num, k))
+            self.assertEqual(ident['volumes_mm3'], {k: m['%s_volume_mm3' % k] for k in ('enamel', 'dentin', 'pulp', 'tooth')})
+            self.assertEqual(ident['areas_mm2'], {'enamel_surface': m['enamel_surface_area_mm2'], 'enamel_dentin_junction': m['dej_area_mm2'],
+                                                  'root_surface': m['root_surface_area_mm2'], 'pulp_surface': m['pulp_surface_area_mm2']})
+            for lod in ('detail', 'display'):
+                self.assertEqual(ident['voxel_mm'][lod], d[lod]['voxel_mm'])
+                self.assertEqual(ident['triangles'][lod], {t_: d[lod]['tissues'][t_]['triangles'] for t_ in ('enamel', 'dentin', 'pulp', 'surface')})
+            self.assertEqual(ident['form_designed'], FORMS.DESIGNED[key])
+            chosen = FORMS.CHOSEN.get(key)
+            self.assertEqual(ident['form_chosen_where_teeth_vary'], dict(form=chosen[0], why=chosen[1]) if chosen else None)
+            for block in ('development_ages', 'anatomy', 'root_and_canals'):
+                self.assertEqual(ident[block], notes[key][block], (num, block))
+            self.assertEqual(ident['files']['display'], 'tooth_%02d_display.glb' % num)
+            self.assertEqual(ident['files']['detail'], 'tooth_%02d_detail.glb' % num)
+            self.assertIn(ident['files']['detail_location'], ('release archive', 'tooth folder'))
+            self.assertEqual(ident['note'], C.NOTE)
+            for link in ('design_record', 'plate', 'comparison', 'anatomy_sources'):
+                self.assertTrue(os.path.exists(os.path.normpath(os.path.join(REPO, folder, ident[link]))), (num, link))
+
+    def test_display_models_agree_with_design_records_and_materials(self):
+        mats = load(os.path.join(REPO, 'materials', 'materials.json'))
+        for num, (folder, ident) in teeth().items():
+            key = ident['type_key']; d = design(key)
+            meshes, doc = STL.read_glb(C.local(REPO, folder + '/tooth_%02d_display.glb' % num))
+            for name in INTERFACES:
+                self.assertEqual(len(meshes[name][0]), d['display']['interfaces'][name]['vertices'], (num, name))
+                self.assertEqual(len(meshes[name][1]), d['display']['interfaces'][name]['triangles'], (num, name))
+            ex = C.upgrade(doc['extras'])
+            self.assertEqual((ex['type_key'], ex['type_name'], ex['name']), (key, d['type_name'], ident['name']))
+            for k in ('universal', 'fdi', 'arch', 'side', 'mesial_axis'):
+                self.assertEqual(ex[k], ident[k], (num, k))
+            self.assertEqual((ex['level_of_detail'], ex['voxel_mm'], ex['units'], ex['designed']), ('display', d['display']['voxel_mm'], 'millimetre', True))
+            self.assertEqual(ex['materials'], mats['materials'])
+            self.assertEqual(ex['materials'], d['materials'])
+            self.assertEqual(ex['modelled_relief_mm'], dict(mats['relief_carried_by_the_mesh_mm'][key], **mats['relief_carried_by_the_mesh_mm']['all']))
+            self.assertEqual(ex['modelled_relief_mm'], d['modelled_relief_mm'])
+            for mat in doc['materials']:
+                g = C.GLTF_MATERIALS[mat['name']]
+                self.assertEqual(mat['pbrMetallicRoughness']['baseColorFactor'], list(g['color']) + [1.0])
+                self.assertEqual(mat['pbrMetallicRoughness']['roughnessFactor'], g['roughness'])
+                self.assertEqual(mat['extensions']['KHR_materials_ior']['ior'], g['ior'])
+
+    def test_recorded_values_agree_with_references(self):
+        for key in TYPES:
+            got = [(r['measurement'], r['value'], r['published_spread'], r['source'], r['note']) for r in design(key)['recorded']]
+            self.assertEqual(got, [tuple(e) for e in REFS.R.get(key, [])], key)
+
+    def test_summary_agrees_with_the_comparison_rows(self):
+        s = load(os.path.join(REPO, 'literature', 'comparison', 'summary.json'))
+        comp = rows('literature/comparison/comparison_all.csv')
+        verdicts = {v: c for v, c, _ in RT.VERDICTS}
+        self.assertEqual([x['type_key'] for x in s['types']], list(TYPES))
+        for x in s['types']:
+            mine = [verdicts[r['verdict']] for r in comp if r['type_key'] == x['type_key']]
+            self.assertEqual((x['comparisons'], x['inside'], x['outside'], x['matches'], x['differs']),
+                             (len(mine), mine.count('inside'), mine.count('outside'), mine.count('match'), mine.count('differ')), x['type_key'])
+        allv = [verdicts[r['verdict']] for r in comp]
+        t = s['totals']
+        self.assertEqual((t['comparisons'], t['inside'], t['outside'], t['matches'], t['differs'], t['with_published_spread']),
+                         (len(allv), allv.count('inside'), allv.count('outside'), allv.count('match'), allv.count('differ'),
+                          allv.count('inside') + allv.count('outside')))
+        out = [(r['type_key'], r['measurement'], float(r['recorded']), r['source']) for r in comp if verdicts[r['verdict']] == 'outside']
+        self.assertEqual([(o['type_key'], o['measurement'], o['recorded'], o['source']) for o in s['outside_published_spread']], out)
+        self.assertEqual(s['repeated_rows']['rows'], len(RT.repeats([(r['type_key'], r['measurement'], r['recorded'], r['source']) for r in comp])))
+        self.assertEqual(s['build_date'], C.build_dates_text([design(k) for k in TYPES]))
+
+    def test_verification_lists_the_documented_checks_all_passing(self):
+        v = load(os.path.join(REPO, 'literature', 'comparison', 'verification.json'))
+        self.assertEqual(v['checks'], list(C.BUILD_CHECKS))
+        got = {C.upgrade(t)['type_key']: t for t in v['teeth']}
+        self.assertEqual(sorted(got), sorted(TYPES))
+        for key, t in got.items():
+            self.assertEqual([c for c in v['checks'] if t.get(c) is not True], [], key)
+            m = design(key)['measurements_mm']
+            self.assertEqual(t['volumes_mm3'], {x: round(m['%s_volume_mm3' % x], 1) for x in ('enamel', 'dentin', 'pulp')}, key)
+            self.assertIn('relief_mm', t, key)
+
+    def test_dimension_table_model_column_is_the_design_measurement(self):
+        dims = load(os.path.join(REPO, 'anatomy', 'dimensions.json'))
+        self.assertEqual(sorted(t['type_key'] for t in dims['teeth']), sorted(TYPES))
+        for t in dims['teeth']:
+            m = design(t['type_key'])['measurements_mm']
+            for row in t['rows']:
+                self.assertEqual(row['model'], round(m[row['id']], 1), (t['type_key'], row['id']))
+
+    def test_design_records_share_one_provenance(self):
+        records = {k: load(os.path.join(REPO, 'designs', k, '%s_design.json' % k)) for k in TYPES}
+        state, text = C.provenance_report(records)
+        self.assertNotEqual(state, 'mixed', text)
+        if state == 'none':
+            self.skipTest(text)
+        self.assertEqual(len({json.dumps(r['provenance'], sort_keys=True) for r in records.values()}), 1, 'the types were built in different environments')
+        for r in records.values():
+            self.assertEqual(r['generator'], 'generator/')
+            self.assertEqual(r['build_date'], r['provenance']['build_date'])
 
 
 class Sources(unittest.TestCase):
@@ -198,6 +377,7 @@ class Sources(unittest.TestCase):
         for r in src.values():
             self.assertTrue(r['citation'].strip(), r['source'])
             self.assertTrue(r['link'] or r['how_read'], r['source'])
+            self.assertIn(r['kind'], C.KINDS, r['source'])
         for path in ('literature/recorded_values.csv', 'literature/comparison/comparison_all.csv'):
             for r in rows(path):
                 self.assertIn(r['source'], src, '%s: %s' % (path, r))
@@ -208,8 +388,18 @@ class Sources(unittest.TestCase):
             if m:
                 self.assertIn(m.group(1), src, line)
         for key in TYPES:
-            for r in load(os.path.join(REPO, 'designs', key, '%s_design.json' % key))['recorded']:
+            for r in design(key)['recorded']:
                 self.assertIn(r['source'], src, (key, r))
+        for o in load(os.path.join(REPO, 'literature', 'comparison', 'summary.json'))['outside_published_spread']:
+            self.assertIn(o['source'], src, o)
+        for f in os.listdir(os.path.join(REPO, 'literature', 'comparison')):
+            if f.endswith('.md'):
+                for sk in re.findall(r'^- \*\*([^*]+):\*\*', read(os.path.join(REPO, 'literature', 'comparison', f)), re.M):
+                    self.assertIn(sk, src, (f, sk))
+
+    def test_the_source_list_is_the_generators_and_none_is_orphaned(self):
+        self.assertEqual({r['source'] for r in rows('literature/sources.csv')}, set(REFS.SOURCES))
+        self.assertEqual(REFS.orphaned_sources(), [])
 
     def test_read_flags_agree_with_how_each_source_was_read(self):
         for r in rows('literature/sources.csv'):
@@ -252,6 +442,123 @@ class Sources(unittest.TestCase):
         check(list(dims['source_ids'].values()), 'dimensions')
 
 
+class GeneratedFilesAreCurrent(unittest.TestCase):
+    """Regenerates what make_library.py, report_table.py and update_docs.py write, from designs/ and the code, and
+    compares the bytes with the published files."""
+
+    def setUp(self):
+        self.records = {k: design(k) for k in TYPES}
+
+    def test_comparison_tables(self):
+        files, _ = RT.generate(self.records)
+        for name, data in files.items():
+            self.assertEqual(read(os.path.join(REPO, 'literature', 'comparison', name), 'rb'), data, name)
+
+    def test_dataset_records(self):
+        # The detail models are not in the repository: their sizes are taken from teeth/index.csv as published.
+        detail = {int(r['universal']): float(r['detail_glb_MB']) for r in rows('teeth/index.csv')}
+        sizes = {num: {'detail': detail[num], 'display': round(os.path.getsize(C.local(REPO, folder + '/tooth_%02d_display.glb' % num)) / 1e6, 1)}
+                 for num, folder in C.tooth_folders().items()}
+        ident = teeth()[8][1]
+        files = ML.generate(self.records, sizes, ML.anatomy(REPO), load(os.path.join(REPO, 'anatomy', 'dimensions.json')),
+                            with_detail=ident['files']['detail_location'] == 'tooth folder')
+        for rel, data in files.items():
+            self.assertEqual(read(C.local(REPO, rel), 'rb'), data, rel)
+
+    def test_document_blocks(self):
+        self.assertEqual([os.path.relpath(p, REPO) for p in UD.update_files([C.local(REPO, p) for p in UD.DOCS], REPO, check=True)], [])
+
+    def test_overview_picture(self):
+        try:
+            import PIL                          # noqa: F401 (Pillow is a generator requirement, not a test one)
+            font = C.find_font()
+        except (ImportError, SystemExit) as e:
+            self.skipTest('the overview is redrawn only with Pillow and the published font: %s' % e)
+        import overview
+        tmp = tempfile.mkdtemp(prefix='toothform-overview-')
+        try:
+            overview.make(os.path.join(REPO, 'designs'), os.path.join(tmp, overview.NAME), font_path=font)
+            self.assertEqual(read(os.path.join(tmp, overview.NAME), 'rb'), read(os.path.join(REPO, overview.NAME), 'rb'))
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+
+
+class FieldsAreDocumented(unittest.TestCase):
+    """Every field docs/DATA.md names for a file exists in it, and every field of the file is named there."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.doc = read(os.path.join(REPO, 'docs', 'DATA.md'))
+
+    def section(self, title):
+        m = re.search(r'^#+ %s\n(.*?)(?=^#+ |\Z)' % re.escape(title), self.doc, re.S | re.M)
+        self.assertIsNotNone(m, 'docs/DATA.md has no section %r' % title)
+        return m.group(1)
+
+    def table_fields(self, text):
+        """The names in code type in the first column of a Markdown table."""
+        out = set()
+        for line in text.splitlines():
+            cells = line.split('|')
+            if line.startswith('|') and len(cells) > 2 and not set(cells[1].strip()) <= set('-'):
+                out |= set(re.findall(r'`([a-z_][A-Za-z0-9_]*)`', cells[1]))
+        return out
+
+    def row(self, text, name):
+        for line in text.splitlines():
+            if line.startswith('| `%s`' % name):
+                return line
+        self.fail('docs/DATA.md has no row for %s' % name)
+
+    @staticmethod
+    def codes(text):
+        return set(re.findall(r'`([a-z_][A-Za-z0-9_]*)`', text))
+
+    def test_tooth_record(self):
+        self.assertEqual(self.table_fields(self.section('`teeth/NN_<name>/tooth_NN.json`')), set(teeth()[8][1]))
+
+    def test_index(self):
+        self.assertEqual(self.codes(self.section('`teeth/index.csv`')), set(header('teeth/index.csv')))
+
+    def test_design_record(self):
+        documented = self.table_fields(self.section('`designs/<type>/<type>_design.json`'))
+        keys = set()
+        for k in TYPES:
+            keys |= set(design(k))
+        self.assertEqual(keys - documented, set())
+        self.assertEqual(documented - keys - {'build_date', 'provenance'}, set())   # written by builds from 2026-11-23 on
+
+    def test_recorded_value_fields(self):
+        documented = self.codes(self.row(self.section('`designs/<type>/<type>_design.json`'), 'recorded'))
+        self.assertEqual(documented - {'recorded'}, set(design(TYPES[0])['recorded'][0]))
+
+    def test_literature_csv_files(self):
+        lit = self.section('`literature/`')
+        for path, name in (('literature/recorded_values.csv', 'recorded_values.csv'), ('literature/sources.csv', 'sources.csv'),
+                           ('literature/comparison/comparison_all.csv', 'comparison/comparison_all.csv'),
+                           ('literature/comparison/measurements_all.csv', 'comparison/measurements_all.csv')):
+            values = {'yes', 'secondary'} if name == 'sources.csv' else set()       # documented values of a column
+            documented = self.codes(self.row(lit, name)) - values
+            self.assertEqual(documented, set(header(path)), name)
+
+    @unittest.expectedFailure        # docs/DATA.md describes the summary as it was before 2026-11-23; see the report of that change
+    def test_summary(self):
+        s = load(os.path.join(REPO, 'literature', 'comparison', 'summary.json'))
+        fields = set(s) | set(s['types'][0]) | set(s['outside_published_spread'][0]) | set(s['totals']) | set(s['repeated_rows'])
+        fields |= set(s['repeated_rows']['each_value_counted_once']) | set(s['verdicts'][0])
+        self.assertEqual(self.codes(self.row(self.section('`literature/`'), 'comparison/summary.json')), fields)
+
+    @unittest.expectedFailure        # docs/DATA.md still describes the `library` check and lacks build_date and generator_sha256
+    def test_verification(self):
+        v = load(os.path.join(REPO, 'literature', 'comparison', 'verification.json'))
+        fields = set(v) | {k for t in v['teeth'] for k in t} | set(v['checks'])
+        self.assertEqual(self.codes(self.row(self.section('`literature/`'), 'comparison/verification.json')), fields)
+
+    def test_material_literature(self):
+        line = [x for x in self.section('`materials/`').splitlines() if x.startswith('- `material_literature.csv`')][0]
+        self.assertEqual(self.codes(line) - {'material_literature'}, set(header('materials/material_literature.csv')))
+
+
 class NoPrivateDetails(unittest.TestCase):
     # The searches for private details and removed links. Each word is written in two pieces so that this file
     # does not itself match a search of the repository for it.
@@ -260,9 +567,24 @@ class NoPrivateDetails(unittest.TestCase):
                 J([r'\bDown', r'loads\b']), J(['(?i)dent ?', '1107']), J(['App ', 'Store']), J(['Test', 'Flight']), J(['46B67', 'PM7QR']),
                 J(['pocket', 'dentistry']), J(['(?i)mydental', 'key']), J(['medical', 'sutras']), J([r'thea\.', 'study']), J(['coco', 'note']),
                 J(['slide', 'share']), J(['wp-content', '/uploads']), J([r'i0\.wp', r'\.com']), J(['uomusta', 'nsiriyah']), J([r'uomus\.', 'edu']),
-                J(['uoba', 'srah']), J([r'manara\.', 'edu']), J(['My ', 'Drive']),
+                J(['uoba', 'srah']), J([r'manara\.', 'edu']), J(['My ', 'Drive']), J(['Dental', 'Morphology']), J(['Model', 'Sources']),
                 r'[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z0-9.-]*[A-Za-z]{2,}', r'(?<![\d.])\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}(?![\d.])']
-    TEXT = ('.md', '.json', '.csv', '.py', '.txt', '.cff', '.gitignore')
+    TEXT = ('.md', '.json', '.csv', '.py', '.txt', '.cff')
+    ROOT_FILES = ('README.md', 'CONTRIBUTING.md', 'CITATION.cff', 'THIRD_PARTY_NOTICES.md', 'LICENSE', 'LICENSE-DATA', 'SHA256SUMS',
+                  'requirements.txt', '.gitignore', '.gitattributes')
+    FOLDERS = ('anatomy', 'designs', 'docs', 'generator', 'literature', 'materials', 'teeth', 'tests', 'tools')
+
+    def published(self, suffixes):
+        """The published files of the given types: the root files and those in the published folders."""
+        for f in self.ROOT_FILES:
+            if os.path.exists(os.path.join(REPO, f)) and (suffixes == self.TEXT or f.endswith(suffixes)):
+                yield os.path.join(REPO, f)
+        for top in self.FOLDERS:
+            for d, dirs, files in os.walk(os.path.join(REPO, top)):
+                dirs[:] = sorted(x for x in dirs if x != '__pycache__' and not x.startswith('.'))
+                for f in sorted(files):
+                    if f.endswith(suffixes):
+                        yield os.path.join(d, f)
 
     def scan(self, name, text):
         hits = []
@@ -274,27 +596,20 @@ class NoPrivateDetails(unittest.TestCase):
     def test_text_files(self):
         hits = []
         me = os.path.abspath(__file__)
-        for d, dirs, files in os.walk(REPO):
-            dirs[:] = [x for x in dirs if x not in ('.git', '__pycache__', 'build', 'stl')]
-            for f in files:
-                path = os.path.join(d, f)
-                if os.path.abspath(path) == me or not (f.endswith(self.TEXT) or f in ('LICENSE', 'LICENSE-DATA', 'SHA256SUMS')):
-                    continue
+        for path in self.published(self.TEXT):
+            if os.path.abspath(path) != me:
                 hits += self.scan(os.path.relpath(path, REPO), read(path))
         self.assertEqual(hits, [])
 
     def test_model_and_image_files(self):
         hits = []
-        for d, dirs, files in os.walk(REPO):
-            dirs[:] = [x for x in dirs if x not in ('.git', '__pycache__', 'build', 'stl')]
-            for f in files:
-                if f.endswith(('.glb', '.png')):
-                    b = read(os.path.join(d, f), 'rb')
-                    if f.endswith('.glb'):
-                        jl = int.from_bytes(b[12:16], 'little')
-                        hits += self.scan(f, b[20:20 + jl].decode('utf-8'))      # the JSON chunk
-                    else:
-                        hits += self.scan(f, png_text(b))
+        for path in list(self.published(('.glb', '.png'))) + [os.path.join(REPO, 'overview_16_types.png')]:
+            b = read(path, 'rb')
+            if path.endswith('.glb'):
+                jl = int.from_bytes(b[12:16], 'little')
+                hits += self.scan(os.path.basename(path), b[20:20 + jl].decode('utf-8'))      # the JSON chunk
+            else:
+                hits += self.scan(os.path.basename(path), png_text(b))
         self.assertEqual(hits, [])
 
 

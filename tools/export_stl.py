@@ -17,10 +17,12 @@ NN limits the export to those Universal numbers (1-32). Coordinates are those st
 millimetres, right-handed, +Y facial, +Z occlusal, origin on the root axis at the facial cervical line (the
 glTF root node's conversion to metres and Y-up is not applied). Only NumPy is needed.
 """
-import os, re, sys, json, struct, argparse
+import os, sys, json, struct, argparse
 import numpy as np
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(REPO, 'generator'))
+import common as C                    # the tooth folder names (standard library only)
 INTERFACES = ('enamel_surface', 'root_surface', 'dej', 'pulp_wall')
 # solid -> interfaces that bound it; False = the interface's winding faces into the solid and is reversed
 # (the glTF stores each interface with its normal pointing from the inner tissue to the outer one)
@@ -111,20 +113,13 @@ def check(tri):
 
 
 def tooth_folders(dataset):
-    """{Universal number: relative folder 'teeth/NN_<name>'} found in the dataset. Relative paths use forward
-    slashes on every system, as SHA256SUMS and the release archives do."""
-    root = os.path.join(dataset, 'teeth')
-    out = {}
-    for name in sorted(os.listdir(root)):
-        m = re.match(r'(\d\d)_', name)
-        if m and os.path.isdir(os.path.join(root, name)):
-            out[int(m.group(1))] = 'teeth/' + name
-    return out
+    """{Universal number: relative folder 'teeth/NN_<name>'} of the teeth whose folder is in the dataset, named as
+    common.tooth_folder names them. Relative paths use forward slashes on every system, as SHA256SUMS and the
+    release archives do."""
+    return {num: rel for num, rel in C.tooth_folders().items() if os.path.isdir(local(dataset, rel))}
 
 
-def local(base, rel):
-    """A relative 'a/b/c' path under base, for this system."""
-    return os.path.join(base, *rel.split('/'))
+local = C.local
 
 
 def stl_name(num, level, solid):
@@ -152,7 +147,8 @@ def export(dataset, out, level='display', solids=('whole',), numbers=None, detai
             tri = facets(meshes, solid)
             what = 'whole tooth' if solid == 'whole' else solid
             header = 'ToothForm Designed Teeth #%d %s, %s, mm. Designed, not a scan.' % (num, what, level)
-            assert len(header) <= 80, header
+            if len(header) > 80:
+                raise ValueError('STL header longer than 80 characters: %r' % header)
             rel = folder + '/' + stl_name(num, level, solid)
             with open(local(out, rel), 'wb') as fh:
                 fh.write(stl_bytes(tri, header))
@@ -164,7 +160,10 @@ def export(dataset, out, level='display', solids=('whole',), numbers=None, detai
 
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
+    ap = argparse.ArgumentParser(description='Writes binary STL files from the designed teeth\'s glTF models, in millimetres in each '
+                                 'tooth\'s own frame: one closed whole-tooth surface per tooth by default, or with --tissues the '
+                                 'enamel, dentin and pulp solids, which fit together exactly. Needs only NumPy. Exits 1 if a '
+                                 'file is not closed and consistently oriented.')
     ap.add_argument('numbers', nargs='*', type=int, help='Universal numbers (1-32); default all')
     ap.add_argument('--dataset', default=REPO, help='dataset folder (default: this repository)')
     ap.add_argument('--out', default=os.path.join(REPO, 'stl'), help='output folder (default: stl/ in the repository)')

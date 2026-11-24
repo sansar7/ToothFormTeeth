@@ -1,23 +1,24 @@
 """Sets every recorded value beside the value measured on the built tooth, for all sixteen tooth types.
 
-    python3 -B generator/report_table.py [--src BUILD_DIR] [--doc docs/METHODS.md]
+    python3 -B generator/report_table.py --src BUILD_DIR [--types KEY ...] [--date YYYY-MM-DD] [--doc docs/METHODS.md]
 
-Reads the built <key>_design.json files and writes, next to them in <src>/comparison/:
-  <key>.md                one table per tooth: designed, recorded, published spread, source, verdict
-  comparison_all.csv      the same rows for every tooth
-  measurements_all.csv    every measurement of every tooth
-  summary.json            counts per tooth and the rows that fall outside a published spread
-With --doc it also replaces the block between <!-- RESULTS --> and <!-- /RESULTS --> in that document.
+Reads the built <key>_design.json files and writes, next to them in BUILD_DIR/comparison/:
+  <key>.md                one table per tooth type: designed, recorded, published spread, source, verdict
+  comparison_all.csv      the same rows for every type
+  measurements_all.csv    every measurement of every type
+  summary.json            the build date, counts per type and in total, the rows that repeat a value the same
+                          published work already supplies, and the rows that fall outside a published spread
+All sixteen design records must be present; --types writes the tables of the named types only (for a look while
+designing), and the result is then refused by make_library.py and --doc. The date printed in the tables is the
+build date recorded in the design records (2026-11-18 for records built before it was recorded); --date overrides
+it. --doc rewrites the generated `results` block of that document (generator/update_docs.py rewrites them all).
 """
-import os, sys, json, re, csv, datetime
+import os, sys, re, argparse
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import references as REFS
-import materials as MATS
 import teeth as TEETH
-
-SRC = os.path.join(REPO, 'build')
+import common as C
 
 WORDS = {'md': 'mesiodistal', 'fl': 'faciolingual', 'bl': 'buccolingual', 'cej': 'at the cervical line', 'mb': 'mesiobuccal', 'ml': 'mesiolingual',
          'db': 'distobuccal', 'dl': 'distolingual', 'd': 'distal', 'mm3': '(mm³)', 'mm2': '(mm²)', 'deg': '(degrees)'}
@@ -80,54 +81,102 @@ def label(key):
     return key.replace('_', ' ').capitalize()
 
 
+
+# The verdicts, by the kind of published spread: (verdict, counted as, what was tested). "Inside" a spread counts
+# within two standard deviations, one interquartile range or the published range; without a spread the designed
+# value is compared with the recorded one within 0.15 mm or 5% of it, whichever is larger.
+VERDICTS = (
+    ('within 1 SD', 'inside', 'the designed value is within one standard deviation of the recorded mean'),
+    ('within 2 SD', 'inside', 'within two standard deviations, but not one'),
+    ('outside 2 SD', 'outside', 'more than two standard deviations from the recorded mean'),
+    ('within half an interquartile range', 'inside', 'within half the interquartile range of the recorded value (usually a median)'),
+    ('within one interquartile range', 'inside', 'within one interquartile range of it, but not half of one'),
+    ('outside one interquartile range', 'outside', 'more than one interquartile range from it'),
+    ('inside the range', 'inside', 'inside the published range (lowest to highest)'),
+    ('outside the range', 'outside', 'outside the published range'),
+    ('within 0.15 mm or 5%', 'match', 'no published spread: within 0.15 mm or 5% of the recorded value, whichever is larger'),
+    ('beyond 0.15 mm and 5%', 'differ', 'no published spread: further from the recorded value than that'),
+)
+COUNT = {v: c for v, c, _ in VERDICTS}
+
+
 def verdict(designed, value, spread):
-    """How the designed value sits against the recorded one."""
+    """How the designed value sits against the recorded one: (verdict, 'inside' | 'outside' | 'match' | 'differ')."""
     diff = designed - value
     m = re.match(r'(?:SD|IQR) ([\d.]+)(?:-([\d.]+))?$', spread)
     if m:
         sd = float(m.group(2) or m.group(1))
         if spread.startswith('IQR'):
-            return 'inside the interquartile range' if abs(diff) <= sd / 2 else ('within one interquartile range' if abs(diff) <= sd else 'outside'), 'in' if abs(diff) <= sd else 'out'
-        z = abs(diff) / sd
-        return ('within 1 SD' if z <= 1 else 'within 2 SD' if z <= 2 else 'outside 2 SD'), 'in' if z <= 2 else 'out'
+            text = 'within half an interquartile range' if abs(diff) <= sd / 2 else ('within one interquartile range' if abs(diff) <= sd else 'outside one interquartile range')
+        else:
+            z = abs(diff) / sd
+            text = 'within 1 SD' if z <= 1 else 'within 2 SD' if z <= 2 else 'outside 2 SD'
+        return text, COUNT[text]
     m = re.match(r'([\d.]+)-([\d.]+)$', spread)
     if m:
         lo, hi = float(m.group(1)), float(m.group(2))
-        return ('inside the range' if lo <= designed <= hi else 'outside the range'), 'in' if lo <= designed <= hi else 'out'
+        text = 'inside the range' if lo <= designed <= hi else 'outside the range'
+        return text, COUNT[text]
     tol = max(0.15, 0.05 * abs(value))
-    return ('matches' if abs(diff) <= tol else 'differs'), 'point' if abs(diff) <= tol else 'pointdiff'
+    text = 'within 0.15 mm or 5%' if abs(diff) <= tol else 'beyond 0.15 mm and 5%'
+    return text, COUNT[text]
 
 
-def flatten(d, prefix=''):
-    rows = []
-    for k, v in d.items():
-        if isinstance(v, dict) and not ('value' in v or 'source' in v and len(v) <= 4 and all(not isinstance(x, dict) for x in v.values())):
-            rows += flatten(v, prefix + k.replace('_', ' ') + ': ')
-        elif isinstance(v, dict):
-            src = v.get('source', ''); note = v.get('note', '')
-            vals = '; '.join('%s %s' % (kk.replace('_', ' '), vv) for kk, vv in v.items() if kk not in ('source', 'note', 'value', 'sd'))
-            val = ('%s' % v['value'] if 'value' in v else '') + (' ± %s' % v['sd'] if 'sd' in v else '')
-            rows.append((prefix + k.replace('_', ' '), '; '.join(x for x in (val, vals) if x), note, src))
+# ---- rows that repeat a value the same published work already supplies -----------------------------------------------
+# Some works were recorded by more than one literature search, under two source keys or twice under one. A row
+# repeats an earlier one when both are for the same tooth type and measurement, give the same value and come from the
+# same published work. The work is identified by its link (DOI or PubMed) when the source has one, otherwise by its
+# citation up to the end of the publication statement (the first full stop after the year, or after "year not
+# recorded)"), so that one textbook cited chapter by chapter counts as one work. Every row is kept in the tables;
+# summary.json counts the repeats and what the totals would be with each value counted once.
+
+
+def work_of(source):
+    title, url = REFS.SOURCES[source]
+    if url:
+        return re.sub(r'^https?://(dx\.)?', '', url.strip().lower()).rstrip('/')
+    title = re.sub(r'\s*\(not read; quoted\)', '', title)
+    m = re.match(r'(.*?(?:\b(?:19|20)\d\d\b[^.]*|year not recorded\)))\.', title)
+    return (m.group(1) if m else title).strip().lower()
+
+
+def repeats(rows):
+    """Indexes of the comparison rows (type key, measurement, recorded value, source, ...) that repeat an earlier
+    row's value from the same work: {index: 'another source key' | 'the same source key'}."""
+    seen, out = {}, {}
+    for i, (key, k, value, source) in enumerate(rows):
+        w = (key, k, round(float(value), 9), work_of(source))
+        if w in seen:
+            out[i] = 'the same source key' if source in seen[w] else 'another source key'
+            seen[w].add(source)
         else:
-            rows.append((prefix + k.replace('_', ' '), str(v), '', ''))
-    return rows
+            seen[w] = {source}
+    return out
 
 
+def load_records(src, types=None):
+    """{type key: design record with the current field names} from a build folder; exits unless every requested type
+    (default all sixteen) has its record."""
+    keys = list(types or TEETH.ORDER)
+    missing = [k for k in keys if not os.path.exists(os.path.join(src, k, '%s_design.json' % k))]
+    if missing:
+        raise SystemExit('%s: design record(s) missing for %s; nothing written (a complete build has all %d types)'
+                         % (src, ', '.join(missing), C.N_TYPES))
+    return {k: C.upgrade(C.read_json(os.path.join(src, k, '%s_design.json' % k))) for k in keys}
 
-def run(src=SRC, doc=None):
-    out_dir = os.path.join(src, 'comparison'); os.makedirs(out_dir, exist_ok=True)
-    today = datetime.date.today().isoformat()
-    rows_all, meas_all, summary, outside = [], [], [], []
-    for key in TEETH.ORDER:
-        p = os.path.join(src, key, '%s_design.json' % key)
-        if not os.path.exists(p):
-            continue
-        d = json.load(open(p)); m = d['measurements_mm']
-        name = '%s (#%d right, #%d left)' % (d['tooth_type'], d['universal'], d['universal_left'])
+
+def generate(records, date=None):
+    """The comparison files of the design records {type key: record}: ({file name: bytes}, summary dict)."""
+    files = {}
+    rows_all, meas_all, per_type, outside = [], [], [], []
+    for key in [k for k in TEETH.ORDER if k in records]:
+        d = records[key]; m = d['measurements_mm']
+        built = date or C.build_date(d)
+        name = '%s (#%d right, #%d left)' % (d['type_name'], d['universal'], d['universal_left'])
         out = ['# %s: designed against recorded dimensions' % name, '',
-               'Built %s at %.2f mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source\'s own spread; rows with no published spread are marked "matches" within 0.15 mm or 5%%, otherwise "differs".' % (today, d['detail']['voxel_mm']), '',
+               'Built %s at %.2f mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source\'s own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5%% of the recorded value, whichever is larger.' % (built, d['detail']['voxel_mm']), '',
                '| Structure | Designed | Recorded | Published spread | Source | Designed value is |', '|---|---|---|---|---|---|']
-        counts = {'in': 0, 'out': 0, 'point': 0, 'pointdiff': 0}
+        counts = {'inside': 0, 'outside': 0, 'match': 0, 'differ': 0}
         seen, unmeasured, used = set(), [], []
         for k, value, spread, source, note in REFS.R.get(key, []):
             if k not in m:
@@ -138,11 +187,11 @@ def run(src=SRC, doc=None):
                 used.append(source)
             out.append('| %s | %.2f | %.2f | %s | %s%s | %s (%+.2f) |' % (label(k), m[k], value, spread or '–', source, (' — ' + note.replace('|', '/')) if note else '', text, m[k] - value))
             rows_all.append([key, d['universal'], k, label(k), m[k], value, spread, source, text, round(m[k] - value, 3), note])
-            if kind == 'out':
-                outside.append(dict(tooth=key, key=k, structure=label(k), designed=m[k], recorded=value, spread=spread, source=source, note=note))
+            if kind == 'outside':
+                outside.append(dict(type_key=key, measurement=k, structure=label(k), designed=m[k], recorded=value, published_spread=spread, source=source, note=note))
         total = sum(counts.values())
-        summary.append(dict(tooth=key, name=d['tooth_type'], comparisons=total, structures=len(seen), inside=counts['in'], outside=counts['out'],
-                            matches=counts['point'], differs=counts['pointdiff'], measurements=len(m)))
+        per_type.append(dict(type_key=key, type_name=d['type_name'], build_date=built, comparisons=total, structures=len(seen),
+                             inside=counts['inside'], outside=counts['outside'], matches=counts['match'], differs=counts['differ'], measurements=len(m)))
         extra = [k for k in m if k not in seen]
         out += ['', '## Other measurements of this build', '', '%d values with no recorded counterpart used.' % len(extra), '', '| Measurement | Value |', '|---|---|']
         out += ['| %s | %.2f |' % (label(k), m[k]) for k in extra]
@@ -161,39 +210,73 @@ def run(src=SRC, doc=None):
                 title, url = REFS.SOURCES[sk]
                 how = REFS.HOW.get(sk, '')
                 out.append('- **%s:** %s%s' % (sk, title, (' — ' + url) if url else ((' — ' + how) if how else '')))
-        open(os.path.join(out_dir, key + '.md'), 'w').write('\n'.join(out) + '\n')
+        files[key + '.md'] = C.text_bytes('\n'.join(out) + '\n')
         for k, val in m.items():
             meas_all.append([key, d['universal'], k, label(k), val])
-    with open(os.path.join(out_dir, 'comparison_all.csv'), 'w', newline='') as fh:
-        w = csv.writer(fh); w.writerow(['tooth', 'universal_right', 'key', 'structure', 'designed', 'recorded', 'published_spread', 'source', 'verdict', 'difference', 'note'])
-        w.writerows(rows_all)
-    with open(os.path.join(out_dir, 'measurements_all.csv'), 'w', newline='') as fh:
-        w = csv.writer(fh); w.writerow(['tooth', 'universal_right', 'key', 'measurement', 'value']); w.writerows(meas_all)
-    json.dump(dict(date=today, teeth=summary, outside_published_spread=outside), open(os.path.join(out_dir, 'summary.json'), 'w'), indent=1)
+    files['comparison_all.csv'] = C.csv_bytes(['type_key', 'universal_right', 'measurement', 'structure', 'designed', 'recorded', 'published_spread',
+                                               'source', 'verdict', 'difference', 'note'], rows_all)
+    files['measurements_all.csv'] = C.csv_bytes(['type_key', 'universal_right', 'measurement', 'structure', 'value'], meas_all)
+    tot = {k: sum(s_[k] for s_ in per_type) for k in ('comparisons', 'inside', 'outside', 'matches', 'differs')}
+    tot['with_published_spread'] = tot['inside'] + tot['outside']
+    rep = repeats([(r[0], r[2], r[5], r[7]) for r in rows_all])
+    kept = [r for i, r in enumerate(rows_all) if i not in rep]
+    kinds = [COUNT[r[8]] for r in kept]
+    once = dict(comparisons=len(kept), with_published_spread=sum(k in ('inside', 'outside') for k in kinds),
+                inside=kinds.count('inside'), outside=kinds.count('outside'), matches=kinds.count('match'), differs=kinds.count('differ'))
+    hashes = sorted({(r.get('provenance') or {}).get('generator_sha256') or C.NO_PROVENANCE for r in records.values()})
+    summary = dict(build_date=date or C.build_dates_text(records.values()), generator_sha256=hashes[0] if len(hashes) == 1 else hashes,
+                   types_compared=len(per_type), totals=tot,
+                   repeated_rows=dict(rule='a row repeats an earlier one of the same tooth type and measurement with the same value from the same '
+                                           'published work (same link, or the same citation up to its publication statement when there is no link)',
+                                      rows=len(rep), under_another_source_key=sum(v == 'another source key' for v in rep.values()),
+                                      under_the_same_source_key=sum(v == 'the same source key' for v in rep.values()),
+                                      each_value_counted_once=once),
+                   verdicts=[dict(verdict=v, counted_as=c, meaning=t) for v, c, t in VERDICTS],
+                   types=per_type, outside_published_spread=outside)
+    files['summary.json'] = C.json_bytes(summary)
+    return files, summary
 
-    tot = {k: sum(s_[k] for s_ in summary) for k in ('comparisons', 'inside', 'outside', 'matches', 'differs')}
-    block = ['## Designed against recorded dimensions', '',
-             'Built and measured %s. Each tooth\'s full table (designed value, recorded value, published spread, source, verdict) is in `literature/comparison/<tooth>.md`; every row is also in `literature/comparison/comparison_all.csv`.' % today, '',
-             '| Tooth | Comparisons | Inside the published spread | Outside it | No spread: match | No spread: differ |', '|---|---|---|---|---|---|']
-    block += ['| %s | %d | %d | %d | %d | %d |' % (s_['name'], s_['comparisons'], s_['inside'], s_['outside'], s_['matches'], s_['differs']) for s_ in summary]
-    block += ['| **All %d teeth** | **%d** | **%d** | **%d** | **%d** | **%d** |' % (len(summary), tot['comparisons'], tot['inside'], tot['outside'], tot['matches'], tot['differs']), '',
-              '"Inside" means within two standard deviations, one interquartile range or the published range of that source. "Match" means within 0.15 mm or 5% of a value published without a spread.', '',
-              '### Rows outside a published spread', '', '| Tooth | Structure | Designed | Recorded | Published spread | Source |', '|---|---|---|---|---|---|']
-    names = {s_['tooth']: s_['name'] for s_ in summary}
-    block += ['| %s | %s | %.2f | %.2f | %s | %s |' % (names[o['tooth']], o['structure'], o['designed'], o['recorded'], o['spread'], o['source']) for o in outside]
-    if doc and os.path.exists(doc):
-        text = open(doc).read()
-        new = '<!-- RESULTS -->\n' + '\n'.join(block) + '\n<!-- /RESULTS -->'
-        if '<!-- /RESULTS -->' in text:
-            text = re.sub(r'<!-- RESULTS -->.*?<!-- /RESULTS -->', lambda _: new, text, flags=re.S)
-            open(doc, 'w').write(text)
-    for s_ in summary:
-        print('%-12s %3d comparisons: %3d inside, %2d outside | %3d match, %2d differ' % (s_['tooth'], s_['comparisons'], s_['inside'], s_['outside'], s_['matches'], s_['differs']))
-    print('total', tot)
-    return summary, outside
+
+def run(src, types=None, date=None, doc=None):
+    if types and doc:
+        raise SystemExit('--doc needs the tables of all %d types; leave out --types' % C.N_TYPES)
+    records = load_records(src, types)
+    files, summary = generate(records, date)
+    out_dir = os.path.join(src, 'comparison')
+    if not types:                       # a complete set: drop tables of types that no longer exist
+        for f in os.listdir(out_dir) if os.path.isdir(out_dir) else ():
+            if f.endswith('.md') and f not in files:
+                os.remove(os.path.join(out_dir, f)); print('removed', os.path.join(out_dir, f))
+    for name, data in files.items():
+        C.write_bytes(os.path.join(out_dir, name), data)
+    for s_ in summary['types']:
+        print('%-12s %3d comparisons: %3d inside, %2d outside | %3d match, %2d differ' % (s_['type_key'], s_['comparisons'], s_['inside'], s_['outside'], s_['matches'], s_['differs']))
+    print('total', summary['totals'])
+    print('repeated rows: %d (%d under another source key, %d under the same key)' % (
+        summary['repeated_rows']['rows'], summary['repeated_rows']['under_another_source_key'], summary['repeated_rows']['under_the_same_source_key']))
+    if doc:
+        import update_docs
+        update_docs.update_files([doc], comparison_dir=out_dir, only=('results',))
+    return summary
+
+
+def main():
+    ap = argparse.ArgumentParser(description='Sets every recorded value (references.py) beside the value measured on the built tooth, '
+                                 'for all sixteen tooth types, and writes the comparison tables, the CSV files and summary.json into '
+                                 'BUILD_DIR/comparison/. Nothing is written unless every design record is present.')
+    ap.add_argument('--src', required=True, help='build folder written by build_designed.py')
+    ap.add_argument('--types', nargs='+', metavar='KEY', help='only these types (a partial set, for a look while designing)')
+    ap.add_argument('--date', help='build date to print instead of the one recorded in the design records (YYYY-MM-DD)')
+    ap.add_argument('--doc', help='also rewrite the generated results block of this document')
+    a = ap.parse_args()
+    if a.types:
+        unknown = [k for k in a.types if k not in TEETH.TYPES]
+        if unknown:
+            ap.error('unknown tooth key(s): %s' % ', '.join(unknown))
+    if not os.path.isdir(a.src):
+        ap.error('no such build folder: %s' % a.src)
+    run(a.src, a.types, C.resolve_date(a.date) if a.date else None, a.doc)
 
 
 if __name__ == '__main__':
-    src = sys.argv[sys.argv.index('--src') + 1] if '--src' in sys.argv else SRC
-    doc = sys.argv[sys.argv.index('--doc') + 1] if '--doc' in sys.argv else None
-    run(src, doc)
+    main()

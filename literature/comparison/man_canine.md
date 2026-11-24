@@ -1,10 +1,10 @@
 # Mandibular canine (#27 right, #22 left): designed against recorded dimensions
 
-Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread; rows with no published spread are marked "matches" within 0.15 mm or 5%, otherwise "differs".
+Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5% of the recorded value, whichever is larger.
 
 | Structure | Designed | Recorded | Published spread | Source | Designed value is |
 |---|---|---|---|---|---|
-| Root length | 15.95 | 16.00 | – | Canines_StudySite — A quiz explanation citing Woelfel or Wheeler gives the mandibular canine a 16 mm root. | matches (-0.05) |
+| Root length | 15.95 | 16.00 | – | Canines_StudySite — A quiz explanation citing Woelfel or Wheeler gives the mandibular canine a 16 mm root. | within 0.15 mm or 5% (-0.05) |
 | Overall length | 27.00 | 25.90 | 16.1-34.5 | Versiani2018_RootCanalAnatomy — Table 12.2. | inside the range (+1.10) |
 | Root length | 15.95 | 15.90 | 9.5-22.2 | Versiani2018_RootCanalAnatomy — Table 12.2. | inside the range (+0.05) |
 | Crown length | 11.05 | 9.76 | SD 0.93 | Kumar2024 — Digital caliper on 32 extracted mandibular canines, Tamil (South India); cusp tip to deepest CEJ point on facial. | within 2 SD (+1.29) |
@@ -13,8 +13,8 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Crown, mesiodistal | 7.00 | 7.20 | SD 0.14 | Kumar2024 — Maximum width. | within 2 SD (-0.20) |
 | Crown, faciolingual | 7.66 | 7.40 | SD 0.32 | Kumar2024 — Maximum labiolingual. | within 1 SD (+0.26) |
 | Root-to-crown length ratio | 1.44 | 1.61 | SD 0.25 | Kumar2024 — Root/crown length. | within 1 SD (-0.16) |
-| Crown length | 11.05 | 8.70 | – | Amardeep2014_ante — CBCT 0.3 mm voxel of 250 extracted mandibular canines, India; anatomic crown length. | differs (+2.35) |
-| Root length | 15.95 | 15.51 | – | Amardeep2014_ante — As above. | matches (+0.44) |
+| Crown length | 11.05 | 8.70 | – | Amardeep2014_ante — CBCT 0.3 mm voxel of 250 extracted mandibular canines, India; anatomic crown length. | beyond 0.15 mm and 5% (+2.35) |
+| Root length | 15.95 | 15.51 | – | Amardeep2014_ante — As above. | within 0.15 mm or 5% (+0.44) |
 | Root fl cej | 7.20 | 7.08 | SD 0.641 | Amardeep2014_ante — Buccolingual root diameter at CEJ, CBCT cross-section. [published: SD 0.641; 5.32-8.22] | within 1 SD (+0.12) |
 | Root md cej | 5.33 | 4.74 | SD 0.610 | Amardeep2014_ante — Mesiodistal at CEJ. [published: SD 0.610; 3.93-5.57] | within 1 SD (+0.59) |
 | Root faciolingual, 5 mm below the cervical line | 6.54 | 6.21 | SD 0.696 | Amardeep2014_ante — 5 mm below CEJ. [published: SD 0.696; 3.25-6.98] | within 1 SD (+0.33) |
@@ -57,8 +57,8 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Canal end short of the apex | 0.65 | 0.27 | SD 0.25 | Versiani2013_Canines — Major foramen to anatomic apex; foramen at the apex in only 5%. [published: SD 0.25; 0-1.06] | within 2 SD (+0.38) |
 | Pulp volume (mm³) | 17.08 | 13.33 | SD 4.98 | Versiani2013_Canines — Root canal volume (micro-CT). | within 1 SD (+3.75) |
 | Pulp surface area (mm²) | 64.91 | 63.50 | SD 16.4 | Versiani2013_Canines — Root canal surface area. | within 1 SD (+1.41) |
-| Canal faciolingual, 1 mm from the apex | 0.40 | 0.47 | – | Versiani2013_Canines — Wu et al. 2000 value as quoted in this paper (buccolingual 1 mm short of the foramen); Wu2000 table itself not read. | matches (-0.07) |
-| Canal mesiodistal, 1 mm from the apex | 0.30 | 0.36 | – | Versiani2013_Canines — Wu et al. 2000 value as quoted (mesiodistal). | matches (-0.05) |
+| Canal faciolingual, 1 mm from the apex | 0.40 | 0.47 | – | Versiani2013_Canines — Wu et al. 2000 value as quoted in this paper (buccolingual 1 mm short of the foramen); Wu2000 table itself not read. | within 0.15 mm or 5% (-0.07) |
+| Canal mesiodistal, 1 mm from the apex | 0.30 | 0.36 | – | Versiani2013_Canines — Wu et al. 2000 value as quoted (mesiodistal). | within 0.15 mm or 5% (-0.05) |
 | Pulp volume (mm³) | 17.08 | 11.48 | SD 4.41 | MarcelianoAlves2018 — Canal volume CEJ to apex, micro-CT 12.1 um, Brazilian canines (80 or 130 teeth; paper inconsistent). | within 2 SD (+5.60) |
 | Pulp surface area (mm²) | 64.91 | 67.29 | SD 19.18 | MarcelianoAlves2018 — As above. | within 1 SD (-2.38) |
 | Root length | 15.95 | 15.89 | SD 1.96 | MarcelianoAlves2018 — Pulp chamber to apical foramen as defined by the paper. [published: SD 1.96; 11.76-20.84] | within 1 SD (+0.06) |
@@ -68,13 +68,13 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Labial surface angle (degrees) | 16.73 | 18.27 | SD 3.07 | Wang2022_ante — Greater than incisors. | within 1 SD (-1.54) |
 | Root surface area (mm²) | 245.85 | 268.00 | SD 42.08 | Jepsen1963_ante — Membrane technique; SD not legible in the scan, coefficient of variation shown. [published: CV 15.7%] | within 1 SD (-22.15) |
 | Pulp volume (mm³) | 17.08 | 11.52 | SD 3.44 | Versiani2011_TwoRootedCanines — Two-rooted canines only, n=14; canal surface area 71.16 (SD 11.83). | within 2 SD (+5.56) |
-| Root surface area (mm²) | 245.85 | 268.00 | – | Jepsen1963_mand — Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; OCR SD '13.2' inconsistent with CV 15.7% (expected ~42); SD omitted | differs (-22.15) |
-| Root surface area (mm²) | 245.85 | 272.20 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. | differs (-26.35) |
-| Root surface area (mm²) | 245.85 | 139.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | differs (+106.85) |
-| Root surface area (mm²) | 245.85 | 246.00 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | matches (-0.15) |
+| Root surface area (mm²) | 245.85 | 268.00 | – | Jepsen1963_mand — Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; OCR SD '13.2' inconsistent with CV 15.7% (expected ~42); SD omitted | beyond 0.15 mm and 5% (-22.15) |
+| Root surface area (mm²) | 245.85 | 272.20 | – | Boyd1958 — Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted. | beyond 0.15 mm and 5% (-26.35) |
+| Root surface area (mm²) | 245.85 | 139.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | beyond 0.15 mm and 5% (+106.85) |
+| Root surface area (mm²) | 245.85 | 246.00 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | within 0.15 mm or 5% (-0.15) |
 | Root surface area (mm²) | 245.85 | 186.62 | SD 38.93 | Martin2008 — CBCT (Hitachi CB MercuRay, 0.28 mm slices), slice-perimeter planimetry from a 'constructed' CEJ (root above it not measured, so values are low); 30 US orthodontic patients, right side; range in note. Range 112.28-276.65. | within 2 SD (+59.23) |
-| Pulp volume (mm³) | 17.08 | 19.20 | – | Biuki2017 — CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root. | differs (-2.12) |
-| Tooth volume (mm³) | 526.81 | 460.10 | – | Biuki2017 — CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root. | differs (+66.71) |
+| Pulp volume (mm³) | 17.08 | 19.20 | – | Biuki2017 — CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root. | beyond 0.15 mm and 5% (-2.12) |
+| Tooth volume (mm³) | 526.81 | 460.10 | – | Biuki2017 — CBCT, Mimics; 122 Iranian subjects (46 M, 76 F) aged 13-70 y, 732 anterior teeth; means only (no SD in table); whole tooth incl. root. | beyond 0.15 mm and 5% (+66.71) |
 | Pulp volume (mm³) | 17.08 | 13.46 | SD 3.1 | Almarghlani2025 — CBCT, Amira segmentation; Saudi patients, mean age 39.5 (20-70), healthy + periodontitis pooled; FDI right-side tooth shown, left in note. n=81 teeth; contralateral 12.94 (SD 4.0). | within 2 SD (+3.62) |
 | Enamel volume (mm³) | 109.27 | 89.02 | SD 18.3 | Buti2017_mand — Micro-CT, recent modern humans (medieval Italian + clinical/ULAC), wear stages 1-2; crown only. n=21; crown enamel volume. | within 2 SD (+20.25) |
 | Crown dentin and pulp volume (mm³) | 161.51 | 116.60 | SD 25.3 | Buti2017_mand — Micro-CT, recent modern humans (medieval Italian + clinical/ULAC), wear stages 1-2; crown only. n=21; dentine + pulp cavity within the crown (above cervical plane). | within 2 SD (+44.91) |
@@ -94,13 +94,13 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 | Cervix, faciolingual | 7.23 | 7.50 | 5.8-9.4 | Woelfel_Canines — n=316 | inside the range (-0.27) |
 | Cervical line curvature, mesial | 2.33 | 2.40 | 0.2-4.8 | Woelfel_Canines — 'Mesial cervical curve', n=316 | inside the range (-0.07) |
 | Cervical line curvature, distal | 1.32 | 1.60 | 0.2-3.5 | Woelfel_Canines — 'Distal cervical curve', n=316 | inside the range (-0.28) |
-| Crown length | 11.05 | 11.00 | – | Wheeler_Canines — measurement table, cervicoincisal length of crown | matches (+0.05) |
-| Crown, mesiodistal | 7.00 | 7.00 | – | Wheeler_Canines — measurement table | matches (+0.00) |
-| Cervix, mesiodistal | 5.35 | 5.50 | – | Wheeler_Canines — measurement table | matches (-0.15) |
-| Crown, faciolingual | 7.66 | 7.50 | – | Wheeler_Canines — measurement table, labiolingual | matches (+0.16) |
-| Cervix, faciolingual | 7.23 | 7.00 | – | Wheeler_Canines — measurement table | matches (+0.23) |
-| Cervical line curvature, mesial | 2.33 | 2.50 | – | Wheeler_Canines — measurement table | differs (-0.17) |
-| Cervical line curvature, distal | 1.32 | 1.00 | – | Wheeler_Canines — measurement table | differs (+0.32) |
+| Crown length | 11.05 | 11.00 | – | Wheeler_Canines — measurement table, cervicoincisal length of crown | within 0.15 mm or 5% (+0.05) |
+| Crown, mesiodistal | 7.00 | 7.00 | – | Wheeler_Canines — measurement table | within 0.15 mm or 5% (+0.00) |
+| Cervix, mesiodistal | 5.35 | 5.50 | – | Wheeler_Canines — measurement table | within 0.15 mm or 5% (-0.15) |
+| Crown, faciolingual | 7.66 | 7.50 | – | Wheeler_Canines — measurement table, labiolingual | within 0.15 mm or 5% (+0.16) |
+| Cervix, faciolingual | 7.23 | 7.00 | – | Wheeler_Canines — measurement table | within 0.15 mm or 5% (+0.23) |
+| Cervical line curvature, mesial | 2.33 | 2.50 | – | Wheeler_Canines — measurement table | beyond 0.15 mm and 5% (-0.17) |
+| Cervical line curvature, distal | 1.32 | 1.00 | – | Wheeler_Canines — measurement table | beyond 0.15 mm and 5% (+0.32) |
 
 ## Other measurements of this build
 

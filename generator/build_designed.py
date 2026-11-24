@@ -1,14 +1,18 @@
 """Builds the designed teeth: fields -> shared-boundary meshes -> files, measurements and plates.
 
-    python3 -B generator/build_designed.py [tooth keys ...] [--detail 0.05] [--display 0.10] [--out DIR]
+    python3 -B generator/build_designed.py --out BUILD_DIR [tooth keys ...] [--detail 0.05] [--display 0.10]
+                                           [--date YYYY-MM-DD] [--font FILE]
+    python3 -B generator/build_designed.py --out BUILD_DIR --measure-only [tooth keys ...]
+    python3 -B generator/build_designed.py --out BUILD_DIR --records-only [tooth keys ...]
 
 Tooth keys are those of teeth.py (max_central ... man_m3); with none given, all sixteen types are built.
 Each type is designed as a right tooth and written for both sides (the left tooth is its mirror image).
-Outputs go to DIR/<key>/ (default: build/ in the repository root).
+Outputs go to BUILD_DIR/<key>/. Each design record carries the build date (--date, else SOURCE_DATE_EPOCH, else
+today) and the provenance of the build: a hash over the generator sources that determine the geometry and the
+measurements, and the Python and package versions.
 """
 import sys, os, json, time, argparse
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import numpy as np
 import multimesh as MM
@@ -18,6 +22,7 @@ import measure as MEASURE
 import references as REFS
 import materials as MATS
 import teeth as TEETH
+import common as C
 
 
 def plate(res, meshes, path, px=0.030):
@@ -52,8 +57,23 @@ def plate(res, meshes, path, px=0.030):
     R.save(R.vstack(rows, gap=14), path)
 
 
+def patches(res):
+    """The shared-boundary meshes of a built tooth, with the checks multimesh.py leaves to assert statements made
+    explicitly, so that they also hold under python -O."""
+    g, F = res['grid'], res['fields']
+    inside = F['outer'] < 0
+    for a in range(3):
+        if np.take(inside, 0, axis=a).any() or np.take(inside, -1, axis=a).any():
+            raise SystemExit('%s: the tooth touches the edge of its design grid (axis %d); widen the grid' % (res['info'].get('key', '?'), a))
+    P = MM.build(g, F['outer'], F['dej'], F['pulp'])
+    if P['_stray_faces'] != 0:
+        raise SystemExit('%s: %d faces between tissues that should not touch (air and pulp, or enamel and pulp)'
+                         % (res['info'].get('key', '?'), P['_stray_faces']))
+    return P
+
+
 def records(key):
-    return [dict(key=k, value=v, spread=sp, source=src, note=nt) for k, v, sp, src, nt in REFS.R.get(key, [])]
+    return [dict(measurement=k, value=v, published_spread=sp, source=src, note=nt) for k, v, sp, src, nt in REFS.R.get(key, [])]
 
 
 def relief(key):
@@ -62,37 +82,35 @@ def relief(key):
 
 def extras_for(info, side, s, lod, h, key):
     right = side == 'right'
-    return dict(name=info['type_name'].replace(' ', ' %s ' % side, 1), tooth_type=info['type_name'], key=key,
+    return dict(name=C.tooth_name(key, side), type_name=info['type_name'], type_key=key,
                 universal=info['universal'] if right else info['universal_left'], fdi=info['fdi'] if right else info['fdi_left'],
                 arch=info['arch'], side=side, units='millimetre',
                 frame='right-handed; +Y facial, +Z occlusal, origin on the root axis at the facial cervical line',
                 mesial_axis='+X' if s > 0 else '-X', level_of_detail=lod, voxel_mm=h, designed=True,
-                note='Idealised tooth generated from textbook form and average dimensions; not measured from any specimen.',
-                materials=MATS.MATERIALS, modelled_relief_mm=relief(key))
+                note=C.NOTE, materials=MATS.MATERIALS, modelled_relief_mm=relief(key))
 
 
-def build_tooth(key, detail, display, out_root, measure_only=False):
+def load_record(jpath):
+    """A design record from an earlier build, renamed to the current field names (common.upgrade)."""
+    if not os.path.exists(jpath):
+        raise SystemExit('%s is missing: build the type first' % jpath)
+    return C.upgrade(C.read_json(jpath))
+
+
+def save_record(jpath, rep):
+    C.write_bytes(jpath, C.json_bytes(rep))
+
+
+def build_tooth(key, detail, display, out_root, date):
     out = os.path.join(out_root, key); os.makedirs(out, exist_ok=True)
     jpath = os.path.join(out, '%s_design.json' % key)
-    if measure_only:
-        res = TEETH.build(key, detail)
-        F = res['fields']
-        P = MM.build(res['grid'], F['outer'], F['dej'], F['pulp'])
-        P['enamel_surface']['depth'] = MM.depth_to(P['enamel_surface'], P['dej'])
-        meas, _ = MEASURE.measure(res, P)
-        rep = json.load(open(jpath)); rep['measurements_mm'] = meas
-        rep['recorded'] = records(key); rep['materials'] = MATS.MATERIALS; rep['modelled_relief_mm'] = relief(key)
-        with open(jpath, 'w') as fh:
-            json.dump(rep, fh, indent=1)
-        return rep
     report = {}
     lods = [('detail', detail), ('display', display)]
     for lod, h in lods:
         t0 = time.time()
         res = TEETH.build(key, h)
         g, F, info = res['grid'], res['fields'], res['info']
-        P = MM.build(g, F['outer'], F['dej'], F['pulp'])
-        assert P['_stray_faces'] == 0, 'unexpected tissue contact'
+        P = patches(res)
         P['enamel_surface']['depth'] = MM.depth_to(P['enamel_surface'], P['dej'])
         P['root_surface']['depth'] = MM.depth_to(P['root_surface'], P['pulp_wall'])
         P['dej']['depth'] = MM.depth_to(P['dej'], P['pulp_wall'])
@@ -123,37 +141,84 @@ def build_tooth(key, detail, display, out_root, measure_only=False):
             EX.write_glb(os.path.join(out, 'tooth_%02d_%s.glb' % (num, lod)), native, extras_for(info, side, s, lod, h, key))
         del res, F, P, sides
     info = TEETH.info(key)
-    report.update(key=key, name=info['name'], tooth_type=info['type_name'], family=info['family'], arch=info['arch'],
+    report.update(type_key=key, name=info['name'], type_name=info['type_name'], family=info['family'], arch=info['arch'],
                   universal=info['universal'], universal_left=info['universal_left'], fdi=info['fdi'], fdi_left=info['fdi_left'],
                   side='right', units='millimetre', mesial_axis='+X' if info['arch'] == 'upper' else '-X',
                   left_tooth='mirror image of the right tooth across the plane x = 0 (tooth_%02d_*.glb)' % info['universal_left'],
-                  generator='generator/')
-    with open(jpath, 'w') as fh:
-        json.dump(report, fh, indent=1)
+                  generator='generator/', build_date=date, provenance=C.provenance(date))
+    save_record(jpath, report)
     return report
 
 
-if __name__ == '__main__':
-    ap = argparse.ArgumentParser()
-    ap.add_argument('teeth', nargs='*')
-    ap.add_argument('--detail', type=float, default=0.05)
-    ap.add_argument('--display', type=float, default=0.10)
-    ap.add_argument('--out', default=os.path.join(REPO, 'build'), help='build folder (default: build/ in the repository root)')
-    ap.add_argument('--measure-only', action='store_true', help='rebuild the fields and refresh the measurements only')
-    ap.add_argument('--records-only', action='store_true', help='refresh the recorded values and material block in each design record; builds nothing')
+def guard_provenance(rep, key, force, what, warn_only=False):
+    """--measure-only and --records-only keep the models of an earlier build: refuse (or, for --records-only, which
+    touches no geometry, warn) when the current generator sources did not build them."""
+    h = (rep.get('provenance') or {}).get('generator_sha256')
+    if h == C.source_hash():
+        return
+    why = ('%s: %s, so the generator that built its models cannot be confirmed' % (key, C.NO_PROVENANCE) if not h else
+           '%s: its models were built by generator sources %s, not the current ones (%s)' % (key, h[:12], C.source_hash()[:12]))
+    if not force and not warn_only:
+        raise SystemExit('%s refused: %s. Rebuild the type, or pass --force if you know the geometry sources are unchanged.' % (what, why))
+    print('WARNING (%s%s): %s' % (what, ', --force' if force else '', why), file=sys.stderr, flush=True)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split('\n\n')[0] + ' Every type is designed as a right tooth and '
+                                 'mirrored for the left; the design record, plate and both levels of detail are written '
+                                 'to BUILD_DIR/<key>/. A full build of all sixteen types takes about an hour and a half.')
+    ap.add_argument('teeth', nargs='*', metavar='KEY', help='tooth-type keys of teeth.py (default: all sixteen)')
+    ap.add_argument('--out', required=True, help='build folder; keep it outside the repository and outside cloud-synced folders')
+    ap.add_argument('--detail', type=float, default=0.05, help='voxel size of the detail level, mm (published: 0.05)')
+    ap.add_argument('--display', type=float, default=0.10, help='voxel size of the display level, mm (published: 0.10)')
+    ap.add_argument('--date', help='build date to record (YYYY-MM-DD; default SOURCE_DATE_EPOCH, else today)')
+    ap.add_argument('--font', help='TrueType font for the plate labels (default: Helvetica on macOS; required elsewhere)')
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument('--measure-only', action='store_true',
+                      help='rebuild the fields and refresh the measurements and recorded values only, keeping the models, '
+                           'plate and mesh counts (refused unless the current generator built them)')
+    mode.add_argument('--records-only', action='store_true',
+                      help='refresh the recorded values, the material block and the modelled relief in each design record; builds nothing')
+    ap.add_argument('--force', action='store_true', help='with --measure-only or --records-only: proceed when the provenance '
+                    'cannot be confirmed or differs (prints a warning)')
     a = ap.parse_args()
+    unknown = [k for k in a.teeth if k not in TEETH.TYPES]
+    if unknown:
+        ap.error('unknown tooth key(s): %s (known: %s)' % (', '.join(unknown), ', '.join(TEETH.ORDER)))
+    if os.path.abspath(a.out).startswith(os.path.join(C.REPO, '')) or os.path.abspath(a.out) == C.REPO:
+        ap.error('--out must be outside the repository (%s)' % C.REPO)
+    keys = a.teeth or list(TEETH.ORDER)
     if a.records_only:
-        for key in a.teeth or TEETH.ORDER:
+        for key in keys:
             jpath = os.path.join(a.out, key, '%s_design.json' % key)
-            rep = json.load(open(jpath)); before = len(rep.get('recorded', []))
-            rep['recorded'] = records(key); rep['materials'] = MATS.MATERIALS
-            with open(jpath, 'w') as fh:
-                json.dump(rep, fh, indent=1)
+            rep = load_record(jpath); before = len(rep.get('recorded', []))
+            guard_provenance(rep, key, a.force, '--records-only', warn_only=True)
+            rep['recorded'] = records(key); rep['materials'] = MATS.MATERIALS; rep['modelled_relief_mm'] = relief(key)
+            save_record(jpath, rep)
             print('   %s: %d recorded values (was %d)' % (key, len(rep['recorded']), before))
-        sys.exit(0)
-    for key in a.teeth or TEETH.ORDER:
+        return
+    if a.measure_only:
+        for key in keys:
+            jpath = os.path.join(a.out, key, '%s_design.json' % key)
+            rep = load_record(jpath)
+            guard_provenance(rep, key, a.force, '--measure-only')
+            res = TEETH.build(key, rep['detail']['voxel_mm'])
+            P = patches(res)
+            P['enamel_surface']['depth'] = MM.depth_to(P['enamel_surface'], P['dej'])
+            rep['measurements_mm'], _ = MEASURE.measure(res, P)
+            rep['recorded'] = records(key); rep['materials'] = MATS.MATERIALS; rep['modelled_relief_mm'] = relief(key)
+            save_record(jpath, rep)
+            print('   %s: %d measurements refreshed' % (key, len(rep['measurements_mm'])), flush=True)
+        return
+    C.use_font(R, C.find_font(a.font))
+    date = C.resolve_date(a.date)
+    for key in keys:
         t0 = time.time()
-        rep = build_tooth(key, a.detail, a.display, a.out, a.measure_only)
+        rep = build_tooth(key, a.detail, a.display, a.out, date)
         tg = rep.get('design_targets_mm', {}); meas = rep['measurements_mm']
         alias = {'cej_mesial': 'cej_curve_mesial', 'cej_distal': 'cej_curve_distal'}
         print('   %s done in %.0f s: ' % (key, time.time() - t0) + ', '.join('%s %.2f (%.2f)' % (k, meas[alias.get(k, k)], v) for k, v in tg.items() if alias.get(k, k) in meas), flush=True)
+
+
+if __name__ == '__main__':
+    main()

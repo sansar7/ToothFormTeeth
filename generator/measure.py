@@ -534,15 +534,27 @@ def measure(res, P, design=None):
     return {k: round(float(val), 3) for k, val in m.items()}, line
 
 
-if __name__ == '__main__':
+def main():
+    import argparse
     sys.path.insert(0, HERE)
-    import multimesh as MM
     import teeth as TEETH
-    key = sys.argv[1]; h = float(sys.argv[2]) if len(sys.argv) > 2 else 0.1
-    res = TEETH.build(key, h)
-    F = res['fields']
-    P = MM.build(res['grid'], F['outer'], F['dej'], F['pulp'])
+    from build_designed import patches
+    import multimesh as MM
+    ap = argparse.ArgumentParser(description='Builds one tooth type and prints every measurement that the design record '
+                                 'would hold (crown and root dimensions, cervical line, cusps, enamel thickness, volumes and '
+                                 'areas, pulp, canals, dentin walls, furcations), measured on the built tooth. Writes nothing.')
+    ap.add_argument('key', help='tooth-type key of teeth.py, for example max_m1')
+    ap.add_argument('voxel', nargs='?', type=float, default=0.1, help='voxel size in mm (default 0.1; the published records use 0.05)')
+    a = ap.parse_args()
+    if a.key not in TEETH.TYPES:
+        ap.error('unknown tooth key %r (known: %s)' % (a.key, ', '.join(TEETH.ORDER)))
+    res = TEETH.build(a.key, a.voxel)
+    P = patches(res)
     P['enamel_surface']['depth'] = MM.depth_to(P['enamel_surface'], P['dej'])
     out, _ = measure(res, P)
     for k, val in out.items():
         print('%-46s %8.3f' % (k, val))
+
+
+if __name__ == '__main__':
+    main()

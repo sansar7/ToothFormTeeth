@@ -60,7 +60,7 @@ NN is the Universal number with two digits (01–32); `<name>` is, for example, 
 - **Vertex attributes.** `POSITION` (float, mm), `NORMAL` (float, unit length, from the gradient of the design field that defines the interface; a vertex on the cervical line has a copy in each interface it belongs to, with that interface's normal) and `_DEPTH` (float, mm): the distance from the vertex to the nearest sample (a vertex or a triangle's centre) of another interface: from `enamel_surface` to `dej` (enamel thickness), from `root_surface` and from `dej` to `pulp_wall` (dentin thickness over the pulp), and from `pulp_wall` to `root_surface` (the dentin wall around the pulp).
 - **Mesh extras.** `outer_tissue` and `inner_tissue`: the tissues on each side (air, enamel, dentin, pulp).
 - **Materials.** One per interface, double-sided, metallic 0, with a base colour, a roughness (0.25 on the enamel surface, 0.7 elsewhere) and an index of refraction from `KHR_materials_ior` (1.631 enamel surface, 1.582 root surface, 1.540 junction, 1.39 pulp wall). There are no textures.
-- **File extras** (`extras` at the top level): `name` (for example "Maxillary right central incisor"), `tooth_type`, `key` (type key), `universal`, `fdi`, `arch` (`upper` or `lower`), `side` (`right` or `left`), `units` ("millimetre"), `frame`, `mesial_axis`, `level_of_detail` (`detail` or `display`), `voxel_mm`, `designed` (true), `note`, `materials` (the cited material and optical block, as in `materials/materials.json`) and `modelled_relief_mm` (the relief the mesh itself carries).
+- **File extras** (`extras` at the top level): `name` (for example "Maxillary right central incisor"), `type_name`, `type_key`, `universal`, `fdi`, `arch` (`upper` or `lower`), `side` (`right` or `left`), `units` ("millimetre"), `frame`, `mesial_axis`, `level_of_detail` (`detail` or `display`), `voxel_mm`, `designed` (true), `note`, `materials` (the cited material and optical block, as in `materials/materials.json`) and `modelled_relief_mm` (the relief the mesh itself carries).
 - `asset.generator` is "ToothForm designed-tooth generator".
 
 ### STL files
@@ -71,7 +71,7 @@ Binary STL written by `tools/export_stl.py` from the glTF files: an 80-byte ASCI
 
 | Field | Meaning |
 |---|---|
-| `name`, `tooth_type`, `type_key` | For example "Maxillary right central incisor", "Maxillary central incisor", `max_central` |
+| `name`, `type_name`, `type_key` | For example "Maxillary right central incisor", "Maxillary central incisor", `max_central` |
 | `universal`, `fdi`, `palmer` | The tooth's number in the Universal (1–32), FDI (two digits: quadrant 1–4, place 1–8) and Palmer (quadrant letters UR, UL, LL, LR and place 1–8, typed as `UR1`) systems |
 | `arch`, `side` | `upper` or `lower`; `right` or `left` (the patient's side) |
 | `designed_as` | "right tooth", or "mirror image of the right tooth of the same type (#N)" |
@@ -102,11 +102,11 @@ The source IDs of `development_ages`, `anatomy` and `root_and_canals` are those 
 
 | Field | Meaning |
 |---|---|
-| `key`, `name`, `tooth_type`, `family`, `arch`, `universal`, `universal_left`, `fdi`, `fdi_left`, `side`, `units`, `mesial_axis`, `left_tooth`, `generator` | Identity of the type, recorded for its right tooth |
+| `type_key`, `name`, `type_name`, `family`, `arch`, `universal`, `universal_left`, `fdi`, `fdi_left`, `side`, `units`, `mesial_axis`, `left_tooth`, `generator` | Identity of the type, recorded for its right tooth |
 | `detail`, `display` | For each level: `voxel_mm`; `interfaces` (vertices and triangles of each interface); `tissues` (for `enamel`, `dentin`, `pulp` and `surface`: vertices, triangles, `open_edges`, `overshared_edges` (edges met by more than two triangles), `area_mm2`, `volume_mm3`) |
 | `measurements_mm` | Every measurement of the detail model (about 150 per type; key names below) |
 | `design_targets_mm` | The dimensions the design aimed at |
-| `recorded` | The published values the type is compared with: `key`, `value`, `spread`, `source`, `note` |
+| `recorded` | The published values the type is compared with: `measurement`, `value`, `published_spread`, `source`, `note` |
 | `materials`, `modelled_relief_mm` | The material block and the relief the mesh carries (as in `materials/materials.json`) |
 | `cervical_line` | Points of the cervical line [x, y, z] in the right tooth's frame |
 | `landmarks` | Cusped teeth except the mandibular first molar (whose design module records none): `cusps` (name → [x, y] of each tip), `fossa`, `pits`, `chamber`, `furcation` ([x, y] points), as designed. These are in the generator's design frame (x towards mesial, y facial), not the right tooth's frame: for a lower tooth, negate x to place them on the right tooth |
@@ -117,14 +117,14 @@ The source IDs of `development_ages`, `anatomy` and `root_and_canals` are those 
 
 | File | Columns or fields |
 |---|---|
-| `recorded_values.csv` | `tooth_type`, `key` (measurement key), `structure` (in words), `designed` (the design's value, blank if the model has no counterpart), `value` (the published value), `published_spread` (`SD x`, `IQR x`, `lo-hi` or blank), `source` (key in `sources.csv`), `compared_in` (`comparison table`, `verification (dimension check)` or blank where the value is kept as context: a prevalence, another form of the tooth, or a measurement the model has no counterpart for), `note` (what was measured, how, on whom; `[published: …]` keeps a spread in the form it was published when it could not be used) |
+| `recorded_values.csv` | `type_key`, `measurement` (measurement key), `structure` (in words), `designed` (the design's value, blank if the model has no counterpart), `value` (the published value), `published_spread` (`SD x`, `IQR x`, `lo-hi` or blank), `source` (key in `sources.csv`), `compared_in` (`comparison table`, `verification (dimension check)` or blank where the value is kept as context: a prevalence, another form of the tooth, or a measurement the model has no counterpart for), `note` (what was measured, how, on whom; `[published: …]` keeps a spread in the form it was published when it could not be used) |
 | `sources.csv` | `source` (key), `citation` (as published; "(not read; quoted)" marks a source that was not read), `link` (DOI, PubMed or the publisher's page; blank for textbooks), `how_read` (for example "textbook table, read", "abstract, read"), `read_in_this_work` (`yes`; `secondary` where the values were read as another work quotes or tabulates them; `no (quoted from another publication)`; or `no (seen only in a search-result summary)`), `kind`. A key is a short label, not a citation: a few keep the name they were given when the value was collected (for example `Wheeler2003` is the 1968 edition of Wheeler's textbook and `Collum2019` is Wang et al. 2019), and a few works are recorded under two keys because two searches found them |
 | `form_facts.md` | Statements about the form of each type that the designs follow, in our own words, each with its source key |
-| `comparison/<type>.md` | One table per type: structure, designed value, recorded value, published spread, source, and where the designed value falls ("within 1 SD", "within 2 SD", "outside 2 SD", "inside the interquartile range", "within one interquartile range", "inside the range", "outside the range"; without a spread, "matches" within 0.15 mm or 5%, otherwise "differs"); then the other measurements, the recorded values with nothing measured against them, the mesh counts and the sources |
-| `comparison/comparison_all.csv` | Every comparison row: `tooth`, `universal_right`, `key`, `structure`, `designed`, `recorded`, `published_spread`, `source`, `verdict`, `difference` (designed minus recorded), `note` |
-| `comparison/measurements_all.csv` | Every measurement: `tooth`, `universal_right`, `key`, `measurement` (in words), `value` |
-| `comparison/summary.json` | `date`; `teeth` (per type: `tooth`, `name`, `comparisons`, `structures`, `inside`, `outside`, `matches`, `differs`, `measurements`); `outside_published_spread` (each row outside a published spread: `tooth`, `key`, `structure`, `designed`, `recorded`, `spread`, `source`, `note`) |
-| `comparison/verification.json` | The verification pass of 18 November 2026: `checks` (the names of the checks) and `teeth` (per type: `key`, `name`, `notes`, a true/false result per check, and the values behind them: `form_heights`, `dimensions_checked`, `overshared_edges_detail`, `enamel_min_occlusal_half`, `enamel_min_at`, `enamel_max`, `dentin_min_pulp_to_root_surface`, `dentin_min_junction_to_pulp`, `canal_end_to_apex`, `canal_series_checked`, `canal_largest_reversal`, `volumes_mm3`, `occlusal_relief_mm` and `relief_mm`). Its `library` check compared a copy of the files with the build; that copy is not part of this dataset |
+| `comparison/<type>.md` | One table per type: structure, designed value, recorded value, published spread, source, and where the designed value falls ("within 1 SD", "within 2 SD", "outside 2 SD", "within half an interquartile range", "within one interquartile range", "outside one interquartile range", "inside the range", "outside the range"; without a spread, "within 0.15 mm or 5%" (whichever is larger), otherwise "beyond 0.15 mm and 5%"); then the other measurements, the recorded values with nothing measured against them, the mesh counts and the sources |
+| `comparison/comparison_all.csv` | Every comparison row: `type_key`, `universal_right`, `measurement`, `structure`, `designed`, `recorded`, `published_spread`, `source`, `verdict`, `difference` (designed minus recorded), `note` |
+| `comparison/measurements_all.csv` | Every measurement: `type_key`, `universal_right`, `measurement`, `structure` (in words), `value` |
+| `comparison/summary.json` | `build_date`; `types` (per type: `type_key`, `type_name`, `comparisons`, `structures`, `inside`, `outside`, `matches`, `differs`, `measurements`); `outside_published_spread` (each row outside a published spread: `type_key`, `measurement`, `structure`, `designed`, `recorded`, `published_spread`, `source`, `note`) |
+| `comparison/verification.json` | The verification pass of 18 November 2026: `checks` (the names of the checks) and `teeth` (per type: `type_key`, `type_name`, `notes`, a true/false result per check, and the values behind them: `form_heights`, `dimensions_checked`, `overshared_edges_detail`, `enamel_min_occlusal_half`, `enamel_min_at`, `enamel_max`, `dentin_min_pulp_to_root_surface`, `dentin_min_junction_to_pulp`, `canal_end_to_apex`, `canal_series_checked`, `canal_largest_reversal`, `volumes_mm3`, `occlusal_relief_mm` and `relief_mm`). Its `library` check compared a copy of the files with the build; that copy is not part of this dataset |
 
 "Inside" a spread means within two standard deviations, one interquartile range, or the published range of that source.
 
@@ -132,7 +132,7 @@ The source IDs of `development_ages`, `anatomy` and `root_and_canals` are those 
 
 - `materials.json`: `note`; `materials` (for `enamel`, `dentin`, `cementum`, `pulp` and `whole_tooth`: optical, surface, structural and physical properties, each with its value, spread or note and source; the pulp's optical entries are assumptions and say so); `relief_carried_by_the_mesh_mm` (per type: the depth of the perikymata grooves and the relief of the junction's scalloping that the mesh carries, and for all teeth their spacing).
 - `material_sources.csv`: the full citation of every work the material block names, one row per work and property: `property` (its place in the block, for example `enamel/optical/refractive_index`), `source_as_given` (the short form in the block), `work`, `citation`, `link` and `how_read`. The block itself is written into every model file and is kept exactly as built.
-- `material_literature.csv`: further recorded properties of the tissues: `tissue`, `property`, `tooth` (if specific), `value`, `unit`, `published_spread`, `source` (key in `literature/sources.csv`), `note`. They are not embedded in the model files.
+- `material_literature.csv`: further recorded properties of the tissues: `tissue`, `property`, `type_key` (if specific), `value`, `unit`, `published_spread`, `source` (key in `literature/sources.csv`), `note`. They are not embedded in the model files.
 
 ### `anatomy/`
 

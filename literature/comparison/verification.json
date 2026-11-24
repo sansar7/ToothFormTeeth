@@ -8,13 +8,14 @@
   "canals",
   "mirror",
   "materials",
-  "library",
   "occlusal"
  ],
+ "build_date": "2026-11-18",
+ "generator_sha256": "built before provenance was recorded",
  "teeth": [
   {
-   "key": "max_central",
-   "name": "Maxillary central incisor",
+   "type_key": "max_central",
+   "type_name": "Maxillary central incisor",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -67,7 +68,6 @@
    "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 119.0,
     "dentin": 423.7,
@@ -98,8 +98,8 @@
    }
   },
   {
-   "key": "max_lateral",
-   "name": "Maxillary lateral incisor",
+   "type_key": "max_lateral",
+   "type_name": "Maxillary lateral incisor",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -152,7 +152,6 @@
    "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 70.7,
     "dentin": 258.7,
@@ -183,8 +182,8 @@
    }
   },
   {
-   "key": "max_canine",
-   "name": "Maxillary canine",
+   "type_key": "max_canine",
+   "type_name": "Maxillary canine",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -237,7 +236,6 @@
    "canal_largest_reversal": 0.047,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 119.5,
     "dentin": 430.2,
@@ -268,8 +266,8 @@
    }
   },
   {
-   "key": "max_pm1",
-   "name": "Maxillary first premolar",
+   "type_key": "max_pm1",
+   "type_name": "Maxillary first premolar",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -330,7 +328,6 @@
    "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 159.5,
     "dentin": 405.9,
@@ -361,8 +358,8 @@
    }
   },
   {
-   "key": "max_pm2",
-   "name": "Maxillary second premolar",
+   "type_key": "max_pm2",
+   "type_name": "Maxillary second premolar",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -422,7 +419,6 @@
    "canal_largest_reversal": 0.024,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 152.7,
     "dentin": 383.9,
@@ -455,8 +451,8 @@
    }
   },
   {
-   "key": "max_m1",
-   "name": "Maxillary first molar",
+   "type_key": "max_m1",
+   "type_name": "Maxillary first molar",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -518,7 +514,6 @@
    "canal_largest_reversal": 0.032,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 253.1,
     "dentin": 785.6,
@@ -549,8 +544,8 @@
    }
   },
   {
-   "key": "max_m2",
-   "name": "Maxillary second molar",
+   "type_key": "max_m2",
+   "type_name": "Maxillary second molar",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -612,7 +607,6 @@
    "canal_largest_reversal": 0.026,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 245.0,
     "dentin": 668.7,
@@ -643,8 +637,8 @@
    }
   },
   {
-   "key": "max_m3",
-   "name": "Maxillary third molar",
+   "type_key": "max_m3",
+   "type_name": "Maxillary third molar",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -706,7 +700,6 @@
    "canal_largest_reversal": 0.015,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 211.5,
     "dentin": 550.0,
@@ -737,8 +730,8 @@
    }
   },
   {
-   "key": "man_central",
-   "name": "Mandibular central incisor",
+   "type_key": "man_central",
+   "type_name": "Mandibular central incisor",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -791,7 +784,6 @@
    "canal_largest_reversal": 0.005,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 52.3,
     "dentin": 179.2,
@@ -822,8 +814,8 @@
    }
   },
   {
-   "key": "man_lateral",
-   "name": "Mandibular lateral incisor",
+   "type_key": "man_lateral",
+   "type_name": "Mandibular lateral incisor",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -876,7 +868,6 @@
    "canal_largest_reversal": 0.051,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 62.7,
     "dentin": 233.2,
@@ -907,8 +898,8 @@
    }
   },
   {
-   "key": "man_canine",
-   "name": "Mandibular canine",
+   "type_key": "man_canine",
+   "type_name": "Mandibular canine",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -961,7 +952,6 @@
    "canal_largest_reversal": 0.035,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 109.3,
     "dentin": 400.5,
@@ -992,8 +982,8 @@
    }
   },
   {
-   "key": "man_pm1",
-   "name": "Mandibular first premolar",
+   "type_key": "man_pm1",
+   "type_name": "Mandibular first premolar",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -1053,7 +1043,6 @@
    "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 123.5,
     "dentin": 305.7,
@@ -1084,8 +1073,8 @@
    }
   },
   {
-   "key": "man_pm2",
-   "name": "Mandibular second premolar",
+   "type_key": "man_pm2",
+   "type_name": "Mandibular second premolar",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -1145,7 +1134,6 @@
    "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 141.2,
     "dentin": 357.3,
@@ -1176,8 +1164,8 @@
    }
   },
   {
-   "key": "man_m1",
-   "name": "Mandibular first molar",
+   "type_key": "man_m1",
+   "type_name": "Mandibular first molar",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -1238,7 +1226,6 @@
    "canal_largest_reversal": 0.027,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 266.4,
     "dentin": 725.0,
@@ -1269,8 +1256,8 @@
    }
   },
   {
-   "key": "man_m2",
-   "name": "Mandibular second molar",
+   "type_key": "man_m2",
+   "type_name": "Mandibular second molar",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -1332,7 +1319,6 @@
    "canal_largest_reversal": 0.05,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 238.4,
     "dentin": 736.2,
@@ -1363,8 +1349,8 @@
    }
   },
   {
-   "key": "man_m3",
-   "name": "Mandibular third molar",
+   "type_key": "man_m3",
+   "type_name": "Mandibular third molar",
    "notes": [],
    "dimensions": true,
    "form_heights": {
@@ -1425,7 +1411,6 @@
    "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
-   "library": true,
    "volumes_mm3": {
     "enamel": 221.4,
     "dentin": 700.1,
