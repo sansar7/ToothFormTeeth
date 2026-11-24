@@ -2,7 +2,7 @@
 
 ## Python packages (not bundled)
 
-The generator, the tools and the tests use the Python packages below. None of them is included in this repository or in its release archives; `pip install -r requirements.txt` downloads them from the Python Package Index under their own licences. The versions are those that built the published teeth.
+The generator, the tools and the tests use the Python packages below. None of them is included in this repository or in the release files it will have; `pip install -r requirements.txt` downloads them from the Python Package Index under their own licences. The versions are those that built the teeth in this repository (the build of 2026-11-18).
 
 | Package | Version | Licence | Used by |
 |---|---|---|---|

@@ -10,8 +10,9 @@ dataset, so that the files can be unpacked beside the glTF models. --out default
 _pulp.stl. Each is closed and they fit together exactly: the dentin solid is hollow where the pulp is, and the
 enamel solid sits on the dentin along the enamel-dentin junction.
 
---level detail reads the 0.05 mm models, tooth_NN_detail.glb, which are published as a release archive: unpack
-it into the dataset folder, or give the folder it was unpacked into with --detail-root.
+--level detail reads the 0.05 mm models, tooth_NN_detail.glb, which are not in the repository: they come from
+a build or, once there is a release, from the detail release archive. Unpack that into the dataset folder, or
+give the folder it was unpacked into with --detail-root.
 
 NN limits the export to those Universal numbers (1-32). Coordinates are those stored in the glTF file:
 millimetres, right-handed, +Y facial, +Z occlusal, origin on the root axis at the facial cervical line (the
@@ -139,7 +140,7 @@ def export(dataset, out, level='display', solids=('whole',), numbers=None, detai
         base = detail_root if level == 'detail' and detail_root else dataset
         glb = local(base, folder + '/tooth_%02d_%s.glb' % (num, level))
         if not os.path.exists(glb):
-            raise FileNotFoundError(('%s is missing: the detail level is published as a release archive; unpack it into the '
+            raise FileNotFoundError(('%s is missing: the detail models are not in the repository; unpack the detail release archive into the '
                                      'dataset folder or give its folder with --detail-root' % glb) if level == 'detail' else '%s is missing' % glb)
         meshes, doc = read_glb(glb)
         os.makedirs(local(out, folder), exist_ok=True)

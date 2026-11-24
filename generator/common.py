@@ -247,8 +247,8 @@ def put(src, dst):
 
 
 # ---- fonts for the plates and the overview ---------------------------------------------------------------------------
-# The published pictures were drawn with Helvetica on macOS. Elsewhere give a TrueType font with --font; the pictures
-# will then differ from the published ones in their lettering.
+# The pictures in this repository were drawn with Helvetica on macOS. Elsewhere give a TrueType font with --font; the pictures
+# will then differ from the ones in this repository in their lettering.
 FONT_CANDIDATES = ('/System/Library/Fonts/Helvetica.ttc', '/System/Library/Fonts/SFNS.ttf', '/Library/Fonts/Arial.ttf')
 
 
@@ -264,7 +264,7 @@ def find_font(path=None):
             if path:
                 raise SystemExit('cannot load the font %r with Pillow; give a TrueType (.ttf, .ttc or .otf) file' % path)
     raise SystemExit('no label font found (looked for %s). Give a TrueType font with --font; the pictures will then '
-                     'differ from the published ones in their lettering.' % ', '.join(FONT_CANDIDATES))
+                     'differ from the ones in this repository in their lettering.' % ', '.join(FONT_CANDIDATES))
 
 
 def use_font(render_module, path):

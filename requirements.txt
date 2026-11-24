@@ -1,5 +1,5 @@
 # Python packages for the generator (generator/) and the tools (tools/), pinned to the versions that built the
-# published teeth: CPython 3.9.6 on macOS (Apple silicon). The STL exporter, the release script and the tests need
+# teeth in this repository (the build of 2026-11-18): CPython 3.9.6 on macOS (Apple silicon). The STL exporter, the release script and the tests need
 # only NumPy. None of these packages is bundled with this repository; see THIRD_PARTY_NOTICES.md.
 numpy==1.26.4
 scipy==1.13.1

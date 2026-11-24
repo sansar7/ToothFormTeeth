@@ -1,5 +1,5 @@
 {
- "note": "Model: measured on the designed tooth. Wheeler: the dimension suggested for carving, not a measured mean. Woelfel: the average and range measured on extracted teeth. Rounded to 0.1 mm. A published value is shown only where it was read in the textbook chapter itself.",
+ "note": "Model: measured on the designed tooth. Wheeler: the dimension suggested for carving, not a measured mean. Woelfel: the average and range measured on extracted teeth. Rounded to 0.1 mm. A published value is shown only where it was read in the textbook's own table, not where another work quotes it; several of those tables were read as reproduced in a secondary online copy, and how_read in literature/sources.csv says which.",
  "unit": "mm",
  "source_ids": {
   "wheeler": "wheeler-dimensions",

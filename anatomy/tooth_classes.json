@@ -1,5 +1,5 @@
 {
- "note": "Anatomy notes of the sixteen permanent tooth types, written for the ToothForm app in its own words. Left and right teeth share a type. Sources: anatomy/sources.json. These notes describe typical anatomy and published study samples; they are not measurements of the designed models and not clinical guidance.",
+ "note": "Anatomy notes of the sixteen permanent tooth types, compiled for the ToothForm app and cleaned for this dataset, in the project's own words. Left and right teeth share a type. Sources: anatomy/sources.json. These notes describe typical anatomy and published study samples; they are not measurements of the designed models and not clinical guidance.",
  "tooth_classes": [
   {
    "class_id": "maxillary-central-incisor",

@@ -1,5 +1,5 @@
 {
- "note": "Glossary of the anatomy notes, in the app's own words. Sources: anatomy/sources.json.",
+ "note": "Glossary of the anatomy notes, compiled for the ToothForm app and cleaned for this dataset, in the project's own words. Sources: anatomy/sources.json.",
  "terms": [
   {
    "term": "Mesial",

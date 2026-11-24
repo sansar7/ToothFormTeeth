@@ -188,7 +188,7 @@ def main():
         d_repo = sha256(disp_repo)
         expect(folder + '/tooth_%02d_display.glb' % num, d_repo)
         if sha256(disp_build) != d_repo:
-            problems.append('%s differs from the repository\'s display model: not the published build' % disp_build)
+            problems.append('%s differs from the repository\'s display model: not the build these files came from' % disp_build)
         rel = folder + '/tooth_%02d_detail.glb' % num
         src = os.path.join(a.build, key, 'tooth_%02d_detail.glb' % num)
         expect(rel, sha256(src))

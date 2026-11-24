@@ -1,10 +1,10 @@
-"""Verification pass over the designed teeth: a generator build, or the published dataset.
+"""Verification pass over the designed teeth: a generator build, or the dataset in the repository.
 
     python3 -B generator/verify_designed.py --src BUILD_DIR [--relief] [--json OUT]
     python3 -B generator/verify_designed.py --dataset REPO_DIR [--detail DIR] [--relief] [--json OUT]
 
 --src reads a build folder as build_designed.py writes it (<key>/<key>_design.json, tooth_NN_<level>.glb).
---dataset reads the published layout instead (designs/<key>/ and teeth/NN_<name>/); the detail files may sit in
+--dataset reads the dataset's layout instead (designs/<key>/ and teeth/NN_<name>/); the detail files may sit in
 the tooth folders or, with --detail, in another folder with the same teeth/ layout, such as an unpacked release
 archive.
 
@@ -18,7 +18,8 @@ open-edge count is the builder's closure report):
   meshes       every tissue is closed (no open edges) and each interface is one connected piece, at both
                levels of detail; the pulp wall being one piece means every canal reaches its chamber
   enamel       no thin spot in the occlusal or incisal half of the crown
-  dentin       the pulp is nowhere closer than 0.25 mm to the root surface or 0.8 mm to the enamel
+  dentin       the pulp is nowhere closer than 0.25 mm to the root surface or 0.8 mm to the enamel-dentin
+               junction
   canals       each canal ends 0.3-1.5 mm short of its root apex and its diameters, measured 1 to 5 mm from
                the apex, do not narrow towards the crown by more than 0.10 mm (the seeded unevenness of the
                pulp wall moves a diameter by about 0.05 mm). Where measure.py finds no separate apex for a
@@ -32,8 +33,8 @@ open-edge count is the builder's closure report):
                they are found) matches SHA256SUMS
 With --relief each type is also built twice at 0.1 mm, with and without its seeded irregularity, and the
 difference is measured on each layer. Prints a table and writes verification.json: to --json, or by default to
-<src>/comparison/verification.json for a build (make_library.py publishes it from there) and nowhere for a
-dataset. The published literature/comparison/verification.json is the --src --relief run over the build.
+<src>/comparison/verification.json for a build (make_library.py copies it from there) and nowhere for a
+dataset. The dataset's literature/comparison/verification.json is the --src --relief run over the build.
 Exits 1 when a check fails. The limits are this script's own working rules, not published standards.
 """
 import os, sys, json, re, struct, argparse
@@ -168,7 +169,7 @@ class Build:
 
 
 class Dataset:
-    """The published layout: designs/<key>/<key>_design.json and teeth/NN_<name>/tooth_NN_<level>.glb. The detail
+    """The dataset's layout: designs/<key>/<key>_design.json and teeth/NN_<name>/tooth_NN_<level>.glb. The detail
     files may be in another folder with the same teeth/ layout (an unpacked release archive)."""
     def __init__(self, root, detail=None):
         self.root, self.detail = root, detail
@@ -310,7 +311,7 @@ def check_type(key, layout, sums=None):
     if not mirror:
         note('left tooth is not an exact mirror, or its side record is wrong')
     res['materials'] = all(t in ex.get('materials', {}) for t in ('enamel', 'dentin', 'cementum', 'pulp', 'whole_tooth')) and 'modelled_relief_mm' in ex
-    # ---- the published model files against SHA256SUMS (dataset only)
+    # ---- the dataset's model files against SHA256SUMS (dataset only)
     if sums is not None:
         res['checksums'] = checksum_check(key, layout, sums, note)
     res['volumes_mm3'] = {t: round(m['%s_volume_mm3' % t], 1) for t in ('enamel', 'dentin', 'pulp')}
@@ -357,19 +358,19 @@ def relief(key, h=0.1):
 
 def main():
     ap = argparse.ArgumentParser(description='Verification pass over the sixteen designed tooth types, read back from a build '
-                                 'folder (--src) or from the published dataset (--dataset): dimensions against the two '
+                                 'folder (--src) or from the dataset in the repository (--dataset): dimensions against the two '
                                  'standard tables, textbook thirds, closed and connected meshes, enamel and dentin '
                                  'thickness, canals, mirror pairs, the material block, occlusal relief and, for a dataset, '
                                  'the checksums. Exits 1 when any check fails.')
     where = ap.add_mutually_exclusive_group(required=True)
     where.add_argument('--src', help='build folder written by build_designed.py')
-    where.add_argument('--dataset', help='the published dataset (the repository folder)')
+    where.add_argument('--dataset', help='the dataset (the repository folder)')
     ap.add_argument('--detail', help='with --dataset: folder the detail release archive was unpacked into, if not the dataset')
     ap.add_argument('--relief', action='store_true', help='also measure the seeded irregularity of each layer (builds every type twice at 0.1 mm; minutes)')
     ap.add_argument('--json', help='write the result here (default: BUILD_DIR/comparison/verification.json with --src; not written with --dataset)')
     a = ap.parse_args()
     if a.detail and not a.dataset:
-        ap.error('--detail goes with --dataset')
+        ap.error('--detail goes with --dataset only: a build folder (--src) already holds its detail models')
     if a.dataset:
         layout, out_json, cols = Dataset(a.dataset, a.detail), a.json, C.DATASET_CHECKS
         sums_path = os.path.join(a.dataset, 'SHA256SUMS')
@@ -385,7 +386,7 @@ def main():
               for lod in ('detail', 'display') if not os.path.exists(layout.glb(k, n, lod))]
     if absent:
         ap.error('%d model file(s) missing, for example %s%s' % (len(absent), absent[0], '' if not a.dataset else
-                 '; the detail models are published as a release archive: unpack it into the dataset or give its folder with --detail'))
+                 '; the detail models are not in the repository: unpack the detail release archive into the dataset or give its folder with --detail'))
     records = {k: C.read_json(layout.design(k)) for k in TEETH.ORDER}
     state, text = C.provenance_report(records)
     if state != 'current':

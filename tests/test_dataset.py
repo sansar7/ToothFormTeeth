@@ -1,4 +1,4 @@
-"""Checks of the published dataset.
+"""Checks of the dataset in this repository.
 
     python3 -B -m unittest discover -s tests -v        (from the repository folder; needs NumPy)
 
@@ -7,9 +7,9 @@ consistently oriented, the size of their models and mirrored like them; every re
 records and the generator's sources (index, tooth records, display models, recorded values, comparison summary,
 verification, dimension table, provenance); a listed source for every value and fact, and no source that nothing
 uses; the generated files and the generated blocks of the documents current; every field of the data documented in
-docs/DATA.md; and no private paths or removed links anywhere in the published text. Files of the release archives
+docs/DATA.md; and no private paths or removed links anywhere in the dataset's text. Files of the release archives
 (detail models, STL files) are checked when they are present in the tooth folders. Only the standard library and
-NumPy are needed; the overview picture is redrawn only where Pillow and the published font are available.
+NumPy are needed; the overview picture is redrawn only where Pillow and the font of the pictures here (Helvetica) are available.
 """
 import os, re, csv, sys, json, zlib, struct, hashlib, tempfile, shutil, unittest
 import numpy as np
@@ -444,7 +444,7 @@ class Sources(unittest.TestCase):
 
 class GeneratedFilesAreCurrent(unittest.TestCase):
     """Regenerates what make_library.py, report_table.py and update_docs.py write, from designs/ and the code, and
-    compares the bytes with the published files."""
+    compares the bytes with the dataset's files."""
 
     def setUp(self):
         self.records = {k: design(k) for k in TYPES}
@@ -473,7 +473,7 @@ class GeneratedFilesAreCurrent(unittest.TestCase):
             import PIL                          # noqa: F401 (Pillow is a generator requirement, not a test one)
             font = C.find_font()
         except (ImportError, SystemExit) as e:
-            self.skipTest('the overview is redrawn only with Pillow and the published font: %s' % e)
+            self.skipTest('the overview is redrawn only with Pillow and the font of the pictures here: %s' % e)
         import overview
         tmp = tempfile.mkdtemp(prefix='toothform-overview-')
         try:
@@ -573,7 +573,7 @@ class NoPrivateDetails(unittest.TestCase):
     FOLDERS = ('anatomy', 'designs', 'docs', 'generator', 'literature', 'materials', 'teeth', 'tests', 'tools')
 
     def published(self, suffixes):
-        """The published files of the given types: the root files and those in the published folders."""
+        """The dataset's files of the given types: the root files and those in the dataset's folders."""
         for f in self.ROOT_FILES:
             if os.path.exists(os.path.join(REPO, f)) and (suffixes == self.TEXT or f.endswith(suffixes)):
                 yield os.path.join(REPO, f)

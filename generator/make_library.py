@@ -1,10 +1,10 @@
-"""Assembles the published dataset of the thirty-two designed teeth from a finished build.
+"""Assembles the dataset of the thirty-two designed teeth from a finished build.
 
     python3 -B generator/make_library.py DATASET_DIR --src BUILD_DIR [--with-detail] [--font FILE]
 
 The dataset folder is the repository root. Written there:
   teeth/NN_<name>/        tooth_NN_display.glb (and tooth_NN_detail.glb with --with-detail; otherwise the detail
-                          level is published as a release archive, tools/make_release.py) and tooth_NN.json
+                          level goes into a release archive, tools/make_release.py) and tooth_NN.json
   teeth/index.csv         all 32 teeth
   designs/<type>/         the design record and plate of each tooth type, as built
   literature/             recorded values set against the designs, sources, form facts; comparison/ holds the
@@ -313,7 +313,7 @@ def run(dest, src, with_detail=False, font=None, allow_source_mismatch=False):
 
 
 def main():
-    ap = argparse.ArgumentParser(description='Assembles the published dataset (teeth/, designs/, literature/, materials/, the '
+    ap = argparse.ArgumentParser(description='Assembles the dataset (teeth/, designs/, literature/, materials/, the '
                                  'overview picture and the model column of anatomy/dimensions.json) from a complete build: all '
                                  'sixteen design records, their comparison tables (report_table.py) and their verification '
                                  '(verify_designed.py). Refuses an incomplete or inconsistent build and writes nothing then.')

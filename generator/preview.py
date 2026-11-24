@@ -102,7 +102,7 @@ def main():
                                  'picture (or, with "crown", an occlusal close-up with contour lines), then prints its main '
                                  'dimensions against the design targets.')
     ap.add_argument('key', help='tooth-type key of teeth.py, for example man_pm1')
-    ap.add_argument('voxel', type=float, help='voxel size in mm (0.1 takes a few seconds; the published detail level is 0.05)')
+    ap.add_argument('voxel', type=float, help='voxel size in mm (0.1 takes a few seconds; the dataset's detail level is 0.05)')
     ap.add_argument('out', help='PNG file to write')
     ap.add_argument('mode', nargs='?', choices=('crown',), help='crown: the occlusal close-up instead of the full sheet')
     ap.add_argument('--font', help='TrueType font for the labels (default: Helvetica on macOS; required elsewhere)')
