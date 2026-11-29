@@ -22,40 +22,40 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 362612,
-   "dentin": 496508,
-   "pulp": 71096,
-   "surface": 498640
+   "enamel": 360984,
+   "dentin": 494032,
+   "pulp": 71308,
+   "surface": 498740
   },
   "display": {
-   "enamel": 90056,
-   "dentin": 123880,
-   "pulp": 17532,
-   "surface": 124640
+   "enamel": 90024,
+   "dentin": 123428,
+   "pulp": 17784,
+   "surface": 124612
   }
  },
  "dimensions_mm": {
-  "crown_length": 10.298,
-  "root_length": 16.667,
-  "overall_length": 26.965,
-  "crown_md": 7.566,
-  "crown_fl": 8.039,
-  "cervix_md": 5.523,
-  "cervix_fl": 7.293,
-  "cej_curve_mesial": 2.273,
-  "cej_curve_distal": 1.424
+  "crown_length": 10.357,
+  "root_length": 16.659,
+  "overall_length": 27.016,
+  "crown_md": 7.539,
+  "crown_fl": 8.041,
+  "cervix_md": 5.497,
+  "cervix_fl": 7.187,
+  "cej_curve_mesial": 2.187,
+  "cej_curve_distal": 1.377
  },
  "volumes_mm3": {
-  "enamel": 119.47,
-  "dentin": 430.239,
-  "pulp": 18.059,
-  "tooth": 567.768
+  "enamel": 118.627,
+  "dentin": 422.361,
+  "pulp": 18.136,
+  "tooth": 559.124
  },
  "areas_mm2": {
-  "enamel_surface": 183.789,
-  "enamel_dentin_junction": 123.62,
-  "root_surface": 257.158,
-  "pulp_surface": 65.831
+  "enamel_surface": 183.288,
+  "enamel_dentin_junction": 121.416,
+  "root_surface": 256.685,
+  "pulp_surface": 66.02
  },
  "form_designed": "One cusp, lingual ridge between two fossae, the longest root",
  "form_chosen_where_teeth_vary": null,

@@ -86,6 +86,98 @@ def canal(g, xc, yc, rx, ry, top, bottom, turn=None):
     return smax(smax(f, g.z - top, 0.2), -(g.z - bottom), 0.15).astype(F32)
 
 
+def horn(g, a, b, ra, rb, flare=1.5):
+    """Pulp horn: a prolongation of the chamber roof towards a cusp tip. From a broad base at a (radius ra, inside
+    the chamber) it narrows with concave sides to a fine rounded tip at b (radius rb); flare = 1 is a plain cone."""
+    x, y, z = g.x, g.y, g.z
+    a = np.asarray(a, float); b = np.asarray(b, float); ab = b - a
+    t = np.clip(((x - a[0]) * ab[0] + (y - a[1]) * ab[1] + (z - a[2]) * ab[2]) / float(ab @ ab), 0.0, 1.0)
+    d = np.sqrt((x - (a[0] + t * ab[0])) ** 2 + (y - (a[1] + t * ab[1])) ** 2 + (z - (a[2] + t * ab[2])) ** 2)
+    return (d - (rb + (ra - rb) * (1.0 - t) ** flare)).astype(F32)
+
+
+def polygon(x, y, pts, k=0.5):
+    """Distance-like field of a convex polygon in plan (negative inside), its corners rounded: the outline of a
+    chamber floor drawn through the canal orifices."""
+    pts = np.asarray(pts, float)
+    area = 0.5 * float(np.sum(pts[:, 0] * np.roll(pts[:, 1], -1) - np.roll(pts[:, 0], -1) * pts[:, 1]))
+    if area < 0:
+        pts = pts[::-1]
+    f = None
+    for (x0, y0), (x1, y1) in zip(pts, np.roll(pts, -1, axis=0)):
+        L = np.hypot(x1 - x0, y1 - y0)
+        d = ((x - x0) * (y1 - y0) - (y - y0) * (x1 - x0)) / L          # distance outside this edge
+        f = d if f is None else smax(f, d, k)
+    return f
+
+
+def hull(points):
+    """Convex hull of plan points, counter-clockwise."""
+    pts = sorted(set((float(a), float(b)) for a, b in points))
+    def half(seq):
+        out = []
+        for q in seq:
+            while len(out) >= 2 and (out[-1][0] - out[-2][0]) * (q[1] - out[-2][1]) - (out[-1][1] - out[-2][1]) * (q[0] - out[-2][0]) <= 0:
+                out.pop()
+            out.append(q)
+        return out[:-1]
+    return half(pts) + half(pts[::-1])
+
+
+def orifice_plan(canals, level):
+    """Where each canal's centre line crosses a level: {name: (x, y)}, and the points the chamber floor is drawn
+    through (a canal that is a ribbon buccolingually gives two)."""
+    cen = {}; pts = []
+    for name, (xc, yc, rmd, rbl) in canals.items():
+        cx, cy = float(xc(level)), float(yc(level)); a, b = float(rmd(level)), float(rbl(level))
+        cen[name] = (cx, cy)
+        pts += [(cx, cy)] if b < 1.5 * a else [(cx, cy + (b - a)), (cx, cy - (b - a))]
+    return cen, pts
+
+
+def chamber(g, h, C, horns):
+    """Pulp chamber of a tooth with more than one canal: a reduced copy of the crown above, drawn in to the canal
+    orifices below.
+
+    Outline   at roof level a rounded four-sided outline (centre, half_md, half_bl, n, md_by_y, bl_by_x: wider
+              towards one side); at floor level the polygon through the orifices (floor_outline, widened by
+              floor_margin). The walls run straight from one to the other, so they converge towards the floor and
+              the orifices sit in the angles where the walls meet the floor.
+    Roof      level `roof` under the central fossa, rising by a share (roof_rise) of each horn's height towards its
+              base, so the roof sags between the horns as the junction above it does.
+    Floor     level `floor` in the middle, convex: it falls by floor_drop towards the walls, by orifice_dip into each
+              orifice, and carries the developmental grooves that join the orifices (floor_grooves: from, to, depth, width).
+    Horns     (base, tip, base radius, tip radius[, flare]) broad-based, each pointing at its cusp tip."""
+    from toothgen import to_distance
+    x, y, z = g.x, g.y, g.z
+    x0, y0 = C['centre']
+    am, ad = C['half_md']; bf, bl = C['half_bl']
+    A = np.where(x >= x0, am, ad) * (1.0 + C.get('md_by_y', 0.0) * (y - y0))
+    B = np.where(y >= y0, bf, bl) * (1.0 + C.get('bl_by_x', 0.0) * (x - x0))
+    nn = C['n']
+    top = to_distance(np.broadcast_to(((np.abs((x - x0) / A) ** nn + np.abs((y - y0) / B) ** nn) ** (1.0 / nn) - 1.0), g.shape).astype(F32), h)
+    low = polygon(x, y, C['floor_outline'], C.get('floor_round', 0.5)) - C.get('floor_margin', 0.45)
+    roof, floor = C['roof'], C['floor']
+    s = np.clip((z - floor) / (roof - 0.3 - floor), 0.0, 1.0)
+    wall = s * top + (1.0 - s) * low
+    del top, s
+    rise = np.zeros(np.broadcast(x, y).shape, F32)                         # the roof rises towards each horn
+    for hn in horns:
+        a, b = hn[0], hn[1]
+        rise = np.maximum(rise, C.get('roof_rise', 0.14) * (b[2] - roof) * np.exp(-((x - a[0]) ** 2 + (y - a[1]) ** 2) / C.get('roof_reach', 1.25) ** 2))
+    rim = np.sqrt(((x - x0) / (0.5 * (am + ad))) ** 2 + ((y - y0) / (0.5 * (bf + bl))) ** 2)
+    base = floor - C['floor_drop'] * smoothstep(rim, 0.25, 1.0)             # the floor is highest in the middle
+    for ox, oy in C.get('orifices', C['floor_outline']):                    # and funnels into each orifice
+        base = base - C.get('orifice_dip', 0.30) * np.exp(-((x - ox) ** 2 + (y - oy) ** 2) / 0.55 ** 2)
+    for (gx, gy), (hx, hy), depth, w in C.get('floor_grooves', ()):         # grooves of the floor that join the orifices
+        t = np.clip(((x - gx) * (hx - gx) + (y - gy) * (hy - gy)) / ((hx - gx) ** 2 + (hy - gy) ** 2), 0.0, 1.0)
+        base = base - depth * np.exp(-((x - gx - t * (hx - gx)) ** 2 + (y - gy - t * (hy - gy)) ** 2) / w ** 2)
+    ch = smax(smax(wall, z - (roof + rise), C.get('roof_round', 0.40)), -(z - base), C.get('floor_round_z', 0.40))
+    for hn in horns:
+        ch = smin(ch, horn(g, *hn), C.get('horn_blend', 0.40))
+    return ch.astype(F32)
+
+
 def flip_curve(points):
     """Control points listed crown to apex, returned in the ascending order `curve` needs."""
     return sorted(points)

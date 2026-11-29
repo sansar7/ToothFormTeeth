@@ -27,6 +27,7 @@ class Grid:
     def __init__(self, lo, hi, h):
         self.h = float(h)
         self.lo = np.asarray(lo, float)
+        self.span = np.round((np.asarray(hi, float) - self.lo) * 1000.0) / 1000.0     # the extent asked for, whatever the voxel size
         self.n = np.ceil((np.asarray(hi, float) - self.lo) / h).astype(int) + 1
         self.xs, self.ys, self.zs = [(self.lo[i] + h * np.arange(self.n[i])).astype(F32) for i in range(3)]
         self.x = self.xs[:, None, None]
@@ -288,20 +289,14 @@ def dome(x, y, z, cx, cy, ztip, radius, slope, top=True, ky=1.0):
 # ---------------------------------------------------------------- natural irregularity and texture
 
 def noise(grid, wavelength, seed):
-    """Smooth random field with unit standard deviation and the given feature size (mm).
-    Coarse features are generated on a fixed lattice in millimetres, so they do not depend
-    on the grid's resolution; features finer than about 8 voxels are generated on the grid."""
+    """Smooth random field with unit standard deviation and the given feature size (mm). It is generated on a
+    lattice fixed in millimetres over the extent the grid was asked for, so the same seed gives the same field at
+    every voxel size: a coarse build is a coarser copy of a fine one."""
     rng = np.random.default_rng(seed)
-    sigma = wavelength / 4.5
     step = wavelength / 8.0
-    if step <= grid.h * 1.01:
-        a = rng.standard_normal(grid.shape).astype(F32)
-        a = ndi.gaussian_filter(a, sigma / grid.h, mode='wrap')
-        return (a / a.std()).astype(F32)
-    ext = np.asarray(grid.shape) * grid.h
-    n = np.ceil(ext / step).astype(int) + 4
+    n = np.ceil(grid.span / step).astype(int) + 6
     a = rng.standard_normal(tuple(n)).astype(F32)
-    a = ndi.gaussian_filter(a, sigma / step, mode='wrap')
+    a = ndi.gaussian_filter(a, (wavelength / 4.5) / step, mode='wrap')
     a /= a.std()
     idx = [np.arange(grid.shape[i]) * (grid.h / step) + 1.0 for i in range(3)]
     out = ndi.map_coordinates(a, np.meshgrid(*idx, indexing='ij'), order=1, mode='nearest')
@@ -309,10 +304,10 @@ def noise(grid, wavelength, seed):
 
 
 def noise2d(grid, wavelength, seed):
-    """Smooth random field over (x, y) with unit standard deviation, on a fixed lattice in mm."""
+    """Smooth random field over (x, y) with unit standard deviation, on a lattice fixed in mm (see noise)."""
     rng = np.random.default_rng(seed)
     step = wavelength / 8.0
-    n = [int(np.ceil(grid.shape[i] * grid.h / step)) + 4 for i in range(2)]
+    n = [int(np.ceil(grid.span[i] / step)) + 6 for i in range(2)]
     a = ndi.gaussian_filter(rng.standard_normal(tuple(n)), (wavelength / 4.5) / step, mode='wrap')
     a /= a.std()
     idx = [np.arange(grid.shape[i]) * (grid.h / step) + 1.0 for i in range(2)]

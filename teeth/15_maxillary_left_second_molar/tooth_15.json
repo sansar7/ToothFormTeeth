@@ -22,43 +22,43 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 508240,
-   "dentin": 745924,
-   "pulp": 128504,
-   "surface": 752184
+   "enamel": 507552,
+   "dentin": 742736,
+   "pulp": 128252,
+   "surface": 748928
   },
   "display": {
-   "enamel": 126776,
-   "dentin": 186580,
-   "pulp": 32184,
-   "surface": 187840
+   "enamel": 126460,
+   "dentin": 185168,
+   "pulp": 31868,
+   "surface": 187112
   }
  },
  "dimensions_mm": {
-  "crown_length": 7.275,
-  "root_length": 12.806,
-  "mb_root_length": 11.854,
-  "db_root_length": 11.582,
-  "palatal_root_length": 12.806,
-  "overall_length": 20.081,
-  "crown_md": 9.454,
-  "crown_fl": 11.248,
-  "cervix_md": 7.343,
-  "cervix_fl": 10.326,
-  "cej_curve_mesial": 0.813,
-  "cej_curve_distal": 0.177
+  "crown_length": 7.311,
+  "root_length": 12.792,
+  "mb_root_length": 11.97,
+  "db_root_length": 11.517,
+  "palatal_root_length": 12.792,
+  "overall_length": 20.103,
+  "crown_md": 9.498,
+  "crown_fl": 11.16,
+  "cervix_md": 7.274,
+  "cervix_fl": 10.278,
+  "cej_curve_mesial": 0.791,
+  "cej_curve_distal": 0.168
  },
  "volumes_mm3": {
-  "enamel": 244.991,
-  "dentin": 668.675,
-  "pulp": 35.587,
-  "tooth": 949.254
+  "enamel": 250.234,
+  "dentin": 661.375,
+  "pulp": 35.916,
+  "tooth": 947.525
  },
  "areas_mm2": {
-  "enamel_surface": 278.14,
-  "enamel_dentin_junction": 166.319,
-  "root_surface": 392.634,
-  "pulp_surface": 115.326
+  "enamel_surface": 277.842,
+  "enamel_dentin_junction": 165.471,
+  "root_surface": 390.564,
+  "pulp_surface": 113.029
  },
  "form_designed": "Smaller distolingual cusp, no Carabelli cusp, roots closer together and inclined distally, three canals",
  "form_chosen_where_teeth_vary": {

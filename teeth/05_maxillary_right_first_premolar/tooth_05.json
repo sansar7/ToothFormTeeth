@@ -22,42 +22,42 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 385000,
-   "dentin": 510248,
-   "pulp": 86392,
-   "surface": 529196
+   "enamel": 385344,
+   "dentin": 503860,
+   "pulp": 82956,
+   "surface": 526880
   },
   "display": {
-   "enamel": 95908,
-   "dentin": 127464,
-   "pulp": 21608,
-   "surface": 132184
+   "enamel": 96128,
+   "dentin": 125912,
+   "pulp": 20664,
+   "surface": 131692
   }
  },
  "dimensions_mm": {
-  "crown_length": 8.619,
-  "root_length": 13.669,
-  "buccal_root_length": 13.669,
-  "palatal_root_length": 12.871,
-  "overall_length": 22.288,
-  "crown_md": 7.047,
-  "crown_fl": 9.104,
-  "cervix_md": 4.813,
-  "cervix_fl": 8.216,
-  "cej_curve_mesial": 1.041,
-  "cej_curve_distal": 0.339
+  "crown_length": 8.621,
+  "root_length": 13.554,
+  "buccal_root_length": 13.554,
+  "palatal_root_length": 12.738,
+  "overall_length": 22.175,
+  "crown_md": 7.049,
+  "crown_fl": 9.101,
+  "cervix_md": 4.937,
+  "cervix_fl": 8.184,
+  "cej_curve_mesial": 1.091,
+  "cej_curve_distal": 0.336
  },
  "volumes_mm3": {
-  "enamel": 159.463,
-  "dentin": 405.887,
-  "pulp": 18.327,
-  "tooth": 583.677
+  "enamel": 160.396,
+  "dentin": 390.386,
+  "pulp": 18.499,
+  "tooth": 569.28
  },
  "areas_mm2": {
-  "enamel_surface": 213.276,
-  "enamel_dentin_junction": 126.037,
-  "root_surface": 265.752,
-  "pulp_surface": 79.231
+  "enamel_surface": 213.145,
+  "enamel_dentin_junction": 125.701,
+  "root_surface": 261.781,
+  "pulp_surface": 75.229
  },
  "form_designed": "Two cusps, mesial developmental depression, two roots dividing in the middle third, two canals",
  "form_chosen_where_teeth_vary": {

@@ -18,7 +18,7 @@ Every type is designed as a right tooth with enamel, dentin and pulp; the left t
 
 ## Setting up
 
-Use Python 3.9, 3.10, 3.11 or 3.12 with the pinned packages; newer versions cannot install them. The build of 2026-11-18 used CPython 3.9.6 on macOS (Apple silicon), the version of the `/usr/bin/python3` that macOS includes. Keep build folders and the environment outside the repository and outside cloud-synced folders; a full build writes several hundred megabytes.
+Use Python 3.9, 3.10, 3.11 or 3.12 with the pinned packages; newer versions cannot install them. The builds of 2026-11-18 and 2026-11-29 used CPython 3.9.6 on macOS (Apple silicon), the version of the `/usr/bin/python3` that macOS includes. Keep build folders and the environment outside the repository and outside cloud-synced folders; a full build writes several hundred megabytes.
 
 ```sh
 python3 --version
@@ -53,7 +53,7 @@ python -B tools/make_release.py --build $B --out /tmp/toothform-dist --version <
 5. **`update_docs.py`** rewrites the generated blocks of every tracked Markdown file outside `docs/history/` (the parts between `<!-- generated:NAME -->` and `<!-- /generated:NAME -->`) from the new data. `--list` prints the blocks; `--check` writes nothing and fails if a block is out of date, a marker names an unknown block or is not written exactly so. The tests run the check.
 6. **`make_release.py --write-checksums`** rewrites `SHA256SUMS` from the build and the repository, writing no archive.
 7. **The tests** check that every file agrees with the design records and the generator's sources, that the documents are current and that every field is documented.
-8. **`make_release.py --out`** builds the two release archives, only when releasing. It needs a version, from `CITATION.cff` or `--version` (`CITATION.cff` has none yet). It refuses a build whose display models differ from the repository's, and checks every file against `SHA256SUMS` before and after packing.
+8. **`make_release.py --out`** builds the two release archives, only when releasing. It needs a version, from `CITATION.cff` or `--version`. It refuses a build whose display models differ from the repository's, and checks every file against `SHA256SUMS` before and after packing.
 
 Then read the plates and the documents' hand-written text again: the blocks change by themselves, but a sentence about a design does not.
 
@@ -69,7 +69,7 @@ python -B generator/preview.py man_pm1 0.1 /tmp/man_pm1.png        # quick sheet
 python -B generator/preview.py man_pm1 0.08 /tmp/crown.png crown   # occlusal close-up with contour lines
 ```
 
-`--measure-only` and `--records-only` keep the models of an earlier build, so they are guarded. `--measure-only` is refused unless the current generator sources built the records it refreshes; the records of 2026-11-18 have no provenance, so it is refused on them unless you pass `--force`. `--records-only` touches no geometry; it prints a warning in the same cases and goes on. `preview.py` and `overview.py` need an output path.
+`--measure-only` and `--records-only` keep the models of an earlier build, so they are guarded. `--measure-only` is refused unless the current generator sources built the records it refreshes; records built before provenance was recorded (the build of 2026-11-18) are refused unless you pass `--force`. `--records-only` touches no geometry; it prints a warning in the same cases and goes on. `preview.py` and `overview.py` need an output path.
 
 Tools for the dataset's files are in [`tools/`](../tools/): `export_stl.py` writes STL files and `make_release.py` builds the release archives and `SHA256SUMS`.
 

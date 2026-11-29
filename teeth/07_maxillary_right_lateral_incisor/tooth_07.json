@@ -22,42 +22,42 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 270152,
-   "dentin": 353812,
-   "pulp": 49900,
-   "surface": 358212
+   "enamel": 262840,
+   "dentin": 347828,
+   "pulp": 50420,
+   "surface": 356252
   },
   "display": {
-   "enamel": 67064,
-   "dentin": 88268,
-   "pulp": 12408,
-   "surface": 89464
+   "enamel": 65408,
+   "dentin": 86840,
+   "pulp": 12580,
+   "surface": 88984
   }
  },
  "dimensions_mm": {
-  "crown_length": 9.479,
-  "root_length": 13.211,
-  "overall_length": 22.691,
-  "crown_md": 6.623,
-  "crown_fl": 6.194,
-  "cervix_md": 4.968,
-  "cervix_fl": 5.406,
-  "cej_curve_mesial": 2.853,
-  "cej_curve_distal": 1.894
+  "crown_length": 9.442,
+  "root_length": 13.187,
+  "overall_length": 22.629,
+  "crown_md": 6.691,
+  "crown_fl": 6.228,
+  "cervix_md": 4.931,
+  "cervix_fl": 5.462,
+  "cej_curve_mesial": 2.783,
+  "cej_curve_distal": 1.829
  },
  "volumes_mm3": {
-  "enamel": 70.658,
-  "dentin": 258.714,
-  "pulp": 10.319,
-  "tooth": 339.69
+  "enamel": 68.856,
+  "dentin": 252.248,
+  "pulp": 10.415,
+  "tooth": 331.52
  },
  "areas_mm2": {
-  "enamel_surface": 142.551,
-  "enamel_dentin_junction": 93.977,
-  "root_surface": 176.772,
-  "pulp_surface": 46.783
+  "enamel_surface": 140.269,
+  "enamel_dentin_junction": 89.335,
+  "root_surface": 178.298,
+  "pulp_surface": 47.077
  },
- "form_designed": "Rounder incisal angles, deeper lingual fossa with a small pit, slender root that leans distally",
+ "form_designed": "Rounder incisal angles, deeper lingual fossa with a small pit, slender root whose apex curves distally",
  "form_chosen_where_teeth_vary": null,
  "development_ages": {
   "first_calcification": "10–12 months",

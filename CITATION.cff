@@ -2,8 +2,10 @@ cff-version: 1.2.0
 message: "If you use these models or data, please cite them as below."
 type: dataset
 title: "ToothForm Designed Teeth"
+version: "2.0.0"
+date-released: "2026-11-29"
 abstract: >-
-  Pre-release: the tooth designs are still being revised, and nothing has been released. Thirty-two
+  Thirty-two
   permanent teeth in glTF (and STL) form: sixteen tooth types, each designed by the project's generator as a
   right tooth with enamel, dentin and pulp from textbook descriptions and published average dimensions, and
   each mirrored for the left. Where real teeth vary, one common form was chosen. An AI assistant wrote the

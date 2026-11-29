@@ -15,3 +15,6 @@ teeth/*/tooth_*_detail.glb
 
 # System files
 .DS_Store
+
+# Local review working files (not part of the dataset)
+reviews/

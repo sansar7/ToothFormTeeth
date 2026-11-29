@@ -22,12 +22,12 @@ def build(h=0.1):
     edge = H - 0.30 * smoothstep(-x, -1.5, 4.2)
     ze = z + (H - edge) * smoothstep(z, 5.0, 10.0)
 
-    # --- facial-view outlines (x against height)
-    XM = curve([(-13.0, 0.30), (-11.5, 0.85), (-9.5, 1.45), (-7.0, 2.05), (-4.5, 2.60), (-2.0, 3.02), (0.0, 3.30),
-                (1.5, 3.54), (3.5, 3.74), (6.0, 3.99), (8.0, 4.17), (8.9, 4.22), (9.7, 4.17), (10.5, 4.02), (11.5, 3.95)])
-    XD = curve([(-13.0, -1.20), (-11.5, -1.65), (-9.5, -2.10), (-7.0, -2.55), (-4.5, -2.95), (-2.0, -3.20), (0.0, -3.36),
-                (1.5, -3.64), (3.5, -3.88), (6.0, -4.12), (7.3, -4.17), (8.6, -4.11), (11.5, -3.99)])
-    # --- proximal-view outlines (y against height); the incisal ridge sits over the root axis
+    # --- facial-view outlines (x against height): the proximal outlines converge from the contacts to the cervical line
+    XM = curve([(-13.0, 0.30), (-11.5, 0.85), (-9.5, 1.45), (-7.0, 2.05), (-4.5, 2.60), (-2.0, 3.02), (0.0, 3.28),
+                (1.5, 3.32), (3.3, 3.38), (4.8, 3.72), (6.5, 4.04), (8.0, 4.17), (8.9, 4.22), (9.7, 4.17), (10.5, 4.02), (11.5, 3.95)])
+    XD = curve([(-13.0, -1.20), (-11.5, -1.65), (-9.5, -2.10), (-7.0, -2.55), (-4.5, -2.95), (-2.0, -3.20), (0.0, -3.34),
+                (1.5, -3.36), (2.6, -3.38), (4.0, -3.74), (5.5, -4.03), (6.5, -4.14), (7.3, -4.17), (8.6, -4.11), (11.5, -3.99)])
+    # --- proximal-view outlines (y against height); the incisal ridge sits a little labial of the root axis
     YF = curve([(-13.0, 0.85), (-11.5, 1.40), (-9.5, 1.98), (-7.0, 2.46), (-4.5, 2.76), (-2.0, 2.92), (0.0, 2.98),
                 (0.8, 3.22), (1.8, 3.36), (3.0, 3.33), (4.5, 3.12), (6.0, 2.74), (7.5, 2.22), (9.0, 1.56),
                 (10.0, 1.12), (10.5, 0.90), (11.5, 0.80)])
@@ -54,9 +54,10 @@ def build(h=0.1):
 
     # --- lingual fossa: a spoon-shaped hollow between the marginal ridges, cingulum and incisal ridge
     wf = curve([(3.0, 0.8), (4.2, 1.5), (5.5, 2.1), (7.0, 2.6), (9.0, 3.0), (11, 3.1)])(ze)
-    gx = np.clip(1.0 - ((x + 0.12) / wf) ** 2, 0.0, 1.0) ** 2
-    gz = smoothstep(ze, 3.4, 7.2) * (1.0 - 0.55 * smoothstep(ze, 8.6, 10.4))
-    d = d + 0.52 * gx * gz * lingual
+    gx = np.clip(1.0 - ((x + 0.12) / wf) ** 2, 0.0, 1.0) ** 1.6       # a smooth dish that rises evenly to the marginal ridges
+    gz = smoothstep(ze, 2.9, 6.2) * (1.0 - 0.65 * smoothstep(ze, 8.2, 10.3))
+    fossa = gx * gz * lingual
+    d = d + 0.62 * fossa
     # --- two shallow labial developmental depressions between the three labial lobes
     gl = smoothstep(ze, 3.5, 8.0)
     d = d + 0.045 * (bump(x - 0.02 * (ze - 6), 1.40, 0.55) + bump(x + 0.02 * (ze - 6), -1.50, 0.55)) * gl * labial
@@ -72,11 +73,15 @@ def build(h=0.1):
     d = (d - 0.04 * smoothstep(hc, -0.10, 0.25)).astype(F32)          # enamel stands a hair proud of the root
     d = surface_texture(g, d, hc, SEED, perikymata=0.0009)        # grooves about 1.8 um deep (measured median)
     prox = np.abs(ux) ** 3                                                         # 1 on the proximal surfaces
-    T = 0.62 + 0.23 * smoothstep(uy, -0.6, 0.6) + 0.12 * prox + 0.45 * smoothstep(ze, 7.4, 9.6) * (1.0 - 0.85 * prox) * (1.0 - 0.80 * smoothstep(np.abs(x), 1.0, 3.0))   # thickest over the middle of the incisal ridge; the dentin rises towards the two incisal corners
+    # incisal enamel about even along the edge, a little thicker over the two grooves between the three labial
+    # lobes, so the dentin rises to three low mamelons; thinner lining the lingual fossa
+    mam = bump(x - 0.02 * (ze - 6), 1.40, 0.55) + bump(x + 0.02 * (ze - 6), -1.50, 0.55)
+    T = (0.62 + 0.23 * smoothstep(uy, -0.6, 0.6) + 0.12 * prox + (0.06 * mam + 0.03) * smoothstep(ze, 7.4, 9.6)) * (1.0 - 0.20 * fossa)
+    T = T * (1.0 - 0.20 * np.maximum(ux, 0.0) ** 3 * smoothstep(ze, 5.0, 7.5))     # thinner at the mesial contact area
     ramp = 0.5 * (1 - (1 - np.clip(hc / 8.5, 0, 1)) ** 1.5) + 0.5 * (1 - np.exp(-np.clip(hc, 0, None) / 1.5))
     t = np.where(hc > 0, T * ramp, 0.5 * hc) + 0.13 * smoothstep(hc, -0.04, 0.16)
     t = t.astype(F32)
-    del ux, uy, labial, lingual, cej, ramp, T
+    del ux, uy, labial, lingual, cej, ramp, T, mam, fossa
 
     # --- pulp: fan-shaped chamber with three horns, one tapering canal
     zs = np.where(g.zs > 0, g.zs / S, g.zs).astype(F32)

@@ -22,44 +22,44 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 578160,
-   "dentin": 843580,
-   "pulp": 156888,
-   "surface": 836344
+   "enamel": 573924,
+   "dentin": 849136,
+   "pulp": 158748,
+   "surface": 836072
   },
   "display": {
-   "enamel": 144040,
-   "dentin": 210088,
-   "pulp": 38864,
-   "surface": 208264
+   "enamel": 143024,
+   "dentin": 212008,
+   "pulp": 39572,
+   "surface": 208868
   }
  },
  "dimensions_mm": {
-  "crown_length": 7.545,
-  "root_length": 14.0,
-  "mesial_root_length": 14.0,
-  "distal_root_length": 13.036,
-  "overall_length": 21.545,
-  "crown_md": 11.018,
-  "crown_fl": 10.509,
-  "cervix_md": 8.977,
-  "cervix_fl": 8.901,
-  "cej_curve_mesial": 0.986,
-  "cej_curve_distal": 0.301
+  "crown_length": 7.484,
+  "root_length": 13.947,
+  "mesial_root_length": 13.947,
+  "distal_root_length": 13.001,
+  "overall_length": 21.431,
+  "crown_md": 11.008,
+  "crown_fl": 10.457,
+  "cervix_md": 8.966,
+  "cervix_fl": 8.836,
+  "cej_curve_mesial": 0.989,
+  "cej_curve_distal": 0.3
  },
  "volumes_mm3": {
-  "enamel": 266.39,
-  "dentin": 725.045,
-  "pulp": 41.297,
-  "tooth": 1032.731
+  "enamel": 264.587,
+  "dentin": 719.567,
+  "pulp": 42.303,
+  "tooth": 1026.456
  },
  "areas_mm2": {
-  "enamel_surface": 308.751,
-  "enamel_dentin_junction": 189.936,
-  "root_surface": 436.096,
-  "pulp_surface": 142.799
+  "enamel_surface": 306.621,
+  "enamel_dentin_junction": 189.764,
+  "root_surface": 436.589,
+  "pulp_surface": 141.756
  },
- "form_designed": "Five cusps, two roots, three canals",
+ "form_designed": "Five cusps, two roots, the mesial one curved distally, three canals",
  "form_chosen_where_teeth_vary": null,
  "development_ages": {
   "first_calcification": "At birth",

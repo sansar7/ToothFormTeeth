@@ -22,40 +22,40 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 320880,
-   "dentin": 402196,
-   "pulp": 67512,
-   "surface": 422872
+   "enamel": 319320,
+   "dentin": 399680,
+   "pulp": 64156,
+   "surface": 422852
   },
   "display": {
-   "enamel": 80336,
-   "dentin": 100668,
-   "pulp": 16720,
-   "surface": 105964
+   "enamel": 79464,
+   "dentin": 99820,
+   "pulp": 15968,
+   "surface": 105520
   }
  },
  "dimensions_mm": {
-  "crown_length": 8.713,
-  "root_length": 14.271,
-  "overall_length": 22.984,
-  "crown_md": 7.009,
-  "crown_fl": 7.609,
-  "cervix_md": 4.938,
-  "cervix_fl": 6.829,
-  "cej_curve_mesial": 0.897,
-  "cej_curve_distal": 0.253
+  "crown_length": 8.757,
+  "root_length": 14.222,
+  "overall_length": 22.979,
+  "crown_md": 7.006,
+  "crown_fl": 7.503,
+  "cervix_md": 4.856,
+  "cervix_fl": 6.781,
+  "cej_curve_mesial": 0.935,
+  "cej_curve_distal": 0.302
  },
  "volumes_mm3": {
-  "enamel": 123.518,
-  "dentin": 305.74,
-  "pulp": 18.508,
-  "tooth": 447.766
+  "enamel": 122.588,
+  "dentin": 306.815,
+  "pulp": 16.603,
+  "tooth": 446.007
  },
  "areas_mm2": {
-  "enamel_surface": 174.993,
-  "enamel_dentin_junction": 102.971,
-  "root_surface": 199.951,
-  "pulp_surface": 62.387
+  "enamel_surface": 174.369,
+  "enamel_dentin_junction": 102.538,
+  "root_surface": 200.585,
+  "pulp_surface": 59.295
  },
  "form_designed": "Tall buccal cusp, small lingual cusp, crown tilted lingually, mesiolingual groove, one canal",
  "form_chosen_where_teeth_vary": {

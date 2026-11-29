@@ -22,40 +22,40 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 515464,
-   "dentin": 632932,
-   "pulp": 118300,
-   "surface": 638640
+   "enamel": 516664,
+   "dentin": 635652,
+   "pulp": 122764,
+   "surface": 643784
   },
   "display": {
-   "enamel": 128604,
-   "dentin": 158144,
-   "pulp": 29412,
-   "surface": 159396
+   "enamel": 128748,
+   "dentin": 158716,
+   "pulp": 30592,
+   "surface": 160992
   }
  },
  "dimensions_mm": {
-  "crown_length": 7.254,
-  "root_length": 11.453,
-  "overall_length": 18.706,
-  "crown_md": 10.633,
-  "crown_fl": 9.832,
-  "cervix_md": 8.585,
-  "cervix_fl": 8.874,
-  "cej_curve_mesial": 0.628,
-  "cej_curve_distal": 0.118
+  "crown_length": 7.24,
+  "root_length": 11.441,
+  "overall_length": 18.681,
+  "crown_md": 10.699,
+  "crown_fl": 9.834,
+  "cervix_md": 8.519,
+  "cervix_fl": 8.892,
+  "cej_curve_mesial": 0.629,
+  "cej_curve_distal": 0.135
  },
  "volumes_mm3": {
-  "enamel": 221.436,
-  "dentin": 700.132,
-  "pulp": 33.813,
-  "tooth": 955.381
+  "enamel": 231.84,
+  "dentin": 688.386,
+  "pulp": 34.653,
+  "tooth": 954.879
  },
  "areas_mm2": {
-  "enamel_surface": 272.892,
-  "enamel_dentin_junction": 171.612,
-  "root_surface": 285.105,
-  "pulp_surface": 109.166
+  "enamel_surface": 275.56,
+  "enamel_dentin_junction": 168.49,
+  "root_surface": 285.847,
+  "pulp_surface": 110.986
  },
  "form_designed": "Rounded four-cusp crown with a wrinkled table, roots fused and curved distally, two canals",
  "form_chosen_where_teeth_vary": {

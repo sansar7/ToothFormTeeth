@@ -27,28 +27,29 @@ MAX_PM2 = dict(
         (3.0, -4.52), (4.2, -4.55), (5.5, -4.35), (6.8, -3.90), (7.7, -3.50), (9.2, -2.90)],
     n_b=[(-14, 2.0), (-6, 2.1), (0, 2.2), (3, 2.35), (9.2, 2.35)], n_l=[(-14, 2.0), (-6, 2.1), (0, 2.15), (3, 2.25), (9.2, 2.25)],
     converge=0.05, half_bl=4.5, rim=0.50, shrink=(0.0, 0.012),
-    cusps=dict(B=dict(tip=(0.20, 2.65), h=8.10, slope=0.90, ridge=(0.0, -1.0), ridge_slope=0.78, stretch=(1.25, 1.0), ridge_full=0.18),
+    cusps=dict(B=dict(tip=(0.15, 2.65), h=8.10, slope=0.90, ridge=(0.0, -1.0), ridge_slope=0.78, stretch=(1.25, 1.0), ridge_full=0.18),
                L=dict(tip=(0.35, -2.75), h=7.72, slope=0.85, ridge=(0.0, 1.0), ridge_slope=0.66, stretch=(1.25, 1.0), ridge_full=0.18)),
-    ridges=[dict(pts=[(0.20, 2.75, 8.00), (1.5, 2.72, 7.32), (2.45, 2.25, 6.82), (2.80, 0.9, 6.70), (2.80, -0.4, 6.65), (2.75, -1.5, 6.72),
+    ridges=[dict(pts=[(0.15, 2.75, 8.00), (1.5, 2.72, 7.36), (2.45, 2.25, 6.82), (2.80, 0.9, 6.70), (2.80, -0.4, 6.65), (2.75, -1.5, 6.72),
                       (2.30, -2.4, 6.95), (1.40, -2.85, 7.30), (0.35, -2.92, 7.55), (-0.8, -2.90, 7.28), (-2.20, -2.45, 6.85), (-2.70, -1.5, 6.58),
-                      (-2.75, -0.3, 6.50), (-2.75, 0.9, 6.55), (-2.40, 2.25, 6.72), (-1.30, 2.72, 7.28)], slope=0.95, closed=True, smooth=90)],
-    grooves=[([(1.25, -0.10), (0.4, -0.05), (-0.4, -0.12), (-1.20, -0.10)], 0.24, 0.22)],
-    supplemental=[([(1.25, -0.10), (1.80, 0.70), (2.00, 1.40)], 0.10), ([(1.25, -0.10), (1.75, -0.90), (1.85, -1.60)], 0.10),
-                  ([(-1.20, -0.10), (-1.75, 0.70), (-1.95, 1.40)], 0.10), ([(-1.20, -0.10), (-1.70, -0.90), (-1.80, -1.60)], 0.10),
+                      (-2.75, -0.3, 6.50), (-2.75, 0.9, 6.55), (-2.40, 2.25, 6.72), (-1.10, 2.72, 7.22)], slope=0.95, closed=True, smooth=90)],
+    grooves=[([(1.10, -0.10), (0.4, -0.05), (-0.4, -0.12), (-1.10, -0.10)], 0.24, 0.22)],
+    supplemental=[([(1.10, -0.10), (1.80, 0.70), (2.00, 1.40)], 0.10), ([(1.10, -0.10), (1.75, -0.90), (1.85, -1.60)], 0.10),
+                  ([(-1.10, -0.10), (-1.75, 0.70), (-1.95, 1.40)], 0.10), ([(-1.10, -0.10), (-1.70, -0.90), (-1.80, -1.60)], 0.10),
                   ([(0.40, -0.05), (0.62, 0.80), (0.55, 1.45)], 0.07), ([(-0.40, -0.12), (-0.65, -0.90), (-0.60, -1.55)], 0.07),
                   ([(0.40, -0.05), (0.55, -0.85), (0.45, -1.40)], 0.05), ([(-0.40, -0.12), (-0.60, 0.75), (-0.50, 1.35)], 0.05),
-                  ([(1.25, -0.10), (2.00, -0.15), (2.70, -0.20)], 0.05), ([(-1.20, -0.10), (-1.95, -0.15), (-2.65, -0.20)], 0.05)],
-    pits=[((1.25, -0.10), 0.14, 0.45), ((-1.20, -0.10), 0.14, 0.45)],
-    apex=(-0.80, 0.0, 0.75, 1.3, 0.45), cej=(1.02, 0.32, 0.0), root_grooves=(0.14, 0.17, 2.0, 4.5, 9.5, 12.5),
-    enamel=dict(wall_l=1.00, wall_b=1.12, tip=1.15, incline=1.32, z0=4.3, z1=6.0, span=6.0, prox=0.10), perikymata=0.0015, scallop=0.006,
+                  ([(1.10, -0.10), (2.00, -0.15), (2.70, -0.20)], 0.05), ([(-1.10, -0.10), (-1.95, -0.15), (-2.65, -0.20)], 0.05)],
+    pits=[((1.10, -0.10), 0.14, 0.42), ((-1.10, -0.10), 0.14, 0.42)],
+    apex=(-0.80, 0.0, 0.75, 1.3, 0.45), cej=(1.02, 0.32, 0.0), root_grooves=(0.22, 0.32, 2.0, 4.5, 9.5, 12.5, 0.26),
+    enamel=dict(wall_l=1.12, wall_b=1.00, tip=(1.00, 1.30), incline=1.32, z0=4.3, z1=6.0, span=6.0, prox=(0.10, 0.10)), perikymata=0.0015, scallop=0.006,
     pulp=dict(xc=[(-14.0, -0.78), (-11.0, -0.52), (-8.0, -0.28), (-4.0, -0.10), (0.0, 0.0), (5.0, 0.0)],
               yc=[(-14.0, 0.0), (0.0, -0.02), (5.0, -0.02)],
-              chamber=dict(rx=[(-3.4, 0.39), (-1.5, 0.48), (0.0, 0.60), (2.4, 0.70), (3.5, 0.60)],
-                           ry=[(-3.4, 0.95), (-1.5, 1.30), (0.0, 1.62), (1.0, 1.70), (2.4, 1.55), (3.5, 1.30)], waist=0.70, roof=1.55, floor=-3.20),
-              horns=[((0.05, 1.05, 1.00), (0.15, 1.90, 4.15), 0.60, 0.12), ((0.10, -1.05, 1.00), (0.28, -1.90, 3.75), 0.56, 0.12)],
-              canal=dict(rx=[(-13.45, 0.11), (-13.0, 0.12), (-12.0, 0.14), (-11.0, 0.17), (-9.0, 0.22), (-7.0, 0.28), (-5.0, 0.33), (-3.0, 0.38), (-1.5, 0.42), (0.0, 0.42)],
-                         ry=[(-13.45, 0.15), (-13.0, 0.18), (-12.0, 0.25), (-11.0, 0.33), (-9.0, 0.47), (-7.0, 0.62), (-5.0, 0.78), (-3.0, 0.92), (-1.5, 1.00), (0.0, 1.00)],
-                         waist=[(-14.0, 1.0), (-11.0, 1.0), (-8.0, 0.66), (-3.0, 0.60), (0.0, 0.70)], top=-1.2, end=-13.45),
+              rx=[(-13.45, 0.11), (-13.0, 0.12), (-12.0, 0.14), (-11.0, 0.17), (-9.0, 0.22), (-7.0, 0.29), (-5.0, 0.36), (-3.0, 0.44),
+                  (-1.5, 0.52), (0.0, 0.60), (1.2, 0.66), (2.4, 0.68), (3.5, 0.60)],
+              ry=[(-13.45, 0.15), (-13.0, 0.18), (-12.0, 0.25), (-11.0, 0.33), (-9.0, 0.48), (-7.0, 0.65), (-5.0, 0.84), (-3.0, 1.05),
+                  (-1.5, 1.30), (0.0, 1.52), (1.0, 1.62), (2.4, 1.55), (3.5, 1.30)],
+              waist=[(-14.0, 1.0), (-11.0, 1.0), (-8.0, 0.66), (-3.0, 0.62), (0.0, 0.68), (2.5, 0.72)], end=-13.45,
+              roof=(1.45, 0.30, 1.10),
+              horns=[((0.05, 0.95, 1.50), (0.15, 1.90, 4.15), 0.60, 0.13), ((0.10, -0.95, 1.45), (0.28, -1.90, 3.75), 0.56, 0.13)],
               wall=[(-14.0, 0.28), (-13.0, 0.40), (-11.0, 0.62), (-7.0, 0.85), (-2.0, 0.95), (10, 0.95)], horn_y=1.9),
     section_z=(5.2, 0.4, -4.0, -9.0),
 )
@@ -79,16 +80,17 @@ MAN_PM1 = dict(
                   ([(-1.55, -1.30), (-1.80, -2.10), (-1.85, -2.70)], 0.08), ([(0.70, -1.60), (0.75, -0.80), (0.65, -0.20)], 0.05),
                   ([(-0.80, -1.60), (-0.85, -0.80), (-0.75, -0.20)], 0.05)],
     pits=[((1.45, -1.35), 0.30, 0.50), ((-1.55, -1.30), 0.34, 0.55)],
-    apex=(-0.70, 0.0, 0.70, 1.3, 0.6), cej=(0.92, 0.28, 0.0), root_grooves=(0.06, 0.14, 2.0, 4.5, 9.5, 12.5),
+    apex=(-0.70, 0.0, 0.70, 1.3, 0.6), cej=(0.92, 0.28, 0.0), root_grooves=(0.08, 0.32, 2.0, 4.5, 9.5, 12.5, 0.26), root_converge=0.15,
     enamel=dict(wall_l=0.95, wall_b=1.10, tip=1.15, incline=1.28, z0=4.0, z1=5.7, span=6.0), perikymata=0.0015, scallop=0.006,
     pulp=dict(xc=[(-14.2, -0.70), (-11.0, -0.48), (-8.0, -0.25), (-4.0, -0.08), (0.0, 0.0), (5.0, 0.03)],
               yc=[(-14.2, 0.0), (0.0, -0.03), (2.0, 0.12), (3.2, 0.30), (5.0, 0.50)],
-              chamber=dict(rx=[(-3.5, 0.44), (-1.5, 0.52), (0.0, 0.66), (1.5, 0.72), (2.9, 0.56), (4.0, 0.48)],
-                           ry=[(-3.5, 0.72), (-1.5, 0.94), (0.0, 1.18), (1.5, 1.20), (2.9, 0.94), (4.0, 0.78)], waist=1.0, roof=2.90, floor=-3.20),
-              horns=[((0.0, 0.35, 2.30), (0.05, 0.72, 4.75), 0.55, 0.12), ((0.10, -0.55, 2.20), (0.20, -1.20, 3.20), 0.38, 0.13)],
-              canal=dict(rx=[(-13.65, 0.12), (-13.2, 0.14), (-12.2, 0.16), (-11.0, 0.19), (-9.2, 0.25), (-7.0, 0.32), (-5.0, 0.38), (-3.0, 0.45), (-1.5, 0.50), (0.0, 0.50)],
-                         ry=[(-13.65, 0.15), (-13.2, 0.175), (-12.2, 0.20), (-11.0, 0.28), (-9.2, 0.40), (-7.0, 0.52), (-5.0, 0.62), (-3.0, 0.72), (-1.5, 0.80), (0.0, 0.80)],
-                         waist=[(-14.2, 1.0), (0.0, 1.0)], top=-1.0, end=-13.65),
+              rx=[(-13.65, 0.12), (-13.2, 0.14), (-12.2, 0.16), (-11.0, 0.19), (-9.2, 0.25), (-7.0, 0.32), (-5.0, 0.39), (-3.0, 0.47),
+                  (-1.5, 0.55), (0.0, 0.64), (1.5, 0.70), (2.6, 0.64), (3.6, 0.52)],
+              ry=[(-13.65, 0.15), (-13.2, 0.175), (-12.2, 0.20), (-11.0, 0.28), (-9.2, 0.40), (-7.0, 0.53), (-5.0, 0.65), (-3.0, 0.78),
+                  (-1.5, 0.92), (0.0, 1.10), (1.5, 1.18), (2.6, 1.02), (3.6, 0.80)],
+              waist=[(-14.2, 1.0), (0.0, 1.0)], end=-13.65,
+              roof=(2.70, 0.30, 0.70, 0.60),
+              horns=[((0.0, 0.35, 2.30), (0.05, 0.72, 4.75), 0.56, 0.12), ((0.10, -0.55, 2.20), (0.20, -1.20, 3.20), 0.42, 0.13)],
               wall=[(-14.2, 0.28), (-13.2, 0.40), (-11.2, 0.62), (-7.0, 0.85), (-2.0, 0.95), (10, 0.95)], horn_y=0.72),
     section_z=(5.6, 0.4, -4.0, -9.0),
 )
@@ -122,18 +124,19 @@ MAN_PM2 = dict(
                   ([(2.00, -0.30), (2.60, -0.35), (3.20, -0.40)], 0.05), ([(-0.15, -1.60), (0.45, -1.95), (0.80, -2.05)], 0.06),
                   ([(-0.15, -1.60), (-0.70, -1.85), (-1.00, -1.90)], 0.06)],
     pits=[((-0.20, -0.70), 0.20, 0.50), ((2.00, -0.30), 0.12, 0.40), ((-2.10, -0.40), 0.12, 0.40)],
-    apex=(-0.75, 0.0, 0.78, 1.3, 0.5), cej=(0.94, 0.32, 0.0), root_grooves=(0.03, 0.12, 2.0, 4.5, 9.5, 12.5),
+    apex=(-0.75, 0.0, 0.78, 1.3, 0.5), cej=(0.94, 0.32, 0.0), root_grooves=(0.04, 0.34, 3.0, 5.0, 9.0, 11.0, 0.26),
     lingual_groove=(-0.10, 0.20, 5.0, 6.4),
     enamel=dict(wall_l=1.00, wall_b=1.14, tip=1.18, incline=1.34, z0=4.0, z1=5.7, span=6.0), perikymata=0.0015, scallop=0.006,
     pulp=dict(xc=[(-14.6, -0.72), (-11.0, -0.50), (-8.0, -0.28), (-4.0, -0.10), (0.0, 0.0), (5.0, 0.03)],
               yc=[(-14.6, 0.0), (0.0, -0.03), (2.0, 0.05), (3.2, 0.20), (5.0, 0.30)],
-              chamber=dict(rx=[(-3.5, 0.46), (-1.5, 0.56), (0.0, 0.70), (1.2, 0.76), (2.6, 0.64), (3.6, 0.54)],
-                           ry=[(-3.5, 0.75), (-1.5, 0.98), (0.0, 1.24), (1.2, 1.28), (2.6, 1.06), (3.6, 0.90)], waist=1.0, roof=2.60, floor=-3.20),
-              horns=[((0.05, 0.55, 2.00), (0.12, 1.25, 4.35), 0.58, 0.12), ((0.45, -0.80, 1.90), (1.05, -1.75, 3.35), 0.42, 0.13),
-                     ((-0.45, -0.70, 1.80), (-1.05, -1.55, 2.85), 0.38, 0.13)],
-              canal=dict(rx=[(-14.05, 0.12), (-13.6, 0.14), (-12.6, 0.16), (-11.4, 0.19), (-9.6, 0.25), (-7.0, 0.33), (-5.0, 0.40), (-3.0, 0.48), (-1.5, 0.55), (0.0, 0.55)],
-                         ry=[(-14.05, 0.15), (-13.6, 0.175), (-12.6, 0.20), (-11.4, 0.28), (-9.6, 0.40), (-7.0, 0.54), (-5.0, 0.65), (-3.0, 0.76), (-1.5, 0.85), (0.0, 0.85)],
-                         waist=[(-14.6, 1.0), (0.0, 1.0)], top=-1.0, end=-14.05),
+              rx=[(-14.05, 0.12), (-13.6, 0.14), (-12.6, 0.16), (-11.4, 0.19), (-9.6, 0.25), (-7.0, 0.33), (-5.0, 0.41), (-3.0, 0.50),
+                  (-1.5, 0.59), (0.0, 0.69), (1.2, 0.75), (2.4, 0.70), (3.4, 0.56)],
+              ry=[(-14.05, 0.15), (-13.6, 0.175), (-12.6, 0.20), (-11.4, 0.28), (-9.6, 0.40), (-7.0, 0.55), (-5.0, 0.68), (-3.0, 0.82),
+                  (-1.5, 0.98), (0.0, 1.18), (1.2, 1.26), (2.4, 1.12), (3.4, 0.90)],
+              waist=[(-14.6, 1.0), (0.0, 1.0)], end=-14.05,
+              roof=(2.45, 0.30, 0.90),
+              horns=[((0.05, 0.55, 2.00), (0.12, 1.25, 4.35), 0.58, 0.12), ((0.45, -0.80, 1.90), (1.05, -1.75, 3.35), 0.44, 0.13),
+                     ((-0.45, -0.70, 1.80), (-1.05, -1.55, 2.85), 0.40, 0.13)],
               wall=[(-14.6, 0.28), (-13.6, 0.40), (-11.6, 0.62), (-7.0, 0.85), (-2.0, 0.95), (10, 0.95)], horn_y=1.25),
     section_z=(5.4, 0.4, -4.0, -9.0),
 )
@@ -143,28 +146,36 @@ def _enamel(g, S, hc, uy, tips, ux=None):
     e = S['enamel']
     T_wall = e['wall_l'] + (e['wall_b'] - e['wall_l']) * smoothstep(uy, -0.5, 0.5)
     if ux is not None and e.get('prox'):
-        T_wall = T_wall * (1.0 - e['prox'] * np.abs(ux) ** 3)             # proximal enamel at the contacts
-    r_tip = np.minimum.reduce([np.sqrt((g.x - t[0]) ** 2 + (g.y - t[1]) ** 2) for t in tips])
-    T_occ = e['tip'] + (e['incline'] - e['tip']) * smoothstep(r_tip, 0.5, 1.8)
+        pm_, pd_ = e['prox']                                              # proximal enamel at the contacts: (mesial, distal)
+        T_wall = T_wall * (1.0 - pm_ * np.maximum(ux, 0.0) ** 3 - pd_ * np.maximum(-ux, 0.0) ** 3)
+    r = [np.sqrt((g.x - t[0]) ** 2 + (g.y - t[1]) ** 2) for t in tips]
+    r_tip = np.minimum.reduce(r)
+    tip = np.broadcast_to(np.asarray(e['tip'], float), (len(tips),))       # one value, or one per cusp (the palatal cusp thicker)
+    T_tip = np.choose(np.argmin(np.stack(r), axis=0), tip) if np.ptp(tip) else tip[0]
+    T_occ = T_tip + (e['incline'] - T_tip) * smoothstep(r_tip, 0.5, 1.8)
     T = T_wall + (T_occ - T_wall) * smoothstep(g.z, e['z0'], e['z1'])
     return K.enamel_map(hc, T, e['span'])
 
 
 def _pulp_single(g, h, P, seed):
-    """Chamber (a rounded space with a roof and a floor), slender horns towards the cusp tips, and a canal that
-    leaves the floor and tapers to the apex: built and joined the way the first molar's pulp is."""
+    """One continuous pulp, as in a single-canal premolar, which has no chamber floor: an oval space, widest
+    buccolingually in the cervical third, that narrows smoothly into the canal and tapers to its end. Its roof
+    sags between broad-based horns, one towards each cusp tip."""
     zs = g.zs
     xc = curve(P['xc'])(zs) + 0.03 * noise1d(zs, 4.0, seed + 20)
     yc = curve(P['yc'])(zs) + 0.03 * noise1d(zs, 4.0, seed + 21)
-    C = P['chamber']
-    ch = K.ribbon(g, h, xc, yc, curve(C['rx'], smooth=0.25)(zs), curve(C['ry'], smooth=0.25)(zs), C['waist'])
-    ch = smax(smax(ch, g.z - C['roof'], 0.30), -(g.z - C['floor']), 0.35)
-    for a, b, ra, rb in P['horns']:
-        ch = smin(ch, K.cone(g, a, b, ra, rb), 0.30)
-    N = P['canal']
-    ca = K.ribbon(g, h, xc, yc, curve(N['rx'], smooth=0.25)(zs), curve(N['ry'], smooth=0.25)(zs), curve(N['waist'])(zs))
-    ca = smax(smax(ca, g.z - N['top'], 0.20), -(g.z - N['end']), 0.15)
-    body = smin(ch, ca, 0.50)
+    rx, ry = curve(P['rx'], smooth=0.45), curve(P['ry'], smooth=0.45)
+    body = K.ribbon(g, h, xc, yc, rx(zs), ry(zs), curve(P['waist'], smooth=0.6)(zs))
+    roof, share, reach, drop = (tuple(P['roof']) + (0.40,))[:4]
+    rise = np.zeros(np.broadcast(g.x, g.y).shape, F32)                      # the roof rises towards each horn
+    for a, b, *_ in P['horns']:
+        rise = np.maximum(rise, share * (b[2] - roof) * np.exp(-((g.x - a[0]) ** 2 + (g.y - a[1]) ** 2) / reach ** 2))
+    k = np.searchsorted(zs, roof)                                           # and curves down to the walls
+    rn = np.sqrt(((g.x - xc[k]) / rx(roof)) ** 2 + ((g.y - yc[k]) / ry(roof)) ** 2)
+    rise = rise - drop * smoothstep(rn, 0.45, 1.05)
+    body = smax(smax(body, g.z - (roof + rise), 0.50), -(g.z - P['end']), 0.15)
+    for hn in P['horns']:
+        body = smin(body, K.horn(g, *hn, flare=2.0), 0.40)
     wall = curve(P['wall'])(zs)
     hy = P['horn_y']; (a0, b0) = P['horns'][0][:2]
     path = dict(fl=lambda q: np.interp(q, zs, xc),
@@ -181,15 +192,17 @@ def _single(h, S):
     crown = smoothstep(z, 0.0, 3.0)
     kx, ky = S.get('shrink', (0.0, 0.0))                                    # fine adjustment of the crown's two diameters
     xw = x * (1.0 + kx * crown) * (1.0 + S['converge'] * crown * (-y / S['half_bl']))            # the crown converges lingually
+    if S.get('root_converge'):                                              # and so does the root
+        xw = xw * (1.0 + S['root_converge'] * smoothstep(-z, 0.5, 2.5) * (-y / S['half_bl']))
     nb, nl = curve(S['n_b'])(zs), curve(S['n_l'])(zs)
     body = Loft(xm, xd, yf, yl, n=(nb, nb, nl, nl))
     d = to_distance(body.evaluate(xw, y * (1.0 + ky * crown)), h)
     ux, uy = body.directions()
     buccal = smoothstep(uy, 0.35, 0.80); lingual = smoothstep(-uy, 0.35, 0.80)
     # root: shallow longitudinal depressions on the mesial and distal surfaces
-    gm, gd, a0, a1, b0, b1 = S['root_grooves']
+    gm, gd, a0, a1, b0, b1, gw = S['root_grooves']
     groove = smoothstep(-z, a0, a1) * (1.0 - smoothstep(-z, b0, b1))
-    d = d + groove * bump(uy, 0.0, 0.42) * (gm * smoothstep(ux, 0.6, 0.9) + gd * smoothstep(-ux, 0.6, 0.9))
+    d = d + groove * bump(uy, 0.0, gw) * (gm * smoothstep(ux, 0.6, 0.9) + gd * smoothstep(-ux, 0.6, 0.9))
     # buccal surface: the buccal ridge between two faint depressions
     d = d + 0.05 * smoothstep(z, 2.5, 5.0) * buccal * (bump(x, 1.65, 0.6) + bump(x, -1.65, 0.6))
     d_c = d
@@ -220,7 +233,7 @@ def _single(h, S):
 
 PM1_INFO = _info('max_pm1', 5, 'Maxillary right first premolar', 'upper', crown_length=8.55, root_length=13.6, crown_md=7.05,
                  cervix_md=4.9, crown_fl=9.1, cervix_fl=8.1, cej_mesial=1.0, cej_distal=0.0)
-PM1_CUSPS = dict(B=dict(tip=(-0.25, 2.75), h=8.55, slope=0.95, ridge=(0.1, -1.0), ridge_slope=0.86, stretch=(1.2, 1.0), ridge_full=0.18, round=0.5),
+PM1_CUSPS = dict(B=dict(tip=(-0.45, 2.75), h=8.55, slope=0.95, ridge=(0.1, -1.0), ridge_slope=0.86, stretch=(1.2, 1.0), ridge_full=0.18, round=0.5),
                  L=dict(tip=(0.45, -2.85), h=7.55, slope=0.85, ridge=(-0.05, 1.0), ridge_slope=0.60, stretch=(1.2, 1.0), ridge_full=0.18))
 PM1_PITS = [((1.75, -0.20), 0.16, 0.45), ((-1.70, -0.20), 0.15, 0.45)]
 
@@ -245,12 +258,9 @@ def _max_pm1(h):
     dW = to_distance(walls.evaluate(xw, y * (1.0 + 0.017 * crown)), h)
     ux, uy = walls.directions()
     buccal = smoothstep(uy, 0.35, 0.80)
-    # mesial developmental depression: from the cervical third of the crown onto the root trunk
-    dW = dW + 0.30 * bump(uy, -0.05, 0.42) * smoothstep(ux, 0.55, 0.90) * smoothstep(z, -3.5, -0.8) * (1.0 - smoothstep(z, 0.6, 2.6))
-    dW = dW + 0.08 * bump(uy, 0.0, 0.42) * smoothstep(-ux, 0.55, 0.90) * smoothstep(z, -3.5, -1.0) * (1.0 - smoothstep(z, -0.5, 1.0))
     dW = dW + 0.05 * smoothstep(z, 2.5, 5.0) * buccal * (bump(x, 1.65, 0.6) + bump(x, -1.65, 0.6))
 
-    ridges = [dict(pts=[(-0.25, 2.85, 8.45), (1.20, 2.80, 7.40), (2.50, 2.30, 6.55), (2.90, 1.0, 6.60), (2.90, -0.4, 6.65), (2.80, -1.6, 6.70),
+    ridges = [dict(pts=[(-0.45, 2.85, 8.45), (1.20, 2.80, 7.40), (2.50, 2.30, 6.55), (2.90, 1.0, 6.60), (2.90, -0.4, 6.65), (2.80, -1.6, 6.70),
                         (2.20, -2.55, 6.85), (1.40, -2.95, 7.20), (0.45, -3.00, 7.45), (-0.70, -2.95, 7.15), (-2.10, -2.50, 6.70),
                         (-2.70, -1.6, 6.50), (-2.85, -0.3, 6.45), (-2.85, 1.0, 6.45), (-2.50, 2.25, 6.50), (-1.50, 2.80, 7.35)],
                    slope=0.95, closed=True, smooth=90)]
@@ -267,16 +277,16 @@ def _max_pm1(h):
     c = lambda pts, s=0.30: curve(sorted(pts), smooth=s)(zs)
     inner = [(0.0, 0.70), (ZF + 2.0, 0.45), (ZF + 0.5, 0.15), (ZF, 0.0), (ZF - 0.6, -0.22), (ZF - 1.5, -0.55), (ZF - 3.0, -0.95),
              (ZF - 5.0, -1.30), (-13.2, -1.45), (-14.6, -1.50)]
-    rb = Loft(c([(0.0, 2.45), (-2.0, 2.28), (-4.0, 2.10), (-6.0, 1.92), (-8.0, 1.68), (-10.0, 1.35), (-12.0, 0.90), (-13.2, 0.45), (-14.6, 0.30)]),
-              c([(0.0, -2.45), (-2.0, -2.33), (-4.0, -2.20), (-6.0, -2.08), (-8.0, -1.95), (-10.0, -1.80), (-12.0, -1.55), (-13.2, -1.30), (-14.6, -1.20)]),
+    rb = Loft(c([(0.0, 2.45), (-2.0, 2.24), (-4.0, 1.96), (-6.0, 1.74), (-8.0, 1.54), (-10.0, 1.35), (-12.0, 0.90), (-13.2, 0.45), (-14.6, 0.30)]),
+              c([(0.0, -2.45), (-2.0, -2.29), (-4.0, -2.06), (-6.0, -1.90), (-8.0, -1.81), (-10.0, -1.80), (-12.0, -1.55), (-13.2, -1.30), (-14.6, -1.20)]),
               c([(0.0, 4.05), (-2.0, 3.92), (-4.0, 3.80), (-6.0, 3.72), (-8.0, 3.72), (-10.0, 3.60), (-12.0, 3.15), (-13.2, 2.80), (-14.6, 2.70)]),
               c([(zz, -v) for zz, v in inner], 0.2), n=(2.5, 2.5, 2.3, 2.3))
     dB = to_distance(rb.evaluate(x, y), h)
     bx, by = rb.directions()
     dB = dB + (0.42 - 0.22 * smoothstep(-z, 8.5, 11.5)) * smoothstep(-z, -ZF + 0.5, -ZF + 1.6) * (1.0 - smoothstep(-z, 11.5, 13.0)) * bump(bx, 0.0, 0.45) * smoothstep(-by, 0.3, 0.9)   # furcation groove on the palatal face of the buccal root
     dB = smax(dB, dome(x, y, z, -0.45, 2.15, -13.6, 0.55, 1.6, top=False), 0.25)
-    rp = Loft(c([(0.0, 2.40), (-2.0, 2.22), (-4.0, 2.02), (-6.0, 1.82), (-8.0, 1.58), (-10.0, 1.22), (-11.6, 0.85), (-12.5, 0.50), (-14.6, 0.35)]),
-              c([(0.0, -2.42), (-2.0, -2.28), (-4.0, -2.12), (-6.0, -1.98), (-8.0, -1.80), (-10.0, -1.58), (-11.6, -1.32), (-12.5, -1.12), (-14.6, -1.05)]),
+    rp = Loft(c([(0.0, 2.40), (-2.0, 2.18), (-4.0, 1.88), (-6.0, 1.64), (-8.0, 1.44), (-10.0, 1.22), (-11.6, 0.85), (-12.5, 0.50), (-14.6, 0.35)]),
+              c([(0.0, -2.42), (-2.0, -2.24), (-4.0, -1.98), (-6.0, -1.80), (-8.0, -1.66), (-10.0, -1.58), (-11.6, -1.32), (-12.5, -1.12), (-14.6, -1.05)]),
               c(inner, 0.2),
               c([(0.0, -4.10), (-2.0, -3.96), (-4.0, -3.84), (-6.0, -3.76), (-8.0, -3.76), (-10.0, -3.55), (-11.6, -3.10), (-12.5, -2.72), (-14.6, -2.60)]),
               n=(2.3, 2.3, 2.5, 2.5))
@@ -284,6 +294,13 @@ def _max_pm1(h):
     roots = smin(dB, dP, 0.55)
     w = smoothstep(-z, 0.6, 3.6)
     body = (1.0 - w) * dW + w * roots
+    # mesial developmental depression: from just cervical to the mesial contact across the cervical line and down
+    # the root trunk to the bifurcation, where the groove between the two roots takes over; the distal trunk
+    # depression is partly filled, so it stays shallower than the mesial
+    mid_md = bump(uy, -0.05, 0.26)
+    body = body + mid_md * smoothstep(ux, 0.55, 0.90) * curve([(-6.4, 0.0), (-5.0, 0.12), (-3.0, 0.38), (-1.5, 0.60), (0.5, 0.70), (2.0, 0.55),
+                                                               (3.4, 0.22), (4.6, 0.0)], smooth=0.4)(zs)
+    body = body - 0.20 * bump(uy, 0.0, 0.30) * smoothstep(-ux, 0.55, 0.90) * smoothstep(-z, 1.5, 3.0) * (1.0 - smoothstep(-z, 5.5, 6.6))
     outer_s = smax(body, K.top_field(g, Zs), 0.50)
     outer = smax(body, K.top_field(g, Zc), 0.50)
     del dB, dP, roots, dW, body, w, bx, by
@@ -291,28 +308,31 @@ def _max_pm1(h):
     cej = 1.08 * np.maximum(ux, 0) ** 2.5 + 0.40 * np.maximum(-ux, 0) ** 2.5
     hc = z - cej
     outer, outer_s = K.finish_surface(g, (outer, outer_s), hc, seed, 0.0015)
-    S = dict(enamel=dict(wall_l=1.00, wall_b=1.14, tip=1.18, incline=1.34, z0=4.3, z1=6.0, span=6.0))
+    S = dict(enamel=dict(wall_l=1.14, wall_b=1.00, tip=(1.00, 1.36), incline=1.34, z0=4.3, z1=6.0, span=6.0, prox=(0.0, -0.12)))   # distal contact enamel a little thicker than mesial
     t = _enamel(g, S, hc, uy, [c_['tip'] for c_ in PM1_CUSPS.values()], ux)
     del ux, uy, buccal, cej
 
-    # --- pulp: a chamber that is wide buccolingually with two horns; two canals leave its floor
-    one = np.ones_like(zs)
-    ch = K.ribbon(g, h, 0.0 * one, -0.02 * one, curve([(-4.0, 0.44), (-2.5, 0.50), (0.0, 0.64), (1.3, 0.72), (3.5, 0.6)])(zs),
-                  curve([(-4.0, 1.55), (-2.6, 1.72), (-1.5, 1.90), (0.0, 2.00), (1.3, 1.85), (3.5, 1.4)])(zs), 0.62)
-    floor = -1.45 - 1.15 * smoothstep(np.abs(g.y + 0.02), 0.15, 1.35)                       # the floor is highest between the orifices
-    ch = smax(smax(ch, z - 1.25, 0.30), -(z - floor), 0.45)
-    for a, b, ra, rb_ in (((-0.10, 1.15, 0.80), (-0.20, 2.10, 4.35), 0.62, 0.12), ((0.10, -1.15, 0.80), (0.35, -2.15, 3.45), 0.58, 0.12)):
-        ch = smin(ch, K.cone(g, a, b, ra, rb_), 0.30)
+    # --- pulp. Chamber: broad buccolingually and narrow mesiodistally, a reduced copy of the crown whose walls
+    # converge to a floor drawn through the buccal and palatal orifices. The roof sags between two broad-based
+    # horns, the buccal higher; the floor is convex, highest between the orifices, and the two canals funnel out
+    # of its buccal and palatal angles and taper to their apices.
+    ch = K.chamber(g, h, dict(
+        centre=(0.0, -0.02), half_md=(0.66, 0.66), half_bl=(2.05, 1.95), md_by_y=0.02, n=2.4, roof=0.55, floor=-1.42,
+        floor_drop=0.40, floor_outline=[(0.06, 1.15), (0.06, -1.17), (-0.06, -1.17), (-0.06, 1.15)], floor_margin=0.32,
+        orifices=[(0.0, 1.15), (0.0, -1.17)], orifice_dip=0.30, floor_grooves=[((0.0, 1.15), (0.0, -1.17), 0.06, 0.30)],
+        roof_rise=0.32, roof_reach=1.20), [
+        ((-0.10, 1.10, 0.95), (-0.20, 2.05, 4.35), 0.62, 0.13, 2.0),   # buccal
+        ((0.08, -1.10, 0.95), (0.33, -2.10, 3.45), 0.60, 0.13, 2.0)])  # palatal
     xcb = curve([(-13.1, -0.42), (-10.0, -0.22), (-7.0, -0.10), (-3.0, 0.0), (0.0, 0.0)])
     ycb = curve([(-13.1, 2.12), (-10.0, 2.25), (-8.5, 2.12), (-7.0, 1.90), (-5.0, 1.58), (-3.0, 1.30), (-1.5, 1.18), (0.0, 1.15)])
     rbl = curve([(-13.1, 0.13), (-12.1, 0.15), (-10.0, 0.21), (-7.0, 0.27), (-4.5, 0.33), (-2.8, 0.42), (-1.6, 0.52), (0.0, 0.55)], smooth=0.25)
     rmd = lambda q: 0.9 * rbl(q)
-    cb = K.canal(g, xcb, ycb, rmd, rbl, -0.9, -13.05)
+    cb = K.canal(g, xcb, ycb, rmd, rbl, -1.0, -13.05)
     xcp = curve([(-12.4, -0.34), (-10.0, -0.20), (-7.0, -0.08), (-3.0, 0.0), (0.0, 0.0)])
     ycp = curve([(-12.4, -2.08), (-10.0, -2.27), (-8.5, -2.14), (-7.0, -1.92), (-5.0, -1.60), (-3.0, -1.30), (-1.5, -1.18), (0.0, -1.15)])
     rpl = curve([(-12.4, 0.14), (-11.4, 0.16), (-10.0, 0.21), (-7.0, 0.28), (-4.5, 0.34), (-2.8, 0.43), (-1.6, 0.53), (0.0, 0.56)], smooth=0.25)
-    cp = K.canal(g, xcp, ycp, lambda q: 0.9 * rpl(q), rpl, -0.9, -12.3)
-    pulp = smin(ch, np.minimum(cb, cp), 0.60)
+    cp = K.canal(g, xcp, ycp, lambda q: 0.9 * rpl(q), rpl, -1.0, -12.3)
+    pulp = smin(ch, np.minimum(cb, cp), 0.50)
     wall = curve([(-14.6, 0.28), (-13.0, 0.40), (-11.0, 0.60), (-7.0, 0.80), (-2.0, 0.95), (10, 0.95)])(zs)
     fields = tissues(g, outer, outer_s, t, pulp, wall, seed=seed, scallop=0.006)
 

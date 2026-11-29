@@ -22,43 +22,43 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 577340,
-   "dentin": 846052,
-   "pulp": 145004,
-   "surface": 833696
+   "enamel": 577636,
+   "dentin": 845040,
+   "pulp": 146640,
+   "surface": 835116
   },
   "display": {
-   "enamel": 143660,
-   "dentin": 210640,
-   "pulp": 35656,
-   "surface": 208140
+   "enamel": 143896,
+   "dentin": 210916,
+   "pulp": 36560,
+   "surface": 208612
   }
  },
  "dimensions_mm": {
-  "crown_length": 7.488,
-  "root_length": 13.36,
-  "mb_root_length": 12.401,
-  "db_root_length": 12.073,
-  "palatal_root_length": 13.36,
-  "overall_length": 20.849,
-  "crown_md": 10.203,
-  "crown_fl": 11.258,
-  "cervix_md": 7.949,
-  "cervix_fl": 10.365,
-  "cej_curve_mesial": 0.786,
-  "cej_curve_distal": 0.175
+  "crown_length": 7.479,
+  "root_length": 13.403,
+  "mb_root_length": 12.433,
+  "db_root_length": 12.138,
+  "palatal_root_length": 13.403,
+  "overall_length": 20.881,
+  "crown_md": 10.197,
+  "crown_fl": 11.25,
+  "cervix_md": 7.916,
+  "cervix_fl": 10.362,
+  "cej_curve_mesial": 0.804,
+  "cej_curve_distal": 0.149
  },
  "volumes_mm3": {
-  "enamel": 253.138,
-  "dentin": 785.624,
-  "pulp": 39.62,
-  "tooth": 1078.383
+  "enamel": 253.145,
+  "dentin": 776.12,
+  "pulp": 42.364,
+  "tooth": 1071.629
  },
  "areas_mm2": {
-  "enamel_surface": 305.78,
-  "enamel_dentin_junction": 198.332,
-  "root_surface": 432.743,
-  "pulp_surface": 129.929
+  "enamel_surface": 306.936,
+  "enamel_dentin_junction": 197.133,
+  "root_surface": 431.479,
+  "pulp_surface": 129.32
  },
  "form_designed": "Rhomboid crown, four cusps and a cusp of Carabelli, oblique ridge, three roots, four canals (the second mesiobuccal canal joins the first)",
  "form_chosen_where_teeth_vary": {

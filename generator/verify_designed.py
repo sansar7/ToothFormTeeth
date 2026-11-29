@@ -22,9 +22,8 @@ open-edge count is the builder's closure report):
                junction
   canals       each canal ends 0.3-1.5 mm short of its root apex and its diameters, measured 1 to 5 mm from
                the apex, do not narrow towards the crown by more than 0.10 mm (the seeded unevenness of the
-               pulp wall moves a diameter by about 0.05 mm). Where measure.py finds no separate apex for a
-               canal's root (the fused roots of the third molars) it places the apex 0.5 mm beyond the canal's
-               end, so the first half of this check does not test those teeth
+               pulp wall moves a diameter by about 0.05 mm). Where a canal's root has no separate apex (the
+               fused roots of the third molars) the distance is taken to the one apex of the root body
   mirror       the left tooth is the right tooth mirrored exactly, with the mesial axis recorded
   materials    the material block is attached to the model file
   occlusal     premolars and molars: the fine relief of the occlusal table (grooves, pits, wrinkling) is

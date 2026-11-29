@@ -22,40 +22,40 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 390156,
-   "dentin": 464820,
-   "pulp": 55900,
-   "surface": 480568
+   "enamel": 386752,
+   "dentin": 459772,
+   "pulp": 56188,
+   "surface": 475836
   },
   "display": {
-   "enamel": 97096,
-   "dentin": 116036,
-   "pulp": 13996,
-   "surface": 120124
+   "enamel": 96356,
+   "dentin": 114852,
+   "pulp": 14028,
+   "surface": 118964
   }
  },
  "dimensions_mm": {
-  "crown_length": 10.87,
-  "root_length": 13.006,
-  "overall_length": 23.876,
-  "crown_md": 8.493,
-  "crown_fl": 6.952,
-  "cervix_md": 6.747,
-  "cervix_fl": 6.103,
-  "cej_curve_mesial": 3.25,
-  "cej_curve_distal": 2.437
+  "crown_length": 10.871,
+  "root_length": 12.921,
+  "overall_length": 23.792,
+  "crown_md": 8.534,
+  "crown_fl": 7.056,
+  "cervix_md": 6.614,
+  "cervix_fl": 6.102,
+  "cej_curve_mesial": 3.217,
+  "cej_curve_distal": 2.393
  },
  "volumes_mm3": {
-  "enamel": 119.006,
-  "dentin": 423.697,
-  "pulp": 12.179,
-  "tooth": 554.882
+  "enamel": 114.863,
+  "dentin": 413.946,
+  "pulp": 12.392,
+  "tooth": 541.201
  },
  "areas_mm2": {
-  "enamel_surface": 209.944,
-  "enamel_dentin_junction": 142.228,
-  "root_surface": 221.371,
-  "pulp_surface": 52.201
+  "enamel_surface": 207.213,
+  "enamel_dentin_junction": 141.379,
+  "root_surface": 220.715,
+  "pulp_surface": 52.602
  },
  "form_designed": "Fan-shaped pulp with three horns, one canal",
  "form_chosen_where_teeth_vary": null,

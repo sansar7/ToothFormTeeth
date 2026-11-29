@@ -22,40 +22,40 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 216992,
-   "dentin": 291040,
-   "pulp": 40624,
-   "surface": 289680
+   "enamel": 216548,
+   "dentin": 291964,
+   "pulp": 40272,
+   "surface": 289956
   },
   "display": {
-   "enamel": 54036,
-   "dentin": 72652,
-   "pulp": 10092,
-   "surface": 72380
+   "enamel": 53960,
+   "dentin": 73000,
+   "pulp": 10056,
+   "surface": 72464
   }
  },
  "dimensions_mm": {
-  "crown_length": 9.045,
-  "root_length": 12.602,
-  "overall_length": 21.648,
-  "crown_md": 5.172,
-  "crown_fl": 5.936,
-  "cervix_md": 3.492,
-  "cervix_fl": 5.449,
-  "cej_curve_mesial": 2.5,
-  "cej_curve_distal": 1.847
+  "crown_length": 9.034,
+  "root_length": 12.595,
+  "overall_length": 21.63,
+  "crown_md": 5.095,
+  "crown_fl": 5.917,
+  "cervix_md": 3.575,
+  "cervix_fl": 5.402,
+  "cej_curve_mesial": 2.503,
+  "cej_curve_distal": 1.804
  },
  "volumes_mm3": {
-  "enamel": 52.34,
-  "dentin": 179.244,
-  "pulp": 6.448,
-  "tooth": 238.032
+  "enamel": 49.885,
+  "dentin": 179.67,
+  "pulp": 6.35,
+  "tooth": 235.905
  },
  "areas_mm2": {
-  "enamel_surface": 117.346,
-  "enamel_dentin_junction": 80.003,
-  "root_surface": 151.495,
-  "pulp_surface": 38.782
+  "enamel_surface": 116.112,
+  "enamel_dentin_junction": 80.549,
+  "root_surface": 151.428,
+  "pulp_surface": 38.261
  },
  "form_designed": "Narrow symmetrical crown, root flattened mesiodistally, ribbon-shaped canal",
  "form_chosen_where_teeth_vary": null,

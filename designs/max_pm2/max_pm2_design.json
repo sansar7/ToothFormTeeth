@@ -3,234 +3,234 @@
   "voxel_mm": 0.05,
   "interfaces": {
    "enamel_surface": {
-    "vertices": 120259,
-    "triangles": 239860
+    "vertices": 120211,
+    "triangles": 239746
    },
    "root_surface": {
-    "vertices": 120889,
-    "triangles": 241120
+    "vertices": 121695,
+    "triangles": 242714
    },
    "dej": {
-    "vertices": 69902,
-    "triangles": 139148
+    "vertices": 70263,
+    "triangles": 139850
    },
    "pulp_wall": {
-    "vertices": 34838,
-    "triangles": 69672
+    "vertices": 33949,
+    "triangles": 67896
    }
   },
   "tissues": {
    "enamel": {
-    "vertices": 189445,
-    "triangles": 379008,
+    "vertices": 189738,
+    "triangles": 379596,
     "open_edges": 0,
-    "overshared_edges": 61,
-    "area_mm2": 334.4,
-    "volume_mm3": 152.73
+    "overshared_edges": 62,
+    "area_mm2": 335.94,
+    "volume_mm3": 153.5
    },
    "dentin": {
-    "vertices": 224973,
-    "triangles": 449940,
+    "vertices": 225233,
+    "triangles": 450460,
     "open_edges": 0,
     "overshared_edges": 1,
-    "area_mm2": 414.82,
-    "volume_mm3": 383.85
+    "area_mm2": 413.9,
+    "volume_mm3": 382.56
    },
    "pulp": {
-    "vertices": 34838,
-    "triangles": 69672,
+    "vertices": 33949,
+    "triangles": 67896,
     "open_edges": 0,
-    "overshared_edges": 0,
-    "area_mm2": 67.49,
-    "volume_mm3": 15.8
+    "overshared_edges": 1,
+    "area_mm2": 66.03,
+    "volume_mm3": 14.73
    },
    "surface": {
-    "vertices": 240492,
-    "triangles": 480980,
+    "vertices": 241232,
+    "triangles": 482460,
     "open_edges": 0,
     "overshared_edges": 0,
-    "area_mm2": 431.76,
-    "volume_mm3": 552.39
+    "area_mm2": 431.67,
+    "volume_mm3": 550.79
    }
   }
  },
  "measurements_mm": {
-  "crown_length": 8.104,
-  "root_length": 14.037,
-  "overall_length": 22.141,
-  "crown_md": 6.832,
-  "crown_fl": 9.041,
-  "cervix_md": 4.841,
-  "cervix_fl": 8.091,
-  "contact_mesial_height": 5.325,
-  "contact_distal_height": 4.925,
-  "facial_crest_height": 2.375,
-  "lingual_crest_height": 4.275,
-  "facial_crest_bulge": 0.439,
-  "lingual_crest_bulge": 0.511,
-  "cej_facial_level": 0.027,
-  "cej_lingual_level": 0.063,
-  "cej_curve_mesial": 0.974,
-  "cej_curve_distal": 0.28,
-  "enamel_volume_mm3": 152.735,
-  "dentin_volume_mm3": 383.852,
-  "pulp_volume_mm3": 15.801,
-  "tooth_volume_mm3": 552.388,
-  "enamel_surface_area_mm2": 209.41,
-  "dej_area_mm2": 124.986,
-  "root_surface_area_mm2": 222.348,
-  "pulp_surface_area_mm2": 67.49,
-  "enamel_average_thickness": 1.222,
-  "enamel_thickness_max": 1.905,
-  "crown_dentin_pulp_volume_mm3": 152.011,
-  "enamel_relative_thickness": 22.897,
-  "edge_to_pulp_roof": 3.851,
-  "enamel_over_dentin_tip": 1.647,
-  "pulp_length": 17.71,
-  "canal_end_to_apex": 0.58,
-  "enamel_labial_1mm": 0.539,
-  "enamel_lingual_1mm": 0.462,
-  "enamel_labial_3mm": 0.949,
-  "enamel_lingual_3mm": 0.841,
-  "enamel_labial_5mm": 1.134,
-  "enamel_lingual_5mm": 1.086,
-  "enamel_proximal_mesial": 1.156,
-  "enamel_proximal_distal": 1.072,
-  "crown_md_cervical_third": 5.784,
-  "crown_fl_cervical_third": 8.79,
-  "crown_md_middle_third": 6.763,
-  "crown_fl_middle_third": 8.877,
-  "crown_md_incisal_third": 6.163,
-  "crown_fl_incisal_third": 7.57,
-  "root_md_cej": 4.806,
-  "root_fl_cej": 7.994,
-  "pulp_md_cej": 0.857,
-  "pulp_fl_cej": 3.224,
-  "wall_mesial_cej": 1.939,
-  "wall_distal_cej": 2.011,
-  "wall_facial_cej": 2.439,
-  "wall_lingual_cej": 2.297,
-  "root_md_2mm": 4.551,
-  "root_fl_2mm": 7.595,
-  "pulp_md_2mm": 0.813,
-  "pulp_fl_2mm": 2.505,
-  "wall_mesial_2mm": 1.806,
-  "wall_distal_2mm": 1.932,
-  "wall_facial_2mm": 2.546,
-  "wall_lingual_2mm": 2.544,
-  "root_md_4mm": 3.986,
-  "root_fl_4mm": 7.123,
-  "pulp_md_4mm": 0.412,
-  "pulp_fl_4mm": 1.746,
-  "wall_mesial_4mm": 1.742,
-  "wall_distal_4mm": 1.832,
-  "wall_facial_4mm": 2.757,
-  "wall_lingual_4mm": 2.62,
-  "root_md_5mm": 3.806,
-  "root_fl_5mm": 6.819,
-  "pulp_md_5mm": 0.422,
-  "pulp_fl_5mm": 1.537,
-  "wall_mesial_5mm": 1.601,
-  "wall_distal_5mm": 1.783,
-  "wall_facial_5mm": 2.642,
-  "wall_lingual_5mm": 2.64,
-  "root_md_6mm": 3.69,
-  "root_fl_6mm": 6.475,
-  "pulp_md_6mm": 0.429,
-  "pulp_fl_6mm": 1.391,
-  "wall_mesial_6mm": 1.519,
-  "wall_distal_6mm": 1.743,
-  "wall_facial_6mm": 2.558,
-  "wall_lingual_6mm": 2.526,
-  "root_md_8mm": 3.35,
-  "root_fl_8mm": 5.653,
-  "pulp_md_8mm": 0.28,
-  "pulp_fl_8mm": 1.046,
-  "wall_mesial_8mm": 1.445,
-  "wall_distal_8mm": 1.626,
-  "wall_facial_8mm": 2.283,
-  "wall_lingual_8mm": 2.324,
-  "root_md_10mm": 3.008,
-  "root_fl_10mm": 4.765,
-  "pulp_md_10mm": 0.368,
-  "pulp_fl_10mm": 0.817,
-  "wall_mesial_10mm": 1.254,
-  "wall_distal_10mm": 1.386,
-  "wall_facial_10mm": 1.925,
-  "wall_lingual_10mm": 2.023,
-  "root_md_mid_root": 3.567,
-  "root_fl_mid_root": 6.124,
-  "pulp_md_mid_root": 0.369,
-  "pulp_fl_mid_root": 1.242,
-  "wall_mesial_mid_root": 1.495,
-  "wall_distal_mid_root": 1.702,
-  "wall_facial_mid_root": 2.447,
-  "wall_lingual_mid_root": 2.434,
-  "root_md_apical_third": 2.838,
-  "root_fl_apical_third": 3.785,
-  "pulp_md_apical_third": 0.307,
-  "pulp_fl_apical_third": 0.552,
-  "wall_mesial_apical_third": 1.189,
-  "wall_distal_apical_third": 1.343,
-  "wall_facial_apical_third": 1.641,
-  "wall_lingual_apical_third": 1.592,
-  "canal_md_1mm": 0.206,
-  "canal_fl_1mm": 0.319,
-  "root_md_1mm_from_apex": 2.228,
-  "root_fl_1mm_from_apex": 2.691,
-  "canal_md_2mm": 0.256,
-  "canal_fl_2mm": 0.479,
-  "root_md_2mm_from_apex": 2.742,
-  "root_fl_2mm_from_apex": 3.519,
-  "canal_md_3mm": 0.384,
-  "canal_fl_3mm": 0.649,
-  "root_md_3mm_from_apex": 2.96,
-  "root_fl_3mm_from_apex": 4.183,
-  "wall_mesial_4mm_from_apex": 1.249,
-  "wall_distal_4mm_from_apex": 1.385,
-  "wall_facial_4mm_from_apex": 1.919,
-  "wall_lingual_4mm_from_apex": 2.01,
-  "canal_md_4mm": 0.367,
-  "canal_fl_4mm": 0.812,
-  "root_md_4mm_from_apex": 3.001,
-  "root_fl_4mm_from_apex": 4.741,
-  "canal_md_5mm": 0.343,
-  "canal_fl_5mm": 0.944,
-  "root_md_5mm_from_apex": 3.141,
-  "root_fl_5mm_from_apex": 5.21,
-  "kvaal_width_ratio_a": 0.178,
-  "kvaal_width_ratio_b": 0.117,
-  "kvaal_width_ratio_c": 0.103,
-  "kvaal_pulp_to_tooth_length": 0.8,
-  "kvaal_pulp_to_root_length": 1.262,
-  "crown_to_root_ratio": 1.732,
-  "cusp_height_buccal": 8.104,
-  "cusp_tip_x_buccal": -0.111,
-  "cusp_tip_y_buccal": 2.525,
-  "enamel_cusp_tip_buccal": 1.685,
-  "cusp_height_lingual": 7.804,
+  "crown_length": 8.203,
+  "root_length": 14.016,
+  "overall_length": 22.219,
+  "crown_md": 6.867,
+  "crown_fl": 8.992,
+  "cervix_md": 4.902,
+  "cervix_fl": 8.122,
+  "contact_mesial_height": 5.425,
+  "contact_distal_height": 5.075,
+  "facial_crest_height": 2.225,
+  "lingual_crest_height": 3.825,
+  "facial_crest_bulge": 0.425,
+  "lingual_crest_bulge": 0.445,
+  "cej_facial_level": 0.014,
+  "cej_lingual_level": 0.058,
+  "cej_curve_mesial": 0.977,
+  "cej_curve_distal": 0.291,
+  "enamel_volume_mm3": 153.496,
+  "dentin_volume_mm3": 382.564,
+  "pulp_volume_mm3": 14.732,
+  "tooth_volume_mm3": 550.792,
+  "enamel_surface_area_mm2": 209.873,
+  "dej_area_mm2": 126.067,
+  "root_surface_area_mm2": 221.8,
+  "pulp_surface_area_mm2": 66.03,
+  "enamel_average_thickness": 1.218,
+  "enamel_thickness_max": 1.884,
+  "crown_dentin_pulp_volume_mm3": 151.526,
+  "enamel_relative_thickness": 22.838,
+  "edge_to_pulp_roof": 3.918,
+  "enamel_over_dentin_tip": 1.299,
+  "pulp_length": 17.745,
+  "canal_end_to_apex": 0.555,
+  "enamel_labial_1mm": 0.526,
+  "enamel_lingual_1mm": 0.497,
+  "enamel_labial_3mm": 0.848,
+  "enamel_lingual_3mm": 0.969,
+  "enamel_labial_5mm": 1.044,
+  "enamel_lingual_5mm": 1.162,
+  "enamel_proximal_mesial": 1.133,
+  "enamel_proximal_distal": 1.096,
+  "crown_md_cervical_third": 5.809,
+  "crown_fl_cervical_third": 8.802,
+  "crown_md_middle_third": 6.792,
+  "crown_fl_middle_third": 8.837,
+  "crown_md_incisal_third": 5.636,
+  "crown_fl_incisal_third": 7.459,
+  "root_md_cej": 4.864,
+  "root_fl_cej": 8.054,
+  "pulp_md_cej": 0.8,
+  "pulp_fl_cej": 3.059,
+  "wall_mesial_cej": 1.987,
+  "wall_distal_cej": 2.077,
+  "wall_facial_cej": 2.441,
+  "wall_lingual_cej": 2.474,
+  "root_md_2mm": 4.539,
+  "root_fl_2mm": 7.614,
+  "pulp_md_2mm": 0.585,
+  "pulp_fl_2mm": 2.429,
+  "wall_mesial_2mm": 1.883,
+  "wall_distal_2mm": 2.07,
+  "wall_facial_2mm": 2.567,
+  "wall_lingual_2mm": 2.617,
+  "root_md_4mm": 3.807,
+  "root_fl_4mm": 7.088,
+  "pulp_md_4mm": 0.52,
+  "pulp_fl_4mm": 1.896,
+  "wall_mesial_4mm": 1.611,
+  "wall_distal_4mm": 1.676,
+  "wall_facial_4mm": 2.646,
+  "wall_lingual_4mm": 2.545,
+  "root_md_5mm": 3.622,
+  "root_fl_5mm": 6.738,
+  "pulp_md_5mm": 0.452,
+  "pulp_fl_5mm": 1.693,
+  "wall_mesial_5mm": 1.519,
+  "wall_distal_5mm": 1.652,
+  "wall_facial_5mm": 2.531,
+  "wall_lingual_5mm": 2.514,
+  "root_md_6mm": 3.422,
+  "root_fl_6mm": 6.419,
+  "pulp_md_6mm": 0.419,
+  "pulp_fl_6mm": 1.445,
+  "wall_mesial_6mm": 1.423,
+  "wall_distal_6mm": 1.579,
+  "wall_facial_6mm": 2.5,
+  "wall_lingual_6mm": 2.474,
+  "root_md_8mm": 3.055,
+  "root_fl_8mm": 5.719,
+  "pulp_md_8mm": 0.327,
+  "pulp_fl_8mm": 1.073,
+  "wall_mesial_8mm": 1.317,
+  "wall_distal_8mm": 1.411,
+  "wall_facial_8mm": 2.278,
+  "wall_lingual_8mm": 2.368,
+  "root_md_10mm": 2.776,
+  "root_fl_10mm": 4.774,
+  "pulp_md_10mm": 0.325,
+  "pulp_fl_10mm": 0.791,
+  "wall_mesial_10mm": 1.188,
+  "wall_distal_10mm": 1.263,
+  "wall_facial_10mm": 1.962,
+  "wall_lingual_10mm": 2.022,
+  "root_md_mid_root": 3.242,
+  "root_fl_mid_root": 6.085,
+  "pulp_md_mid_root": 0.303,
+  "pulp_fl_mid_root": 1.3,
+  "wall_mesial_mid_root": 1.409,
+  "wall_distal_mid_root": 1.53,
+  "wall_facial_mid_root": 2.382,
+  "wall_lingual_mid_root": 2.403,
+  "root_md_apical_third": 2.726,
+  "root_fl_apical_third": 3.707,
+  "pulp_md_apical_third": 0.276,
+  "pulp_fl_apical_third": 0.543,
+  "wall_mesial_apical_third": 1.15,
+  "wall_distal_apical_third": 1.3,
+  "wall_facial_apical_third": 1.579,
+  "wall_lingual_apical_third": 1.585,
+  "canal_md_1mm": 0.258,
+  "canal_fl_1mm": 0.377,
+  "root_md_1mm_from_apex": 2.196,
+  "root_fl_1mm_from_apex": 2.653,
+  "canal_md_2mm": 0.24,
+  "canal_fl_2mm": 0.451,
+  "root_md_2mm_from_apex": 2.654,
+  "root_fl_2mm_from_apex": 3.492,
+  "canal_md_3mm": 0.286,
+  "canal_fl_3mm": 0.605,
+  "root_md_3mm_from_apex": 2.767,
+  "root_fl_3mm_from_apex": 4.206,
+  "wall_mesial_4mm_from_apex": 1.188,
+  "wall_distal_4mm_from_apex": 1.263,
+  "wall_facial_4mm_from_apex": 1.962,
+  "wall_lingual_4mm_from_apex": 2.022,
+  "canal_md_4mm": 0.325,
+  "canal_fl_4mm": 0.791,
+  "root_md_4mm_from_apex": 2.776,
+  "root_fl_4mm_from_apex": 4.774,
+  "canal_md_5mm": 0.302,
+  "canal_fl_5mm": 0.996,
+  "root_md_5mm_from_apex": 2.922,
+  "root_fl_5mm_from_apex": 5.278,
+  "kvaal_width_ratio_a": 0.164,
+  "kvaal_width_ratio_b": 0.13,
+  "kvaal_width_ratio_c": 0.093,
+  "kvaal_pulp_to_tooth_length": 0.799,
+  "kvaal_pulp_to_root_length": 1.266,
+  "crown_to_root_ratio": 1.709,
+  "cusp_height_buccal": 8.203,
+  "cusp_tip_x_buccal": 0.043,
+  "cusp_tip_y_buccal": 2.415,
+  "enamel_cusp_tip_buccal": 1.332,
+  "cusp_height_lingual": 7.776,
   "cusp_tip_x_lingual": 0.375,
-  "cusp_tip_y_lingual": -2.675,
-  "enamel_cusp_tip_lingual": 1.423,
-  "intercusp_b_l": 5.231,
-  "occlusal_table_bl": 5.2,
-  "occlusal_table_fraction": 0.575,
-  "lingual_cusp_below_buccal": 0.3,
-  "cusp_angle_deg": 127.225,
-  "central_fossa_height": 5.801,
-  "central_fossa_below_buccal_cusp": 2.303,
-  "central_fossa_below_lingual_cusp": 2.002,
-  "enamel_central_fossa": 0.847,
-  "enamel_lateral_buccal": 1.635,
-  "enamel_lateral_lingual": 1.485,
-  "enamel_occlusal_basin_mean": 1.306,
-  "pulp_horn_height_buccal": 4.253,
-  "pulp_horn_to_cusp_tip_buccal": 3.909,
-  "pulp_horn_to_occlusal_surface_buccal": 3.582,
-  "pulp_horn_height_lingual": 3.861,
-  "pulp_horn_to_cusp_tip_lingual": 4.015,
-  "pulp_horn_to_occlusal_surface_lingual": 3.681,
-  "pulp_horn_highest": 4.253
+  "cusp_tip_y_lingual": -2.625,
+  "enamel_cusp_tip_lingual": 1.572,
+  "intercusp_b_l": 5.069,
+  "occlusal_table_bl": 5.04,
+  "occlusal_table_fraction": 0.561,
+  "lingual_cusp_below_buccal": 0.427,
+  "cusp_angle_deg": 123.704,
+  "central_fossa_height": 5.773,
+  "central_fossa_below_buccal_cusp": 2.43,
+  "central_fossa_below_lingual_cusp": 2.003,
+  "enamel_central_fossa": 0.814,
+  "enamel_lateral_buccal": 1.691,
+  "enamel_lateral_lingual": 1.759,
+  "enamel_occlusal_basin_mean": 1.281,
+  "pulp_horn_height_buccal": 4.285,
+  "pulp_horn_to_cusp_tip_buccal": 3.951,
+  "pulp_horn_to_occlusal_surface_buccal": 3.802,
+  "pulp_horn_height_lingual": 3.891,
+  "pulp_horn_to_cusp_tip_lingual": 3.949,
+  "pulp_horn_to_occlusal_surface_lingual": 3.748,
+  "pulp_horn_highest": 4.285
  },
  "design_targets_mm": {
   "crown_length": 8.1,
@@ -244,380 +244,380 @@
  },
  "recorded": [
   {
-   "key": "crown_length",
+   "measurement": "crown_length",
    "value": 8.5,
-   "spread": "",
+   "published_spread": "",
    "source": "Wheeler9_MaxPM",
    "note": "Maxillary second premolar measurement table, carving dimensions (identical to first premolar)."
   },
   {
-   "key": "root_length",
+   "measurement": "root_length",
    "value": 14.0,
-   "spread": "",
+   "published_spread": "",
    "source": "Wheeler9_MaxPM",
    "note": "Carving dimensions."
   },
   {
-   "key": "crown_md",
+   "measurement": "crown_md",
    "value": 7.0,
-   "spread": "",
+   "published_spread": "",
    "source": "Wheeler9_MaxPM",
    "note": "Carving dimensions."
   },
   {
-   "key": "cervix_md",
+   "measurement": "cervix_md",
    "value": 5.0,
-   "spread": "",
+   "published_spread": "",
    "source": "Wheeler9_MaxPM",
    "note": "Carving dimensions."
   },
   {
-   "key": "crown_fl",
+   "measurement": "crown_fl",
    "value": 9.0,
-   "spread": "",
+   "published_spread": "",
    "source": "Wheeler9_MaxPM",
    "note": "Carving dimensions."
   },
   {
-   "key": "cervix_fl",
+   "measurement": "cervix_fl",
    "value": 8.0,
-   "spread": "",
+   "published_spread": "",
    "source": "Wheeler9_MaxPM",
    "note": "Carving dimensions."
   },
   {
-   "key": "cej_curve_mesial",
+   "measurement": "cej_curve_mesial",
    "value": 1.0,
-   "spread": "",
+   "published_spread": "",
    "source": "Wheeler9_MaxPM",
    "note": "Carving dimensions."
   },
   {
-   "key": "cej_curve_distal",
+   "measurement": "cej_curve_distal",
    "value": 0.0,
-   "spread": "",
+   "published_spread": "",
    "source": "Wheeler9_MaxPM",
    "note": "Carving dimensions."
   },
   {
-   "key": "crown_to_root_ratio",
+   "measurement": "crown_to_root_ratio",
    "value": 1.65,
-   "spread": "",
+   "published_spread": "",
    "source": "Wheeler9_MaxPM",
    "note": "Computed here: 14.0 / 8.5."
   },
   {
-   "key": "crown_length",
+   "measurement": "crown_length",
    "value": 7.7,
-   "spread": "5.2-10.5",
+   "published_spread": "5.2-10.5",
    "source": "Woelfel_ClassTraits",
    "note": "Table 4-5A, 224 second premolars."
   },
   {
-   "key": "root_length",
+   "measurement": "root_length",
    "value": 14.0,
-   "spread": "8.0-20.6",
+   "published_spread": "8.0-20.6",
    "source": "Woelfel_ClassTraits",
    "note": "Table 4-5A, n=224."
   },
   {
-   "key": "overall_length",
+   "measurement": "overall_length",
    "value": 21.2,
-   "spread": "15.2-28.4",
+   "published_spread": "15.2-28.4",
    "source": "Woelfel_ClassTraits",
    "note": "Table 4-5A, n=224."
   },
   {
-   "key": "crown_md",
+   "measurement": "crown_md",
    "value": 6.6,
-   "spread": "5.5-8.9",
+   "published_spread": "5.5-8.9",
    "source": "Woelfel_ClassTraits",
    "note": "Table 4-5A, n=224."
   },
   {
-   "key": "cervix_md",
+   "measurement": "cervix_md",
    "value": 4.7,
-   "spread": "4.0-5.8",
+   "published_spread": "4.0-5.8",
    "source": "Woelfel_ClassTraits",
    "note": "Table 4-5A root width (cervix), n=224."
   },
   {
-   "key": "crown_fl",
+   "measurement": "crown_fl",
    "value": 9.0,
-   "spread": "6.9-11.6",
+   "published_spread": "6.9-11.6",
    "source": "Woelfel_ClassTraits",
    "note": "Table 4-5A, n=224."
   },
   {
-   "key": "cervix_fl",
+   "measurement": "cervix_fl",
    "value": 8.1,
-   "spread": "5.8-10.5",
+   "published_spread": "5.8-10.5",
    "source": "Woelfel_ClassTraits",
    "note": "Table 4-5A, n=224."
   },
   {
-   "key": "cej_curve_mesial",
+   "measurement": "cej_curve_mesial",
    "value": 0.9,
-   "spread": "0.4-1.9",
+   "published_spread": "0.4-1.9",
    "source": "Woelfel_ClassTraits",
    "note": "Table 4-5A, n=224."
   },
   {
-   "key": "cej_curve_distal",
+   "measurement": "cej_curve_distal",
    "value": 0.6,
-   "spread": "0.0-1.4",
+   "published_spread": "0.0-1.4",
    "source": "Woelfel_ClassTraits",
    "note": "Table 4-5A, n=224."
   },
   {
-   "key": "crown_to_root_ratio",
+   "measurement": "crown_to_root_ratio",
    "value": 1.82,
-   "spread": "",
+   "published_spread": "",
    "source": "Woelfel_ClassTraits",
    "note": "Computed here: 14.0 / 7.7; Woelfel text states the root is 1.8 times longer than the crown."
   },
   {
-   "key": "overall_length",
+   "measurement": "overall_length",
    "value": 21.8,
-   "spread": "SD 1.6",
+   "published_spread": "SD 1.6",
    "source": "Kulkarni2020",
    "note": "CBCT, North American adults, males n=30."
   },
   {
-   "key": "overall_length",
+   "measurement": "overall_length",
    "value": 19.8,
-   "spread": "SD 2.0",
+   "published_spread": "SD 2.0",
    "source": "Kulkarni2020",
    "note": "CBCT, females n=42."
   },
   {
-   "key": "crown_length",
+   "measurement": "crown_length",
    "value": 7.7,
-   "spread": "SD 0.4",
+   "published_spread": "SD 0.4",
    "source": "Kulkarni2020",
    "note": "CBCT, males n=30, buccal CEJ to cusp tip."
   },
   {
-   "key": "crown_length",
+   "measurement": "crown_length",
    "value": 7.0,
-   "spread": "SD 1.0",
+   "published_spread": "SD 1.0",
    "source": "Kulkarni2020",
    "note": "CBCT, females n=42."
   },
   {
-   "key": "root_length",
+   "measurement": "root_length",
    "value": 14.6,
-   "spread": "SD 1.2",
+   "published_spread": "SD 1.2",
    "source": "Kulkarni2020",
    "note": "CBCT, males n=30."
   },
   {
-   "key": "root_length",
+   "measurement": "root_length",
    "value": 12.9,
-   "spread": "SD 0.8",
+   "published_spread": "SD 0.8",
    "source": "Kulkarni2020",
    "note": "CBCT, females n=42."
   },
   {
-   "key": "crown_fl",
+   "measurement": "crown_fl",
    "value": 9.7,
-   "spread": "SD 0.9",
+   "published_spread": "SD 0.9",
    "source": "Kulkarni2020",
    "note": "CBCT, males n=30 (females 9.7 SD 1.0, n=42)."
   },
   {
-   "key": "crown_md",
+   "measurement": "crown_md",
    "value": 7.2,
-   "spread": "SD 0.6",
+   "published_spread": "SD 0.6",
    "source": "Kulkarni2020",
    "note": "CBCT, males n=30 (females 7.1 SD 0.5)."
   },
   {
-   "key": "crown_md",
+   "measurement": "crown_md",
    "value": 6.95,
-   "spread": "SD 0.47",
+   "published_spread": "SD 0.47",
    "source": "ZylfiuLatifi2026_prem",
    "note": "Casts, Kosovar adolescents, Class I n=212, tooth 15 (tooth 25: 6.92 SD 0.50)."
   },
   {
-   "key": "crown_fl",
+   "measurement": "crown_fl",
    "value": 9.55,
-   "spread": "SD 0.66",
+   "published_spread": "SD 0.66",
    "source": "ZylfiuLatifi2026_prem",
    "note": "Casts, Class I n=212, tooth 15 (tooth 25: 9.52 SD 0.62)."
   },
   {
-   "key": "clinical_crown_height",
+   "measurement": "clinical_crown_height",
    "value": 5.94,
-   "spread": "SD 0.70",
+   "published_spread": "SD 0.70",
    "source": "ZylfiuLatifi2026_prem",
    "note": "Gingival margin to cusp tip on casts, Class I n=212, tooth 15."
   },
   {
-   "key": "cervix_md",
+   "measurement": "cervix_md",
    "value": 4.8,
-   "spread": "",
+   "published_spread": "",
    "source": "HongGH_CervicalLine",
    "note": "Caliper, extracted teeth, Korean 19-25 y, n=374. [published: SE 0.02]"
   },
   {
-   "key": "cervix_fl",
+   "measurement": "cervix_fl",
    "value": 8.0,
-   "spread": "",
+   "published_spread": "",
    "source": "HongGH_CervicalLine",
    "note": "n=374. [published: SE 0.03]"
   },
   {
-   "key": "overall_length",
+   "measurement": "overall_length",
    "value": 19.81,
-   "spread": "16.4-23.0",
+   "published_spread": "16.4-23.0",
    "source": "Hong2017",
    "note": "Micro-CT of 31 extracted single-rooted maxillary premolars (first and second pooled), Taiwan. [published: 16.4-23.0 (+-0.31 likely SE)]"
   },
   {
-   "key": "root_length",
+   "measurement": "root_length",
    "value": 12.63,
-   "spread": "10.8-14.4",
+   "published_spread": "10.8-14.4",
    "source": "Hong2017",
    "note": "Apex to averaged CEJ point; pooled single-rooted maxillary premolars, n=31."
   },
   {
-   "key": "crown_to_root_ratio",
+   "measurement": "crown_to_root_ratio",
    "value": 1.83,
-   "spread": "1.38-3.57",
+   "published_spread": "1.38-3.57",
    "source": "Hong2017",
    "note": "Anatomical CRR reported as 1:1.83 (root/crown), pooled single-rooted maxillary premolars."
   },
   {
-   "key": "root_surface_area_mm2",
+   "measurement": "root_surface_area_mm2",
    "value": 226.16,
-   "spread": "173.1-299.5",
+   "published_spread": "173.1-299.5",
    "source": "Hong2017",
    "note": "Whole root surface (micro-CT STL), pooled single-rooted maxillary premolars, n=31."
   },
   {
-   "key": "root_surface_area_cej_to_6mm_mm2",
+   "measurement": "root_surface_area_cej_to_6mm_mm2",
    "value": 124.4,
-   "spread": "SD 13.74",
+   "published_spread": "SD 13.74",
    "source": "Park2017",
    "note": "CBCT, CEJ to 6 mm below only, right side n=33 (left 126.23 SD 15.89)."
   },
   {
-   "key": "one_root_pct",
+   "measurement": "one_root_pct",
    "value": 84.4,
-   "spread": "",
+   "published_spread": "",
    "source": "Mashyakhy2022",
    "note": "Pooled Saudi studies; one canal 50.4%; Vertucci type I 47.1%."
   },
   {
-   "key": "two_roots_pct",
+   "measurement": "two_roots_pct",
    "value": 30.0,
-   "spread": "",
+   "published_spread": "",
    "source": "Alshammari2023",
    "note": "Northern Saudi CBCT, small sample. [published: left; right 27]"
   },
   {
-   "key": "one_canal_pct",
+   "measurement": "one_canal_pct",
    "value": 59.7,
-   "spread": "",
+   "published_spread": "",
    "source": "Ok2014",
    "note": "Turkish CBCT; Vertucci type I 54.5%."
   },
   {
-   "key": "vertucci_type_ii_pct",
+   "measurement": "vertucci_type_ii_pct",
    "value": 60.0,
-   "spread": "",
+   "published_spread": "",
    "source": "Kulkarni2020",
    "note": "North American CBCT; Type II in about 60% of second premolars (read from a figure only). [published: about]"
   },
   {
-   "key": "root_surface_area_mm2",
+   "measurement": "root_surface_area_mm2",
    "value": 220.0,
-   "spread": "SD 39.0",
+   "published_spread": "SD 39.0",
    "source": "Jepsen1963_mand",
    "note": "Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV OCR unclear"
   },
   {
-   "key": "root_surface_area_mm2",
+   "measurement": "root_surface_area_mm2",
    "value": 216.7,
-   "spread": "",
+   "published_spread": "",
    "source": "Boyd1958",
    "note": "Lead-film/membrane, 5 teeth per type (as described by Jepsen); quoted in Jepsen 1963 Table II col 7, OCR-read; illegible cells (max PM1, max M2, man PM1) omitted."
   },
   {
-   "key": "root_surface_area_mm2",
+   "measurement": "root_surface_area_mm2",
    "value": 110.0,
-   "spread": "",
+   "published_spread": "",
    "source": "Tylman1960",
    "note": "Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order."
   },
   {
-   "key": "root_surface_area_mm2",
+   "measurement": "root_surface_area_mm2",
    "value": 243.3,
-   "spread": "",
+   "published_spread": "",
    "source": "Oda1982",
    "note": "Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order."
   },
   {
-   "key": "root_surface_area_mm2",
+   "measurement": "root_surface_area_mm2",
    "value": 214.02,
-   "spread": "SD 49.45",
+   "published_spread": "SD 49.45",
    "source": "Suteerapongpun2017_mand",
    "note": "CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled."
   },
   {
-   "key": "root_surface_area_openbite_mm2",
+   "measurement": "root_surface_area_openbite_mm2",
    "value": 245.52,
-   "spread": "SD 44.37",
+   "published_spread": "SD 44.37",
    "source": "Suteerapongpun2017_mand",
    "note": "Same study, ANTERIOR OPEN BITE group n=18 patients (mean age 19.0); incisors significantly smaller and PM2 larger than normal bite."
   },
   {
-   "key": "root_surface_area_cervical6mm_mm2",
+   "measurement": "root_surface_area_cervical6mm_mm2",
    "value": 124.4,
-   "spread": "SD 13.74",
+   "published_spread": "SD 13.74",
    "source": "Park2017",
    "note": "Root surface area of the coronal 6 mm below the CEJ only (not total RSA); CBCT (0.6 mm slices), Mimics/3-Matic; 33 Korean adults 20-35 y (mean 24.4); RIGHT-side mean, left in note. Left 126.23 (SD 15.89)."
   },
   {
-   "key": "enamel_proximal_mesial",
+   "measurement": "enamel_proximal_mesial",
    "value": 1.101,
-   "spread": "SD 0.176",
+   "published_spread": "SD 0.176",
    "source": "VelliniFerreira2012",
    "note": "Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
   },
   {
-   "key": "enamel_proximal_distal",
+   "measurement": "enamel_proximal_distal",
    "value": 1.155,
-   "spread": "SD 0.149",
+   "published_spread": "SD 0.149",
    "source": "VelliniFerreira2012",
    "note": "Values as tabulated in Arias Rivera 2022 Table 2. Vellini-Ferreira 2012: profilometer on cut sections, 302 extracted teeth, Brazil."
   },
   {
-   "key": "enamel_proximal_mesial",
+   "measurement": "enamel_proximal_mesial",
    "value": 1.41,
-   "spread": "SD 0.27",
+   "published_spread": "SD 0.27",
    "source": "Sarig2015_mand",
    "note": "Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
   },
   {
-   "key": "enamel_proximal_distal",
+   "measurement": "enamel_proximal_distal",
    "value": 1.36,
-   "spread": "SD 0.3",
+   "published_spread": "SD 0.3",
    "source": "Sarig2015_mand",
    "note": "Values as tabulated in Arias Rivera 2022 Table 2. Sarig 2015: toolmaker's microscope on resin-embedded sectioned teeth at marked contact areas, 109 teeth, white Israeli, 12-59 y."
   },
   {
-   "key": "enamel_proximal_mesial",
+   "measurement": "enamel_proximal_mesial",
    "value": 1.08,
-   "spread": "SD 0.17",
+   "published_spread": "SD 0.17",
    "source": "GonzalezGarcia2025_mand",
    "note": "In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
   },
   {
-   "key": "enamel_proximal_distal",
+   "measurement": "enamel_proximal_distal",
    "value": 1.1,
-   "spread": "SD 0.25",
+   "published_spread": "SD 0.25",
    "source": "GonzalezGarcia2025_mand",
    "note": "In-vivo CBCT (Planmeca, 0.3 mm voxel), axial slice at middle third of crown; 96 Mexican adults 18-35 y (mean 24.8); RIGHT-side tooth (UR/LR), n~93-96 per tooth; coarse voxel relative to thickness."
   }
@@ -839,1650 +839,1695 @@
  },
  "cervical_line": [
   [
-   -2.451,
-   -0.422,
-   0.297
-  ],
-  [
-   -2.46,
-   -0.375,
-   0.319
+   -2.458,
+   -0.874,
+   0.268
   ],
   [
    -2.465,
-   -0.275,
-   0.324
-  ],
-  [
-   -2.468,
-   -0.175,
-   0.325
-  ],
-  [
-   -2.467,
-   -0.075,
-   0.322
-  ],
-  [
-   -2.463,
-   0.025,
-   0.318
-  ],
-  [
-   -2.461,
-   0.071,
-   0.317
-  ],
-  [
-   -2.414,
-   -1.026,
-   0.274
-  ],
-  [
-   -2.428,
-   -0.931,
-   0.279
-  ],
-  [
-   -2.443,
-   -0.876,
-   0.311
-  ],
-  [
-   -2.448,
-   -0.776,
-   0.314
-  ],
-  [
-   -2.453,
-   -0.676,
-   0.313
-  ],
-  [
-   -2.454,
-   -0.631,
-   0.311
-  ],
-  [
-   -2.446,
-   -0.525,
-   0.281
-  ],
-  [
-   -2.447,
-   -0.427,
-   0.281
-  ],
-  [
-   -2.447,
-   0.125,
-   0.279
-  ],
-  [
-   -2.444,
-   0.221,
-   0.282
-  ],
-  [
-   -2.451,
-   0.277,
-   0.313
-  ],
-  [
-   -2.442,
-   0.376,
-   0.318
-  ],
-  [
-   -2.438,
-   0.475,
-   0.315
-  ],
-  [
-   -2.438,
-   0.522,
-   0.311
-  ],
-  [
-   -2.422,
-   0.625,
-   0.272
-  ],
-  [
-   -2.404,
-   0.725,
-   0.239
-  ],
-  [
-   -2.355,
-   -1.327,
-   0.237
-  ],
-  [
-   -2.372,
-   -1.276,
-   0.272
-  ],
-  [
-   -2.391,
-   -1.178,
-   0.282
-  ],
-  [
-   -2.404,
-   -1.08,
-   0.268
-  ],
-  [
-   -2.399,
-   0.775,
-   0.225
-  ],
-  [
-   -2.398,
-   0.875,
-   0.227
-  ],
-  [
-   -2.396,
-   0.975,
-   0.231
-  ],
-  [
-   -2.4,
-   1.028,
-   0.26
-  ],
-  [
-   -2.392,
-   1.127,
+   -0.775,
    0.275
   ],
   [
-   -2.36,
-   1.233,
-   0.225
+   -2.467,
+   -0.675,
+   0.278
   ],
   [
-   -2.309,
-   -1.573,
-   0.222
+   -2.469,
+   -0.579,
+   0.28
   ],
   [
-   -2.336,
-   -1.518,
-   0.269
+   -2.482,
+   -0.525,
+   0.315
   ],
   [
-   -2.342,
-   -1.418,
+   -2.485,
+   -0.425,
+   0.32
+  ],
+  [
+   -2.492,
+   -0.326,
+   0.327
+  ],
+  [
+   -2.495,
+   -0.228,
+   0.326
+  ],
+  [
+   -2.495,
+   -0.125,
+   0.325
+  ],
+  [
+   -2.495,
+   -0.025,
+   0.325
+  ],
+  [
+   -2.497,
+   0.075,
+   0.322
+  ],
+  [
+   -2.498,
+   0.175,
+   0.321
+  ],
+  [
+   -2.499,
+   0.275,
+   0.319
+  ],
+  [
+   -2.5,
+   0.375,
+   0.317
+  ],
+  [
+   -2.499,
+   0.475,
+   0.32
+  ],
+  [
+   -2.497,
+   0.575,
+   0.323
+  ],
+  [
+   -2.494,
+   0.676,
+   0.328
+  ],
+  [
+   -2.502,
+   0.726,
+   0.36
+  ],
+  [
+   -2.494,
+   0.826,
+   0.362
+  ],
+  [
+   -2.488,
+   0.926,
+   0.367
+  ],
+  [
+   -2.483,
+   1.026,
+   0.369
+  ],
+  [
+   -2.474,
+   1.126,
+   0.367
+  ],
+  [
+   -2.468,
+   1.17,
+   0.366
+  ],
+  [
+   -2.413,
+   -1.233,
    0.232
   ],
   [
-   -2.347,
-   -1.376,
-   0.228
-  ],
-  [
-   -2.355,
-   1.25,
-   0.219
-  ],
-  [
-   -2.345,
-   1.323,
-   0.23
-  ],
-  [
-   -2.349,
-   1.382,
-   0.269
-  ],
-  [
-   -2.33,
-   1.477,
+   -2.43,
+   -1.176,
    0.272
   ],
   [
-   -2.317,
-   1.524,
+   -2.439,
+   -1.081,
+   0.278
+  ],
+  [
+   -2.444,
+   -1.022,
+   0.28
+  ],
+  [
+   -2.447,
+   -0.977,
+   0.273
+  ],
+  [
+   -2.455,
+   -0.883,
+   0.264
+  ],
+  [
+   -2.446,
+   1.226,
+   0.329
+  ],
+  [
+   -2.451,
+   1.277,
+   0.361
+  ],
+  [
+   -2.424,
+   1.38,
+   0.328
+  ],
+  [
+   -2.416,
+   1.426,
+   0.323
+  ],
+  [
+   -2.358,
+   -1.571,
+   0.224
+  ],
+  [
+   -2.38,
+   -1.518,
+   0.264
+  ],
+  [
+   -2.393,
+   -1.427,
    0.268
   ],
   [
-   -2.267,
-   -1.77,
-   0.216
+   -2.397,
+   -1.322,
+   0.229
   ],
   [
-   -2.292,
-   -1.675,
-   0.228
+   -2.404,
+   -1.279,
+   0.227
   ],
   [
-   -2.306,
-   -1.584,
-   0.218
+   -2.397,
+   1.528,
+   0.319
   ],
   [
-   -2.292,
-   1.569,
-   0.232
-  ],
-  [
-   -2.294,
+   -2.364,
    1.629,
-   0.271
+   0.28
   ],
   [
-   -2.274,
-   1.726,
-   0.27
+   -2.355,
+   1.67,
+   0.278
   ],
   [
-   -2.21,
-   -1.973,
-   0.176
-  ],
-  [
-   -2.233,
-   -1.926,
+   -2.317,
+   -1.774,
    0.219
   ],
   [
-   -2.245,
-   -1.82,
-   0.18
+   -2.338,
+   -1.684,
+   0.229
   ],
   [
-   -2.252,
-   -1.788,
-   0.175
+   -2.348,
+   -1.626,
+   0.227
   ],
   [
-   -2.25,
-   1.83,
-   0.263
-  ],
-  [
-   -2.233,
-   1.926,
-   0.271
-  ],
-  [
-   -2.219,
-   1.969,
-   0.266
-  ],
-  [
-   -2.176,
-   -2.079,
-   0.176
-  ],
-  [
-   -2.195,
-   -2.024,
-   0.176
-  ],
-  [
-   -2.207,
-   -1.984,
-   0.173
-  ],
-  [
-   -2.19,
-   2.019,
-   0.232
-  ],
-  [
-   -2.192,
-   2.076,
-   0.266
-  ],
-  [
-   -2.184,
-   2.122,
-   0.269
-  ],
-  [
-   -2.125,
-   -2.228,
-   0.173
-  ],
-  [
-   -2.155,
-   -2.136,
-   0.169
-  ],
-  [
-   -2.147,
-   2.177,
-   0.223
-  ],
-  [
-   -2.146,
-   2.231,
-   0.254
-  ],
-  [
-   -2.137,
-   2.274,
-   0.259
-  ],
-  [
-   -2.059,
-   -2.378,
-   0.13
-  ],
-  [
-   -2.09,
-   -2.326,
-   0.178
-  ],
-  [
-   -2.104,
-   2.33,
+   -2.355,
+   -1.582,
    0.222
   ],
   [
-   -2.072,
-   2.427,
-   0.223
+   -2.345,
+   1.72,
+   0.279
   ],
   [
-   -2.013,
-   -2.478,
-   0.127
+   -2.328,
+   1.782,
+   0.279
   ],
   [
-   -2.041,
-   -2.419,
-   0.13
+   -2.314,
+   1.826,
+   0.273
   ],
   [
-   -2.051,
-   -2.395,
-   0.126
+   -2.261,
+   -1.928,
+   0.176
   ],
   [
-   -2.011,
-   2.527,
+   -2.292,
+   -1.877,
+   0.226
+  ],
+  [
+   -2.301,
+   -1.831,
+   0.216
+  ],
+  [
+   -2.299,
+   1.879,
+   0.271
+  ],
+  [
+   -2.272,
+   1.977,
+   0.27
+  ],
+  [
+   -2.207,
+   -2.06,
    0.178
   ],
   [
-   -1.955,
-   -2.609,
-   0.122
+   -2.236,
+   -2.027,
+   0.219
   ],
   [
-   -1.985,
-   -2.569,
-   0.168
+   -2.251,
+   -1.988,
+   0.214
   ],
   [
-   -1.996,
-   -2.536,
-   0.159
+   -2.253,
+   2.039,
+   0.267
   ],
   [
-   -2.002,
-   2.544,
-   0.172
+   -2.211,
+   2.129,
+   0.227
   ],
   [
-   -2.002,
-   2.589,
-   0.207
+   -2.159,
+   -2.175,
+   0.179
   ],
   [
-   -1.989,
-   2.625,
-   0.209
+   -2.193,
+   -2.131,
+   0.222
+  ],
+  [
+   -2.205,
+   -2.09,
+   0.211
+  ],
+  [
+   -2.196,
+   2.173,
+   0.226
+  ],
+  [
+   -2.191,
+   2.231,
+   0.268
+  ],
+  [
+   -2.176,
+   2.269,
+   0.264
+  ],
+  [
+   -2.118,
+   -2.282,
+   0.178
+  ],
+  [
+   -2.142,
+   -2.22,
+   0.179
+  ],
+  [
+   -2.151,
+   -2.192,
+   0.174
+  ],
+  [
+   -2.142,
+   2.322,
+   0.228
+  ],
+  [
+   -2.12,
+   2.379,
+   0.226
+  ],
+  [
+   -2.106,
+   2.411,
+   0.223
+  ],
+  [
+   -2.075,
+   -2.382,
+   0.176
+  ],
+  [
+   -2.1,
+   -2.327,
+   0.178
+  ],
+  [
+   -2.1,
+   2.428,
+   0.226
+  ],
+  [
+   -2.078,
+   2.483,
+   0.227
+  ],
+  [
+   -2.061,
+   2.522,
+   0.225
+  ],
+  [
+   -2.031,
+   -2.475,
+   0.179
+  ],
+  [
+   -2.053,
+   2.535,
+   0.221
+  ],
+  [
+   -2.015,
+   2.626,
+   0.219
+  ],
+  [
+   -1.984,
+   -2.576,
+   0.175
+  ],
+  [
+   -2.007,
+   2.645,
+   0.215
+  ],
+  [
+   -1.993,
+   2.681,
+   0.218
   ],
   [
    -1.905,
    -2.708,
-   0.121
-  ],
-  [
-   -1.944,
-   -2.635,
-   0.127
+   0.125
   ],
   [
    -1.935,
-   2.73,
-   0.18
+   -2.675,
+   0.169
   ],
   [
-   -1.858,
-   -2.78,
-   0.082
+   -1.951,
+   -2.64,
+   0.164
   ],
   [
-   -1.892,
-   -2.734,
-   0.127
+   -1.953,
+   2.735,
+   0.176
   ],
   [
-   -1.886,
-   2.83,
-   0.174
+   -1.907,
+   2.82,
+   0.176
   ],
   [
-   -1.815,
-   -2.875,
-   0.121
+   -1.884,
+   -2.773,
+   0.168
   ],
   [
-   -1.84,
-   -2.83,
-   0.123
+   -1.9,
+   -2.739,
+   0.162
   ],
   [
-   -1.85,
-   2.89,
-   0.165
+   -1.863,
+   2.876,
+   0.129
+  ],
+  [
+   -1.812,
+   -2.873,
+   0.129
+  ],
+  [
+   -1.854,
+   -2.797,
+   0.119
   ],
   [
    -1.833,
    2.927,
-   0.17
+   0.127
   ],
   [
-   -1.77,
-   -2.934,
-   0.08
-  ],
-  [
-   -1.803,
-   -2.893,
-   0.116
-  ],
-  [
-   -1.791,
-   2.972,
-   0.128
-  ],
-  [
-   -1.762,
-   3.024,
-   0.13
-  ],
-  [
-   -1.712,
-   -3.025,
-   0.081
-  ],
-  [
-   -1.745,
-   -2.974,
-   0.08
-  ],
-  [
-   -1.748,
-   3.042,
-   0.123
-  ],
-  [
-   -1.656,
-   -3.107,
+   -1.763,
+   -2.932,
    0.077
   ],
   [
-   -1.7,
-   -3.043,
-   0.076
-  ],
-  [
-   -1.687,
-   3.133,
-   0.123
-  ],
-  [
-   -1.623,
-   -3.173,
-   0.122
-  ],
-  [
-   -1.643,
-   -3.14,
-   0.109
-  ],
-  [
-   -1.623,
-   3.222,
-   0.125
-  ],
-  [
-   -1.581,
-   -3.223,
-   0.115
-  ],
-  [
-   -1.599,
-   3.244,
-   0.112
-  ],
-  [
-   -1.526,
-   -3.274,
-   0.08
-  ],
-  [
-   -1.552,
-   3.299,
-   0.108
-  ],
-  [
-   -1.532,
-   3.326,
-   0.114
-  ],
-  [
-   -1.5,
-   -3.299,
-   0.07
-  ],
-  [
-   -1.473,
-   3.373,
-   0.083
-  ],
-  [
-   -1.451,
-   -3.35,
-   0.067
-  ],
-  [
-   -1.423,
-   3.423,
-   0.083
-  ],
-  [
-   -1.403,
-   -3.402,
-   0.066
-  ],
-  [
-   -1.374,
-   3.465,
-   0.079
-  ],
-  [
-   -1.353,
-   -3.452,
-   0.066
-  ],
-  [
-   -1.315,
-   3.514,
-   0.072
-  ],
-  [
-   -1.301,
-   -3.502,
-   0.067
-  ],
-  [
-   -1.286,
-   3.536,
-   0.068
-  ],
-  [
-   -1.245,
-   -3.554,
-   0.07
-  ],
-  [
-   -1.228,
-   3.566,
-   0.029
-  ],
-  [
-   -1.173,
-   -3.623,
-   0.076
-  ],
-  [
-   -1.182,
-   3.601,
-   0.029
-  ],
-  [
-   -1.165,
-   3.613,
-   0.027
-  ],
-  [
-   -1.141,
-   -3.644,
-   0.065
-  ],
-  [
-   -1.107,
-   3.656,
-   0.024
-  ],
-  [
-   -1.087,
-   -3.687,
-   0.065
-  ],
-  [
-   -1.026,
-   -3.716,
-   0.029
-  ],
-  [
-   -1.043,
-   -3.701,
-   0.023
-  ],
-  [
-   -1.024,
-   3.715,
-   0.027
-  ],
-  [
-   -0.978,
-   -3.746,
-   0.025
-  ],
-  [
-   -0.983,
-   3.739,
-   0.026
-  ],
-  [
-   -0.942,
-   3.759,
-   0.018
-  ],
-  [
-   -0.874,
-   -3.814,
-   0.025
-  ],
-  [
-   -0.884,
-   3.792,
-   0.024
-  ],
-  [
-   -0.831,
-   -3.839,
-   0.025
-  ],
-  [
-   -0.776,
-   -3.866,
-   0.023
-  ],
-  [
-   -0.78,
-   3.842,
-   0.024
-  ],
-  [
-   -0.738,
-   3.855,
-   0.014
-  ],
-  [
-   -0.673,
-   -3.911,
-   0.023
-  ],
-  [
-   -0.676,
-   3.883,
-   0.025
-  ],
-  [
-   -0.618,
-   3.889,
-   -0.019
-  ],
-  [
-   -0.583,
-   -3.944,
-   0.026
-  ],
-  [
-   -0.572,
-   3.906,
-   -0.019
-  ],
-  [
-   -0.522,
-   -3.945,
-   -0.022
-  ],
-  [
-   -0.526,
-   3.935,
-   0.022
-  ],
-  [
-   -0.481,
-   -3.955,
-   -0.024
-  ],
-  [
-   -0.433,
-   -3.969,
-   -0.019
-  ],
-  [
-   -0.423,
-   3.945,
-   -0.022
-  ],
-  [
-   -0.377,
-   -3.991,
-   0.014
-  ],
-  [
-   -0.369,
-   3.957,
-   -0.023
-  ],
-  [
-   -0.329,
-   3.965,
-   -0.02
-  ],
-  [
-   -0.276,
-   -4.001,
-   0.009
-  ],
-  [
-   -0.225,
-   -3.995,
-   -0.019
-  ],
-  [
-   -0.227,
-   3.991,
-   0.025
-  ],
-  [
-   -0.176,
-   3.994,
-   0.022
-  ],
-  [
-   -0.129,
-   3.997,
-   0.021
-  ],
-  [
-   -0.076,
-   4.0,
-   0.015
-  ],
-  [
-   -0.026,
-   4.002,
-   0.012
-  ],
-  [
-   0.031,
-   -4.003,
-   0.01
-  ],
-  [
-   0.076,
-   -4.001,
-   0.014
-  ],
-  [
-   0.126,
-   -3.999,
-   0.018
-  ],
-  [
-   0.176,
-   -3.996,
-   0.022
-  ],
-  [
-   0.224,
-   -3.994,
-   0.029
-  ],
-  [
-   0.226,
-   3.994,
-   0.017
-  ],
-  [
-   0.276,
-   3.991,
-   0.017
-  ],
-  [
-   0.321,
-   -3.989,
-   0.058
-  ],
-  [
-   0.375,
-   -3.963,
-   0.022
-  ],
-  [
-   0.392,
-   3.955,
-   -0.03
-  ],
-  [
-   0.371,
-   3.976,
-   0.015
-  ],
-  [
-   0.426,
-   3.949,
-   -0.026
-  ],
-  [
-   0.484,
-   -3.949,
-   0.055
-  ],
-  [
-   0.483,
-   3.95,
-   0.015
-  ],
-  [
-   0.529,
-   3.941,
-   0.024
-  ],
-  [
-   0.572,
-   -3.931,
-   0.071
-  ],
-  [
-   0.577,
-   3.927,
-   0.019
-  ],
-  [
-   0.642,
-   -3.903,
-   0.063
-  ],
-  [
-   0.624,
-   3.912,
-   0.019
-  ],
-  [
-   0.677,
-   3.897,
-   0.024
-  ],
-  [
-   0.727,
-   -3.869,
-   0.068
-  ],
-  [
-   0.73,
-   3.891,
-   0.058
-  ],
-  [
-   0.793,
-   3.85,
-   0.025
-  ],
-  [
-   0.773,
-   3.879,
-   0.07
-  ],
-  [
-   0.84,
-   -3.808,
-   0.069
-  ],
-  [
-   0.839,
-   3.847,
-   0.067
-  ],
-  [
-   0.889,
-   -3.792,
-   0.106
-  ],
-  [
-   0.925,
-   -3.776,
-   0.119
-  ],
-  [
-   0.935,
-   3.797,
-   0.069
-  ],
-  [
-   0.983,
-   -3.738,
-   0.124
-  ],
-  [
-   0.975,
-   3.777,
-   0.078
-  ],
-  [
-   1.036,
-   -3.701,
-   0.124
-  ],
-  [
-   1.044,
-   3.747,
-   0.112
-  ],
-  [
-   1.087,
-   -3.688,
-   0.164
-  ],
-  [
-   1.123,
-   -3.666,
-   0.171
-  ],
-  [
-   1.138,
-   3.69,
+   -1.802,
+   -2.887,
    0.126
   ],
   [
-   1.177,
-   -3.627,
-   0.176
+   -1.769,
+   3.027,
+   0.12
   ],
   [
-   1.188,
-   3.653,
-   0.128
+   -1.74,
+   -2.97,
+   0.077
+  ],
+  [
+   -1.752,
+   -2.949,
+   0.072
+  ],
+  [
+   -1.724,
+   3.083,
+   0.078
+  ],
+  [
+   -1.707,
+   3.109,
+   0.074
+  ],
+  [
+   -1.683,
+   -3.074,
+   0.116
+  ],
+  [
+   -1.691,
+   3.136,
+   0.08
+  ],
+  [
+   -1.605,
+   -3.156,
+   0.074
+  ],
+  [
+   -1.652,
+   -3.098,
+   0.072
+  ],
+  [
+   -1.626,
+   3.224,
+   0.081
+  ],
+  [
+   -1.586,
+   -3.182,
+   0.077
+  ],
+  [
+   -1.564,
+   3.282,
+   0.031
+  ],
+  [
+   -1.515,
+   -3.267,
+   0.073
+  ],
+  [
+   -1.549,
+   3.299,
+   0.027
+  ],
+  [
+   -1.467,
+   -3.325,
+   0.075
+  ],
+  [
+   -1.502,
+   3.352,
+   0.021
+  ],
+  [
+   -1.424,
+   -3.374,
+   0.075
+  ],
+  [
+   -1.453,
+   3.403,
+   0.018
+  ],
+  [
+   -1.374,
+   -3.424,
+   0.075
+  ],
+  [
+   -1.402,
+   3.453,
+   0.019
+  ],
+  [
+   -1.324,
+   -3.474,
+   0.076
+  ],
+  [
+   -1.348,
+   3.501,
+   0.021
+  ],
+  [
+   -1.274,
+   -3.524,
+   0.076
+  ],
+  [
+   -1.293,
+   3.548,
+   0.024
+  ],
+  [
+   -1.274,
+   3.583,
+   0.062
+  ],
+  [
+   -1.245,
+   -3.546,
+   0.067
+  ],
+  [
+   -1.248,
+   3.598,
+   0.05
+  ],
+  [
+   -1.173,
+   -3.59,
+   0.024
+  ],
+  [
+   -1.172,
+   3.629,
+   -0.022
+  ],
+  [
+   -1.128,
+   -3.627,
+   0.028
+  ],
+  [
+   -1.146,
+   3.648,
+   -0.022
+  ],
+  [
+   -1.125,
+   3.678,
+   0.024
+  ],
+  [
+   -1.075,
+   -3.683,
+   0.065
+  ],
+  [
+   -1.091,
+   3.697,
+   0.021
+  ],
+  [
+   -1.013,
+   -3.711,
+   0.028
+  ],
+  [
+   -1.045,
+   -3.701,
+   0.058
+  ],
+  [
+   -0.982,
+   -3.734,
+   0.031
+  ],
+  [
+   -0.973,
+   3.763,
+   0.02
+  ],
+  [
+   -0.929,
+   -3.786,
+   0.066
+  ],
+  [
+   -0.93,
+   3.786,
+   0.018
+  ],
+  [
+   -0.896,
+   -3.804,
+   0.059
+  ],
+  [
+   -0.892,
+   3.802,
+   0.01
+  ],
+  [
+   -0.82,
+   -3.836,
+   0.029
+  ],
+  [
+   -0.831,
+   3.82,
+   -0.021
+  ],
+  [
+   -0.776,
+   -3.862,
+   0.029
+  ],
+  [
+   -0.792,
+   -3.85,
+   0.024
+  ],
+  [
+   -0.789,
+   3.849,
+   0.004
+  ],
+  [
+   -0.737,
+   -3.895,
+   0.057
+  ],
+  [
+   -0.725,
+   3.864,
+   -0.026
+  ],
+  [
+   -0.686,
+   -3.907,
+   0.023
+  ],
+  [
+   -0.677,
+   3.892,
+   0.008
+  ],
+  [
+   -0.625,
+   3.897,
+   -0.025
+  ],
+  [
+   -0.572,
+   -3.96,
+   0.024
+  ],
+  [
+   -0.585,
+   3.907,
+   -0.031
+  ],
+  [
+   -0.529,
+   -3.978,
+   0.026
+  ],
+  [
+   -0.527,
+   3.924,
+   -0.025
+  ],
+  [
+   -0.489,
+   -4.001,
+   0.049
+  ],
+  [
+   -0.423,
+   -4.01,
+   0.022
+  ],
+  [
+   -0.428,
+   3.946,
+   -0.027
+  ],
+  [
+   -0.37,
+   3.945,
+   -0.069
+  ],
+  [
+   -0.325,
+   -4.039,
+   0.029
+  ],
+  [
+   -0.28,
+   -4.047,
+   0.023
+  ],
+  [
+   -0.27,
+   3.956,
+   -0.075
+  ],
+  [
+   -0.23,
+   -4.052,
+   0.014
+  ],
+  [
+   -0.175,
+   -4.053,
+   -0.007
+  ],
+  [
+   -0.179,
+   -4.048,
+   -0.023
+  ],
+  [
+   -0.125,
+   -4.066,
+   0.02
+  ],
+  [
+   -0.076,
+   -4.072,
+   0.022
+  ],
+  [
+   -0.026,
+   -4.077,
+   0.022
+  ],
+  [
+   0.025,
+   -4.081,
+   0.022
+  ],
+  [
+   0.017,
+   3.954,
+   -0.08
+  ],
+  [
+   0.076,
+   3.95,
+   -0.079
+  ],
+  [
+   0.126,
+   3.947,
+   -0.073
+  ],
+  [
+   0.168,
+   3.943,
+   -0.068
+  ],
+  [
+   0.226,
+   -4.06,
+   -0.026
+  ],
+  [
+   0.242,
+   -4.056,
+   -0.032
+  ],
+  [
+   0.276,
+   -4.053,
+   -0.032
+  ],
+  [
+   0.326,
+   -4.049,
+   -0.026
+  ],
+  [
+   0.371,
+   -4.045,
+   -0.019
+  ],
+  [
+   0.376,
+   3.921,
+   -0.033
+  ],
+  [
+   0.426,
+   3.899,
+   -0.075
+  ],
+  [
+   0.418,
+   3.912,
+   -0.034
+  ],
+  [
+   0.467,
+   3.893,
+   -0.067
+  ],
+  [
+   0.527,
+   -4.023,
+   0.025
+  ],
+  [
+   0.533,
+   3.895,
+   0.0
+  ],
+  [
+   0.582,
+   -4.003,
+   0.021
+  ],
+  [
+   0.576,
+   3.889,
+   0.015
+  ],
+  [
+   0.636,
+   -3.996,
+   0.051
+  ],
+  [
+   0.622,
+   3.86,
+   -0.023
+  ],
+  [
+   0.676,
+   -3.988,
+   0.064
+  ],
+  [
+   0.686,
+   3.85,
+   0.013
+  ],
+  [
+   0.727,
+   -3.95,
+   0.029
+  ],
+  [
+   0.729,
+   3.838,
+   0.021
+  ],
+  [
+   0.791,
+   3.799,
+   -0.022
+  ],
+  [
+   0.774,
+   3.819,
+   0.017
+  ],
+  [
+   0.84,
+   -3.909,
+   0.065
+  ],
+  [
+   0.835,
+   3.791,
+   0.024
+  ],
+  [
+   0.893,
+   -3.899,
+   0.102
+  ],
+  [
+   0.875,
+   3.767,
+   0.025
+  ],
+  [
+   0.93,
+   -3.886,
+   0.115
+  ],
+  [
+   0.922,
+   3.737,
+   0.027
+  ],
+  [
+   0.973,
+   -3.843,
+   0.077
+  ],
+  [
+   0.992,
+   3.704,
+   0.064
+  ],
+  [
+   1.029,
+   -3.832,
+   0.124
+  ],
+  [
+   1.062,
+   -3.81,
+   0.123
+  ],
+  [
+   1.097,
+   -3.799,
+   0.151
+  ],
+  [
+   1.098,
+   3.65,
+   0.109
+  ],
+  [
+   1.13,
+   -3.763,
+   0.13
+  ],
+  [
+   1.147,
+   -3.748,
+   0.126
+  ],
+  [
+   1.172,
+   -3.729,
+   0.129
+  ],
+  [
+   1.18,
+   3.595,
+   0.123
+  ],
+  [
+   1.161,
+   3.609,
+   0.12
+  ],
+  [
+   1.237,
+   -3.7,
+   0.177
   ],
   [
    1.227,
-   -3.581,
-   0.173
+   3.577,
+   0.168
   ],
   [
-   1.221,
-   3.626,
-   0.131
+   1.295,
+   -3.646,
+   0.178
   ],
   [
-   1.272,
-   -3.572,
-   0.226
-  ],
-  [
-   1.281,
-   3.596,
-   0.172
-  ],
-  [
-   1.263,
-   3.611,
-   0.17
-  ],
-  [
-   1.346,
-   -3.499,
-   0.222
+   1.319,
+   -3.625,
+   0.185
   ],
   [
    1.325,
-   3.563,
-   0.181
+   3.492,
+   0.177
   ],
   [
-   1.376,
-   -3.474,
-   0.232
+   1.307,
+   3.507,
+   0.175
   ],
   [
-   1.369,
-   3.524,
-   0.184
+   1.382,
+   -3.579,
+   0.226
   ],
   [
-   1.42,
-   -3.426,
-   0.232
+   1.397,
+   3.447,
+   0.216
   ],
   [
-   1.43,
-   3.486,
-   0.224
+   1.423,
+   -3.527,
+   0.229
   ],
   [
-   1.409,
-   3.509,
-   0.225
+   1.445,
+   3.407,
+   0.219
   ],
   [
-   1.48,
-   -3.383,
-   0.273
+   1.458,
+   -3.51,
+   0.272
   ],
   [
-   1.493,
-   3.448,
-   0.269
+   1.5,
+   -3.449,
+   0.27
   ],
   [
-   1.514,
-   -3.373,
-   0.325
+   1.523,
+   -3.427,
+   0.28
   ],
   [
-   1.551,
-   3.404,
-   0.31
+   1.524,
+   3.34,
+   0.23
   ],
   [
-   1.535,
-   3.427,
-   0.313
+   1.506,
+   3.356,
+   0.227
   ],
   [
-   1.583,
-   -3.286,
+   1.581,
+   -3.378,
    0.327
   ],
   [
-   1.599,
-   3.35,
-   0.319
+   1.585,
+   3.297,
+   0.276
   ],
   [
-   1.613,
-   -3.273,
-   0.375
+   1.566,
+   3.317,
+   0.274
   ],
   [
-   1.654,
-   -3.201,
-   0.367
+   1.634,
+   -3.328,
+   0.37
   ],
   [
-   1.626,
-   3.323,
-   0.332
+   1.647,
+   3.241,
+   0.313
   ],
   [
-   1.696,
-   -3.143,
-   0.378
+   1.668,
+   -3.276,
+   0.376
   ],
   [
-   1.66,
-   3.278,
-   0.332
+   1.702,
+   -3.242,
+   0.405
   ],
   [
-   1.708,
-   -3.126,
-   0.383
+   1.665,
+   3.223,
+   0.324
   ],
   [
-   1.746,
+   1.743,
+   -3.185,
+   0.42
+  ],
+  [
+   1.737,
+   3.133,
+   0.326
+  ],
+  [
+   1.758,
+   -3.162,
+   0.421
+  ],
+  [
+   1.798,
    -3.093,
-   0.422
+   0.423
   ],
   [
-   1.716,
-   3.228,
-   0.377
+   1.777,
+   3.076,
+   0.33
   ],
   [
-   1.761,
-   -3.072,
-   0.43
-  ],
-  [
-   1.796,
-   -3.033,
-   0.463
-  ],
-  [
-   1.77,
-   3.176,
-   0.424
-  ],
-  [
-   1.808,
-   -3.019,
-   0.475
-  ],
-  [
-   1.848,
-   -2.942,
-   0.473
-  ],
-  [
-   1.825,
-   3.124,
-   0.471
-  ],
-  [
-   1.881,
-   -2.922,
-   0.516
-  ],
-  [
-   1.897,
-   2.988,
-   0.475
+   1.83,
+   -3.071,
+   0.47
   ],
   [
    1.858,
-   3.068,
-   0.475
+   2.995,
+   0.413
   ],
   [
-   1.938,
-   -2.831,
-   0.521
+   1.822,
+   3.03,
+   0.373
   ],
   [
-   1.953,
-   2.894,
+   1.861,
+   -3.021,
+   0.477
+  ],
+  [
+   1.9,
+   -2.945,
+   0.474
+  ],
+  [
+   1.905,
+   2.941,
+   0.452
+  ],
+  [
+   1.912,
+   -2.928,
+   0.479
+  ],
+  [
+   1.948,
+   -2.886,
    0.519
   ],
   [
-   1.906,
-   2.971,
-   0.482
+   1.942,
+   2.883,
+   0.47
   ],
   [
-   1.969,
-   -2.776,
-   0.524
-  ],
-  [
-   1.995,
-   -2.724,
-   0.525
-  ],
-  [
-   2.005,
-   -2.699,
-   0.519
-  ],
-  [
-   1.964,
-   2.877,
+   1.958,
+   -2.87,
    0.526
   ],
   [
-   2.016,
-   -2.681,
-   0.525
+   1.998,
+   -2.791,
+   0.526
   ],
   [
-   2.052,
-   -2.64,
-   0.568
+   2.004,
+   2.793,
+   0.5
   ],
   [
-   2.033,
-   2.779,
-   0.58
+   1.991,
+   2.826,
+   0.51
   ],
   [
-   2.061,
-   -2.623,
+   2.022,
+   -2.772,
+   0.567
+  ],
+  [
+   2.056,
+   -2.696,
+   0.567
+  ],
+  [
+   2.03,
+   2.726,
+   0.481
+  ],
+  [
+   2.065,
+   -2.677,
    0.574
   ],
   [
-   2.093,
-   -2.578,
-   0.613
+   2.089,
+   -2.618,
+   0.582
   ],
   [
-   2.105,
-   2.648,
-   0.617
+   2.098,
+   -2.588,
+   0.578
   ],
   [
-   2.057,
-   2.723,
-   0.581
+   2.091,
+   2.632,
+   0.525
   ],
   [
-   2.114,
-   -2.526,
-   0.616
-  ],
-  [
-   2.149,
-   -2.437,
-   0.621
+   2.071,
+   2.673,
+   0.519
   ],
   [
    2.116,
-   2.63,
-   0.625
+   -2.573,
+   0.619
   ],
   [
-   2.157,
-   -2.42,
-   0.625
+   2.144,
+   -2.521,
+   0.655
   ],
   [
-   2.188,
-   -2.372,
-   0.665
+   2.151,
+   -2.488,
+   0.649
   ],
   [
-   2.197,
-   -2.335,
-   0.653
+   2.146,
+   2.535,
+   0.573
+  ],
+  [
+   2.129,
+   2.574,
+   0.568
+  ],
+  [
+   2.175,
+   -2.419,
+   0.664
+  ],
+  [
+   2.198,
+   -2.33,
+   0.668
   ],
   [
    2.201,
-   2.481,
-   0.671
+   2.395,
+   0.574
   ],
   [
-   2.165,
-   2.572,
-   0.67
+   2.199,
+   2.436,
+   0.611
   ],
   [
-   2.222,
-   -2.233,
-   0.63
+   2.187,
+   2.474,
+   0.616
   ],
   [
-   2.242,
-   -2.168,
-   0.632
+   2.212,
+   -2.275,
+   0.672
   ],
   [
-   2.25,
-   -2.139,
-   0.628
-  ],
-  [
-   2.221,
-   2.433,
-   0.678
-  ],
-  [
-   2.208,
-   2.468,
-   0.677
-  ],
-  [
-   2.264,
-   -2.122,
-   0.669
-  ],
-  [
-   2.292,
-   -2.077,
-   0.715
-  ],
-  [
-   2.303,
-   -2.038,
-   0.709
-  ],
-  [
-   2.304,
-   2.241,
+   2.24,
+   -2.225,
    0.718
   ],
   [
-   2.282,
-   2.324,
-   0.726
+   2.25,
+   -2.18,
+   0.712
   ],
   [
-   2.312,
-   -1.981,
-   0.675
+   2.255,
+   2.299,
+   0.619
   ],
   [
-   2.344,
-   -1.932,
-   0.725
+   2.255,
+   2.34,
+   0.653
   ],
   [
-   2.354,
-   2.133,
-   0.762
+   2.227,
+   2.378,
+   0.622
   ],
   [
-   2.312,
-   2.225,
-   0.726
+   2.256,
+   -2.123,
+   0.681
   ],
   [
-   2.362,
-   -1.874,
+   2.286,
+   -2.073,
+   0.728
+  ],
+  [
+   2.308,
+   -1.986,
+   0.72
+  ],
+  [
+   2.265,
+   2.281,
+   0.625
+  ],
+  [
+   2.311,
+   -1.975,
    0.723
   ],
   [
-   2.391,
-   -1.827,
-   0.766
+   2.338,
+   -1.925,
+   0.771
   ],
   [
-   2.401,
-   -1.784,
-   0.76
+   2.357,
+   -1.837,
+   0.763
   ],
   [
-   2.404,
-   1.934,
-   0.769
+   2.341,
+   2.118,
+   0.682
   ],
   [
-   2.389,
-   2.03,
-   0.779
+   2.322,
+   2.18,
+   0.675
   ],
   [
-   2.361,
-   2.121,
+   2.308,
+   2.22,
+   0.673
+  ],
+  [
+   2.377,
+   -1.778,
+   0.774
+  ],
+  [
+   2.394,
+   -1.722,
+   0.778
+  ],
+  [
+   2.402,
+   -1.681,
    0.77
   ],
   [
-   2.421,
-   -1.718,
-   0.765
+   2.386,
+   2.027,
+   0.73
   ],
   [
-   2.446,
-   -1.633,
+   2.368,
+   2.072,
+   0.719
+  ],
+  [
+   2.417,
+   -1.628,
    0.776
   ],
   [
-   2.454,
-   1.78,
-   0.815
+   2.443,
+   -1.581,
+   0.82
   ],
   [
-   2.438,
-   1.877,
-   0.815
+   2.453,
+   -1.538,
+   0.814
   ],
   [
-   2.432,
-   1.918,
-   0.818
+   2.456,
+   1.798,
+   0.768
   ],
   [
-   2.472,
-   -1.529,
-   0.776
+   2.443,
+   1.871,
+   0.78
   ],
   [
-   2.495,
-   -1.478,
-   0.812
+   2.428,
+   1.928,
+   0.772
   ],
   [
-   2.504,
-   -1.437,
-   0.812
-  ],
-  [
-   2.505,
-   -1.349,
-   0.769
-  ],
-  [
-   2.5,
-   1.628,
-   0.861
-  ],
-  [
-   2.491,
-   1.676,
-   0.858
+   2.406,
+   1.971,
+   0.738
   ],
   [
    2.458,
-   1.77,
-   0.821
+   -1.476,
+   0.778
   ],
   [
-   2.527,
-   -1.325,
-   0.821
+   2.483,
+   -1.431,
+   0.826
   ],
   [
-   2.545,
-   -1.276,
-   0.859
+   2.496,
+   -1.373,
+   0.828
   ],
   [
-   2.552,
-   -1.229,
-   0.864
+   2.503,
+   -1.329,
+   0.824
   ],
   [
-   2.554,
-   1.388,
-   0.87
+   2.503,
+   1.626,
+   0.817
+  ],
+  [
+   2.493,
+   1.73,
+   0.822
+  ],
+  [
+   2.484,
+   1.773,
+   0.823
+  ],
+  [
+   2.516,
+   -1.28,
+   0.829
+  ],
+  [
+   2.541,
+   -1.228,
+   0.874
+  ],
+  [
+   2.555,
+   -1.131,
+   0.868
+  ],
+  [
+   2.55,
+   1.426,
+   0.869
   ],
   [
    2.539,
-   1.481,
-   0.88
+   1.529,
+   0.877
   ],
   [
-   2.513,
+   2.53,
    1.574,
    0.868
   ],
   [
-   2.558,
-   -1.168,
-   0.867
+   2.564,
+   -1.078,
+   0.877
   ],
   [
-   2.571,
-   -1.083,
-   0.88
-  ],
-  [
-   2.593,
-   -1.027,
-   0.923
-  ],
-  [
-   2.601,
-   -0.926,
-   0.918
-  ],
-  [
-   2.604,
-   1.229,
-   0.915
-  ],
-  [
-   2.59,
-   1.327,
+   2.589,
+   -1.026,
    0.924
   ],
   [
-   2.578,
-   1.372,
-   0.916
+   2.602,
+   -0.927,
+   0.915
   ],
   [
-   2.627,
-   -0.867,
+   2.6,
+   1.227,
+   0.914
+  ],
+  [
+   2.587,
+   1.326,
+   0.918
+  ],
+  [
+   2.583,
+   1.375,
+   0.921
+  ],
+  [
+   2.61,
+   -0.875,
+   0.921
+  ],
+  [
+   2.63,
+   -0.818,
    0.964
   ],
   [
-   2.638,
-   -0.776,
+   2.64,
+   -0.729,
+   0.973
+  ],
+  [
+   2.647,
+   -0.627,
    0.969
   ],
   [
-   2.645,
-   -0.676,
-   0.969
-  ],
-  [
-   2.652,
-   -0.575,
-   0.967
-  ],
-  [
-   2.655,
-   -0.481,
+   2.651,
+   -0.525,
    0.965
   ],
   [
-   2.649,
-   0.976,
-   0.923
-  ],
-  [
-   2.655,
-   1.039,
-   0.959
-  ],
-  [
-   2.64,
-   1.127,
-   0.959
-  ],
-  [
-   2.635,
-   1.168,
-   0.96
-  ],
-  [
-   2.663,
-   -0.477,
-   0.98
-  ],
-  [
-   2.682,
+   2.653,
    -0.425,
-   1.012
+   0.965
   ],
   [
-   2.691,
-   -0.326,
-   1.014
+   2.651,
+   0.926,
+   0.92
   ],
   [
-   2.697,
-   -0.225,
-   1.016
+   2.642,
+   1.021,
+   0.93
   ],
   [
-   2.7,
+   2.631,
+   1.081,
+   0.926
+  ],
+  [
+   2.621,
+   1.126,
+   0.921
+  ],
+  [
+   2.66,
+   -0.368,
+   0.972
+  ],
+  [
+   2.683,
+   -0.317,
+   1.009
+  ],
+  [
+   2.689,
+   -0.226,
+   1.011
+  ],
+  [
+   2.695,
    -0.126,
-   1.014
-  ],
-  [
-   2.692,
-   -0.019,
-   0.983
-  ],
-  [
-   2.694,
-   0.018,
-   0.98
-  ],
-  [
-   2.704,
-   0.275,
-   0.967
-  ],
-  [
-   2.709,
-   0.432,
-   0.971
-  ],
-  [
-   2.703,
-   0.525,
-   0.967
-  ],
-  [
-   2.7,
-   0.625,
-   0.969
+   1.013
   ],
   [
    2.699,
-   0.725,
+   -0.024,
+   1.013
+  ],
+  [
+   2.7,
+   0.074,
+   1.007
+  ],
+  [
+   2.7,
+   0.12,
+   1.002
+  ],
+  [
+   2.694,
+   0.225,
+   0.976
+  ],
+  [
+   2.696,
+   0.325,
+   0.973
+  ],
+  [
+   2.698,
+   0.425,
+   0.969
+  ],
+  [
+   2.698,
+   0.525,
    0.969
   ],
   [
    2.695,
-   0.827,
-   0.97
+   0.625,
+   0.971
   ],
   [
-   2.66,
-   0.925,
-   0.926
+   2.694,
+   0.725,
+   0.973
   ],
   [
-   2.702,
-   0.021,
-   0.997
+   2.69,
+   0.825,
+   0.973
   ],
   [
-   2.716,
-   0.075,
-   1.02
-  ],
-  [
-   2.72,
-   0.175,
-   1.017
-  ],
-  [
-   2.721,
-   0.219,
-   1.015
-  ],
-  [
-   2.727,
-   0.326,
-   1.014
-  ],
-  [
-   2.728,
-   0.374,
-   1.014
+   2.659,
+   0.921,
+   0.936
   ]
  ],
  "landmarks": {
   "cusps": {
    "B": [
-    0.2,
+    0.15,
     2.65
    ],
    "L": [
@@ -2492,11 +2537,11 @@
   },
   "pits": [
    [
-    1.25,
+    1.1,
     -0.1
    ],
    [
-    -1.2,
+    -1.1,
     -0.1
    ]
   ]
@@ -2505,60 +2550,60 @@
   "voxel_mm": 0.1,
   "interfaces": {
    "enamel_surface": {
-    "vertices": 30074,
-    "triangles": 59816
+    "vertices": 30096,
+    "triangles": 59866
    },
    "root_surface": {
-    "vertices": 30386,
-    "triangles": 60440
+    "vertices": 30508,
+    "triangles": 60690
    },
    "dej": {
-    "vertices": 17456,
-    "triangles": 34580
+    "vertices": 17514,
+    "triangles": 34702
    },
    "pulp_wall": {
-    "vertices": 8732,
-    "triangles": 17464
+    "vertices": 8374,
+    "triangles": 16748
    }
   },
   "tissues": {
    "enamel": {
-    "vertices": 47176,
-    "triangles": 94396,
+    "vertices": 47258,
+    "triangles": 94568,
     "open_edges": 0,
-    "overshared_edges": 24,
-    "area_mm2": 333.43,
-    "volume_mm3": 152.59
+    "overshared_edges": 28,
+    "area_mm2": 334.76,
+    "volume_mm3": 153.34
    },
    "dentin": {
-    "vertices": 56244,
-    "triangles": 112484,
+    "vertices": 56072,
+    "triangles": 112140,
     "open_edges": 0,
     "overshared_edges": 2,
-    "area_mm2": 414.26,
-    "volume_mm3": 383.91
+    "area_mm2": 413.29,
+    "volume_mm3": 382.61
    },
    "pulp": {
-    "vertices": 8732,
-    "triangles": 17464,
+    "vertices": 8374,
+    "triangles": 16748,
     "open_edges": 0,
     "overshared_edges": 2,
-    "area_mm2": 66.92,
-    "volume_mm3": 15.67
+    "area_mm2": 65.41,
+    "volume_mm3": 14.63
    },
    "surface": {
-    "vertices": 60130,
-    "triangles": 120256,
+    "vertices": 60280,
+    "triangles": 120556,
     "open_edges": 0,
     "overshared_edges": 0,
-    "area_mm2": 431.39,
-    "volume_mm3": 552.17
+    "area_mm2": 431.28,
+    "volume_mm3": 550.57
    }
   }
  },
- "key": "max_pm2",
+ "type_key": "max_pm2",
  "name": "Maxillary right second premolar",
- "tooth_type": "Maxillary second premolar",
+ "type_name": "Maxillary second premolar",
  "family": "premolar",
  "arch": "upper",
  "universal": 4,
@@ -2569,5 +2614,32 @@
  "units": "millimetre",
  "mesial_axis": "+X",
  "left_tooth": "mirror image of the right tooth across the plane x = 0 (tooth_13_*.glb)",
- "generator": "generator/"
+ "generator": "generator/",
+ "build_date": "2026-11-29",
+ "provenance": {
+  "generator_sha256": "1eced0287c8441dbc5e78d4eedc0604289e2ddb4a12c10d984ceb7d91dc5cb40",
+  "generator_files": [
+   "design_canine.py",
+   "design_incisor.py",
+   "design_incisors.py",
+   "design_man_canine.py",
+   "design_molar.py",
+   "design_molars.py",
+   "design_premolar.py",
+   "kit.py",
+   "measure.py",
+   "multimesh.py",
+   "specs_molars.py",
+   "teeth.py",
+   "toothgen.py"
+  ],
+  "build_date": "2026-11-29",
+  "python": "CPython 3.9.6",
+  "packages": {
+   "numpy": "1.26.4",
+   "scipy": "1.13.1",
+   "scikit-image": "0.24.0",
+   "pillow": "11.3.0"
+  }
+ }
 }

@@ -2,6 +2,7 @@
 import numpy as np
 from toothgen import (Grid, Loft, curve, bump, smoothstep, smin, smax, dome, to_distance, tissues,
                       polyline_distance, surface_texture, noise, noise2d, F32)
+import kit as K
 
 SEED = 3000
 INFO = dict(key='molar', universal=30, arch='lower', name='Mandibular right first molar',
@@ -132,11 +133,12 @@ def build(h=0.1):
     top_c = top_field(g, Zc)
 
     # ------------------------------------------------ roots
-    # mesial root: broad buccolingually, flattened mesiodistally, curved mesially then distally
-    xMo = curve([(0.0, 4.50), (-2.0, 4.32), (-4.0, 4.15), (-6.0, 4.05), (-8.0, 3.95), (-10.0, 3.82), (-12.0, 3.58),
-                 (-13.3, 3.02), (-14.0, 2.68), (-15.0, 2.68)][::-1])(zs) - 0.08
+    # mesial root: broad buccolingually, flattened mesiodistally, running mesially at first and then curving distally
+    # through its apical half (the canal turns about 20 degrees)
+    xMo = curve([(0.0, 4.50), (-2.0, 4.32), (-4.0, 4.15), (-6.0, 4.07), (-8.0, 3.95), (-10.0, 3.60), (-12.0, 3.10),
+                 (-13.3, 2.32), (-14.0, 1.88), (-15.0, 1.88)][::-1])(zs) - 0.08
     xMi = curve([(0.0, -0.40), (-2.65, -0.30), (-3.15, 0.0), (-3.65, 0.33), (-4.3, 0.62), (-5.1, 0.90), (-6.0, 1.10),
-                 (-8.0, 1.26), (-10.0, 1.02), (-12.0, 0.78), (-13.3, 0.70), (-14.0, 0.68), (-15.0, 0.68)][::-1], smooth=0.2)(zs)
+                 (-8.0, 1.26), (-10.0, 0.80), (-12.0, 0.30), (-13.3, 0.00), (-14.0, -0.10), (-15.0, -0.10)][::-1], smooth=0.2)(zs)
     bM = curve([(0.0, 4.36), (-2.0, 4.22), (-4.0, 4.05), (-6.0, 3.80), (-8.0, 3.55), (-10.0, 3.12), (-12.0, 2.52),
                 (-13.3, 1.92), (-14.0, 1.52), (-15.0, 1.52)][::-1])(zs)
     rm = Loft(xMo, xMi, bM - 0.05, -bM - 0.05, n=(2.6, 2.3, 2.3, 2.6))
@@ -144,7 +146,7 @@ def build(h=0.1):
     mx, my = rm.directions()
     hollow = smoothstep(-z, 3.6, 5.5) * (1.0 - smoothstep(-z, 11.0, 13.5)) * bump(my, 0.0, 0.50)
     dM = dM + hollow * (0.85 * smoothstep(-mx, 0.3, 0.9) + 0.28 * smoothstep(mx, 0.3, 0.9))
-    dM = smax(dM, dome(x, y, z, 1.73, -0.05, -14.0, 0.85, 1.5, top=False, ky=0.30), 0.25)
+    dM = smax(dM, dome(x, y, z, 0.90, -0.05, -14.0, 0.85, 1.5, top=False, ky=0.30), 0.25)
     # distal root: straighter, rounder, inclined distally, about a millimetre shorter
     xDi = curve([(0.0, 0.40), (-2.65, 0.30), (-3.15, 0.0), (-3.65, -0.35), (-4.3, -0.68), (-5.1, -1.02), (-6.0, -1.35),
                  (-8.0, -1.80), (-10.0, -2.22), (-12.0, -2.78), (-13.0, -3.10), (-14.0, -3.10)][::-1], smooth=0.2)(zs)
@@ -174,61 +176,54 @@ def build(h=0.1):
     tex = surface_texture(g, np.zeros(g.shape, F32), hc, SEED, perikymata=0.0012)
     outer = outer + tex; outer_s = outer_s + tex
     del tex
-    T_wall = 1.25 + 0.25 * smoothstep(uy, -0.5, 0.5)                                 # lingual 1.25, buccal 1.50
-    # enamel is thinnest right over each dentin horn and thickens down the inclines (cusp-tip sections measure about 1-1.6 mm)
-    r_tip = np.minimum.reduce([np.sqrt((x - c['tip'][0]) ** 2 + (y - c['tip'][1]) ** 2) for c in CUSPS.values()])
-    T_occ = 0.95 + 0.50 * smoothstep(r_tip, 0.6, 2.0)
+    T_wall = 1.25 + 0.20 * smoothstep(uy, -0.5, 0.5)                                 # lingual 1.25, buccal 1.45
+    T_wall = T_wall + 0.12 * np.maximum(ux, 0.0) ** 3 + 0.05 * np.maximum(-ux, 0.0) ** 3   # a little more at the contact areas
+    # enamel is thinnest right over each dentin horn and thickens down the inclines (cusp-tip sections measure about
+    # 1-1.6 mm); the mesiobuccal cusp, the first to form and to wear, has the thinnest tip
+    r_all = [np.sqrt((x - c['tip'][0]) ** 2 + (y - c['tip'][1]) ** 2) for c in CUSPS.values()]
+    r_tip = np.minimum.reduce(r_all)
+    tip_t = np.where(r_all[0] <= r_tip, 0.82, 0.95)
+    T_occ = tip_t + (1.40 - tip_t) * smoothstep(r_tip, 0.6, 2.0)
     T = T_wall + (T_occ - T_wall) * smoothstep(z, 4.6, 6.4)
-    del r_tip, T_occ
+    # the marginal ridges are ridges of dentin too: thinner enamel along their crests keeps the junction from flattening there
+    d_mr = np.minimum(polyline_distance(g.xs[:, None, None], g.ys[None, :, None], [(4.95, 2.3), (5.05, -0.3), (4.85, -3.0)])[0],
+                      polyline_distance(g.xs[:, None, None], g.ys[None, :, None], [(-5.05, 0.4), (-5.15, -1.2), (-4.75, -3.1)])[0])
+    T = T * (1.0 - 0.20 * np.exp(-(d_mr / 1.0) ** 2) * smoothstep(z, 5.55, 6.3))       # (the crests; not the contact areas below them)
+    del r_tip, r_all, tip_t, T_occ, d_mr
     ramp = 0.5 * (1 - (1 - np.clip(hc / 5.5, 0, 1)) ** 1.6) + 0.5 * (1 - np.exp(-np.clip(hc, 0, None) / 1.8))
     t = (np.where(hc > 0, T * ramp, 0.5 * hc) + 0.13 * smoothstep(hc, -0.04, 0.16)).astype(F32)
     del ux, uy, buccal, lingual, cej, ramp, T, T_wall
 
     # ------------------------------------------------ pulp chamber, horns and three canals
-    # Chamber: a rounded box in the cervical part of the crown and the root trunk, broader buccolingually
-    # at the mesial, with a floor that is highest in the middle. Five slender horns point at the cusp
-    # tips, the mesial pair highest. The three canals open as separate orifices at the corners of the
-    # floor and taper all the way to their apices.
-    X2, Y2 = g.xs[:, None, None], g.ys[None, :, None]
-    sc = curve([(-1.2, 0.82), (-0.4, 0.91), (0.6, 1.0), (4.0, 1.0)])(zs)
-    half_bl = (1.56 + 0.15 * X2) * sc
-    ch = Loft(0.20 + 2.30 * sc, 0.20 - 2.55 * sc, 1.0, -1.0, n=(2.8, 2.4, 2.4, 2.8))
-    chamber = to_distance(ch.evaluate(x, (y + 0.05) / half_bl), h)
-    rim = np.sqrt(((X2 - 0.1) / 2.4) ** 2 + ((Y2 + 0.05) / 2.0) ** 2)
-    base = -0.40 - 0.28 * smoothstep(rim, 0.35, 1.0)
-    base = base - 0.12 * np.exp(-((X2 - 1.95) / 0.45) ** 2) * (np.abs(Y2 + 0.05) < 1.3)       # groove between the mesial orifices
-    chamber = smax(smax(chamber, z - 1.30, 0.30), -(z - base), 0.30)
+    # Chamber: a reduced copy of the crown, trapezoid in plan (broader buccolingually at the mesial), whose walls
+    # converge to a floor drawn through the three orifices. The roof sags between five broad-based horns that
+    # point at the cusp tips, the mesial pair highest. The floor is convex, with a groove from the mesiobuccal to
+    # the mesiolingual orifice and one from there to the distal orifice; the canals funnel out of its angles and
+    # taper all the way to their apices, each one separate.
+    chamber = K.chamber(g, h, dict(
+        centre=(0.20, -0.05), half_md=(2.30, 2.55), half_bl=(1.56, 1.56), bl_by_x=0.094, n=2.5, roof=1.14, floor=-0.40,
+        floor_drop=0.40, floor_outline=[(1.86, 1.22), (1.86, -1.32), (-1.52, -0.72), (-1.52, 0.52)], floor_margin=0.40,
+        orifices=[(1.88, 1.20), (1.88, -1.30), (-1.58, -0.10)],
+        floor_grooves=[((1.88, 1.20), (1.88, -1.30), 0.14, 0.40), ((1.88, -0.05), (-1.58, -0.10), 0.08, 0.40)]),
+        [((1.70, 1.15, 1.00), (2.40, 2.00, 3.45), 0.68, 0.15),        # mesiobuccal
+         ((1.65, -1.30, 1.00), (2.35, -2.25, 3.65), 0.68, 0.15),      # mesiolingual
+         ((-0.80, 1.00, 1.00), (-0.95, 1.90, 2.60), 0.62, 0.15),      # distobuccal
+         ((-1.25, -1.10, 1.00), (-1.90, -2.20, 2.85), 0.62, 0.15),    # distolingual
+         ((-1.75, 0.35, 1.00), (-2.80, 0.80, 2.20), 0.50, 0.14)])     # distal
 
-    def horn(a, b, ra, rb):
-        a = np.asarray(a, float); b = np.asarray(b, float); ab = b - a
-        t = np.clip(((x - a[0]) * ab[0] + (y - a[1]) * ab[1] + (z - a[2]) * ab[2]) / float(ab @ ab), 0.0, 1.0)
-        d = np.sqrt((x - (a[0] + t * ab[0])) ** 2 + (y - (a[1] + t * ab[1])) ** 2 + (z - (a[2] + t * ab[2])) ** 2)
-        return (d - (ra + t * (rb - ra))).astype(F32)
-
-    for a, b, ra, rb in (((1.75, 1.20, 0.95), (2.40, 2.00, 3.45), 0.62, 0.13),      # mesiobuccal
-                         ((1.70, -1.35, 0.95), (2.35, -2.25, 3.65), 0.62, 0.13),    # mesiolingual
-                         ((-0.80, 1.05, 0.95), (-0.95, 1.90, 2.60), 0.58, 0.13),    # distobuccal
-                         ((-1.25, -1.15, 0.95), (-1.90, -2.20, 2.85), 0.58, 0.13),  # distolingual
-                         ((-1.75, 0.35, 0.95), (-2.80, 0.80, 2.20), 0.45, 0.12)):   # distal
-        chamber = smin(chamber, horn(a, b, ra, rb), 0.30)
-
-    def canal(xc, yc, rx, ry, top, bottom):
-        q = ((x - xc(zs)) / rx(zs)) ** 2 + ((y - yc(zs)) / ry(zs)) ** 2
-        f = (np.sqrt(q) - 1.0) * np.minimum(rx(zs), ry(zs))
-        return smax(smax(f, z - top, 0.2), -(z - bottom), 0.15).astype(F32)
-
-    xmc = curve([(-13.4, 1.90), (-12.0, 2.16), (-10.0, 2.44), (-8.0, 2.62), (-6.0, 2.55), (-4.0, 2.32), (-2.0, 2.05), (-0.6, 1.88), (0.5, 1.85)])
+    # mesial canals: out of the chamber mesially, then curving distally with the root
+    xmc = curve([(-13.4, 1.12), (-12.0, 1.62), (-10.0, 2.18), (-8.0, 2.60), (-6.0, 2.62), (-4.0, 2.38), (-2.0, 2.05), (-0.6, 1.88), (0.5, 1.85)])
     ymb = curve([(-13.4, 0.92), (-12.0, 1.15), (-8.0, 1.52), (-4.0, 1.64), (-2.5, 1.50), (-1.2, 1.28), (-0.6, 1.20), (0.5, 1.20)])
     yml = lambda q: -ymb(q) - 0.10
-    r_bl = curve([(-13.4, 0.19), (-13.0, 0.20), (-12.0, 0.21), (-9.0, 0.30), (-5.0, 0.33), (-3.0, 0.36), (-1.6, 0.40), (-0.6, 0.45), (0.4, 0.45)], smooth=0.25)
-    r_md = curve([(-13.4, 0.105), (-13.0, 0.105), (-12.0, 0.13), (-9.0, 0.16), (-5.0, 0.21), (-3.0, 0.24), (-1.6, 0.30), (-0.6, 0.40), (0.4, 0.40)], smooth=0.25)
-    c_mb = canal(xmc, ymb, r_md, r_bl, 0.20, -13.4)
-    c_ml = canal(xmc, yml, r_md, r_bl, 0.20, -13.4)
-    xdc = curve([(-12.4, -3.98), (-10.0, -3.58), (-8.0, -3.22), (-6.0, -2.82), (-4.0, -2.42), (-2.0, -2.02), (-0.6, -1.66), (0.5, -1.58)])
+    r_bl = curve([(-13.4, 0.19), (-13.0, 0.20), (-12.0, 0.21), (-9.0, 0.30), (-5.0, 0.33), (-3.0, 0.37), (-1.6, 0.41), (-0.6, 0.46), (0.4, 0.47)], smooth=0.25)
+    r_md = curve([(-13.4, 0.105), (-13.0, 0.105), (-12.0, 0.13), (-9.0, 0.16), (-5.0, 0.21), (-3.0, 0.25), (-1.6, 0.31), (-0.6, 0.41), (0.4, 0.42)], smooth=0.25)
+    c_mb = K.canal(g, xmc, ymb, r_md, r_bl, 0.10, -13.4)
+    c_ml = K.canal(g, xmc, yml, r_md, r_bl, 0.10, -13.4)
+    xdc = curve([(-12.4, -3.98), (-10.0, -3.58), (-8.0, -3.22), (-6.0, -2.82), (-4.0, -2.42), (-2.0, -1.98), (-0.6, -1.58), (0.5, -1.50)])
     ydc = lambda q: np.full_like(np.asarray(q, float), -0.10)
-    d_bl = curve([(-12.4, 0.22), (-12.0, 0.23), (-11.0, 0.25), (-8.0, 0.535), (-5.0, 0.75), (-3.0, 0.85), (-1.6, 0.92), (-0.6, 0.95), (0.4, 0.95)], smooth=0.25)
-    d_md = curve([(-12.4, 0.17), (-12.0, 0.175), (-11.0, 0.18), (-8.0, 0.295), (-5.0, 0.33), (-3.0, 0.36), (-1.6, 0.42), (-0.6, 0.50), (0.4, 0.50)], smooth=0.25)
-    c_d = canal(xdc, ydc, d_md, d_bl, 0.20, -12.4)
+    d_bl = curve([(-12.4, 0.22), (-12.0, 0.23), (-11.0, 0.25), (-8.0, 0.535), (-5.0, 0.75), (-3.0, 0.85), (-1.6, 0.90), (-0.6, 0.94), (0.4, 0.95)], smooth=0.25)
+    d_md = curve([(-12.4, 0.17), (-12.0, 0.175), (-11.0, 0.18), (-8.0, 0.295), (-5.0, 0.33), (-3.0, 0.37), (-1.6, 0.43), (-0.6, 0.50), (0.4, 0.51)], smooth=0.25)
+    c_d = K.canal(g, xdc, ydc, d_md, d_bl, 0.10, -12.4)
     pulp = smin(chamber, np.minimum(np.minimum(c_mb, c_ml), c_d), 0.50)
     wall = curve([(-14.5, 0.28), (-13.0, 0.40), (-11.0, 0.62), (-7.0, 0.85), (-2.0, 1.0), (10, 1.0)])(zs)
 

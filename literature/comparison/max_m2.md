@@ -1,64 +1,64 @@
 # Maxillary second molar (#2 right, #15 left): designed against recorded dimensions
 
-Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5% of the recorded value, whichever is larger.
+Built 2026-11-29 at 0.05 mm and measured by `measure.py` on the result. Millimetres unless a unit is given. "Recorded" is one published value per row, so a structure with several sources has several rows. The last column says where the designed value falls in that source's own spread (within 1 or 2 SD; within half an or one interquartile range; inside the range); rows with no published spread say whether it is within 0.15 mm or 5% of the recorded value, whichever is larger.
 
 | Structure | Designed | Recorded | Published spread | Source | Designed value is |
 |---|---|---|---|---|---|
-| Crown length | 7.28 | 7.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.28) |
-| Mb root length | 11.85 | 11.00 | – | Wheeler9 — Buccal = 11 (both buccal roots); carving dimension. | beyond 0.15 mm and 5% (+0.85) |
-| Db root length | 11.58 | 11.00 | – | Wheeler9 — Same single buccal value. | beyond 0.15 mm and 5% (+0.58) |
-| Palatal root length | 12.81 | 12.00 | – | Wheeler9 — Lingual = 12; carving dimension. | beyond 0.15 mm and 5% (+0.81) |
-| Crown, mesiodistal | 9.45 | 9.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (+0.45) |
-| Cervix, mesiodistal | 7.34 | 7.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.34) |
-| Crown, faciolingual | 11.25 | 11.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.25) |
-| Cervix, faciolingual | 10.33 | 10.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.33) |
-| Cervical line curvature, mesial | 0.81 | 1.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (-0.19) |
-| Cervical line curvature, distal | 0.18 | 0.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (+0.18) |
-| Crown length | 7.28 | 7.60 | 6.1-9.4 | Woelfel_maxi — n=309 extracted maxillary second molars. | inside the range (-0.32) |
-| Mb root length | 11.85 | 12.90 | 9.0-18.2 | Woelfel_maxi — n=309. | inside the range (-1.05) |
-| Db root length | 11.58 | 12.10 | 9.0-16.3 | Woelfel_maxi — n=309. | inside the range (-0.52) |
-| Palatal root length | 12.81 | 13.50 | 9.8-18.8 | Woelfel_maxi — Lingual root, n=309. | inside the range (-0.69) |
-| Overall length | 20.08 | 20.00 | 16.0-26.2 | Woelfel_maxi — n=309. | inside the range (+0.08) |
-| Crown, mesiodistal | 9.45 | 9.80 | 8.5-11.7 | Woelfel_maxi — n=309. | inside the range (-0.35) |
-| Cervix, mesiodistal | 7.34 | 7.60 | 6.2-8.4 | Woelfel_maxi — n=309. | inside the range (-0.26) |
-| Crown, faciolingual | 11.25 | 11.40 | 9.9-14.3 | Woelfel_maxi — n=309. | inside the range (-0.15) |
-| Cervix, faciolingual | 10.33 | 10.70 | 8.9-12.7 | Woelfel_maxi — n=309. | inside the range (-0.37) |
-| Cervical line curvature, mesial | 0.81 | 0.60 | 0.0-2.2 | Woelfel_maxi — n=309. | inside the range (+0.21) |
-| Cervical line curvature, distal | 0.18 | 0.20 | 0.0-1.0 | Woelfel_maxi — n=309. | inside the range (-0.02) |
-| Overall length | 20.08 | 21.40 | – | MontgomeryHerbranson — Secondary table; crown length 7.7, crown width 9.7, BL 11.4, roots DB 12.5 / MB 13.1 / P 13.7. | beyond 0.15 mm and 5% (-1.32) |
-| Crown length | 7.28 | 7.70 | – | MontgomeryHerbranson — Secondary table. | beyond 0.15 mm and 5% (-0.42) |
-| Palatal root length | 12.81 | 13.70 | – | MontgomeryHerbranson — Secondary table. | beyond 0.15 mm and 5% (-0.89) |
-| Crown, mesiodistal | 9.45 | 9.71 | SD 0.60 | Satake1993 — Extracted teeth, Japanese males, n=200. | within 1 SD (-0.26) |
-| Crown, faciolingual | 11.25 | 11.79 | SD 0.67 | Satake1993 — n=203 (slightly larger than M1 in this sample, as printed). | within 1 SD (-0.54) |
-| Crown length | 7.28 | 6.83 | SD 0.57 | Satake1993 — Anatomical crown height, n=198; root 12.25 (SD 1.47), total 19.09 (SD 1.58). | within 1 SD (+0.45) |
-| Crown, mesiodistal | 9.45 | 9.56 | SD 0.71 | Zylfiu2026 — Tooth 17, Class I Kosovar adolescents n=212, casts; tooth 27 = 9.64. | within 1 SD (-0.11) |
-| Crown, faciolingual | 11.25 | 10.59 | SD 0.84 | Zylfiu2026 — Tooth 17; tooth 27 = 10.59 (SD 0.75). | within 1 SD (+0.66) |
-| Enamel volume (mm³) | 244.99 | 236.90 | SD 19.9 | Kono2004_maxi — n=7; smaller than M1 (p<0.05). | within 1 SD (+8.09) |
-| Crown dentin and pulp volume (mm³) | 234.63 | 243.10 | SD 39.7 | Kono2004_maxi — Coronal dentine incl. pulp, n=7. | within 1 SD (-8.47) |
-| Enamel–dentin junction area (mm²) | 166.32 | 177.30 | SD 14.4 | Kono2004_maxi — n=7. | within 1 SD (-10.98) |
-| Average enamel thickness (volume ÷ junction area) | 1.47 | 1.35 | SD 0.180 | Kono2004_maxi — 3D AET, n=7. | within 1 SD (+0.13) |
-| Average enamel thickness (volume ÷ junction area) | 1.47 | 1.33 | SD 0.19 | MartinFrances2020 — 3D AET modern humans n=14; RET 21.93 (SD 3.94); coronal dentine+pulp 51.03% of crown volume. [published: SD 0.19 (0.96-1.78)] | within 1 SD (+0.14) |
-| Enamel at the mesiobuccal cusp tip | 1.20 | 1.35 | SD 0.186 | SuwaKono2005_maxi — Micro-CT mesial section, n=23. [published: SD 0.186 (1.00-1.75)] | within 1 SD (-0.15) |
-| Enamel at the mesiolingual cusp tip | 2.01 | 1.80 | SD 0.309 | SuwaKono2005_maxi — n=23. [published: SD 0.309 (1.13-2.40)] | within 1 SD (+0.21) |
-| Lateral enamel, buccal | 1.54 | 1.65 | SD 0.119 | SuwaKono2005_maxi — Maximum lateral buccal, n=23. | within 1 SD (-0.11) |
-| Lateral enamel, lingual | 1.76 | 1.95 | SD 0.143 | SuwaKono2005_maxi — Maximum lateral lingual, n=23. | within 2 SD (-0.19) |
-| Enamel over the occlusal basin, mean | 1.42 | 1.44 | SD 0.021 | Kono2004_maxi — 3D occlusal basin mean; lateral mean 0.977, cervical region mean 0.556. [published: SD 0.021 (as printed)] | within 1 SD (-0.02) |
-| Proximal enamel at the mesial contact | 1.21 | 1.28 | SD 0.08 | Iplinsky2024_maxi — Bitewings, 34 Brazilian patients 13-24 y. [published: SD 0.08 (1.08-1.46)] | within 1 SD (-0.07) |
-| Proximal enamel at the distal contact | 1.46 | 1.43 | SD 0.10 | Iplinsky2024_maxi — Same sample. [published: SD 0.10 (1.17-1.61)] | within 1 SD (+0.03) |
-| Canal orifices, distobuccal to palatal | 4.64 | 5.35 | 4.9-5.8 | Vhorkate2022 — CBCT India; MB1-MB2 2.8-3.1; value is the range midpoint. [published: 4.9-5.8 (reported range)] | outside the range (-0.71) |
-| Root trunk mesial | 5.03 | 4.85 | SD 1.12 | BMC2024 — Extracted n=50, India; longer than M1 (p<0.01). | within 1 SD (+0.18) |
-| Root trunk, buccal | 4.12 | 3.87 | SD 0.91 | BMC2024 — n=50. | within 1 SD (+0.25) |
-| Root trunk distal | 4.45 | 4.22 | SD 0.99 | BMC2024 — n=50. | within 1 SD (+0.23) |
-| Root divergence mb db (degrees) | 27.20 | 21.05 | SD 6.19 | BMC2024 — n=50. | within 1 SD (+6.15) |
-| Root divergence mb p (degrees) | 45.20 | 36.74 | SD 7.97 | BMC2024 — n=50. | within 2 SD (+8.46) |
-| Root divergence db p (degrees) | 45.35 | 36.45 | SD 7.82 | BMC2024 — n=50. | within 2 SD (+8.90) |
-| Mb root length | 11.85 | 11.44 | SD 1.22 | Fujian2022 — CBCT tooth 17 without MB2 (12.46 with MB2), 1,000 M2, Fujian. | within 1 SD (+0.41) |
-| Root surface area (mm²) | 392.63 | 328.67 | – | Chan2025 — Single digital model. | beyond 0.15 mm and 5% (+63.96) |
-| Root surface area (mm²) | 392.63 | 383.02 | – | Gu2017 — Micro-CT Chinese, secondary via Chan2025 (Yamamoto 368.4, Lakhani 351.05). | within 0.15 mm or 5% (+9.61) |
-| Root surface area (mm²) | 392.63 | 431.00 | SD 62.5 | Jepsen1963_mand — Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 14.5% | within 1 SD (-38.37) |
-| Root surface area (mm²) | 392.63 | 272.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | beyond 0.15 mm and 5% (+120.63) |
-| Root surface area (mm²) | 392.63 | 421.30 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | beyond 0.15 mm and 5% (-28.67) |
-| Root surface area (mm²) | 392.63 | 361.47 | SD 69.85 | Suteerapongpun2017_mand — CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled. | within 1 SD (+31.16) |
+| Crown length | 7.31 | 7.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.31) |
+| Mb root length | 11.97 | 11.00 | – | Wheeler9 — Buccal = 11 (both buccal roots); carving dimension. | beyond 0.15 mm and 5% (+0.97) |
+| Db root length | 11.52 | 11.00 | – | Wheeler9 — Same single buccal value. | within 0.15 mm or 5% (+0.52) |
+| Palatal root length | 12.79 | 12.00 | – | Wheeler9 — Lingual = 12; carving dimension. | beyond 0.15 mm and 5% (+0.79) |
+| Crown, mesiodistal | 9.50 | 9.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (+0.50) |
+| Cervix, mesiodistal | 7.27 | 7.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.27) |
+| Crown, faciolingual | 11.16 | 11.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.16) |
+| Cervix, faciolingual | 10.28 | 10.00 | – | Wheeler9 — Carving dimension. | within 0.15 mm or 5% (+0.28) |
+| Cervical line curvature, mesial | 0.79 | 1.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (-0.21) |
+| Cervical line curvature, distal | 0.17 | 0.00 | – | Wheeler9 — Carving dimension. | beyond 0.15 mm and 5% (+0.17) |
+| Crown length | 7.31 | 7.60 | 6.1-9.4 | Woelfel_maxi — n=309 extracted maxillary second molars. | inside the range (-0.29) |
+| Mb root length | 11.97 | 12.90 | 9.0-18.2 | Woelfel_maxi — n=309. | inside the range (-0.93) |
+| Db root length | 11.52 | 12.10 | 9.0-16.3 | Woelfel_maxi — n=309. | inside the range (-0.58) |
+| Palatal root length | 12.79 | 13.50 | 9.8-18.8 | Woelfel_maxi — Lingual root, n=309. | inside the range (-0.71) |
+| Overall length | 20.10 | 20.00 | 16.0-26.2 | Woelfel_maxi — n=309. | inside the range (+0.10) |
+| Crown, mesiodistal | 9.50 | 9.80 | 8.5-11.7 | Woelfel_maxi — n=309. | inside the range (-0.30) |
+| Cervix, mesiodistal | 7.27 | 7.60 | 6.2-8.4 | Woelfel_maxi — n=309. | inside the range (-0.33) |
+| Crown, faciolingual | 11.16 | 11.40 | 9.9-14.3 | Woelfel_maxi — n=309. | inside the range (-0.24) |
+| Cervix, faciolingual | 10.28 | 10.70 | 8.9-12.7 | Woelfel_maxi — n=309. | inside the range (-0.42) |
+| Cervical line curvature, mesial | 0.79 | 0.60 | 0.0-2.2 | Woelfel_maxi — n=309. | inside the range (+0.19) |
+| Cervical line curvature, distal | 0.17 | 0.20 | 0.0-1.0 | Woelfel_maxi — n=309. | inside the range (-0.03) |
+| Overall length | 20.10 | 21.40 | – | MontgomeryHerbranson — Secondary table; crown length 7.7, crown width 9.7, BL 11.4, roots DB 12.5 / MB 13.1 / P 13.7. | beyond 0.15 mm and 5% (-1.30) |
+| Crown length | 7.31 | 7.70 | – | MontgomeryHerbranson — Secondary table. | beyond 0.15 mm and 5% (-0.39) |
+| Palatal root length | 12.79 | 13.70 | – | MontgomeryHerbranson — Secondary table. | beyond 0.15 mm and 5% (-0.91) |
+| Crown, mesiodistal | 9.50 | 9.71 | SD 0.60 | Satake1993 — Extracted teeth, Japanese males, n=200. | within 1 SD (-0.21) |
+| Crown, faciolingual | 11.16 | 11.79 | SD 0.67 | Satake1993 — n=203 (slightly larger than M1 in this sample, as printed). | within 1 SD (-0.63) |
+| Crown length | 7.31 | 6.83 | SD 0.57 | Satake1993 — Anatomical crown height, n=198; root 12.25 (SD 1.47), total 19.09 (SD 1.58). | within 1 SD (+0.48) |
+| Crown, mesiodistal | 9.50 | 9.56 | SD 0.71 | Zylfiu2026 — Tooth 17, Class I Kosovar adolescents n=212, casts; tooth 27 = 9.64. | within 1 SD (-0.06) |
+| Crown, faciolingual | 11.16 | 10.59 | SD 0.84 | Zylfiu2026 — Tooth 17; tooth 27 = 10.59 (SD 0.75). | within 1 SD (+0.57) |
+| Enamel volume (mm³) | 250.23 | 236.90 | SD 19.9 | Kono2004_maxi — n=7; smaller than M1 (p<0.05). | within 1 SD (+13.33) |
+| Crown dentin and pulp volume (mm³) | 230.73 | 243.10 | SD 39.7 | Kono2004_maxi — Coronal dentine incl. pulp, n=7. | within 1 SD (-12.37) |
+| Enamel–dentin junction area (mm²) | 165.47 | 177.30 | SD 14.4 | Kono2004_maxi — n=7. | within 1 SD (-11.83) |
+| Average enamel thickness (volume ÷ junction area) | 1.51 | 1.35 | SD 0.180 | Kono2004_maxi — 3D AET, n=7. | within 1 SD (+0.17) |
+| Average enamel thickness (volume ÷ junction area) | 1.51 | 1.33 | SD 0.19 | MartinFrances2020 — 3D AET modern humans n=14; RET 21.93 (SD 3.94); coronal dentine+pulp 51.03% of crown volume. [published: SD 0.19 (0.96-1.78)] | within 1 SD (+0.18) |
+| Enamel at the mesiobuccal cusp tip | 1.12 | 1.35 | SD 0.186 | SuwaKono2005_maxi — Micro-CT mesial section, n=23. [published: SD 0.186 (1.00-1.75)] | within 2 SD (-0.23) |
+| Enamel at the mesiolingual cusp tip | 1.97 | 1.80 | SD 0.309 | SuwaKono2005_maxi — n=23. [published: SD 0.309 (1.13-2.40)] | within 1 SD (+0.17) |
+| Lateral enamel, buccal | 1.55 | 1.65 | SD 0.119 | SuwaKono2005_maxi — Maximum lateral buccal, n=23. | within 1 SD (-0.10) |
+| Lateral enamel, lingual | 1.73 | 1.95 | SD 0.143 | SuwaKono2005_maxi — Maximum lateral lingual, n=23. | within 2 SD (-0.22) |
+| Enamel over the occlusal basin, mean | 1.47 | 1.44 | SD 0.021 | Kono2004_maxi — 3D occlusal basin mean; lateral mean 0.977, cervical region mean 0.556. [published: SD 0.021 (as printed)] | within 2 SD (+0.03) |
+| Proximal enamel at the mesial contact | 1.24 | 1.28 | SD 0.08 | Iplinsky2024_maxi — Bitewings, 34 Brazilian patients 13-24 y. [published: SD 0.08 (1.08-1.46)] | within 1 SD (-0.04) |
+| Proximal enamel at the distal contact | 1.50 | 1.43 | SD 0.10 | Iplinsky2024_maxi — Same sample. [published: SD 0.10 (1.17-1.61)] | within 1 SD (+0.07) |
+| Canal orifices, distobuccal to palatal | 5.04 | 5.35 | 4.9-5.8 | Vhorkate2022 — CBCT India; MB1-MB2 2.8-3.1; value is the range midpoint. [published: 4.9-5.8 (reported range)] | inside the range (-0.30) |
+| Root trunk mesial | 5.02 | 4.85 | SD 1.12 | BMC2024 — Extracted n=50, India; longer than M1 (p<0.01). | within 1 SD (+0.17) |
+| Root trunk, buccal | 4.04 | 3.87 | SD 0.91 | BMC2024 — n=50. | within 1 SD (+0.17) |
+| Root trunk distal | 4.43 | 4.22 | SD 0.99 | BMC2024 — n=50. | within 1 SD (+0.21) |
+| Root divergence mb db (degrees) | 26.91 | 21.05 | SD 6.19 | BMC2024 — n=50. | within 1 SD (+5.86) |
+| Root divergence mb p (degrees) | 41.98 | 36.74 | SD 7.97 | BMC2024 — n=50. | within 1 SD (+5.24) |
+| Root divergence db p (degrees) | 42.43 | 36.45 | SD 7.82 | BMC2024 — n=50. | within 1 SD (+5.98) |
+| Mb root length | 11.97 | 11.44 | SD 1.22 | Fujian2022 — CBCT tooth 17 without MB2 (12.46 with MB2), 1,000 M2, Fujian. | within 1 SD (+0.53) |
+| Root surface area (mm²) | 390.56 | 328.67 | – | Chan2025 — Single digital model. | beyond 0.15 mm and 5% (+61.89) |
+| Root surface area (mm²) | 390.56 | 383.02 | – | Gu2017 — Micro-CT Chinese, secondary via Chan2025 (Yamamoto 368.4, Lakhani 351.05). | within 0.15 mm or 5% (+7.54) |
+| Root surface area (mm²) | 390.56 | 431.00 | SD 62.5 | Jepsen1963_mand — Membrane (PVC) planimetry on 238 extracted Danish teeth, no 3rd molars; mean of Table II column 1. Values read from garbled OCR; CV 14.5% | within 1 SD (-40.44) |
+| Root surface area (mm²) | 390.56 | 272.00 | – | Tylman1960 — Textbook values quoted in Jepsen 1963 Table II col 6 (OCR); Jepsen says they are 25-55% lower than direct membrane values and meant only for comparison; illegible cells omitted; column-to-tooth alignment assumed from row order. | beyond 0.15 mm and 5% (+118.56) |
+| Root surface area (mm²) | 390.56 | 421.30 | – | Oda1982 — Modified membrane technique (vinyl acetate + cyanoacrylate), 269 extracted Japanese teeth; means only (no SD in abstract); 'second molar' of lower jaw inferred from list order. | beyond 0.15 mm and 5% (-30.74) |
+| Root surface area (mm²) | 390.56 | 361.47 | SD 69.85 | Suteerapongpun2017_mand — CBCT (ProMax 3D, 0.16 mm voxel), Mimics/3-Matic, CEJ marked manually; Thai orthodontic patients 15-30 y, Class I; NORMAL-overbite group n=15 patients (mean age 20.4); left/right pooled. | within 1 SD (+29.09) |
 
 ## Other measurements of this build
 
@@ -66,132 +66,132 @@ Built 2026-11-18 at 0.05 mm and measured by `measure.py` on the result. Millimet
 
 | Measurement | Value |
 |---|---|
-| Root length | 12.81 |
-| Contact mesial height | 4.97 |
-| Contact distal height | 4.58 |
+| Root length | 12.79 |
+| Contact mesial height | 5.12 |
+| Contact distal height | 4.53 |
 | Facial crest height | 2.08 |
 | Lingual crest height | 3.73 |
-| Facial crest bulge | 0.41 |
-| Lingual crest bulge | 0.51 |
-| Cej facial level | -0.03 |
-| Cej lingual level | 0.10 |
-| Dentin volume (mm³) | 668.67 |
-| Pulp volume (mm³) | 35.59 |
-| Tooth volume (mm³) | 949.25 |
-| Outer enamel surface area (mm²) | 278.14 |
-| Pulp surface area (mm²) | 115.33 |
-| Enamel thickness max | 2.05 |
-| Enamel relative thickness | 23.88 |
-| Cusp height mb | 7.28 |
-| Cusp tip x mb | 2.98 |
-| Cusp tip y mb | 3.08 |
-| Cusp height db | 7.07 |
-| Cusp tip x db | -1.93 |
-| Cusp tip y db | 2.52 |
-| Enamel cusp tip db | 1.71 |
-| Cusp height ml | 7.68 |
-| Cusp tip x ml | 1.18 |
-| Cusp tip y ml | -3.33 |
+| Facial crest bulge | 0.40 |
+| Lingual crest bulge | 0.48 |
+| Cej facial level | -0.04 |
+| Cej lingual level | 0.12 |
+| Dentin volume (mm³) | 661.38 |
+| Pulp volume (mm³) | 35.92 |
+| Tooth volume (mm³) | 947.52 |
+| Outer enamel surface area (mm²) | 277.84 |
+| Pulp surface area (mm²) | 113.03 |
+| Enamel thickness max | 2.10 |
+| Enamel relative thickness | 24.66 |
+| Cusp height mb | 7.31 |
+| Cusp tip x mb | 2.67 |
+| Cusp tip y mb | 3.02 |
+| Cusp height db | 7.02 |
+| Cusp tip x db | -1.82 |
+| Cusp tip y db | 2.48 |
+| Enamel cusp tip db | 1.68 |
+| Cusp height ml | 7.64 |
+| Cusp tip x ml | 0.88 |
+| Cusp tip y ml | -3.42 |
 | Cusp height dl | 6.33 |
-| Cusp tip x dl | -2.62 |
-| Cusp tip y dl | -2.77 |
-| Enamel cusp tip dl | 1.77 |
-| Cusp tips, mesiobuccal to distobuccal | 4.93 |
-| Cusp tips, mesiobuccal to mesiolingual | 6.66 |
-| Cusp tips, mesiobuccal to distolingual | 8.15 |
-| Cusp tips, distobuccal to mesiolingual | 6.65 |
-| Cusp tips, distobuccal to distolingual | 5.40 |
-| Cusp tips, mesiolingual to distolingual | 4.07 |
-| Occlusal table bl | 6.40 |
-| Occlusal table fraction | 0.57 |
-| Lingual cusp above the buccal cusp | 0.40 |
-| Central fossa height | 5.19 |
-| Central fossa below mb cusp | 2.08 |
-| Central fossa below the highest cusp | 2.48 |
-| Enamel at the central pit | 0.84 |
-| Enamel lateral buccal distal cusps | 1.65 |
-| Enamel lateral lingual distal cusps | 1.90 |
-| Pulp horn height mb | 3.46 |
-| Pulp horn to cusp tip mb | 3.92 |
-| Pulp horn to occlusal surface mb | 3.63 |
-| Pulp horn height db | 2.85 |
-| Pulp horn to cusp tip db | 4.25 |
-| Pulp horn to occlusal surface db | 4.08 |
-| Pulp horn height ml | 3.13 |
-| Pulp horn to cusp tip ml | 4.61 |
-| Pulp horn to occlusal surface ml | 4.30 |
-| Pulp horn height dl | 2.35 |
-| Pulp horn to cusp tip dl | 4.09 |
-| Pulp horn to occlusal surface dl | 3.56 |
-| Pulp horn highest | 3.46 |
-| Buccal cusp to pulp roof | 6.07 |
-| Buccal cusp to pulp floor | 7.89 |
-| Pulp chamber height | 1.82 |
-| Fossa to pulp roof | 3.98 |
-| Fossa to pulp floor | 5.80 |
-| Chamber md | 3.12 |
-| Chamber bl | 4.97 |
-| Chamber mesiodistal width at the roof | 3.19 |
-| Chamber mesiodistal width at the floor | 2.86 |
-| Pulp chamber volume (mm³) | 27.62 |
-| Floor to mb horn | 4.08 |
-| Floor to db horn | 3.47 |
-| Floor to ml horn | 3.75 |
-| Floor to dl horn | 2.96 |
-| Root md cej | 7.28 |
-| Root fl cej | 10.23 |
-| Pulp floor to furcation | 3.68 |
-| Pulp roof to furcation | 5.50 |
-| Buccal cusp to furcation | 11.57 |
-| Furcation below the buccal cervical line | 4.26 |
-| Fossa to furcation | 9.48 |
-| Mb root md 3mm above apex | 1.90 |
-| Mb root bl 3mm above apex | 3.25 |
-| Mb root md 2mm below furcation | 2.25 |
-| Mb root bl 2mm below furcation | 4.50 |
-| Db root md 3mm above apex | 2.15 |
+| Cusp tip x dl | -2.33 |
+| Cusp tip y dl | -2.62 |
+| Enamel cusp tip dl | 1.83 |
+| Cusp tips, mesiobuccal to distobuccal | 4.54 |
+| Cusp tips, mesiobuccal to mesiolingual | 6.71 |
+| Cusp tips, mesiobuccal to distolingual | 7.61 |
+| Cusp tips, distobuccal to mesiolingual | 6.52 |
+| Cusp tips, distobuccal to distolingual | 5.17 |
+| Cusp tips, mesiolingual to distolingual | 3.55 |
+| Occlusal table bl | 6.45 |
+| Occlusal table fraction | 0.58 |
+| Lingual cusp above the buccal cusp | 0.33 |
+| Central fossa height | 5.47 |
+| Central fossa below mb cusp | 1.84 |
+| Central fossa below the highest cusp | 2.17 |
+| Enamel at the central pit | 1.16 |
+| Enamel lateral buccal distal cusps | 1.64 |
+| Enamel lateral lingual distal cusps | 1.96 |
+| Pulp horn height mb | 2.98 |
+| Pulp horn to cusp tip mb | 4.38 |
+| Pulp horn to occlusal surface mb | 4.18 |
+| Pulp horn height db | 2.28 |
+| Pulp horn to cusp tip db | 4.76 |
+| Pulp horn to occlusal surface db | 4.66 |
+| Pulp horn height ml | 2.68 |
+| Pulp horn to cusp tip ml | 5.04 |
+| Pulp horn to occlusal surface ml | 4.74 |
+| Pulp horn height dl | 1.52 |
+| Pulp horn to cusp tip dl | 4.84 |
+| Pulp horn to occlusal surface dl | 4.61 |
+| Pulp horn highest | 2.98 |
+| Buccal cusp to pulp roof | 6.64 |
+| Buccal cusp to pulp floor | 8.58 |
+| Pulp chamber height | 1.94 |
+| Fossa to pulp roof | 4.80 |
+| Fossa to pulp floor | 6.74 |
+| Chamber md | 2.55 |
+| Chamber bl | 4.84 |
+| Chamber mesiodistal width at the roof | 2.90 |
+| Chamber mesiodistal width at the floor | 2.06 |
+| Pulp chamber volume (mm³) | 26.57 |
+| Floor to mb horn | 4.25 |
+| Floor to db horn | 3.55 |
+| Floor to ml horn | 3.95 |
+| Floor to dl horn | 2.79 |
+| Root md cej | 7.22 |
+| Root fl cej | 10.22 |
+| Pulp floor to furcation | 2.92 |
+| Pulp roof to furcation | 4.86 |
+| Buccal cusp to furcation | 11.51 |
+| Furcation below the buccal cervical line | 4.15 |
+| Fossa to furcation | 9.66 |
+| Mb root md 3mm above apex | 1.85 |
+| Mb root bl 3mm above apex | 3.20 |
+| Mb root md 2mm below furcation | 2.20 |
+| Mb root bl 2mm below furcation | 4.55 |
+| Db root md 3mm above apex | 2.20 |
 | Db root bl 3mm above apex | 2.60 |
-| Db root md 2mm below furcation | 2.65 |
-| Db root bl 2mm below furcation | 3.45 |
-| Palatal root md 3mm above apex | 3.85 |
-| Palatal root bl 3mm above apex | 3.15 |
+| Db root md 2mm below furcation | 2.80 |
+| Db root bl 2mm below furcation | 3.50 |
+| Palatal root md 3mm above apex | 3.75 |
+| Palatal root bl 3mm above apex | 3.05 |
 | Palatal root md 2mm below furcation | 5.45 |
-| Palatal root bl 2mm below furcation | 3.70 |
-| Root apices, mesiobuccal to distobuccal | 3.86 |
-| Root apices, mesiobuccal to palatal | 6.85 |
-| Root apices, distobuccal to palatal | 6.94 |
-| Mesiobuccal canal length | 10.55 |
-| Canal end to apex mb | 0.69 |
-| Mesiobuccal canal mesiodistal, 1 mm from the apex | 0.20 |
-| Mesiobuccal canal buccolingual, 1 mm from the apex | 0.20 |
-| Mesiobuccal canal mesiodistal, 2 mm from the apex | 0.17 |
-| Mesiobuccal canal buccolingual, 2 mm from the apex | 0.24 |
-| Mesiobuccal canal mesiodistal, 5 mm from the apex | 0.24 |
-| Mesiobuccal canal buccolingual, 5 mm from the apex | 0.43 |
-| Dentin min wall mb 2mm below furcation | 1.03 |
-| Dentin min wall mb 4mm below furcation | 0.86 |
-| Canal length db | 10.37 |
-| Canal end to apex db | 0.60 |
-| Canal db md 1mm | 0.18 |
-| Canal db bl 1mm | 0.22 |
-| Canal db md 2mm | 0.23 |
-| Canal db bl 2mm | 0.26 |
-| Canal db md 5mm | 0.24 |
-| Canal db bl 5mm | 0.27 |
-| Dentin min wall db 2mm below furcation | 1.20 |
-| Dentin min wall db 4mm below furcation | 0.92 |
-| Canal length p | 11.73 |
-| Canal end to apex p | 0.46 |
-| Canal p md 1mm | 0.36 |
-| Canal p bl 1mm | 0.31 |
-| Canal p md 2mm | 0.42 |
-| Canal p bl 2mm | 0.34 |
-| Canal p md 5mm | 0.81 |
-| Canal p bl 5mm | 0.50 |
-| Dentin min wall p 2mm below furcation | 1.50 |
-| Dentin min wall p 4mm below furcation | 1.47 |
-| Canal orifices, mesiobuccal to distobuccal | 2.92 |
-| Canal orifices, mesiobuccal to palatal | 5.57 |
+| Palatal root bl 2mm below furcation | 3.55 |
+| Root apices, mesiobuccal to distobuccal | 3.83 |
+| Root apices, mesiobuccal to palatal | 6.41 |
+| Root apices, distobuccal to palatal | 6.50 |
+| Mesiobuccal canal length | 10.14 |
+| Canal end to apex mb | 0.56 |
+| Mesiobuccal canal mesiodistal, 1 mm from the apex | 0.21 |
+| Mesiobuccal canal buccolingual, 1 mm from the apex | 0.24 |
+| Mesiobuccal canal mesiodistal, 2 mm from the apex | 0.20 |
+| Mesiobuccal canal buccolingual, 2 mm from the apex | 0.29 |
+| Mesiobuccal canal mesiodistal, 5 mm from the apex | 0.27 |
+| Mesiobuccal canal buccolingual, 5 mm from the apex | 0.44 |
+| Dentin min wall mb 2mm below furcation | 1.04 |
+| Dentin min wall mb 4mm below furcation | 0.83 |
+| Canal length db | 9.59 |
+| Canal end to apex db | 0.66 |
+| Canal db md 1mm | 0.23 |
+| Canal db bl 1mm | 0.24 |
+| Canal db md 2mm | 0.21 |
+| Canal db bl 2mm | 0.23 |
+| Canal db md 5mm | 0.28 |
+| Canal db bl 5mm | 0.34 |
+| Dentin min wall db 2mm below furcation | 1.24 |
+| Dentin min wall db 4mm below furcation | 0.93 |
+| Canal length p | 11.05 |
+| Canal end to apex p | 0.47 |
+| Canal p md 1mm | 0.34 |
+| Canal p bl 1mm | 0.28 |
+| Canal p md 2mm | 0.38 |
+| Canal p bl 2mm | 0.31 |
+| Canal p md 5mm | 0.73 |
+| Canal p bl 5mm | 0.45 |
+| Dentin min wall p 2mm below furcation | 1.55 |
+| Dentin min wall p 4mm below furcation | 1.44 |
+| Canal orifices, mesiobuccal to distobuccal | 2.23 |
+| Canal orifices, mesiobuccal to palatal | 5.74 |
 
 ## Recorded values with nothing measured against them
 
@@ -239,7 +239,7 @@ Prevalences, values for other forms of the tooth and measurements the model has 
 
 ## Meshes
 
-At 0.05 mm: enamel 508,240 triangles; dentin 745,924 triangles; pulp 128,504 triangles; surface 752,184 triangles. Open edges: enamel 0, dentin 0, pulp 0, surface 0. Edges shared by more than two triangles: enamel 80, dentin 6, pulp 5, surface 2.
+At 0.05 mm: enamel 507,552 triangles; dentin 742,736 triangles; pulp 128,252 triangles; surface 748,928 triangles. Open edges: enamel 0, dentin 0, pulp 0, surface 0. Edges shared by more than two triangles: enamel 80, dentin 2, pulp 1, surface 4.
 
 ## Sources
 

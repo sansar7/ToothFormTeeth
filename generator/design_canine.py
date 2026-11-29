@@ -48,20 +48,20 @@ def build(h=0.1):
     labial = smoothstep(uy, 0.10, 0.65)
     lingual = smoothstep(-uy, 0.10, 0.65)
 
-    # --- lingual: a lingual ridge from cusp tip to cingulum with a shallow fossa on each side
+    # --- lingual: a lingual ridge from cusp tip to cingulum between two shallow fossae, bounded by the marginal ridges
     gz = smoothstep(z, 3.6, 6.4) * (1.0 - smoothstep(z, 7.8, 9.5))
     wide = curve([(3.5, 0.95), (6.0, 1.45), (8.5, 1.20), (10, 0.7)])(zs)
     cm = curve([(3.5, 1.15), (6.0, 1.70), (8.5, 1.40), (10, 0.8)])(zs)
     dish = lambda u: np.clip(1.0 - u * u, 0.0, 1.0) ** 2
-    d = d + 0.30 * gz * lingual * (dish((x - cm) / wide) + dish((x + cm + 0.12) / (wide * 1.08)))
-    # --- labial: the middle lobe stands out as the labial ridge between two shallow depressions
+    d = d + 0.44 * gz * lingual * (dish((x - cm) / wide) + dish((x + cm + 0.12) / (wide * 1.08)))
+    # --- labial: the middle lobe stands out as a low labial ridge between two shallow depressions
     gl = smoothstep(z, 3.0, 6.5) * (1.0 - smoothstep(z, 8.8, 9.8))
-    d = d + 0.10 * gl * labial * (bump(x, 1.75, 0.60) + bump(x, -1.80, 0.70))
+    d = d + gl * labial * (0.15 * (bump(x, 1.75, 0.60) + bump(x, -1.80, 0.70)) - 0.04 * bump(x, 0.15, 0.70))
     # --- the distal half of the crown is drawn out: a slight hollow in the distolabial cervical third
     d = d + 0.10 * bump(z, 2.6, 1.6) * smoothstep(-ux, 0.45, 0.85) * smoothstep(uy, -0.2, 0.5)
-    # --- root: shallow longitudinal depressions on the mesial and distal surfaces
+    # --- root: longitudinal grooves on the mesial and distal surfaces, the mesial one deeper
     groove = smoothstep(-z, 1.5, 4.0) * (1.0 - smoothstep(-z, 11.0, 14.5))
-    d = d + groove * bump(uy, 0.0, 0.42) * (0.12 * smoothstep(ux, 0.6, 0.9) + 0.16 * smoothstep(-ux, 0.6, 0.9))
+    d = d + groove * bump(uy, 0.0, 0.32) * (0.34 * smoothstep(ux, 0.6, 0.9) + 0.28 * smoothstep(-ux, 0.6, 0.9))
 
     d = smax(d, dome(x, y, z, 0.05, 0.70, H, 0.65, 0.60, ky=0.6), 0.30)      # rounded cusp tip
     d = smax(d, dome(x, y, z, -0.80, 0.0, -R, 0.50, 1.6, top=False), 0.25)   # tapered apex

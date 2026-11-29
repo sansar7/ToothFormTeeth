@@ -6,7 +6,7 @@ update_docs.py into the tables of docs/METHODS.md. The prevalences behind each c
 
 DESIGNED = {
     'max_central': 'Fan-shaped pulp with three horns, one canal',
-    'max_lateral': 'Rounder incisal angles, deeper lingual fossa with a small pit, slender root that leans distally',
+    'max_lateral': 'Rounder incisal angles, deeper lingual fossa with a small pit, slender root whose apex curves distally',
     'max_canine': 'One cusp, lingual ridge between two fossae, the longest root',
     'max_pm1': 'Two cusps, mesial developmental depression, two roots dividing in the middle third, two canals',
     'max_pm2': 'Two nearly equal cusps, short central groove, one root with one oval canal',
@@ -15,11 +15,11 @@ DESIGNED = {
     'max_m3': 'Smallest crown, roots fused into one tapering body, three canals',
     'man_central': 'Narrow symmetrical crown, root flattened mesiodistally, ribbon-shaped canal',
     'man_lateral': 'Slightly larger, distoincisal angle rounder, crown turned a little on its root',
-    'man_canine': 'Longer, narrower crown, straight mesial outline, faint cingulum, grooved root',
+    'man_canine': 'Longer, narrower crown, straight mesial outline, cusp tip a little lingual of the root axis, faint cingulum, grooved root',
     'man_pm1': 'Tall buccal cusp, small lingual cusp, crown tilted lingually, mesiolingual groove, one canal',
     'man_pm2': 'Three cusps with a Y-shaped groove pattern, one canal',
-    'man_m1': 'Five cusps, two roots, three canals',
-    'man_m2': 'Four cusps with a cross-shaped groove pattern, roots closer and more parallel, three canals',
+    'man_m1': 'Five cusps, two roots, the mesial one curved distally, three canals',
+    'man_m2': 'Four cusps with a cross-shaped groove pattern, roots closer, more parallel and inclined distally, three canals',
     'man_m3': 'Rounded four-cusp crown with a wrinkled table, roots fused and curved distally, two canals',
 }
 

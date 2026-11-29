@@ -6,21 +6,21 @@ Thirty-two permanent teeth for dental students, teachers and researchers: 3D mod
 
 > **Disclaimer.** These are educational models. They were **designed**, not scanned or measured from real teeth. They have **not been reviewed by a dental anatomist** and are **not validated**. They are **not a medical device** and must not be used for diagnosis, treatment planning, or making restorations, guides or appliances for patients. They come with **no warranty** of any kind. Check anything that matters against authoritative references.
 
-> **Status: pre-release.** The tooth designs are still being revised. The models, measurements, comparison tables and counts here describe the build of 2026-11-18 and will change. Nothing has been released yet: there is no version and no release file.
+> **Status: version 2.0.0, released 2026-11-29.** The models, measurements, comparison tables and counts here describe the build of 2026-11-29, the second generation of the designs; the version number follows the generation. The first generation (the build of 2026-11-18) was not released; [`docs/history/2026-11-18-build.md`](docs/history/2026-11-18-build.md) describes it. A later version may revise the designs, and its models and numbers will then differ from these.
 
 ## What these teeth are
 
 - **Designed, not scanned.** Each of the sixteen tooth types of the permanent dentition was designed once, by a computer program (the generator in `generator/`), as a right tooth with enamel, dentin and pulp. The design follows textbook descriptions of the tooth's form and published average dimensions. No real tooth was scanned, measured or copied.
 - **Left teeth are mirror images.** Each left tooth is the exact mirror image of the right tooth of the same type, giving 32 teeth. A real mouth is not perfectly symmetrical.
 - **Idealised.** Each model is one typical tooth, not an average of many real ones. Where real teeth vary (for example, one or two roots on a maxillary first premolar, or a cusp of Carabelli), one common form was chosen; [`docs/METHODS.md`](docs/METHODS.md) says which, and why.
-- **Compared with the literature, not validated.** Every published value that has a counterpart on the finished models was set beside the model's own measurement: <!-- generated:comparison-counts -->1,152 comparisons, 730 of the 767 with a published spread inside it<!-- /generated:comparison-counts --> (some values were recorded more than once; counting each once, <!-- generated:comparison-counts-once -->1,094 comparisons, 679 of the 716 with a published spread inside it<!-- /generated:comparison-counts-once -->). The tables are in [`literature/comparison/`](literature/comparison/). This is engineering evidence; no dental anatomist has reviewed the teeth.
+- **Compared with the literature, not validated.** Every published value that has a counterpart on the finished models was set beside the model's own measurement: <!-- generated:comparison-counts -->1,152 comparisons, 736 of the 767 with a published spread inside it<!-- /generated:comparison-counts --> (some values were recorded more than once; counting each once, <!-- generated:comparison-counts-once -->1,094 comparisons, 685 of the 716 with a published spread inside it<!-- /generated:comparison-counts-once -->). The tables are in [`literature/comparison/`](literature/comparison/). This is engineering evidence; no dental anatomist has reviewed the teeth.
 - **How they were made.** An AI assistant wrote the generator and read the sources under the owner's direction, in November 2026. Three scans from an earlier version of the ToothForm app were looked at on screen as a visual yardstick for the first three tooth types; no geometry was taken from them.
 
 ## What each folder holds
 
 | Folder or file | Contents |
 |---|---|
-| `teeth/NN_<name>/` | One folder per tooth, in Universal numbering (01–32): `tooth_NN_display.glb` (the model, on a 0.10 mm grid) and `tooth_NN.json` (its numbers in the Universal, FDI and Palmer systems, side, which tooth it mirrors, which way is mesial, measured dimensions, volumes and areas, the form chosen, development ages and anatomy notes with source IDs). The detail model and the STL file will go here too, from the release files (below). |
+| `teeth/NN_<name>/` | One folder per tooth, in Universal numbering (01–32): `tooth_NN_display.glb` (the model, on a 0.10 mm grid) and `tooth_NN.json` (its numbers in the Universal, FDI and Palmer systems, side, which tooth it mirrors, which way is mesial, measured dimensions, volumes and areas, the form chosen, development ages and anatomy notes with source IDs). The detail model and the STL file go here too, from the release files (below). |
 | `teeth/index.csv` | All 32 teeth on one sheet |
 | `designs/<type>/` | For each tooth type: the full design record (`<type>_design.json`, every measurement, the published values it is compared with, mesh checks, material data) and a plate of pictures (`<type>_plate.png`: five views, close-ups, the tissues, sections along the canals) |
 | `literature/` | The recorded published values beside the design's own values, the sources and how each was read, the form facts the designs follow, one comparison table per tooth type, and the result of the verification pass |
@@ -34,11 +34,11 @@ Thirty-two permanent teeth for dental students, teachers and researchers: 3D mod
 
 ## Getting the files
 
-This repository holds the display models (0.10 mm grid, <!-- generated:display-size -->165 MB<!-- /generated:display-size --> for all 32; sizes here are in megabytes of 10⁶ bytes) and all the data. The detail models and the STL files are not in it. They will be published as release files when there is a release; there is none yet. `tools/make_release.py` builds them as two archives:
+This repository holds the display models (0.10 mm grid, <!-- generated:display-size -->165 MB<!-- /generated:display-size --> for all 32; sizes here are in megabytes of 10⁶ bytes) and all the data. The detail models and the STL files are not in it. They are attached to each release on the repository's [Releases page](https://github.com/sansar7/ToothFormTeeth/releases) as two archives, built by `tools/make_release.py`:
 
 | Archive | Contents |
 |---|---|
-| `ToothFormTeeth-<version>-detail-glb.zip` | The 32 detail models (0.05 mm grid), `tooth_NN_detail.glb`, <!-- generated:detail-size -->658 MB<!-- /generated:detail-size --> unpacked |
+| `ToothFormTeeth-<version>-detail-glb.zip` | The 32 detail models (0.05 mm grid), `tooth_NN_detail.glb`, <!-- generated:detail-size -->657 MB<!-- /generated:detail-size --> unpacked |
 | `ToothFormTeeth-<version>-stl.zip` | 32 closed whole-tooth STL files at the display level, `tooth_NN_display.stl` |
 
 Each archive holds a `teeth/` folder in the same layout as this repository, plus `RELEASE-README.txt` and copies of `LICENSE-DATA` and `SHA256SUMS`. Either keep it as a separate folder and point the tools at it (`--detail-root` for `tools/export_stl.py`, `--detail` for `generator/verify_designed.py`), or unpack it into this folder without replacing anything:
@@ -74,7 +74,7 @@ python3 -B tools/export_stl.py --tissues 8 30  # enamel, dentin and pulp solids 
 python3 -B tools/export_stl.py --level detail  # from detail models in the tooth folders (or --detail-root <folder>)
 ```
 
-The detail models come only from a build: `generator/build_designed.py` (below) writes them into the build folder as `<type>/tooth_NN_detail.glb`. A build from today's sources will not match `SHA256SUMS`, because builds now write new field names and a new note into each model. [`generator/README.md`](generator/README.md) shows how to assemble a build into this folder (`make_library.py --with-detail` copies the detail models into the tooth folders) and how `make_release.py` packs it into the two archives.
+The detail models come only from a build: `generator/build_designed.py` (below) writes them into the build folder as `<type>/tooth_NN_detail.glb`. A build from the sources here, on the platform that built these files (CPython 3.9.6 with the pinned packages, macOS on Apple silicon), should give the model files listed in `SHA256SUMS`; this was checked for one tooth type (below). [`generator/README.md`](generator/README.md) shows how to assemble a build into this folder (`make_library.py --with-detail` copies the detail models into the tooth folders) and how `make_release.py` packs it into the two archives.
 
 ## Opening the files
 
@@ -108,7 +108,7 @@ py -3.12 -m venv %TEMP%\toothform-venv
 
 (use `-3.9`, `-3.10` or `-3.11` instead of `-3.12` for the version you have). Off macOS, the plates need a TrueType font named with `--font`; their lettering then differs from the plates here. Keep build folders outside the repository and outside cloud-synced folders.
 
-This rebuilds the mandibular central incisor (#25 and #24) in about a minute. All sixteen types take about an hour and a half, and a molar needs about 6 GB of memory. The seeds of the natural irregularity are fixed and the packages pinned, so that the same generator sources on the same platform give the same files; other platforms may differ in the last bits of floating-point results, which has not been tested. The next build's files will differ from those here even where a design is unchanged, because the build now writes new field names and a new note into each model ([`docs/DATA.md`](docs/DATA.md#field-names-before-and-after-the-next-build)). [`generator/README.md`](generator/README.md) has every command, including the comparison tables, the verification pass and the full refresh.
+This rebuilds the mandibular central incisor (#25 and #24) in about a minute. All sixteen types take about an hour and a half, and a molar needs about 6 GB of memory. The seeds of the natural irregularity are fixed and the packages pinned, so that the same generator sources on the same platform give the same files; other platforms may differ in the last bits of floating-point results, which has not been tested. For this build that was checked on one type: a second build of the mandibular central incisor with `--date 2026-11-29` gave the same four model files, design record and plate, byte for byte. The build date is written into the design record, not the models, so without `--date 2026-11-29` only the design record differs, in that date. [`generator/README.md`](generator/README.md) has every command, including the comparison tables, the verification pass and the full refresh.
 
 To check the dataset itself (needs only NumPy: `python3 -m pip install numpy==1.26.4`):
 
@@ -139,9 +139,9 @@ Commercial use of any part of this repository is not licensed. To ask about a co
 
 ## How to cite
 
-[`CITATION.cff`](CITATION.cff) holds the citation (GitHub shows such a file as "Cite this repository"). It has no version or release date yet, because nothing has been released. In text:
+[`CITATION.cff`](CITATION.cff) holds the citation (GitHub shows such a file as "Cite this repository"). In text:
 
-> Gupta S. ToothForm Designed Teeth [data set, pre-release]. 2026. Designed 3D models of the 32 permanent teeth with measurements and sources. Licensed under CC BY-NC 4.0 (models and data) and PolyForm Noncommercial 1.0.0 (code).
+> Gupta S. ToothForm Designed Teeth [data set]. Version 2.0.0. 2026. Designed 3D models of the 32 permanent teeth with measurements and sources. Licensed under CC BY-NC 4.0 (models and data) and PolyForm Noncommercial 1.0.0 (code).
 
 Please also cite the published sources for any value you use from the literature records.
 

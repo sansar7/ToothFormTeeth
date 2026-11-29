@@ -8,6 +8,7 @@ taken along straight lines through the canal centre, with the surface located be
 """
 import sys, os, importlib
 import numpy as np
+from scipy import ndimage as ndi
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -53,6 +54,10 @@ class Probe:
             m = m & keep
         if not m.any():
             return None
+        lab, count = ndi.label(m)                      # a second canal or an isthmus may cross the box: measure the largest piece
+        if count > 1:
+            sizes = np.bincount(lab.ravel()); sizes[0] = 0
+            m = lab == sizes.argmax()
         ii, jj = np.nonzero(m)
         return float(self.xs[ii].mean()), float(self.ys[jj].mean()), float(m.sum() * self.g.h ** 2)
 
@@ -245,7 +250,7 @@ def _cusped(m, res, P, pr, crown, crown_top, zf, zl, line):
         root = CANAL_ROOT.get(nm_, nm_)
         if root not in apex and nm_ == 'mb' and 'mesial' in apex:
             root = 'mesial'
-        ap = float(apex[root][2]) if root in apex else bottom - 0.5
+        ap = float(apex[root][2]) if root in apex else float(rv[:, 2].min())     # fused roots: the one apex of the root body
         m['canal_length_%s' % nm_] = floor - bottom
         m['canal_end_to_apex_%s' % nm_] = bottom - ap
         for mm in (1, 2, 5):
@@ -482,7 +487,7 @@ def measure(res, P, design=None):
         apex_m = ma[np.argmin(ma[:, 2])]; apex_d = da[np.argmin(da[:, 2])]
         m['mesial_root_length'] = float(-apex_m[2]); m['distal_root_length'] = float(-apex_d[2])
         m['interapical_distance'] = float(np.linalg.norm(apex_m - apex_d))
-        boxes = {'mesial': (0.6, 6.0, -6.0, 6.0), 'distal': (-6.5, -0.6, -6.0, 6.0)}
+        boxes = {'mesial': (0.0, 6.0, -6.0, 6.0), 'distal': (-6.5, -0.6, -6.0, 6.0)}       # the mesial root curves distally: its apex is near x = 0.9
 
         def widest(zz, box):          # greatest mesiodistal thickness and buccolingual width of one root at a level
             sl = F['outer'][pr.i(box[0]):pr.i(box[1]) + 1, pr.j(box[2]):pr.j(box[3]) + 1, pr.k(zz)] < 0

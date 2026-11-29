@@ -22,42 +22,42 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 358568,
-   "dentin": 481468,
-   "pulp": 69524,
-   "surface": 479384
+   "enamel": 359424,
+   "dentin": 485132,
+   "pulp": 69936,
+   "surface": 482600
   },
   "display": {
-   "enamel": 89200,
-   "dentin": 120300,
-   "pulp": 17416,
-   "surface": 119816
+   "enamel": 89700,
+   "dentin": 121320,
+   "pulp": 17492,
+   "surface": 120664
   }
  },
  "dimensions_mm": {
-  "crown_length": 11.048,
-  "root_length": 15.95,
-  "overall_length": 26.998,
-  "crown_md": 7.005,
-  "crown_fl": 7.66,
-  "cervix_md": 5.351,
-  "cervix_fl": 7.232,
-  "cej_curve_mesial": 2.33,
-  "cej_curve_distal": 1.322
+  "crown_length": 11.115,
+  "root_length": 15.962,
+  "overall_length": 27.077,
+  "crown_md": 6.936,
+  "crown_fl": 7.714,
+  "cervix_md": 5.391,
+  "cervix_fl": 7.343,
+  "cej_curve_mesial": 2.394,
+  "cej_curve_distal": 1.347
  },
  "volumes_mm3": {
-  "enamel": 109.274,
-  "dentin": 400.458,
-  "pulp": 17.08,
-  "tooth": 526.812
+  "enamel": 110.041,
+  "dentin": 399.151,
+  "pulp": 17.378,
+  "tooth": 526.569
  },
  "areas_mm2": {
-  "enamel_surface": 183.905,
-  "enamel_dentin_junction": 124.256,
-  "root_surface": 245.851,
-  "pulp_surface": 64.909
+  "enamel_surface": 184.775,
+  "enamel_dentin_junction": 124.179,
+  "root_surface": 246.341,
+  "pulp_surface": 65.313
  },
- "form_designed": "Longer, narrower crown, straight mesial outline, faint cingulum, grooved root",
+ "form_designed": "Longer, narrower crown, straight mesial outline, cusp tip a little lingual of the root axis, faint cingulum, grooved root",
  "form_chosen_where_teeth_vary": null,
  "development_ages": {
   "first_calcification": "4–5 months",

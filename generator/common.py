@@ -15,7 +15,7 @@ import materials as MATS
 TYPES = tuple(TEETH.ORDER)                 # the sixteen tooth-type keys, in the order of teeth.py
 N_TYPES = len(TYPES)
 
-# ---- what every tooth is (tooth_NN.json `note`; glTF `extras.note` from the next build on) -------------------------
+# ---- what every tooth is (tooth_NN.json `note` and glTF `extras.note`) -------------------------
 NOTE = ('Idealised tooth designed by this project\'s generator from textbook descriptions and published average '
         'dimensions: not a scan, not a specimen and not measured from any real tooth. Not reviewed by a dental '
         'anatomist, not validated and not a medical device.')
@@ -80,8 +80,8 @@ GLTF_MATERIALS = {
 KINDS = ('journal article', 'review article', 'textbook', 'book chapter', 'thesis', 'software', 'patent')
 
 # ---- build date ------------------------------------------------------------------------------------------------------
-# The records built before the build date was recorded (all of them up to the next build) were built and measured on
-# 18 November 2026, the date the documents give; they are reported with that date.
+# The records built before the build date was recorded (the first generation of the designs) were built and measured
+# on 18 November 2026, the date the documents give; they are reported with that date.
 LEGACY_BUILD_DATE = '2026-11-18'
 
 
@@ -170,10 +170,10 @@ def provenance_report(records):
 
 
 # ---- COMPATIBILITY: field names of records built before 2026-11-23 ---------------------------------------------------
-# REMOVE AFTER THE NEXT FULL BUILD. Builds from 2026-11-23 on write `type_key`, `type_name`, and `measurement` and
-# `published_spread` in each recorded value; the design records in designs/ and the glTF files were written before
-# that, with `key`, `tooth_type`, and `key` and `spread`. Everything that reads them goes through upgrade(), which
-# accepts both. Once every design record and model file has been rebuilt, delete this block and the calls to it.
+# Builds from 2026-11-23 on write `type_key`, `type_name`, and `measurement` and `published_spread` in each recorded
+# value. The first generation of the designs (the build of 2026-11-18) was written before that, with `key`,
+# `tooth_type`, and `key` and `spread`. Everything that reads a design record or a model's extras goes through
+# upgrade(), which accepts both, so that the tools can still read the first generation's files.
 OLD_NAMES = {'key': 'type_key', 'tooth_type': 'type_name'}
 OLD_RECORDED_NAMES = {'key': 'measurement', 'spread': 'published_spread'}
 

@@ -2,7 +2,7 @@
 
 Everything here describes designed models: idealised teeth written by the generator, not scans or measurements of real teeth. See [`METHODS.md`](METHODS.md) for how they were made.
 
-> **Pre-release.** The layout, file names and field names described here are meant to stay. The values in the files are not: they describe the build of 2026-11-18 and will change as the tooth designs are revised.
+> **Version 2.0.0.** The layout, file names and field names described here are meant to stay. The values in the files are not: they describe the build of 2026-11-29, the second generation of the designs, and change whenever the designs are revised.
 
 ## Units and frame
 
@@ -42,8 +42,8 @@ Each tooth type was designed once, as a right tooth. The left tooth is that toot
 | Path | Format | What it holds |
 |---|---|---|
 | `teeth/NN_<name>/tooth_NN_display.glb` | glTF 2.0 binary | The model at the display level (0.10 mm grid) |
-| `teeth/NN_<name>/tooth_NN_detail.glb` | glTF 2.0 binary | The model at the detail level (0.05 mm grid); not in the repository: to be published as a release file, and written by every build |
-| `teeth/NN_<name>/tooth_NN_display.stl` | binary STL | The whole-tooth surface at the display level; not in the repository: to be published as a release file, and written by `tools/export_stl.py` |
+| `teeth/NN_<name>/tooth_NN_detail.glb` | glTF 2.0 binary | The model at the detail level (0.05 mm grid); not in the repository: published as a release file, and written by every build |
+| `teeth/NN_<name>/tooth_NN_display.stl` | binary STL | The whole-tooth surface at the display level; not in the repository: published as a release file, and written by `tools/export_stl.py` |
 | `teeth/NN_<name>/tooth_NN.json` | JSON | Identity, measured dimensions, form and anatomy notes of one tooth |
 | `teeth/index.csv` | CSV | One row per tooth |
 | `designs/<type>/<type>_design.json` | JSON | The full design record of a tooth type |
@@ -62,12 +62,12 @@ NN is the Universal number with two digits (01–32); `<name>` is, for example, 
 - **Vertex attributes.** `POSITION` (float, mm), `NORMAL` (float, unit length, from the gradient of the design field that defines the interface; a vertex on the cervical line has a copy in each interface it belongs to, with that interface's normal) and `_DEPTH` (float, mm): the distance from the vertex to the nearest sample (a vertex or a triangle's centre) of another interface: from `enamel_surface` to `dej` (enamel thickness), from `root_surface` and from `dej` to `pulp_wall` (dentin thickness over the pulp), and from `pulp_wall` to `root_surface` (the dentin wall around the pulp).
 - **Mesh extras.** `outer_tissue` and `inner_tissue`: the tissues on each side (air, enamel, dentin, pulp).
 - **Materials.** One per interface, double-sided, metallic 0, with a base colour, a roughness (<!-- generated:gltf-roughness -->0.25 on the enamel surface, 0.7 elsewhere<!-- /generated:gltf-roughness -->) and an index of refraction from `KHR_materials_ior` (<!-- generated:gltf-ior -->1.631 enamel surface, 1.582 root surface, 1.540 junction, 1.39 pulp wall<!-- /generated:gltf-ior -->). There are no textures.
-- **File extras** (`extras` at the top level): `name` (for example "Maxillary right central incisor"), the type's name and key (see [Field names before and after the next build](#field-names-before-and-after-the-next-build)), `universal`, `fdi`, `arch` (`upper` or `lower`), `side` (`right` or `left`), `units` ("millimetre"), `frame`, `mesial_axis`, `level_of_detail` (`detail` or `display`), `voxel_mm`, `designed` (true), `note` (what the model is), `materials` (the cited material and optical block, as in `materials/materials.json`) and `modelled_relief_mm` (the relief the mesh itself carries).
+- **File extras** (`extras` at the top level): `name` (for example "Maxillary right central incisor"), `type_name` and `type_key`, `universal`, `fdi`, `arch` (`upper` or `lower`), `side` (`right` or `left`), `units` ("millimetre"), `frame`, `mesial_axis`, `level_of_detail` (`detail` or `display`), `voxel_mm`, `designed` (true), `note` (what the model is), `materials` (the cited material and optical block, as in `materials/materials.json`) and `modelled_relief_mm` (the relief the mesh itself carries).
 - `asset.generator` is "ToothForm designed-tooth generator".
 
 ### STL files
 
-Binary STL written by `tools/export_stl.py` from the glTF files: an 80-byte ASCII header naming the tooth, the facet count, and for each triangle a unit normal (computed from its corners), three corners in millimetres in the tooth's own frame (exactly the glTF positions) and a zero attribute. The default is the closed whole-tooth surface (`tooth_NN_display.stl`); `--tissues` writes `tooth_NN_<level>_enamel.stl`, `_dentin.stl` and `_pulp.stl`. Readers weld corners with identical coordinates; welded this way every edge is met by as many triangles running one way along it as the other, and the enclosed volume is positive. The STL release file will carry the whole-tooth files at the display level. Files written by `tools/export_stl.py` from the display models in this repository match `SHA256SUMS`.
+Binary STL written by `tools/export_stl.py` from the glTF files: an 80-byte ASCII header naming the tooth, the facet count, and for each triangle a unit normal (computed from its corners), three corners in millimetres in the tooth's own frame (exactly the glTF positions) and a zero attribute. The default is the closed whole-tooth surface (`tooth_NN_display.stl`); `--tissues` writes `tooth_NN_<level>_enamel.stl`, `_dentin.stl` and `_pulp.stl`. Readers weld corners with identical coordinates; welded this way every edge is met by as many triangles running one way along it as the other, and the enclosed volume is positive. The STL release file carries the whole-tooth files at the display level. Files written by `tools/export_stl.py` from the display models in this repository match `SHA256SUMS`.
 
 ### `teeth/NN_<name>/tooth_NN.json`
 
@@ -111,24 +111,22 @@ The source IDs of `development_ages`, `anatomy` and `root_and_canals` are those 
 | `recorded` | The published values the type is compared with: `measurement`, `value`, `published_spread`, `source`, `note` |
 | `materials`, `modelled_relief_mm` | The material block and the relief the mesh carries (as in `materials/materials.json`) |
 | `cervical_line` | Points of the cervical line [x, y, z] in the right tooth's frame |
-| `build_date`, `provenance` | Written by builds from 2026-11-23 on; not in the records here. `build_date` is the date of the build (YYYY-MM-DD). `provenance` holds `generator_sha256` (a hash over the generator sources that set the geometry and the measurements), `generator_files` (those files), `build_date`, `python` and `packages` (the versions that built it). `build_designed.py --measure-only` refuses a record whose hash is missing or differs from the current sources, unless `--force` is given |
-| `landmarks` | Cusped teeth except the mandibular first molar (whose design module records none): `cusps` (name → [x, y] of each tip), `fossa`, `pits`, `chamber`, `furcation` ([x, y] points), as designed. These are in the generator's design frame (x towards mesial, y facial), not the right tooth's frame: for a lower tooth, negate x to place them on the right tooth |
+| `build_date`, `provenance` | `build_date` is the date of the build (YYYY-MM-DD). `provenance` holds `generator_sha256` (a hash over the generator sources that set the geometry and the measurements), `generator_files` (those files), `build_date`, `python` and `packages` (the versions that built it). `build_designed.py --measure-only` refuses a record whose hash is missing or differs from the current sources, unless `--force` is given |
+| `landmarks` | Premolars and molars except the mandibular first molar (the records of the mandibular first molar, the incisors and the canines have no `landmarks`): `cusps` (name → [x, y] of each tip), `fossa`, `pits`, `chamber`, `furcation` ([x, y] points), as designed. These are in the generator's design frame (x towards mesial, y facial), not the right tooth's frame: for a lower tooth, negate x to place them on the right tooth |
 
 **Measurement keys** follow a pattern. `md`, `fl` and `bl` are mesiodistal, faciolingual and buccolingual widths; `Nmm` is a level N mm below the cervical line, `Nmm_from_apex` or `Nmm_above_apex` N mm from a root's apex, `Nmm_below_furcation` N mm below a furcation; `cej`, `mid_root` and `apical_third` are levels on the root; `mb`, `ml`, `db`, `dl`, `b`, `l`, `p`, `d` name cusps, roots or canals (mesiobuccal, mesiolingual, distobuccal, distolingual, buccal, lingual, palatal, distal). Groups: crown and root sizes (`crown_*`, `root_*`, `*_root_length`, `overall_length`, `cervix_*`, `cej_*`); contours (`contact_*_height`, `facial_crest_*`, `lingual_crest_*`, `labial_surface_angle_deg`, `lingual_fossa_depth`, `*_marginal_ridge_height`); cusps (`cusp_height_*`, `intercusp_*_*`, `cusp_tip_*`, `central_fossa_*`, `occlusal_table_*`); enamel (`enamel_*`, `incisal_thickness_*`); volumes and areas (`*_volume_mm3`, `*_area_mm2`, `crown_dentin_pulp_volume_mm3`); pulp and canals (`pulp_*`, `chamber_*`, `floor_to_*_horn`, `pulp_horn_*`, `orifice_*_*`, `canal_*`, `canal_end_to_apex*`, `canal_length_*`); dentin walls (`wall_*`, `dentin_*`, `danger_zone_min_*`); furcations and roots (`furcation_below_*`, `root_trunk_*`, `*_root_*`, `root_divergence_*_deg`, `interapical_*`, `mesial_root_*concavity`); distances to the pulp from the cusp (`cusp_to_*`), from the midpoint between the cusp tips (`cuspmid_to_*`) or from the central fossa (`fossa_to_*`); and the Kvaal age-estimation ratios (`kvaal_*`). `literature/comparison/measurements_all.csv` gives every key a label in words.
 
-### Field names before and after the next build
+### Field names of the first build
 
-The design records in `designs/` and the glTF files in `teeth/` were written by the build of 2026-11-18, before the field names were unified. Until the next build they use older names; the tables above give the new ones. The tools read both.
+The design records in `designs/` and the glTF files in `teeth/` use the field names in the tables above. Files written by the build of 2026-11-18 (the first generation of the designs, kept in this repository's history and described in [`history/2026-11-18-build.md`](history/2026-11-18-build.md)) used older names, before the field names were unified; the tools read both.
 
-| Where | Name today | Name the next build writes |
+| Where | Name in the first build | Name now |
 |---|---|---|
 | Design record and glTF `extras` | `key` | `type_key` |
 | Design record and glTF `extras` | `tooth_type` | `type_name` |
 | Each entry of `recorded` in a design record | `key`, `spread` | `measurement`, `published_spread` |
 | Design record | (none) | `build_date`, `provenance` |
 | glTF `extras` | `note`: "Idealised tooth generated from textbook form and average dimensions; not measured from any specimen." | `note`: the same text as in `tooth_NN.json` |
-
-Because of these changes, the next build's model files will differ from those here even where the geometry is the same.
 
 ### `literature/`
 
@@ -184,4 +182,4 @@ The literature records the generator loads (`references.py`), one file per searc
 
 ### `SHA256SUMS`
 
-One line per model file, `<sha256>  <path>`, for the display and detail glTF files and the whole-tooth STL files of all 32 teeth of the build described here. The detail and STL files are not in the repository; they will be published as release files. Check the files you have with `shasum -a 256 -c --ignore-missing SHA256SUMS` (on Linux, `sha256sum -c --ignore-missing SHA256SUMS`; on Windows, see the README).
+One line per model file, `<sha256>  <path>`, for the display and detail glTF files and the whole-tooth STL files of all 32 teeth of the build described here. The detail and STL files are not in the repository; they are published as release files. Check the files you have with `shasum -a 256 -c --ignore-missing SHA256SUMS` (on Linux, `sha256sum -c --ignore-missing SHA256SUMS`; on Windows, see the README).

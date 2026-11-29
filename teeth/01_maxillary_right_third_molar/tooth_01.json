@@ -22,40 +22,40 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 442616,
-   "dentin": 553164,
-   "pulp": 110404,
-   "surface": 564440
+   "enamel": 437512,
+   "dentin": 546892,
+   "pulp": 108940,
+   "surface": 560832
   },
   "display": {
-   "enamel": 110048,
-   "dentin": 138224,
-   "pulp": 27628,
-   "surface": 140976
+   "enamel": 109016,
+   "dentin": 136308,
+   "pulp": 26928,
+   "surface": 140132
   }
  },
  "dimensions_mm": {
-  "crown_length": 6.906,
-  "root_length": 11.115,
-  "overall_length": 18.022,
-  "crown_md": 8.836,
-  "crown_fl": 10.667,
-  "cervix_md": 6.853,
-  "cervix_fl": 9.759,
-  "cej_curve_mesial": 0.631,
-  "cej_curve_distal": 0.172
+  "crown_length": 6.936,
+  "root_length": 11.109,
+  "overall_length": 18.046,
+  "crown_md": 8.786,
+  "crown_fl": 10.644,
+  "cervix_md": 6.896,
+  "cervix_fl": 9.75,
+  "cej_curve_mesial": 0.572,
+  "cej_curve_distal": 0.147
  },
  "volumes_mm3": {
-  "enamel": 211.52,
-  "dentin": 550.003,
-  "pulp": 32.109,
-  "tooth": 793.632
+  "enamel": 215.569,
+  "dentin": 544.02,
+  "pulp": 29.299,
+  "tooth": 788.888
  },
  "areas_mm2": {
-  "enamel_surface": 242.551,
-  "enamel_dentin_junction": 140.063,
-  "root_surface": 255.495,
-  "pulp_surface": 99.09
+  "enamel_surface": 240.88,
+  "enamel_dentin_junction": 137.306,
+  "root_surface": 253.982,
+  "pulp_surface": 96.266
  },
  "form_designed": "Smallest crown, roots fused into one tapering body, three canals",
  "form_chosen_where_teeth_vary": {

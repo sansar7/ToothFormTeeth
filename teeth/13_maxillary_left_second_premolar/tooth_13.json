@@ -22,40 +22,40 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 379008,
-   "dentin": 449940,
-   "pulp": 69672,
-   "surface": 480980
+   "enamel": 379596,
+   "dentin": 450460,
+   "pulp": 67896,
+   "surface": 482460
   },
   "display": {
-   "enamel": 94396,
-   "dentin": 112484,
-   "pulp": 17464,
-   "surface": 120256
+   "enamel": 94568,
+   "dentin": 112140,
+   "pulp": 16748,
+   "surface": 120556
   }
  },
  "dimensions_mm": {
-  "crown_length": 8.104,
-  "root_length": 14.037,
-  "overall_length": 22.141,
-  "crown_md": 6.832,
-  "crown_fl": 9.041,
-  "cervix_md": 4.841,
-  "cervix_fl": 8.091,
-  "cej_curve_mesial": 0.974,
-  "cej_curve_distal": 0.28
+  "crown_length": 8.203,
+  "root_length": 14.016,
+  "overall_length": 22.219,
+  "crown_md": 6.867,
+  "crown_fl": 8.992,
+  "cervix_md": 4.902,
+  "cervix_fl": 8.122,
+  "cej_curve_mesial": 0.977,
+  "cej_curve_distal": 0.291
  },
  "volumes_mm3": {
-  "enamel": 152.735,
-  "dentin": 383.852,
-  "pulp": 15.801,
-  "tooth": 552.388
+  "enamel": 153.496,
+  "dentin": 382.564,
+  "pulp": 14.732,
+  "tooth": 550.792
  },
  "areas_mm2": {
-  "enamel_surface": 209.41,
-  "enamel_dentin_junction": 124.986,
-  "root_surface": 222.348,
-  "pulp_surface": 67.49
+  "enamel_surface": 209.873,
+  "enamel_dentin_junction": 126.067,
+  "root_surface": 221.8,
+  "pulp_surface": 66.03
  },
  "form_designed": "Two nearly equal cusps, short central groove, one root with one oval canal",
  "form_chosen_where_teeth_vary": {

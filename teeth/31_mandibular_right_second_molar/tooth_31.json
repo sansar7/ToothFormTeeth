@@ -22,44 +22,44 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 544024,
-   "dentin": 789072,
-   "pulp": 142380,
-   "surface": 780684
+   "enamel": 542672,
+   "dentin": 793892,
+   "pulp": 147348,
+   "surface": 782464
   },
   "display": {
-   "enamel": 135640,
-   "dentin": 196832,
-   "pulp": 35508,
-   "surface": 195072
+   "enamel": 135116,
+   "dentin": 198196,
+   "pulp": 36660,
+   "surface": 195452
   }
  },
  "dimensions_mm": {
-  "crown_length": 7.303,
-  "root_length": 13.45,
-  "mesial_root_length": 13.45,
-  "distal_root_length": 13.004,
-  "overall_length": 20.753,
-  "crown_md": 10.649,
-  "crown_fl": 9.961,
-  "cervix_md": 8.534,
-  "cervix_fl": 8.844,
-  "cej_curve_mesial": 0.756,
-  "cej_curve_distal": 0.262
+  "crown_length": 7.29,
+  "root_length": 13.356,
+  "mesial_root_length": 13.356,
+  "distal_root_length": 12.992,
+  "overall_length": 20.646,
+  "crown_md": 10.67,
+  "crown_fl": 9.918,
+  "cervix_md": 8.556,
+  "cervix_fl": 8.851,
+  "cej_curve_mesial": 0.837,
+  "cej_curve_distal": 0.254
  },
  "volumes_mm3": {
-  "enamel": 238.388,
-  "dentin": 736.165,
-  "pulp": 35.06,
-  "tooth": 1009.613
+  "enamel": 246.989,
+  "dentin": 722.038,
+  "pulp": 37.539,
+  "tooth": 1006.567
  },
  "areas_mm2": {
-  "enamel_surface": 291.674,
-  "enamel_dentin_junction": 182.724,
-  "root_surface": 412.51,
-  "pulp_surface": 130.662
+  "enamel_surface": 292.234,
+  "enamel_dentin_junction": 181.449,
+  "root_surface": 411.814,
+  "pulp_surface": 132.436
  },
- "form_designed": "Four cusps with a cross-shaped groove pattern, roots closer and more parallel, three canals",
+ "form_designed": "Four cusps with a cross-shaped groove pattern, roots closer, more parallel and inclined distally, three canals",
  "form_chosen_where_teeth_vary": {
   "form": "Four cusps with a cross-shaped groove pattern, two separate roots, three canals",
   "why": "Four cusps in 72–94%; C-shaped canals are the minority outside East Asian samples"

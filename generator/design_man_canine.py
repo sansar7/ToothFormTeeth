@@ -23,7 +23,7 @@ def build(h=0.1):
     XD = curve([(-15.95, -1.20), (-14.5, -1.55), (-12.0, -1.90), (-9.0, -2.12), (-6.0, -2.30), (-3.0, -2.50), (-1.0, -2.64),
                 (0.0, -2.70), (1.5, -2.90), (3.5, -3.25), (5.5, -3.52), (6.6, -3.60), (7.3, -3.60), (8.0, -3.38), (8.8, -2.70),
                 (9.6, -1.90), (10.4, -1.25), (11.0, -0.85), (12.0, -0.85)], smooth=0.30)
-    # --- proximal view: less bulky than the upper canine, cusp tip over the root axis
+    # --- proximal view: less bulky than the upper canine (the lingual lean of the incisal half is added below)
     YF = curve([(-15.95, 0.60), (-14.5, 1.38), (-12.0, 2.15), (-9.0, 2.70), (-6.0, 3.12), (-3.0, 3.45), (-1.0, 3.58),
                 (0.0, 3.60), (1.0, 3.78), (2.4, 3.86), (4.0, 3.66), (5.6, 3.24), (7.2, 2.64), (8.6, 2.08), (9.8, 1.52),
                 (10.5, 1.22), (11.0, 1.05), (12.0, 1.05)], smooth=0.30)
@@ -38,6 +38,9 @@ def build(h=0.1):
     n_df = curve([(-15.95, 2.0), (-8, 2.1), (0, 2.10), (3, 1.95), (6, 1.85), (9, 1.9), (11, 2.0)])(zs)
     n_l = curve([(-15.95, 2.0), (-8, 1.9), (0, 1.85), (3, 1.9), (6, 2.1), (9, 2.1), (11, 2.0)])(zs)
     body = Loft(xm, xd, yf, yl, mu=mu, lam=lam, n=(n_mf, n_df, n_l, n_l))
+    # the crown leans lingually from the cervical third up, evenly, so the cusp tip sits a little lingual of the root
+    # axis; and it is turned a little distolingually: the distal cusp ridge lies lingual of the tip (sampled further facially)
+    y = y + 0.62 * smoothstep(z, 1.0, H + 1.5) + 0.55 * smoothstep(-x, 0.3, 3.3) * smoothstep(z, 4.0, 9.5)
     d = to_distance(body.evaluate(x, y), h)
     ux, uy = body.directions()
     labial = smoothstep(uy, 0.10, 0.65)
@@ -55,7 +58,7 @@ def build(h=0.1):
     d = d + 0.08 * bump(z, 2.8, 1.7) * smoothstep(-ux, 0.45, 0.85) * smoothstep(uy, -0.2, 0.5)
     # --- root: developmental depressions on the mesial and distal surfaces, the distal one deeper
     groove = smoothstep(-z, 1.5, 4.0) * (1.0 - smoothstep(-z, 10.5, 13.8))
-    d = d + groove * bump(uy, 0.0, 0.42) * (0.16 * smoothstep(ux, 0.6, 0.9) + 0.21 * smoothstep(-ux, 0.6, 0.9))
+    d = d + groove * bump(uy, 0.0, 0.32) * (0.28 * smoothstep(ux, 0.6, 0.9) + 0.40 * smoothstep(-ux, 0.6, 0.9))
 
     d = smax(d, dome(x, y, z, 0.0, 0.38, H, 0.72, 0.56, ky=1.6), 0.30)      # cusp tip, blunter than the upper canine's
     d = smax(d, dome(x, y, z, -0.75, 0.0, -R, 0.50, 1.6, top=False), 0.25)
@@ -71,7 +74,7 @@ def build(h=0.1):
 
     # --- pulp: one horn towards the cusp; a canal that is wide labiolingually and round near the apex
     xc = curve([(-15.95, -0.75), (-12.0, -0.48), (-8.5, -0.22), (-4.0, -0.07), (0.0, 0.0), (2.0, -0.02), (4.0, -0.08), (6.5, -0.05)])(zs) + 0.03 * noise1d(zs, 4.0, SEED + 20)
-    yc = curve([(-15.95, 0.0), (0.0, 0.0), (2.5, 0.02), (4.4, 0.12), (5.9, 0.30)])(zs) + 0.03 * noise1d(zs, 4.0, SEED + 21)
+    yc = curve([(-15.95, 0.0), (-8.0, 0.04), (0.0, 0.0), (2.5, 0.02), (4.4, 0.12), (5.9, 0.30)])(zs) + 0.03 * noise1d(zs, 4.0, SEED + 21)
     WX = curve([(-15.35, 0.14), (-14.95, 0.165), (-13.95, 0.20), (-11.0, 0.25), (-8.0, 0.31), (-4.0, 0.42), (0.0, 0.58),
                 (2.2, 0.72), (3.8, 0.56), (5.0, 0.28), (5.9, 0.10)], smooth=0.25)
     WY = curve([(-15.35, 0.15), (-14.95, 0.225), (-13.95, 0.26), (-11.0, 0.34), (-8.0, 0.50), (-4.0, 0.72), (0.0, 0.90),

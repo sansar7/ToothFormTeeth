@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for looking at ToothForm Designed Teeth. It is pre-release: the tooth designs are still being revised, so the models and numbers will change, and nothing has been released yet.
+Thank you for looking at ToothForm Designed Teeth. A later version may revise the tooth designs, so the models and numbers can change from one version to the next.
 
 ## Issues are welcome
 

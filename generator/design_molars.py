@@ -73,33 +73,33 @@ def _root(g, h, R):
 
 
 def _pulp(g, h, P):
-    x, y, z, zs = g.x, g.y, g.z, g.zs
-    C = P['chamber']
-    x0, y0 = C['centre']
-    sc = curve(C['scale'])(zs)                                            # the chamber narrows towards its floor
-    am, ad = C['half_md']; bf, bl = C['half_bl']
-    A = np.where(x >= x0, am, ad) * (1.0 + C['md_by_y'] * (y - y0)) * sc
-    B = np.where(y >= y0, bf, bl) * (1.0 + C['bl_by_x'] * (x - x0)) * sc
-    nn = C['n']
-    f = (np.abs((x - x0) / A) ** nn + np.abs((y - y0) / B) ** nn) ** (1.0 / nn) - 1.0
-    ch = to_distance(f.astype(F32), h)
-    rim = np.sqrt(((x - x0) / (0.5 * (am + ad))) ** 2 + ((y - y0) / (0.5 * (bf + bl))) ** 2)
-    base = C['floor'] - C['floor_drop'] * smoothstep(rim, 0.35, 1.0)      # the floor is highest in the middle
-    for (gx, gy), (hx, hy), depth, w in C.get('floor_grooves', ()):       # grooves of the floor that join the orifices
-        t = np.clip(((x - gx) * (hx - gx) + (y - gy) * (hy - gy)) / ((hx - gx) ** 2 + (hy - gy) ** 2), 0.0, 1.0)
-        dist2 = (x - gx - t * (hx - gx)) ** 2 + (y - gy - t * (hy - gy)) ** 2
-        base = base - depth * np.exp(-dist2 / w ** 2)
-    ch = smax(smax(ch, z - C['roof'], 0.30), -(z - base), 0.30)
-    for a, b, ra, rb in P['horns']:
-        ch = smin(ch, K.cone(g, a, b, ra, rb), 0.30)
-    canals = None; curves = {}
+    """Chamber, horns and canals. The chamber floor is drawn through the canal orifices, so every canal leaves from
+    an angle of the floor; the canals stay separate (the ideal form: no isthmus or other connection between them)."""
+    zs = g.zs
+    C = dict(P['chamber'])
+    curves = {}; full = {}
     for name, N in P['canals'].items():
         xc, yc = curve(N['xc']), curve(N['yc'])
-        rmd, rbl = curve(N['r_md'], smooth=0.25), curve(N['r_bl'], smooth=0.25)
+        full[name] = (xc, yc, curve(N['r_md'], smooth=0.25), curve(N['r_bl'], smooth=0.25))
+        curves[name] = (xc, yc)
+    cen, pts = orifice_plan_for(P, full, C['floor'])
+    C.setdefault('floor_outline', K.hull(pts))
+    C.setdefault('orifices', list(cen.values()))
+    if C.get('floor_grooves') == 'auto':                                  # the grooves that join neighbouring orifices
+        out = C['floor_outline']
+        C['floor_grooves'] = [(out[i], out[(i + 1) % len(out)], 0.10, 0.38) for i in range(len(out))]
+    ch = K.chamber(g, h, C, P['horns'])
+    canals = None
+    for name, N in P['canals'].items():
+        xc, yc, rmd, rbl = full[name]
         ca = K.canal(g, xc, yc, rmd, rbl, N['top'], N['bottom'])
         canals = ca if canals is None else np.minimum(canals, ca)
-        curves[name] = (xc, yc)
     return smin(ch, canals, 0.50).astype(F32), curve(P['wall'])(zs), curves
+
+
+def orifice_plan_for(P, full, floor):
+    """Orifice centres and floor-outline points, taken where the canals cross the level just under the floor."""
+    return K.orifice_plan({k: v for k, v in full.items() if P['canals'][k]['top'] > floor - 0.5}, floor - 0.35)
 
 
 def _molar(h, S):
@@ -160,6 +160,12 @@ def _molar(h, S):
     T_occ = tip_t + (E['incline'] - tip_t) * smoothstep(r_tip, 0.6, 2.0)
     del r_all, tip_t
     T = T_wall + (T_occ * prox - T_wall) * smoothstep(z, E['z0'], E['z1'])
+    # the marginal ridges are ridges of dentin too: thinner enamel along their crests keeps the junction from flattening there
+    d_mr = np.minimum.reduce([K.polyline_distance(g.xs[:, None, None], g.ys[None, :, None], np.asarray(rd['pts'], float)[:, :2])[0]
+                              for rd in O['ridges'] if rd['slope'] >= 0.9])
+    hr = min(float(np.asarray(rd['pts'], float)[:, 2].min()) for rd in O['ridges'] if rd['slope'] >= 0.9)      # the crests; not the contact areas below them
+    T = T * (1.0 - E.get('ridge_thin', 0.20) * np.exp(-(d_mr / 1.0) ** 2) * smoothstep(z, hr - 0.65, hr + 0.1))
+    del d_mr
     t = K.enamel_map(hc, T, E['span'])
     del ux, uy, buccal, lingual, cej, T, T_wall, T_occ, r_tip, prox
 

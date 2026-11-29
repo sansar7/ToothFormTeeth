@@ -28,7 +28,7 @@ LABELS = {
     'overall_length': 'Overall length', 'crown_md': 'Crown, mesiodistal', 'crown_fl': 'Crown, faciolingual', 'cervix_md': 'Cervix, mesiodistal', 'cervix_fl': 'Cervix, faciolingual',
     'cej_curve_mesial': 'Cervical line curvature, mesial', 'cej_curve_distal': 'Cervical line curvature, distal', 'crown_to_root_ratio': 'Root-to-crown length ratio',
     'incisal_thickness_1mm_below': 'Incisal ridge thickness, 1 mm below the edge', 'labial_surface_angle_deg': 'Labial surface angle (degrees)',
-    'cusp_tip_labial_of_axis': 'Cusp tip labial of the root axis', 'cusp_angle_deg': 'Cusp angle (degrees)',
+    'cusp_tip_labial_of_axis': 'Cusp tip labial (+) or lingual (−) of the root axis', 'cusp_angle_deg': 'Cusp angle (degrees)',
     'enamel_labial_1mm': 'Labial enamel 1 mm above the cervical line', 'enamel_labial_3mm': 'Labial enamel 3 mm above', 'enamel_labial_5mm': 'Labial enamel 5 mm above',
     'enamel_lingual_5mm': 'Lingual enamel 5 mm above the cervical line', 'enamel_over_dentin_tip': 'Enamel over the dentin tip',
     'enamel_proximal_mesial': 'Proximal enamel at the mesial contact', 'enamel_proximal_distal': 'Proximal enamel at the distal contact',
