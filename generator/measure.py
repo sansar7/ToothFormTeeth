@@ -110,6 +110,17 @@ def _in_box(v, box):
     return (v[:, 0] >= box[0]) & (v[:, 0] <= box[1]) & (v[:, 1] >= box[2]) & (v[:, 1] <= box[3])
 
 
+def _climb(v, x, y, step=0.35):
+    """The summit reached from (x, y) by going to the highest point within `step` again and again: a cusp's own tip, though a
+    ridge near it stands higher."""
+    p = np.array([x, y, -99.0])
+    while True:
+        near = v[(v[:, 0] - p[0]) ** 2 + (v[:, 1] - p[1]) ** 2 < step ** 2]; q = near[np.argmax(near[:, 2])]
+        if q[2] <= p[2]:
+            return p
+        p = q
+
+
 def _cusped(m, res, P, pr, crown, crown_top, zf, zl, line):
     """Premolars and molars: cusps, occlusal table, enamel at set places, pulp chamber, furcations,
     roots, canals and orifices, located from the design's landmarks and measured on the built tooth."""
@@ -122,9 +133,8 @@ def _cusped(m, res, P, pr, crown, crown_top, zf, zl, line):
     long_ = lambda k: ({'B': 'buccal', 'L': 'lingual'}.get(k, k.lower()))
     at = lambda p_: float(ed[np.argmin(((ev - np.asarray(p_)) ** 2).sum(axis=1))])
     tips = {}
-    for name, (cx, cy) in lm['cusps'].items():
-        sel = ev[(ev[:, 0] - cx) ** 2 + (ev[:, 1] - cy) ** 2 < 1.2 ** 2]
-        tips[short(name)] = sel[np.argmax(sel[:, 2])]
+    for name, (cx, cy) in ((k, c[:2]) for k, c in lm['cusps'].items()):
+        tips[short(name)] = _climb(ev, cx, cy)
         m['cusp_height_%s' % long_(name)] = float(tips[short(name)][2])
         m['cusp_tip_x_%s' % long_(name)] = float(tips[short(name)][0]); m['cusp_tip_y_%s' % long_(name)] = float(tips[short(name)][1])
         m['enamel_cusp_tip_%s' % long_(name)] = at(tips[short(name)])
@@ -291,19 +301,178 @@ def _cusped(m, res, P, pr, crown, crown_top, zf, zl, line):
         m['mesial_root_concavity'] = best
 
 
+# ------------------------------------------------------------------ the crown's outline, seen from the side and from the front
+def _silhouette(F, axis, u):
+    """For every height the first and the last place inside the tooth along `u`, seen through it along the other level axis."""
+    M = F.min(axis=axis)
+    lo = np.full(M.shape[1], np.nan); hi = lo.copy()
+    for k in range(M.shape[1]):
+        c = M[:, k]; i = np.nonzero(c < 0)[0]
+        if len(i) and i[0] > 0 and i[-1] < len(c) - 1:
+            a, b = i[0], i[-1]
+            lo[k] = u[a - 1] + (u[a] - u[a - 1]) * c[a - 1] / (c[a - 1] - c[a]); hi[k] = u[b] + (u[b + 1] - u[b]) * c[b] / (c[b] - c[b + 1])
+    return lo, hi
+
+
+def _profile(z, r, zc, top, lean, part):
+    """One side of an outline: r is the distance outwards at the heights z, zc the cervical line's height on that side, top
+    that of its edge or cusp tip, lean how far the crown's axis leans outwards (mm per mm). Everything is taken along and
+    square to that axis. Returns the greatest bulge beyond the cervical line, its height above it, and in degrees: how the
+    crown leaves the line (up to half that height), how the root arrives at it (its last 1.2 mm) and how the wall falls
+    back towards the axis above the bulge (over the part `part` of the way up to the top)."""
+    ok = np.isfinite(r); z, r = z[ok], r[ok]
+    c = 1.0 / np.sqrt(1.0 + lean * lean); s = lean * c
+    up, out = z * c + r * s, r * c - z * s
+    u0, o0 = np.interp(zc, z, up), np.interp(zc, z, out)
+    u1 = np.interp(top - 0.05, z, up)
+    crest = (z > zc) & (up < u0 + 0.93 * (u1 - u0)); i = np.nonzero(crest)[0][int(np.argmax(out[crest]))]
+    height = up[i] - u0
+
+    def slope(a, b):
+        q = (up >= a) & (up <= b)
+        return float(np.degrees(np.arctan(np.polyfit(up[q], out[q], 1)[0])))
+    away = float(np.degrees(np.arctan((np.interp(u0 + 0.5 * height, up, out) - o0) / (0.5 * height))))
+    return out[i] - o0, height, away, slope(u0 - 1.2, u0 - 0.1), -slope(up[i] + part[0] * (u1 - up[i]), up[i] + part[1] * (u1 - up[i]))
+
+
+def _crown_profiles(m, pr, line, near, ev, anterior):
+    """The crown's outline as Hisamitsu (1974) measured it on photographs of unworn teeth. Angles are against the crown's
+    axis in that view: the line from the middle of the tooth's width at the cervical line to the middle of its width a third
+    of the crown's height below the edge or the cusp tips."""
+    zs = pr.zs; top = float(ev[:, 2].max())
+    level = lambda a, w, f: float(f(line[near(a, w)][:, 2]))
+    zf, zl, zm, zd = level(90, 12, np.median), level(-90, 12, np.median), level(0, 12, np.max), level(180, 12, np.max)
+    y0, y1 = float(ev[:, 1].min()), float(ev[:, 1].max()); third = 0.3 * (y1 - y0)
+    tf, tl = (top, top) if anterior else (float(ev[ev[:, 1] > y1 - third][:, 2].max()), float(ev[ev[:, 1] < y0 + third][:, 2].max()))
+    yl, yf = _silhouette(pr.F['outer'], 0, pr.ys); xd, xm = _silhouette(pr.F['outer'], 1, pr.xs)
+    at = lambda q, z: float(np.interp(z, zs[np.isfinite(q)], q[np.isfinite(q)]))
+
+    def lean(lo, zlo, hi, zhi):
+        z0 = (zlo + zhi) / 2; z1 = z0 + (top - z0) * 2 / 3
+        return ((at(lo, z1) + at(hi, z1)) - (at(lo, zlo) + at(hi, zhi))) / 2 / (z1 - z0)
+    ky, kx = lean(yl, zl, yf, zf), lean(xd, zd, xm, zm)
+    m['crown_axis_leans_lingually_deg'] = -float(np.degrees(np.arctan(ky)))
+    for name, r, zc, t, k, part in (('facial', yf, zf, tf, ky, (0.10, 0.60)), ('lingual', -yl, zl, tl, -ky, (0.10, 0.45) if anterior else (0.10, 0.60)),
+                                    ('mesial', xm, zm, top, kx, (0.1, 0.6)), ('distal', -xd, zd, top, -kx, (0.1, 0.6))):
+        bulge, height, away, root, wall = _profile(zs, r, zc, t, k, part)
+        m['crown_bulge_beyond_cej_%s' % name] = bulge; m['emergence_angle_%s_deg' % name] = away
+        if name in ('facial', 'lingual'):
+            m['height_of_contour_above_cej_%s' % name] = height; m['bulge_to_root_angle_%s_deg' % name] = away - root; m['wall_angle_above_crest_%s_deg' % name] = wall
+        else:
+            m['contact_level_above_cej_%s' % name] = height
+
+
+def _cervical_surface(line, xs, ys):
+    """Height, over the grid (x, y), of the smooth surface that the closed cervical line spans, like a film across the neck:
+    each harmonic of the line's height falls off towards the middle with its own power of the distance."""
+    c = (line[:, :2].max(axis=0) + line[:, :2].min(axis=0)) / 2; d = line[:, :2] - c
+    a = np.arctan2(d[:, 1], d[:, 0]); o = np.argsort(a); t = np.linspace(-np.pi, np.pi, 180, endpoint=False)
+    R = np.interp(t, a[o], np.hypot(d[:, 0], d[:, 1])[o], period=2 * np.pi); k = np.fft.rfft(np.interp(t, a[o], line[o, 2], period=2 * np.pi)) / 180.0
+    X, Y = np.meshgrid(xs - c[0], ys - c[1], indexing='ij'); T = np.arctan2(Y, X)
+    r = np.minimum(np.hypot(X, Y) / np.interp(T, t, R, period=2 * np.pi), 1.0)
+    return k[0].real + sum(2.0 * r ** n * (k[n] * np.exp(1j * n * (T + np.pi))).real for n in range(1, 13))
+
+
+# ------------------------------------------------------------------ relief of the occlusal surface
+def _top_surface(F, zs):
+    """Height of the uppermost surface over the grid (x, y); far below where there is none."""
+    n = F.shape[2]; inside = F < 0
+    k = n - 1 - inside[:, :, ::-1].argmax(axis=2); has = inside.any(axis=2) & (k < n - 1); k = np.minimum(k, n - 2)
+    a, b = (np.take_along_axis(F, (k + d)[:, :, None], axis=2)[:, :, 0].astype(float) for d in (0, 1))
+    return np.where(has, zs[k] + (zs[1] - zs[0]) * a / np.where(has, a - b, 1.0), -99.0)
+
+
+def _pass_height(H, a, b):
+    """The highest level at which two summits are still joined: the lowest point of the best way from one to the other."""
+    lo, hi = -20.0, float(min(H[a], H[b]))
+    for _ in range(16):
+        mid = 0.5 * (lo + hi); lab = ndi.label(H >= mid)[0]
+        lo, hi = (mid, hi) if lab[a] == lab[b] and lab[a] else (lo, mid)
+    return lo
+
+
+def _summit(H, pr, x, y, radius):
+    """Grid place of the highest point within `radius` of (x, y)."""
+    r = (pr.xs[:, None] - x) ** 2 + (pr.ys[None, :] - y) ** 2
+    return np.unravel_index(int(np.argmax(np.where(r < radius ** 2, H, -99.0))), H.shape)
+
+
+def _levelled(H, pr, cusps):
+    """Heights over the plane through three cusps (places on the grid), measured square to it."""
+    P = np.array([[pr.xs[i], pr.ys[j], 1.0] for i, j in cusps]); p, q, r = np.linalg.solve(P, np.array([H[c] for c in cusps]))
+    h = (H - (p * pr.xs[:, None] + q * pr.ys[None, :] + r)) / np.sqrt(1.0 + p * p + q * q)
+    return np.where(H > -90, h, -20.0)
+
+
+def _relief(m, pr, lm, arch):
+    """Molars: heights above the deepest point of the central fossa with the plane of three cusps level, for the enamel surface
+    and for the junction under it (edj_), as Kanazawa, Sekikawa and Ozaki measured them on hardly worn teeth; and the central pit
+    as Iwakura, Shimada and Inoue found it with a ball of 1 mm and a needle. A notch or a marginal ridge is the lowest point of
+    the crest between its two cusps."""
+    cusps = lm['cusps']; fx, fy = lm.get('fossa', (0.0, 0.0))[:2]
+    names = [k for k in ('MB', 'DB', 'D', 'ML', 'DL') if k in cusps]
+    last = 'D' if 'D' in cusps else 'DB'                                  # the last buccal cusp, from which the distal marginal ridge runs
+    basin = (pr.xs[:, None] - fx) ** 2 + (pr.ys[None, :] - fy) ** 2 < 1.3 ** 2
+    for pre, field in (('', 'outer'), ('edj_', 'body')):
+        H = _top_surface(pr.F[field], pr.zs)
+        tip = {k: _summit(H, pr, cusps[k][0], cusps[k][1], 0.9) for k in names}
+        plane = ('MB', 'ML', 'DB') if arch == 'upper' or 'DL' not in tip else ('MB', 'ML', 'DL')
+        h = _levelled(H, pr, [tip[k] for k in plane])
+        pit = float(ndi.gaussian_filter(h, 0.10 / pr.g.h)[basin].min())       # a moire picture does not see into the narrowest creases
+        flat = {k: np.array([pr.xs[t[0]], pr.ys[t[1]]]) for k, t in tip.items()}
+        if arch == 'lower':
+            m[pre + 'central_fossa_below_mb_ml_dl_cusp_plane'] = -pit
+            for k in ('DB', 'D'):
+                if k in tip:
+                    m['%scusp_height_%s_above_central_fossa' % (pre, k.lower())] = float(h[tip[k]]) - pit
+            for name, a, b in (('mb_groove_notch', 'MB', 'DB'), ('db_groove_notch', 'DB', 'D'), ('lingual_notch', 'ML', 'DL'),
+                               ('mesial_marginal_ridge', 'MB', 'ML'), ('distal_marginal_ridge', last, 'DL')):
+                if a in tip and b in tip:
+                    m['%s%s_above_central_fossa' % (pre, name)] = _pass_height(h, tip[a], tip[b]) - pit
+        for a, b in (('MB', 'ML'), ('DB', 'DL'), ('ML', 'DL'), ('MB', 'D')):
+            if a in tip and b in tip and '%sintercusp_%s_%s' % (pre, a.lower(), b.lower()) not in m:
+                m['%sintercusp_%s_%s' % (pre, a.lower(), b.lower())] = float(np.linalg.norm(flat[a] - flat[b]))
+        if not pre:
+            ball = 0.5; n = int(np.ceil(ball / pr.g.h)); (i0, i1), (j0, j1) = (np.nonzero(basin.any(axis=d))[0][[0, -1]] for d in (1, 0))
+            best = np.full((i1 + 1 - i0, j1 + 1 - j0), -20.0)
+            for di in range(-n, n + 1):
+                for dj in range(-n, n + 1):
+                    d2 = (di * di + dj * dj) * pr.g.h ** 2
+                    if d2 <= ball * ball:
+                        best = np.maximum(best, h[i0 + di:i1 + 1 + di, j0 + dj:j1 + 1 + dj] + np.sqrt(ball * ball - d2) - ball)
+            rest, deep = float(best.min()), float(h[basin].min())                 # where the ball's lowest point comes to rest; the pit's bottom
+            m['central_pit_below_three_cusp_plane'] = -rest
+            m['central_pit_opening_angle_deg'] = float(np.degrees(2 * np.arcsin(ball / (ball + max(rest - deep, 0.0)))))
+
+
+def _premolar_relief(m, pr, lm):
+    """Premolars: the lingual cusp above its own cervical line, the groove below the line through the two cusp tips, the slopes of the
+    cusps' inner faces against the level, and the angle of the buccal cusp's ridges seen from the side."""
+    c = lm['cusps']; lingual = next((c[k] for k in ('L', 'P', 'ML') if k in c), None)
+    if 'B' not in c or lingual is None:
+        return
+    H = _top_surface(pr.F['outer'], pr.zs)
+    b, l = (_summit(H, pr, q[0], q[1], 0.9) for q in (c['B'], lingual))
+    P, Q = (np.array([pr.xs[t[0]], pr.ys[t[1]], H[t]]) for t in (b, l))
+    m['lingual_cusp_height_above_cej'] = float(Q[2] - m['cej_lingual_level'])
+    t = np.linspace(0, 1, 121)[1:-1]; way = P[None] + t[:, None] * (Q - P)[None]
+    z = ndi.map_coordinates(H, [(way[:, 0] - pr.xs[0]) / pr.g.h, (way[:, 1] - pr.ys[0]) / pr.g.h], order=1)
+    k = int(np.argmin(z)); m['groove_midpoint_below_cusp_tip_line'] = float((way[:, 2] - z).max())
+    run = lambda T: float(np.hypot(*(way[k, :2] - T[:2])))
+    m['buccal_cusp_inner_slope_deg'] = float(np.degrees(np.arctan((P[2] - z[k]) / run(P)))); m['lingual_cusp_inner_slope_deg'] = float(np.degrees(np.arctan((Q[2] - z[k]) / run(Q))))
+
+
 def single_rooted(lm):
     return lm.get('roots') == 1
 
 
-def measure(res, P, design=None):
+def measure(res, P):
     """Returns ({name: millimetres}, cervical-line points)."""
     info = res['info']; key = info['key']
     family = info.get('family') or key                      # incisor, canine, premolar or molar
     legacy_molar = key in ('molar', 'man_m1')               # the mandibular first molar keeps its own measuring code
     single = family in ('incisor', 'canine') or (family == 'premolar' and res.get('landmarks', {}).get('roots') == 1)
     anterior = family in ('incisor', 'canine')
-    if design is None:
-        design = res.get('design')
     pr = Probe(res); F = pr.F; g = pr.g
     ES, RS, DJ, PW = P['enamel_surface'], P['root_surface'], P['dej'], P['pulp_wall']
     v = np.concatenate([ES['v'], RS['v']])
@@ -319,22 +488,28 @@ def measure(res, P, design=None):
     crown = v[v[:, 2] > 0.5]
     m['crown_md'] = float(crown[:, 0].max() - crown[:, 0].min())
     m['crown_fl'] = float(crown[:, 1].max() - crown[:, 1].min())
+    shared = np.intersect1d(ES['gid'], RS['gid'])                      # the cervical line: the vertices the enamel surface shares with the root surface
+    line = ES['v'][np.searchsorted(ES['gid'], shared)]
+    m['cervix_md'] = float(line[:, 0].max() - line[:, 0].min())        # callipers on the line itself, at its mesial and distal (facial and lingual) points
+    m['cervix_fl'] = float(line[:, 1].max() - line[:, 1].min())
     cerv = v[np.abs(v[:, 2]) < 0.12]
-    m['cervix_md'] = float(cerv[:, 0].max() - cerv[:, 0].min())
-    m['cervix_fl'] = float(cerv[:, 1].max() - cerv[:, 1].min())
     m['contact_mesial_height'] = float(crown[np.argmax(crown[:, 0]), 2]); m['contact_distal_height'] = float(crown[np.argmin(crown[:, 0]), 2])
     m['facial_crest_height'] = float(crown[np.argmax(crown[:, 1]), 2]); m['lingual_crest_height'] = float(crown[np.argmin(crown[:, 1]), 2])
     m['facial_crest_bulge'] = float(crown[:, 1].max() - cerv[:, 1].max()); m['lingual_crest_bulge'] = float(cerv[:, 1].min() - crown[:, 1].min())
 
-    # cervical line: the vertices the enamel surface shares with the root surface
-    shared = np.intersect1d(ES['gid'], RS['gid'])
-    line = ES['v'][np.searchsorted(ES['gid'], shared)]
+    # cervical line
     ang = np.degrees(np.arctan2(line[:, 1], line[:, 0]))
     near = lambda a0, w: np.abs((ang - a0 + 180) % 360 - 180) < w
     zf, zl = float(np.median(line[near(90, 25)][:, 2])), float(np.median(line[near(-90, 25)][:, 2]))
     m['cej_facial_level'] = zf; m['cej_lingual_level'] = zl
     m['cej_curve_mesial'] = float(line[near(0, 15)][:, 2].max() - (zf + zl) / 2)
     m['cej_curve_distal'] = float(line[near(180, 15)][:, 2].max() - (zf + zl) / 2)
+
+    _crown_profiles(m, pr, line, near, ES['v'], anterior)
+    if molar:
+        _relief(m, pr, res['landmarks'], info['arch'])
+    elif family == 'premolar':
+        _premolar_relief(m, pr, res['landmarks'])
 
     # ---------------- tissues as wholes
     m['enamel_volume_mm3'] = _volume([(ES, True), (DJ, False)])
@@ -344,8 +519,8 @@ def measure(res, P, design=None):
     m['enamel_surface_area_mm2'] = _area(ES); m['dej_area_mm2'] = _area(DJ); m['root_surface_area_mm2'] = _area(RS); m['pulp_surface_area_mm2'] = _area(PW)
     m['enamel_average_thickness'] = m['enamel_volume_mm3'] / m['dej_area_mm2']            # volume over junction area
     m['enamel_thickness_max'] = float(ES['depth'].max())
-    # crown dentin + pulp inside the enamel cap: the part of the dentin body above the cervical plane through the facial line
-    body_crown = float(((F['body'] < 0) & (g.z > (zf + zl) / 2)).sum() * g.h ** 3)
+    # crown dentin + pulp inside the enamel cap: the part of the dentin body above the smooth surface spanned by the cervical line
+    body_crown = float(((F['body'] < 0) & (g.z > _cervical_surface(line, pr.xs, pr.ys)[:, :, None])).sum() * g.h ** 3)
     m['crown_dentin_pulp_volume_mm3'] = body_crown
     m['enamel_relative_thickness'] = 100.0 * m['enamel_average_thickness'] / body_crown ** (1.0 / 3.0)
 
@@ -378,7 +553,8 @@ def measure(res, P, design=None):
             m['lingual_fossa_depth'] = float(centre - ring[:, 1].min()) if len(ring) else 0.0
         # root and canal at set levels below the facial cervical line and near the apex
         L = -apex
-        for nm, zz in (('cej', 0.0), ('2mm', -2.0), ('4mm', -4.0), ('5mm', -5.0), ('6mm', -6.0), ('8mm', -8.0), ('10mm', -10.0), ('mid_root', -L / 2.0), ('apical_third', -L * 5.0 / 6.0)):
+        for nm, zz in (('cej', 0.0), ('2mm', -2.0), ('4mm', -4.0), ('5mm', -5.0), ('6mm', -6.0), ('8mm', -8.0), ('10mm', -10.0), ('mid_root', -L / 2.0), ('apical_third', -L * 5.0 / 6.0),
+                       ('midway_to_4mm', -(L - 4.0) / 2.0)):                              # halfway from the cervical line to 4 mm from the apex
             s = pr.section(zz)
             for kk in ('md', 'fl', 'pulp_md', 'pulp_fl', 'wall_mesial', 'wall_distal', 'wall_facial', 'wall_lingual'):
                 if kk in s:
@@ -420,8 +596,8 @@ def measure(res, P, design=None):
         # ---------------- mandibular first molar
         tips = {}
         ev = ES['v']
-        for name, c in design.CUSPS.items():
-            sel = ev[(ev[:, 0] - c['tip'][0]) ** 2 + (ev[:, 1] - c['tip'][1]) ** 2 < 1.2 ** 2]
+        for name, c in res['landmarks']['cusps'].items():
+            sel = ev[(ev[:, 0] - c[0]) ** 2 + (ev[:, 1] - c[1]) ** 2 < 1.2 ** 2]
             tips[name] = sel[np.argmax(sel[:, 2])]
             m['cusp_height_%s' % name.lower()] = float(tips[name][2])
         dist = lambda a, b: float(np.linalg.norm(tips[a] - tips[b]))
@@ -543,7 +719,6 @@ def main():
     import argparse
     sys.path.insert(0, HERE)
     import teeth as TEETH
-    from build_designed import patches
     import multimesh as MM
     ap = argparse.ArgumentParser(description='Builds one tooth type and prints every measurement that the design record '
                                  'would hold (crown and root dimensions, cervical line, cusps, enamel thickness, volumes and '
@@ -554,7 +729,7 @@ def main():
     if a.key not in TEETH.TYPES:
         ap.error('unknown tooth key %r (known: %s)' % (a.key, ', '.join(TEETH.ORDER)))
     res = TEETH.build(a.key, a.voxel)
-    P = patches(res)
+    P = res['patches']
     P['enamel_surface']['depth'] = MM.depth_to(P['enamel_surface'], P['dej'])
     out, _ = measure(res, P)
     for k, val in out.items():

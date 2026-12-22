@@ -10,8 +10,8 @@
   "materials",
   "occlusal"
  ],
- "build_date": "2026-11-29",
- "generator_sha256": "1eced0287c8441dbc5e78d4eedc0604289e2ddb4a12c10d984ceb7d91dc5cb40",
+ "build_date": "2026-12-22",
+ "generator_sha256": "65f4fa7446b3009ba5614a358b4f4ff86f1c533cbbc3650d4111f1f3502911aa",
  "teeth": [
   {
    "type_key": "max_central",
@@ -20,23 +20,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 9.32,
-     "share_of_crown": 0.858,
+     "mm": 9.06,
+     "share_of_crown": 0.835,
      "expected": "incisal"
     },
     "contact_distal_height": {
-     "mm": 7.62,
-     "share_of_crown": 0.701,
+     "mm": 7.33,
+     "share_of_crown": 0.675,
      "expected": "junction"
     },
     "facial_crest_height": {
-     "mm": 1.93,
-     "share_of_crown": 0.177,
+     "mm": 2.33,
+     "share_of_crown": 0.214,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 2.27,
-     "share_of_crown": 0.209,
+     "mm": 1.64,
+     "share_of_crown": 0.151,
      "expected": "cervical"
     }
    },
@@ -44,56 +44,53 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 48,
-    "dentin": 2,
+    "enamel": 0,
+    "dentin": 0,
     "pulp": 0,
-    "surface": 1
+    "surface": 0
    },
-   "enamel_min_occlusal_half": 0.517,
+   "enamel_min_occlusal_half": 0.531,
    "enamel_min_at": [
-    3.68,
-    -0.28,
-    5.47
+    3.73,
+    -0.47,
+    5.43
    ],
-   "enamel_max": 2.262,
+   "enamel_max": 1.663,
+   "enamel_edge_taper": 0.218,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.479,
-   "dentin_min_junction_to_pulp": 1.181,
+   "dentin_min_pulp_to_root_surface": 0.716,
+   "dentin_min_junction_to_pulp": 1.23,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex": 0.479
+    "canal_end_to_apex": 0.705
    },
    "canals": true,
    "canal_series_checked": 2,
-   "canal_largest_reversal": 0.025,
+   "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 114.9,
-    "dentin": 413.9,
-    "pulp": 12.4
+    "enamel": 111.4,
+    "dentin": 430.0,
+    "pulp": 16.1
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.036,
-     "largest": 0.133
+     "rms": 0.0076,
+     "largest": 0.023
     },
     "crown_walls": {
-     "rms": 0.0261,
-     "largest": 0.07
+     "rms": 0.0076,
+     "largest": 0.021
     },
     "occlusal": {
-     "rms": 0.0276,
-     "largest": 0.084
+     "rms": 0.0034,
+     "largest": 0.013
     },
     "junction": {
-     "rms": 0.0301,
-     "largest": 0.099
-    },
-    "pulp_wall": {
-     "rms": 0.0322,
-     "largest": 0.149
+     "rms": 0.0,
+     "largest": 0.0
     }
    }
   },
@@ -104,23 +101,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 6.67,
-     "share_of_crown": 0.707,
+     "mm": 6.88,
+     "share_of_crown": 0.731,
      "expected": "junction"
     },
     "contact_distal_height": {
-     "mm": 5.33,
-     "share_of_crown": 0.564,
+     "mm": 5.82,
+     "share_of_crown": 0.619,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 1.73,
-     "share_of_crown": 0.183,
+     "mm": 1.67,
+     "share_of_crown": 0.178,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 1.98,
-     "share_of_crown": 0.209,
+     "mm": 1.73,
+     "share_of_crown": 0.183,
      "expected": "cervical"
     }
    },
@@ -128,56 +125,53 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 47,
-    "dentin": 1,
+    "enamel": 0,
+    "dentin": 0,
     "pulp": 0,
-    "surface": 1
+    "surface": 0
    },
-   "enamel_min_occlusal_half": 0.375,
+   "enamel_min_occlusal_half": 0.399,
    "enamel_min_at": [
-    -0.13,
-    -0.11,
-    6.87
+    3.0,
+    0.15,
+    4.7
    ],
-   "enamel_max": 2.229,
+   "enamel_max": 1.298,
+   "enamel_edge_taper": 0.238,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.411,
-   "dentin_min_junction_to_pulp": 0.993,
+   "dentin_min_pulp_to_root_surface": 0.594,
+   "dentin_min_junction_to_pulp": 1.1,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex": 0.535
+    "canal_end_to_apex": 0.415
    },
    "canals": true,
    "canal_series_checked": 2,
-   "canal_largest_reversal": 0.024,
+   "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 68.9,
-    "dentin": 252.2,
-    "pulp": 10.4
+    "enamel": 68.3,
+    "dentin": 264.6,
+    "pulp": 12.3
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0288,
-     "largest": 0.079
+     "rms": 0.0064,
+     "largest": 0.024
     },
     "crown_walls": {
-     "rms": 0.0317,
-     "largest": 0.077
+     "rms": 0.0058,
+     "largest": 0.015
     },
     "occlusal": {
-     "rms": 0.0143,
-     "largest": 0.041
+     "rms": 0.003,
+     "largest": 0.013
     },
     "junction": {
-     "rms": 0.0418,
-     "largest": 0.136
-    },
-    "pulp_wall": {
-     "rms": 0.0384,
-     "largest": 0.105
+     "rms": 0.0,
+     "largest": 0.0
     }
    }
   },
@@ -188,23 +182,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 6.88,
-     "share_of_crown": 0.664,
+     "mm": 6.78,
+     "share_of_crown": 0.651,
      "expected": "junction"
     },
     "contact_distal_height": {
-     "mm": 5.38,
-     "share_of_crown": 0.519,
+     "mm": 5.34,
+     "share_of_crown": 0.513,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 2.58,
-     "share_of_crown": 0.249,
+     "mm": 2.09,
+     "share_of_crown": 0.2,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 2.58,
-     "share_of_crown": 0.249,
+     "mm": 2.12,
+     "share_of_crown": 0.204,
      "expected": "cervical"
     }
    },
@@ -212,24 +206,25 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 70,
-    "dentin": 1,
+    "enamel": 0,
+    "dentin": 0,
     "pulp": 0,
     "surface": 0
    },
-   "enamel_min_occlusal_half": 0.749,
+   "enamel_min_occlusal_half": 0.688,
    "enamel_min_at": [
-    3.3,
-    -0.7,
-    5.19
+    -1.32,
+    -0.87,
+    7.33
    ],
-   "enamel_max": 1.953,
+   "enamel_max": 1.392,
+   "enamel_edge_taper": 0.219,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.38,
-   "dentin_min_junction_to_pulp": 1.501,
+   "dentin_min_pulp_to_root_surface": 0.582,
+   "dentin_min_junction_to_pulp": 1.361,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex": 0.544
+    "canal_end_to_apex": 0.471
    },
    "canals": true,
    "canal_series_checked": 2,
@@ -237,31 +232,27 @@
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 118.6,
-    "dentin": 422.4,
-    "pulp": 18.1
+    "enamel": 105.1,
+    "dentin": 438.3,
+    "pulp": 19.6
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0308,
-     "largest": 0.091
+     "rms": 0.0065,
+     "largest": 0.019
     },
     "crown_walls": {
-     "rms": 0.025,
-     "largest": 0.067
+     "rms": 0.0061,
+     "largest": 0.019
     },
     "occlusal": {
-     "rms": 0.0262,
-     "largest": 0.067
+     "rms": 0.002,
+     "largest": 0.008
     },
     "junction": {
-     "rms": 0.037,
-     "largest": 0.093
-    },
-    "pulp_wall": {
-     "rms": 0.0395,
-     "largest": 0.143
+     "rms": 0.0,
+     "largest": 0.0
     }
    }
   },
@@ -272,23 +263,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 4.88,
-     "share_of_crown": 0.565,
+     "mm": 5.31,
+     "share_of_crown": 0.62,
      "expected": "middle"
     },
     "contact_distal_height": {
      "mm": 4.47,
-     "share_of_crown": 0.519,
+     "share_of_crown": 0.523,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 2.23,
-     "share_of_crown": 0.258,
+     "mm": 2.49,
+     "share_of_crown": 0.291,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 4.08,
-     "share_of_crown": 0.473,
+     "mm": 3.27,
+     "share_of_crown": 0.383,
      "expected": "middle"
     }
    },
@@ -296,32 +287,33 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 68,
-    "dentin": 2,
-    "pulp": 2,
+    "enamel": 0,
+    "dentin": 0,
+    "pulp": 0,
     "surface": 0
    },
-   "enamel_min_occlusal_half": 0.681,
+   "enamel_min_occlusal_half": 0.462,
    "enamel_min_at": [
-    1.65,
-    -0.2,
-    5.4
+    -1.91,
+    -0.04,
+    5.65
    ],
-   "enamel_max": 1.969,
+   "enamel_max": 1.592,
    "occlusal_relief_mm": {
-    "rms": 0.1709,
-    "p95": 0.334,
-    "deepest": 0.655,
-    "table_mm2": 22.0,
-    "rms_against_man_m1": 0.88
+    "rms": 0.2034,
+    "p95": 0.42,
+    "deepest": 0.795,
+    "table_mm2": 23.5,
+    "rms_against_man_m1": 1.19
    },
+   "enamel_edge_taper": 0.208,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.473,
-   "dentin_min_junction_to_pulp": 0.957,
+   "dentin_min_pulp_to_root_surface": 0.429,
+   "dentin_min_junction_to_pulp": 1.24,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex_buccal": 0.5,
-    "canal_end_to_apex_palatal": 0.488
+    "canal_end_to_apex_buccal": 0.549,
+    "canal_end_to_apex_palatal": 0.548
    },
    "canals": true,
    "canal_series_checked": 4,
@@ -329,31 +321,27 @@
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 160.4,
-    "dentin": 390.4,
-    "pulp": 18.5
+    "enamel": 138.5,
+    "dentin": 371.0,
+    "pulp": 21.0
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0299,
-     "largest": 0.101
+     "rms": 0.0064,
+     "largest": 0.021
     },
     "crown_walls": {
-     "rms": 0.0292,
-     "largest": 0.072
+     "rms": 0.0066,
+     "largest": 0.018
     },
     "occlusal": {
-     "rms": 0.0856,
-     "largest": 0.507
+     "rms": 0.0385,
+     "largest": 0.231
     },
     "junction": {
-     "rms": 0.056,
-     "largest": 0.337
-    },
-    "pulp_wall": {
-     "rms": 0.0177,
-     "largest": 0.062
+     "rms": 0.0321,
+     "largest": 0.206
     }
    }
   },
@@ -364,23 +352,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 5.42,
-     "share_of_crown": 0.661,
+     "mm": 5.14,
+     "share_of_crown": 0.626,
      "expected": "middle"
     },
     "contact_distal_height": {
-     "mm": 5.08,
-     "share_of_crown": 0.619,
+     "mm": 4.31,
+     "share_of_crown": 0.525,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 2.23,
-     "share_of_crown": 0.271,
+     "mm": 2.09,
+     "share_of_crown": 0.255,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 3.83,
-     "share_of_crown": 0.466,
+     "mm": 3.19,
+     "share_of_crown": 0.389,
      "expected": "middle"
     }
    },
@@ -388,65 +376,60 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 62,
-    "dentin": 1,
-    "pulp": 1,
+    "enamel": 0,
+    "dentin": 0,
+    "pulp": 0,
     "surface": 0
    },
-   "enamel_min_occlusal_half": 0.768,
+   "enamel_min_occlusal_half": 0.481,
    "enamel_min_at": [
-    -0.94,
-    -0.05,
-    5.45
+    -0.99,
+    -0.24,
+    5.15
    ],
-   "enamel_max": 1.884,
+   "enamel_max": 1.723,
    "occlusal_relief_mm": {
-    "rms": 0.1777,
-    "p95": 0.339,
-    "deepest": 0.716,
-    "table_mm2": 21.9,
-    "rms_against_man_m1": 0.91
+    "rms": 0.1759,
+    "p95": 0.338,
+    "deepest": 0.64,
+    "table_mm2": 22.3,
+    "rms_against_man_m1": 1.03
    },
+   "enamel_edge_taper": 0.218,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.51,
-   "dentin_min_junction_to_pulp": 1.116,
+   "dentin_min_pulp_to_root_surface": 0.567,
+   "dentin_min_junction_to_pulp": 1.568,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex": 0.555
+    "canal_end_to_apex": 0.476
    },
    "canals": true,
    "canal_series_checked": 2,
-   "canal_largest_reversal": 0.023,
+   "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 153.5,
-    "dentin": 382.6,
-    "pulp": 14.7
+    "enamel": 138.6,
+    "dentin": 360.5,
+    "pulp": 24.2
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0287,
-     "largest": 0.089
+     "rms": 0.0056,
+     "largest": 0.018
     },
     "crown_walls": {
-     "rms": 0.0222,
-     "largest": 0.063
+     "rms": 0.0069,
+     "largest": 0.019
     },
     "occlusal": {
-     "rms": 0.0669,
-     "largest": 0.264
+     "rms": 0.0431,
+     "largest": 0.462
     },
     "junction": {
-     "rms": 0.0386,
-     "largest": 0.173
-    },
-    "pulp_wall": {
-     "rms": 0.0322,
-     "largest": 0.269,
-     "voxels_left_out": 4,
-     "voxels_measured": 7850
+     "rms": 0.0343,
+     "largest": 0.208
     }
    }
   },
@@ -457,23 +440,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 5.17,
-     "share_of_crown": 0.692,
+     "mm": 5.09,
+     "share_of_crown": 0.682,
      "expected": "junction"
     },
     "contact_distal_height": {
-     "mm": 4.58,
-     "share_of_crown": 0.612,
+     "mm": 4.39,
+     "share_of_crown": 0.588,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 1.93,
-     "share_of_crown": 0.257,
+     "mm": 2.07,
+     "share_of_crown": 0.277,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 4.62,
-     "share_of_crown": 0.618,
+     "mm": 2.56,
+     "share_of_crown": 0.342,
      "expected": "middle"
     }
    },
@@ -481,33 +464,34 @@
    "dimensions_checked": 10,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 81,
-    "dentin": 6,
-    "pulp": 6,
+    "enamel": 0,
+    "dentin": 0,
+    "pulp": 0,
     "surface": 0
    },
-   "enamel_min_occlusal_half": 0.627,
+   "enamel_min_occlusal_half": 0.454,
    "enamel_min_at": [
-    -3.61,
-    0.45,
-    4.9
+    2.12,
+    2.82,
+    7.13
    ],
-   "enamel_max": 2.227,
+   "enamel_max": 2.154,
    "occlusal_relief_mm": {
-    "rms": 0.1652,
-    "p95": 0.323,
-    "deepest": 0.578,
-    "table_mm2": 54.0,
-    "rms_against_man_m1": 0.85
+    "rms": 0.1599,
+    "p95": 0.303,
+    "deepest": 0.562,
+    "table_mm2": 54.7,
+    "rms_against_man_m1": 0.94
    },
+   "enamel_edge_taper": 0.212,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.412,
-   "dentin_min_junction_to_pulp": 1.234,
+   "dentin_min_pulp_to_root_surface": 0.585,
+   "dentin_min_junction_to_pulp": 1.175,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex_mb": 0.57,
-    "canal_end_to_apex_db": 0.623,
-    "canal_end_to_apex_p": 0.483
+    "canal_end_to_apex_mb": 0.657,
+    "canal_end_to_apex_db": 0.69,
+    "canal_end_to_apex_p": 0.635
    },
    "canals": true,
    "canal_series_checked": 6,
@@ -515,31 +499,27 @@
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 253.1,
-    "dentin": 776.1,
-    "pulp": 42.4
+    "enamel": 258.8,
+    "dentin": 780.2,
+    "pulp": 39.4
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.031,
-     "largest": 0.104
+     "rms": 0.0071,
+     "largest": 0.027
     },
     "crown_walls": {
-     "rms": 0.0303,
-     "largest": 0.067
+     "rms": 0.0061,
+     "largest": 0.015
     },
     "occlusal": {
-     "rms": 0.0892,
-     "largest": 0.287
+     "rms": 0.0458,
+     "largest": 0.214
     },
     "junction": {
-     "rms": 0.0654,
-     "largest": 0.245
-    },
-    "pulp_wall": {
-     "rms": 0.0162,
-     "largest": 0.068
+     "rms": 0.032,
+     "largest": 0.149
     }
    }
   },
@@ -550,23 +530,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 5.12,
-     "share_of_crown": 0.701,
+     "mm": 4.42,
+     "share_of_crown": 0.609,
      "expected": "junction"
     },
     "contact_distal_height": {
-     "mm": 4.53,
-     "share_of_crown": 0.619,
+     "mm": 3.67,
+     "share_of_crown": 0.505,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 2.08,
-     "share_of_crown": 0.284,
+     "mm": 1.93,
+     "share_of_crown": 0.265,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 3.73,
-     "share_of_crown": 0.51,
+     "mm": 2.52,
+     "share_of_crown": 0.347,
      "expected": "middle"
     }
    },
@@ -574,65 +554,62 @@
    "dimensions_checked": 10,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 80,
-    "dentin": 2,
-    "pulp": 1,
-    "surface": 4
+    "enamel": 0,
+    "dentin": 0,
+    "pulp": 0,
+    "surface": 0
    },
-   "enamel_min_occlusal_half": 0.849,
+   "enamel_min_occlusal_half": 0.582,
    "enamel_min_at": [
-    1.02,
-    0.12,
-    5.16
+    2.91,
+    0.03,
+    4.78
    ],
-   "enamel_max": 2.098,
+   "enamel_max": 2.099,
    "occlusal_relief_mm": {
-    "rms": 0.1628,
-    "p95": 0.322,
-    "deepest": 0.615,
-    "table_mm2": 49.3,
-    "rms_against_man_m1": 0.84
+    "rms": 0.1656,
+    "p95": 0.31,
+    "deepest": 0.597,
+    "table_mm2": 46.6,
+    "rms_against_man_m1": 0.97
    },
+   "enamel_edge_taper": 0.21,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.414,
-   "dentin_min_junction_to_pulp": 1.059,
+   "dentin_min_pulp_to_root_surface": 0.678,
+   "dentin_min_junction_to_pulp": 1.348,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex_mb": 0.559,
-    "canal_end_to_apex_db": 0.655,
-    "canal_end_to_apex_p": 0.471
+    "canal_end_to_apex_mb": 0.529,
+    "canal_end_to_apex_db": 0.578,
+    "canal_end_to_apex_p": 0.605
    },
    "canals": true,
    "canal_series_checked": 6,
-   "canal_largest_reversal": 0.021,
+   "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 250.2,
-    "dentin": 661.4,
-    "pulp": 35.9
+    "enamel": 219.3,
+    "dentin": 673.7,
+    "pulp": 35.4
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0244,
-     "largest": 0.088
+     "rms": 0.0069,
+     "largest": 0.023
     },
     "crown_walls": {
-     "rms": 0.0236,
-     "largest": 0.06
+     "rms": 0.005,
+     "largest": 0.016
     },
     "occlusal": {
-     "rms": 0.0943,
-     "largest": 0.478
+     "rms": 0.052,
+     "largest": 0.265
     },
     "junction": {
-     "rms": 0.0539,
-     "largest": 0.246
-    },
-    "pulp_wall": {
-     "rms": 0.0162,
-     "largest": 0.076
+     "rms": 0.043,
+     "largest": 0.23
     }
    }
   },
@@ -643,23 +620,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 4.58,
-     "share_of_crown": 0.66,
+     "mm": 4.01,
+     "share_of_crown": 0.579,
      "expected": "junction"
     },
     "contact_distal_height": {
-     "mm": 4.03,
-     "share_of_crown": 0.58,
+     "mm": 3.17,
+     "share_of_crown": 0.458,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 2.38,
-     "share_of_crown": 0.342,
+     "mm": 1.69,
+     "share_of_crown": 0.244,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 3.62,
-     "share_of_crown": 0.523,
+     "mm": 2.38,
+     "share_of_crown": 0.343,
      "expected": "middle"
     }
    },
@@ -667,65 +644,62 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 78,
-    "dentin": 2,
-    "pulp": 2,
+    "enamel": 0,
+    "dentin": 0,
+    "pulp": 0,
     "surface": 0
    },
-   "enamel_min_occlusal_half": 0.859,
+   "enamel_min_occlusal_half": 0.532,
    "enamel_min_at": [
-    0.88,
-    0.27,
-    4.89
+    -1.99,
+    -0.5,
+    4.2
    ],
-   "enamel_max": 2.237,
+   "enamel_max": 2.159,
    "occlusal_relief_mm": {
-    "rms": 0.1499,
-    "p95": 0.282,
-    "deepest": 0.51,
-    "table_mm2": 41.1,
-    "rms_against_man_m1": 0.77
+    "rms": 0.1714,
+    "p95": 0.308,
+    "deepest": 0.606,
+    "table_mm2": 37.4,
+    "rms_against_man_m1": 1.01
    },
+   "enamel_edge_taper": 0.211,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.452,
-   "dentin_min_junction_to_pulp": 0.999,
+   "dentin_min_pulp_to_root_surface": 0.624,
+   "dentin_min_junction_to_pulp": 1.674,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex_mb": 0.788,
-    "canal_end_to_apex_db": 0.956,
-    "canal_end_to_apex_p": 0.701
+    "canal_end_to_apex_mb": 0.847,
+    "canal_end_to_apex_db": 1.04,
+    "canal_end_to_apex_p": 0.686
    },
    "canals": true,
    "canal_series_checked": 6,
-   "canal_largest_reversal": 0.05,
+   "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 215.6,
-    "dentin": 544.0,
-    "pulp": 29.3
+    "enamel": 172.2,
+    "dentin": 547.7,
+    "pulp": 23.0
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0281,
-     "largest": 0.107
+     "rms": 0.0063,
+     "largest": 0.02
     },
     "crown_walls": {
-     "rms": 0.021,
-     "largest": 0.06
+     "rms": 0.0097,
+     "largest": 0.049
     },
     "occlusal": {
-     "rms": 0.0874,
-     "largest": 0.334
+     "rms": 0.0747,
+     "largest": 0.327
     },
     "junction": {
-     "rms": 0.0509,
-     "largest": 0.239
-    },
-    "pulp_wall": {
-     "rms": 0.0153,
-     "largest": 0.056
+     "rms": 0.0515,
+     "largest": 0.255
     }
    }
   },
@@ -736,23 +710,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 8.18,
-     "share_of_crown": 0.905,
+     "mm": 7.97,
+     "share_of_crown": 0.88,
      "expected": "incisal"
     },
     "contact_distal_height": {
-     "mm": 7.97,
-     "share_of_crown": 0.883,
+     "mm": 7.5,
+     "share_of_crown": 0.828,
      "expected": "incisal"
     },
     "facial_crest_height": {
-     "mm": 1.62,
-     "share_of_crown": 0.18,
+     "mm": 1.27,
+     "share_of_crown": 0.141,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 1.88,
-     "share_of_crown": 0.208,
+     "mm": 1.32,
+     "share_of_crown": 0.146,
      "expected": "cervical"
     }
    },
@@ -760,56 +734,53 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 33,
-    "dentin": 2,
-    "pulp": 1,
+    "enamel": 0,
+    "dentin": 0,
+    "pulp": 0,
     "surface": 0
    },
-   "enamel_min_occlusal_half": 0.431,
+   "enamel_min_occlusal_half": 0.385,
    "enamel_min_at": [
-    0.02,
-    -1.11,
-    6.48
+    -1.94,
+    -0.94,
+    4.53
    ],
-   "enamel_max": 0.945,
+   "enamel_max": 1.31,
+   "enamel_edge_taper": 0.22,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.437,
-   "dentin_min_junction_to_pulp": 1.144,
+   "dentin_min_pulp_to_root_surface": 0.61,
+   "dentin_min_junction_to_pulp": 0.923,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex": 0.639
+    "canal_end_to_apex": 0.431
    },
    "canals": true,
    "canal_series_checked": 2,
-   "canal_largest_reversal": 0.066,
+   "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 49.9,
-    "dentin": 179.7,
-    "pulp": 6.3
+    "enamel": 42.4,
+    "dentin": 191.6,
+    "pulp": 7.3
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0283,
-     "largest": 0.075
+     "rms": 0.0047,
+     "largest": 0.015
     },
     "crown_walls": {
-     "rms": 0.019,
-     "largest": 0.052
+     "rms": 0.0052,
+     "largest": 0.011
     },
     "occlusal": {
-     "rms": 0.0281,
-     "largest": 0.068
+     "rms": 0.0037,
+     "largest": 0.01
     },
     "junction": {
-     "rms": 0.0285,
-     "largest": 0.081
-    },
-    "pulp_wall": {
-     "rms": 0.0395,
-     "largest": 0.146
+     "rms": 0.0,
+     "largest": 0.0
     }
    }
   },
@@ -820,23 +791,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 8.24,
-     "share_of_crown": 0.867,
+     "mm": 7.86,
+     "share_of_crown": 0.826,
      "expected": "incisal"
     },
     "contact_distal_height": {
-     "mm": 7.62,
-     "share_of_crown": 0.802,
+     "mm": 6.78,
+     "share_of_crown": 0.712,
      "expected": "incisal"
     },
     "facial_crest_height": {
-     "mm": 1.77,
-     "share_of_crown": 0.187,
+     "mm": 1.09,
+     "share_of_crown": 0.115,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 1.98,
-     "share_of_crown": 0.208,
+     "mm": 1.16,
+     "share_of_crown": 0.122,
      "expected": "cervical"
     }
    },
@@ -844,56 +815,53 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 47,
+    "enamel": 0,
     "dentin": 0,
     "pulp": 0,
     "surface": 0
    },
-   "enamel_min_occlusal_half": 0.411,
+   "enamel_min_occlusal_half": 0.368,
    "enamel_min_at": [
-    -0.03,
-    -1.63,
-    5.83
+    -1.08,
+    -1.52,
+    4.77
    ],
-   "enamel_max": 0.94,
+   "enamel_max": 1.328,
+   "enamel_edge_taper": 0.22,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.445,
-   "dentin_min_junction_to_pulp": 1.194,
+   "dentin_min_pulp_to_root_surface": 0.628,
+   "dentin_min_junction_to_pulp": 0.865,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex": 0.675
+    "canal_end_to_apex": 0.489
    },
    "canals": true,
    "canal_series_checked": 2,
-   "canal_largest_reversal": 0.078,
+   "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 61.6,
-    "dentin": 229.0,
-    "pulp": 9.0
+    "enamel": 50.4,
+    "dentin": 237.2,
+    "pulp": 8.6
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0257,
-     "largest": 0.078
+     "rms": 0.0043,
+     "largest": 0.015
     },
     "crown_walls": {
-     "rms": 0.0378,
-     "largest": 0.087
+     "rms": 0.0053,
+     "largest": 0.014
     },
     "occlusal": {
-     "rms": 0.028,
-     "largest": 0.091
+     "rms": 0.0025,
+     "largest": 0.01
     },
     "junction": {
-     "rms": 0.0422,
-     "largest": 0.108
-    },
-    "pulp_wall": {
-     "rms": 0.0389,
-     "largest": 0.183
+     "rms": 0.0,
+     "largest": 0.0
     }
    }
   },
@@ -904,23 +872,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 7.33,
-     "share_of_crown": 0.659,
+     "mm": 7.86,
+     "share_of_crown": 0.707,
      "expected": "incisal"
     },
     "contact_distal_height": {
-     "mm": 7.08,
-     "share_of_crown": 0.637,
+     "mm": 6.67,
+     "share_of_crown": 0.6,
      "expected": "junction"
     },
     "facial_crest_height": {
-     "mm": 2.02,
-     "share_of_crown": 0.182,
+     "mm": 1.88,
+     "share_of_crown": 0.169,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 1.98,
-     "share_of_crown": 0.178,
+     "mm": 1.44,
+     "share_of_crown": 0.13,
      "expected": "cervical"
     }
    },
@@ -928,56 +896,53 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 65,
+    "enamel": 0,
     "dentin": 0,
     "pulp": 0,
     "surface": 0
    },
-   "enamel_min_occlusal_half": 0.708,
+   "enamel_min_occlusal_half": 0.527,
    "enamel_min_at": [
-    -1.35,
-    -2.05,
-    6.0
+    -1.68,
+    -1.22,
+    7.83
    ],
-   "enamel_max": 1.85,
+   "enamel_max": 1.493,
+   "enamel_edge_taper": 0.221,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.446,
-   "dentin_min_junction_to_pulp": 1.418,
+   "dentin_min_pulp_to_root_surface": 0.549,
+   "dentin_min_junction_to_pulp": 1.236,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex": 0.65
+    "canal_end_to_apex": 0.464
    },
    "canals": true,
    "canal_series_checked": 2,
-   "canal_largest_reversal": 0.007,
+   "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 110.0,
-    "dentin": 399.2,
-    "pulp": 17.4
+    "enamel": 96.8,
+    "dentin": 428.7,
+    "pulp": 17.8
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0271,
-     "largest": 0.087
+     "rms": 0.0066,
+     "largest": 0.022
     },
     "crown_walls": {
-     "rms": 0.0264,
-     "largest": 0.069
+     "rms": 0.0072,
+     "largest": 0.021
     },
     "occlusal": {
-     "rms": 0.0328,
-     "largest": 0.066
+     "rms": 0.0017,
+     "largest": 0.006
     },
     "junction": {
-     "rms": 0.0264,
-     "largest": 0.082
-    },
-    "pulp_wall": {
-     "rms": 0.0388,
-     "largest": 0.144
+     "rms": 0.0,
+     "largest": 0.0
     }
    }
   },
@@ -988,23 +953,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 4.42,
-     "share_of_crown": 0.505,
+     "mm": 4.49,
+     "share_of_crown": 0.509,
      "expected": "middle"
     },
     "contact_distal_height": {
-     "mm": 4.97,
-     "share_of_crown": 0.568,
+     "mm": 4.79,
+     "share_of_crown": 0.542,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 2.27,
-     "share_of_crown": 0.26,
+     "mm": 2.12,
+     "share_of_crown": 0.241,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 4.78,
-     "share_of_crown": 0.545,
+     "mm": 2.76,
+     "share_of_crown": 0.313,
      "expected": "middle"
     }
    },
@@ -1012,31 +977,32 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 91,
-    "dentin": 1,
-    "pulp": 1,
-    "surface": 23
+    "enamel": 0,
+    "dentin": 0,
+    "pulp": 0,
+    "surface": 0
    },
-   "enamel_min_occlusal_half": 0.637,
+   "enamel_min_occlusal_half": 0.422,
    "enamel_min_at": [
-    -1.47,
-    -1.87,
-    5.03
+    1.61,
+    -1.21,
+    4.99
    ],
-   "enamel_max": 1.777,
+   "enamel_max": 1.645,
    "occlusal_relief_mm": {
-    "rms": 0.2201,
-    "p95": 0.376,
-    "deepest": 0.686,
-    "table_mm2": 15.3,
-    "rms_against_man_m1": 1.13
+    "rms": 0.2432,
+    "p95": 0.404,
+    "deepest": 0.627,
+    "table_mm2": 11.1,
+    "rms_against_man_m1": 1.43
    },
+   "enamel_edge_taper": 0.218,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.555,
-   "dentin_min_junction_to_pulp": 0.956,
+   "dentin_min_pulp_to_root_surface": 0.643,
+   "dentin_min_junction_to_pulp": 1.221,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex": 0.589
+    "canal_end_to_apex": 0.605
    },
    "canals": true,
    "canal_series_checked": 2,
@@ -1044,31 +1010,27 @@
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 122.6,
-    "dentin": 306.8,
-    "pulp": 16.6
+    "enamel": 104.1,
+    "dentin": 291.3,
+    "pulp": 19.3
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0291,
-     "largest": 0.077
+     "rms": 0.0057,
+     "largest": 0.021
     },
     "crown_walls": {
-     "rms": 0.0239,
-     "largest": 0.07
+     "rms": 0.0052,
+     "largest": 0.016
     },
     "occlusal": {
-     "rms": 0.0868,
-     "largest": 0.305
+     "rms": 0.0428,
+     "largest": 0.112
     },
     "junction": {
-     "rms": 0.0474,
-     "largest": 0.242
-    },
-    "pulp_wall": {
-     "rms": 0.0327,
-     "largest": 0.1
+     "rms": 0.022,
+     "largest": 0.186
     }
    }
   },
@@ -1079,23 +1041,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 5.33,
-     "share_of_crown": 0.65,
+     "mm": 4.84,
+     "share_of_crown": 0.591,
      "expected": "middle"
     },
     "contact_distal_height": {
-     "mm": 5.12,
-     "share_of_crown": 0.626,
+     "mm": 4.53,
+     "share_of_crown": 0.552,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 2.17,
-     "share_of_crown": 0.266,
+     "mm": 2.73,
+     "share_of_crown": 0.332,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 4.58,
-     "share_of_crown": 0.559,
+     "mm": 3.22,
+     "share_of_crown": 0.393,
      "expected": "middle"
     }
    },
@@ -1103,31 +1065,32 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 70,
+    "enamel": 0,
     "dentin": 0,
     "pulp": 0,
-    "surface": 1
+    "surface": 0
    },
-   "enamel_min_occlusal_half": 0.885,
+   "enamel_min_occlusal_half": 0.495,
    "enamel_min_at": [
-    -3.37,
-    -1.08,
-    4.12
+    0.48,
+    -1.38,
+    5.46
    ],
-   "enamel_max": 1.933,
+   "enamel_max": 1.632,
    "occlusal_relief_mm": {
-    "rms": 0.1815,
-    "p95": 0.346,
-    "deepest": 0.62,
+    "rms": 0.1893,
+    "p95": 0.365,
+    "deepest": 0.638,
     "table_mm2": 18.7,
-    "rms_against_man_m1": 0.93
+    "rms_against_man_m1": 1.11
    },
+   "enamel_edge_taper": 0.225,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.531,
-   "dentin_min_junction_to_pulp": 0.95,
+   "dentin_min_pulp_to_root_surface": 0.604,
+   "dentin_min_junction_to_pulp": 1.649,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex": 0.558
+    "canal_end_to_apex": 0.547
    },
    "canals": true,
    "canal_series_checked": 2,
@@ -1135,31 +1098,27 @@
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 141.0,
-    "dentin": 359.0,
-    "pulp": 18.9
+    "enamel": 122.2,
+    "dentin": 345.1,
+    "pulp": 20.5
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0301,
-     "largest": 0.102
+     "rms": 0.0065,
+     "largest": 0.021
     },
     "crown_walls": {
-     "rms": 0.0271,
-     "largest": 0.067
+     "rms": 0.0052,
+     "largest": 0.014
     },
     "occlusal": {
-     "rms": 0.1013,
-     "largest": 0.7
+     "rms": 0.0472,
+     "largest": 0.459
     },
     "junction": {
-     "rms": 0.047,
-     "largest": 0.267
-    },
-    "pulp_wall": {
-     "rms": 0.0289,
-     "largest": 0.107
+     "rms": 0.0217,
+     "largest": 0.127
     }
    }
   },
@@ -1170,23 +1129,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 4.97,
-     "share_of_crown": 0.665,
+     "mm": 5.17,
+     "share_of_crown": 0.682,
      "expected": "junction"
     },
     "contact_distal_height": {
-     "mm": 4.78,
-     "share_of_crown": 0.638,
+     "mm": 4.58,
+     "share_of_crown": 0.603,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 2.02,
-     "share_of_crown": 0.271,
+     "mm": 2.44,
+     "share_of_crown": 0.322,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 4.03,
-     "share_of_crown": 0.538,
+     "mm": 4.12,
+     "share_of_crown": 0.543,
      "expected": "middle"
     }
    },
@@ -1194,64 +1153,61 @@
    "dimensions_checked": 9,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 90,
-    "dentin": 5,
-    "pulp": 4,
-    "surface": 2
+    "enamel": 0,
+    "dentin": 0,
+    "pulp": 0,
+    "surface": 0
    },
-   "enamel_min_occlusal_half": 0.865,
+   "enamel_min_occlusal_half": 0.729,
    "enamel_min_at": [
-    3.92,
-    -0.93,
-    5.23
+    -0.09,
+    -0.73,
+    4.74
    ],
-   "enamel_max": 2.218,
+   "enamel_max": 1.856,
    "occlusal_relief_mm": {
-    "rms": 0.1944,
-    "p95": 0.343,
-    "deepest": 0.713,
-    "table_mm2": 52.1,
+    "rms": 0.1704,
+    "p95": 0.331,
+    "deepest": 0.654,
+    "table_mm2": 53.3,
     "rms_against_man_m1": 1.0
    },
+   "enamel_edge_taper": 0.216,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.369,
-   "dentin_min_junction_to_pulp": 1.0,
+   "dentin_min_pulp_to_root_surface": 0.462,
+   "dentin_min_junction_to_pulp": 1.125,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex_mb": 0.59,
-    "canal_end_to_apex_distal": 0.61
+    "canal_end_to_apex_mb": 0.743,
+    "canal_end_to_apex_distal": 0.722
    },
    "canals": true,
    "canal_series_checked": 6,
-   "canal_largest_reversal": 0.042,
+   "canal_largest_reversal": 0.0,
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 264.6,
-    "dentin": 719.6,
-    "pulp": 42.3
+    "enamel": 254.2,
+    "dentin": 737.0,
+    "pulp": 44.4
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0264,
-     "largest": 0.087
+     "rms": 0.0066,
+     "largest": 0.023
     },
     "crown_walls": {
-     "rms": 0.03,
-     "largest": 0.086
+     "rms": 0.0054,
+     "largest": 0.013
     },
     "occlusal": {
-     "rms": 0.086,
-     "largest": 0.413
+     "rms": 0.057,
+     "largest": 0.315
     },
     "junction": {
-     "rms": 0.06,
-     "largest": 0.259
-    },
-    "pulp_wall": {
-     "rms": 0.0171,
-     "largest": 0.072
+     "rms": 0.0394,
+     "largest": 0.284
     }
    }
   },
@@ -1262,23 +1218,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 4.88,
-     "share_of_crown": 0.669,
+     "mm": 4.49,
+     "share_of_crown": 0.613,
      "expected": "junction"
     },
     "contact_distal_height": {
-     "mm": 4.53,
-     "share_of_crown": 0.621,
+     "mm": 4.22,
+     "share_of_crown": 0.576,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 2.17,
+     "mm": 2.18,
      "share_of_crown": 0.298,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 3.98,
-     "share_of_crown": 0.545,
+     "mm": 3.38,
+     "share_of_crown": 0.46,
      "expected": "middle"
     }
    },
@@ -1286,33 +1242,34 @@
    "dimensions_checked": 9,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 79,
-    "dentin": 1,
-    "pulp": 1,
-    "surface": 1
+    "enamel": 0,
+    "dentin": 0,
+    "pulp": 0,
+    "surface": 0
    },
-   "enamel_min_occlusal_half": 0.712,
+   "enamel_min_occlusal_half": 0.48,
    "enamel_min_at": [
-    0.13,
-    -0.32,
-    4.77
+    3.31,
+    -0.31,
+    4.99
    ],
-   "enamel_max": 2.15,
+   "enamel_max": 2.014,
    "occlusal_relief_mm": {
-    "rms": 0.1921,
-    "p95": 0.366,
-    "deepest": 0.735,
-    "table_mm2": 48.5,
-    "rms_against_man_m1": 0.99
+    "rms": 0.1789,
+    "p95": 0.332,
+    "deepest": 0.686,
+    "table_mm2": 48.0,
+    "rms_against_man_m1": 1.05
    },
+   "enamel_edge_taper": 0.215,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.413,
-   "dentin_min_junction_to_pulp": 1.153,
+   "dentin_min_pulp_to_root_surface": 0.401,
+   "dentin_min_junction_to_pulp": 1.447,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex_mb": 0.551,
-    "canal_end_to_apex_ml": 0.59,
-    "canal_end_to_apex_distal": 0.534
+    "canal_end_to_apex_mb": 0.663,
+    "canal_end_to_apex_ml": 0.901,
+    "canal_end_to_apex_distal": 0.662
    },
    "canals": true,
    "canal_series_checked": 6,
@@ -1320,31 +1277,27 @@
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 247.0,
-    "dentin": 722.0,
-    "pulp": 37.5
+    "enamel": 219.6,
+    "dentin": 739.9,
+    "pulp": 33.9
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0266,
-     "largest": 0.09
+     "rms": 0.0061,
+     "largest": 0.024
     },
     "crown_walls": {
-     "rms": 0.0235,
-     "largest": 0.074
+     "rms": 0.0056,
+     "largest": 0.015
     },
     "occlusal": {
-     "rms": 0.0926,
-     "largest": 0.399
+     "rms": 0.0593,
+     "largest": 0.72
     },
     "junction": {
-     "rms": 0.0553,
-     "largest": 0.3
-    },
-    "pulp_wall": {
-     "rms": 0.0177,
-     "largest": 0.081
+     "rms": 0.0356,
+     "largest": 0.229
     }
    }
   },
@@ -1355,23 +1308,23 @@
    "dimensions": true,
    "form_heights": {
     "contact_mesial_height": {
-     "mm": 4.83,
-     "share_of_crown": 0.666,
+     "mm": 4.17,
+     "share_of_crown": 0.579,
      "expected": "junction"
     },
     "contact_distal_height": {
-     "mm": 4.58,
-     "share_of_crown": 0.632,
+     "mm": 3.67,
+     "share_of_crown": 0.51,
      "expected": "middle"
     },
     "facial_crest_height": {
-     "mm": 1.93,
-     "share_of_crown": 0.266,
+     "mm": 2.12,
+     "share_of_crown": 0.294,
      "expected": "cervical"
     },
     "lingual_crest_height": {
-     "mm": 4.33,
-     "share_of_crown": 0.597,
+     "mm": 3.02,
+     "share_of_crown": 0.42,
      "expected": "middle"
     }
    },
@@ -1379,32 +1332,33 @@
    "dimensions_checked": 8,
    "meshes": true,
    "overshared_edges_detail": {
-    "enamel": 69,
-    "dentin": 3,
-    "pulp": 3,
+    "enamel": 0,
+    "dentin": 0,
+    "pulp": 0,
     "surface": 0
    },
-   "enamel_min_occlusal_half": 0.742,
+   "enamel_min_occlusal_half": 0.471,
    "enamel_min_at": [
-    0.57,
-    -0.23,
-    4.88
+    3.03,
+    -0.27,
+    5.24
    ],
-   "enamel_max": 2.134,
+   "enamel_max": 1.812,
    "occlusal_relief_mm": {
-    "rms": 0.1855,
-    "p95": 0.358,
-    "deepest": 0.607,
-    "table_mm2": 46.1,
-    "rms_against_man_m1": 0.95
+    "rms": 0.1702,
+    "p95": 0.296,
+    "deepest": 0.53,
+    "table_mm2": 46.5,
+    "rms_against_man_m1": 1.0
    },
+   "enamel_edge_taper": 0.213,
    "enamel": true,
-   "dentin_min_pulp_to_root_surface": 0.425,
-   "dentin_min_junction_to_pulp": 1.181,
+   "dentin_min_pulp_to_root_surface": 0.522,
+   "dentin_min_junction_to_pulp": 1.608,
    "dentin": true,
    "canal_end_to_apex": {
-    "canal_end_to_apex_mesial": 0.64,
-    "canal_end_to_apex_distal": 0.862
+    "canal_end_to_apex_mesial": 0.476,
+    "canal_end_to_apex_distal": 0.845
    },
    "canals": true,
    "canal_series_checked": 4,
@@ -1412,31 +1366,27 @@
    "mirror": true,
    "materials": true,
    "volumes_mm3": {
-    "enamel": 231.8,
-    "dentin": 688.4,
-    "pulp": 34.7
+    "enamel": 195.6,
+    "dentin": 725.3,
+    "pulp": 35.0
    },
    "occlusal": true,
    "relief_mm": {
     "root_surface": {
-     "rms": 0.0296,
-     "largest": 0.086
+     "rms": 0.0074,
+     "largest": 0.026
     },
     "crown_walls": {
-     "rms": 0.0306,
-     "largest": 0.076
+     "rms": 0.0055,
+     "largest": 0.035
     },
     "occlusal": {
-     "rms": 0.1279,
-     "largest": 0.765
+     "rms": 0.0629,
+     "largest": 0.505
     },
     "junction": {
-     "rms": 0.084,
-     "largest": 0.454
-    },
-    "pulp_wall": {
-     "rms": 0.0161,
-     "largest": 0.066
+     "rms": 0.0438,
+     "largest": 0.218
     }
    }
   }

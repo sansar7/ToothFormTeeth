@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_22_display.glb",
   "detail": "tooth_22_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,40 +22,40 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 359424,
-   "dentin": 485132,
-   "pulp": 69936,
-   "surface": 482600
+   "enamel": 365010,
+   "dentin": 497320,
+   "pulp": 71700,
+   "surface": 491106
   },
   "display": {
-   "enamel": 89700,
-   "dentin": 121320,
-   "pulp": 17492,
-   "surface": 120664
+   "enamel": 91656,
+   "dentin": 124634,
+   "pulp": 17884,
+   "surface": 123114
   }
  },
  "dimensions_mm": {
-  "crown_length": 11.115,
-  "root_length": 15.962,
-  "overall_length": 27.077,
-  "crown_md": 6.936,
-  "crown_fl": 7.714,
-  "cervix_md": 5.391,
-  "cervix_fl": 7.343,
+  "crown_length": 11.117,
+  "root_length": 15.965,
+  "overall_length": 27.083,
+  "crown_md": 7.103,
+  "crown_fl": 7.699,
+  "cervix_md": 5.424,
+  "cervix_fl": 7.33,
   "cej_curve_mesial": 2.394,
-  "cej_curve_distal": 1.347
+  "cej_curve_distal": 1.398
  },
  "volumes_mm3": {
-  "enamel": 110.041,
-  "dentin": 399.151,
-  "pulp": 17.378,
-  "tooth": 526.569
+  "enamel": 96.843,
+  "dentin": 428.703,
+  "pulp": 17.766,
+  "tooth": 543.312
  },
  "areas_mm2": {
-  "enamel_surface": 184.775,
-  "enamel_dentin_junction": 124.179,
-  "root_surface": 246.341,
-  "pulp_surface": 65.313
+  "enamel_surface": 187.053,
+  "enamel_dentin_junction": 130.166,
+  "root_surface": 253.901,
+  "pulp_surface": 69.981
  },
  "form_designed": "Longer, narrower crown, straight mesial outline, cusp tip a little lingual of the root axis, faint cingulum, grooved root",
  "form_chosen_where_teeth_vary": null,

@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_01_display.glb",
   "detail": "tooth_01_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,42 +22,42 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 437512,
-   "dentin": 546892,
-   "pulp": 108940,
-   "surface": 560832
+   "enamel": 435942,
+   "dentin": 543336,
+   "pulp": 92504,
+   "surface": 555738
   },
   "display": {
-   "enamel": 109016,
-   "dentin": 136308,
-   "pulp": 26928,
-   "surface": 140132
+   "enamel": 109220,
+   "dentin": 136190,
+   "pulp": 23076,
+   "surface": 139176
   }
  },
  "dimensions_mm": {
-  "crown_length": 6.936,
-  "root_length": 11.109,
-  "overall_length": 18.046,
-  "crown_md": 8.786,
-  "crown_fl": 10.644,
-  "cervix_md": 6.896,
-  "cervix_fl": 9.75,
-  "cej_curve_mesial": 0.572,
-  "cej_curve_distal": 0.147
+  "crown_length": 6.929,
+  "root_length": 11.1,
+  "overall_length": 18.029,
+  "crown_md": 8.832,
+  "crown_fl": 10.62,
+  "cervix_md": 7.112,
+  "cervix_fl": 9.885,
+  "cej_curve_mesial": 0.562,
+  "cej_curve_distal": 0.101
  },
  "volumes_mm3": {
-  "enamel": 215.569,
-  "dentin": 544.02,
-  "pulp": 29.299,
-  "tooth": 788.888
+  "enamel": 172.19,
+  "dentin": 547.665,
+  "pulp": 23.019,
+  "tooth": 742.875
  },
  "areas_mm2": {
-  "enamel_surface": 240.88,
-  "enamel_dentin_junction": 137.306,
-  "root_surface": 253.982,
-  "pulp_surface": 96.266
+  "enamel_surface": 227.372,
+  "enamel_dentin_junction": 138.269,
+  "root_surface": 253.446,
+  "pulp_surface": 82.712
  },
- "form_designed": "Smallest crown, roots fused into one tapering body, three canals",
+ "form_designed": "Smallest crown, a rounded triangle with a low distolingual cusp and fine wrinkles, roots fused into one grooved, tapering body, three canals",
  "form_chosen_where_teeth_vary": {
   "form": "Crown like a smaller second molar with four cusps; roots fused into one tapering body, three canals",
   "why": "Textbook description. Third molars vary more than any other tooth: fused roots were found in 31–37% of the samples read, and five cusps are about as common as four on the lower third molar in some samples"

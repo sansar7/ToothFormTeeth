@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_31_display.glb",
   "detail": "tooth_31_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,42 +22,42 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 542672,
-   "dentin": 793892,
-   "pulp": 147348,
-   "surface": 782464
+   "enamel": 547880,
+   "dentin": 777234,
+   "pulp": 134660,
+   "surface": 767054
   },
   "display": {
-   "enamel": 135116,
-   "dentin": 198196,
-   "pulp": 36660,
-   "surface": 195452
+   "enamel": 137156,
+   "dentin": 194590,
+   "pulp": 33696,
+   "surface": 191876
   }
  },
  "dimensions_mm": {
-  "crown_length": 7.29,
-  "root_length": 13.356,
-  "mesial_root_length": 13.356,
-  "distal_root_length": 12.992,
-  "overall_length": 20.646,
-  "crown_md": 10.67,
-  "crown_fl": 9.918,
-  "cervix_md": 8.556,
-  "cervix_fl": 8.851,
-  "cej_curve_mesial": 0.837,
-  "cej_curve_distal": 0.254
+  "crown_length": 7.329,
+  "root_length": 13.419,
+  "mesial_root_length": 13.419,
+  "distal_root_length": 12.979,
+  "overall_length": 20.748,
+  "crown_md": 10.706,
+  "crown_fl": 9.967,
+  "cervix_md": 8.819,
+  "cervix_fl": 8.826,
+  "cej_curve_mesial": 0.758,
+  "cej_curve_distal": 0.165
  },
  "volumes_mm3": {
-  "enamel": 246.989,
-  "dentin": 722.038,
-  "pulp": 37.539,
-  "tooth": 1006.567
+  "enamel": 219.58,
+  "dentin": 739.911,
+  "pulp": 33.923,
+  "tooth": 993.414
  },
  "areas_mm2": {
-  "enamel_surface": 292.234,
-  "enamel_dentin_junction": 181.449,
-  "root_surface": 411.814,
-  "pulp_surface": 132.436
+  "enamel_surface": 287.696,
+  "enamel_dentin_junction": 187.196,
+  "root_surface": 398.314,
+  "pulp_surface": 123.642
  },
  "form_designed": "Four cusps with a cross-shaped groove pattern, roots closer, more parallel and inclined distally, three canals",
  "form_chosen_where_teeth_vary": {

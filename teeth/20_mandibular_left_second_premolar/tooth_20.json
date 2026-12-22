@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_20_display.glb",
   "detail": "tooth_20_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,40 +22,40 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 342044,
-   "dentin": 437924,
-   "pulp": 70808,
-   "surface": 460428
+   "enamel": 352298,
+   "dentin": 427980,
+   "pulp": 68712,
+   "surface": 448000
   },
   "display": {
-   "enamel": 85264,
-   "dentin": 109356,
-   "pulp": 17632,
-   "surface": 115068
+   "enamel": 88280,
+   "dentin": 107362,
+   "pulp": 17216,
+   "surface": 112156
   }
  },
  "dimensions_mm": {
-  "crown_length": 8.191,
-  "root_length": 14.613,
-  "overall_length": 22.804,
-  "crown_md": 7.027,
-  "crown_fl": 8.008,
-  "cervix_md": 5.063,
-  "cervix_fl": 7.228,
-  "cej_curve_mesial": 0.941,
-  "cej_curve_distal": 0.31
+  "crown_length": 8.199,
+  "root_length": 14.548,
+  "overall_length": 22.747,
+  "crown_md": 7.043,
+  "crown_fl": 8.134,
+  "cervix_md": 5.001,
+  "cervix_fl": 7.067,
+  "cej_curve_mesial": 0.879,
+  "cej_curve_distal": 0.259
  },
  "volumes_mm3": {
-  "enamel": 140.962,
-  "dentin": 359.016,
-  "pulp": 18.878,
-  "tooth": 518.857
+  "enamel": 122.186,
+  "dentin": 345.08,
+  "pulp": 20.495,
+  "tooth": 487.761
  },
  "areas_mm2": {
-  "enamel_surface": 191.105,
-  "enamel_dentin_junction": 113.094,
-  "root_surface": 222.047,
-  "pulp_surface": 65.057
+  "enamel_surface": 189.495,
+  "enamel_dentin_junction": 117.736,
+  "root_surface": 208.968,
+  "pulp_surface": 67.13
  },
  "form_designed": "Three cusps with a Y-shaped groove pattern, one canal",
  "form_chosen_where_teeth_vary": {

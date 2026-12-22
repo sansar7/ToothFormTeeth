@@ -45,13 +45,6 @@
    "read": true,
    "kind": "book chapter"
   },
-  "Mufadhal2019": {
-   "citation": "Mufadhal AA, Aldawla MA, Madfa AA. External and internal anatomy of maxillary permanent first molars. In: Akarslan Z, Bourzgui F, editors. Human Teeth - Key Skills and Clinical Illustrations. IntechOpen; 2020.",
-   "link": "https://doi.org/10.5772/intechopen.84518",
-   "how": "open-access book chapter, read",
-   "read": true,
-   "kind": "book chapter"
-  },
   "DinhHarris2005": {
    "citation": "Dinh DP, Harris EF. A study of cusp base areas in the maxillary permanent molars of American whites. Dental Anthropology. 2005;18(1):22-29.",
    "link": "https://doi.org/10.26575/daj.v18i1.130",
@@ -248,12 +241,12 @@
    "read": true,
    "kind": "journal article"
   },
-  "Townsend2009": {
-   "citation": "Townsend et al. (2009), as cited (reference 49) for maxillary first molar pulp chamber landmarks in an Indian population in: Mufadhal AA, Aldawla MA, Madfa AA. External and internal anatomy of maxillary permanent first molars. In: Akarslan Z, Bourzgui F, editors. Human Teeth - Key Skills and Clinical Illustrations. IntechOpen; 2020. The chapter's reference 49 is: Townsend G, Hughes T, Bockmann M, Smith R, Brook A. How studies of twins can inform our understanding of dental morphology. Front Oral Biol. 2009;13:136-141.",
-   "link": "https://doi.org/10.5772/intechopen.84518",
-   "how": "values quoted in another publication (Mufadhal2019), not read",
-   "read": false,
-   "kind": "book chapter"
+  "Velmurugan2008": {
+   "citation": "Velmurugan et al. Evaluation of the pulp chamber size of human maxillary first molars: an institution based in vitro study. Indian J Dent Res 2008;19:92-4",
+   "link": "https://doi.org/10.4103/0970-9290.40459",
+   "how": "Abstract read on PubMed; PMID 18445922",
+   "read": true,
+   "kind": "journal article"
   },
   "Spagnuolo2012": {
    "citation": "Spagnuolo G, Ametrano G, D'Antò V, Formisano A, Simeone M, Riccitiello F, et al. Microcomputed tomography analysis of mesiobuccal orifices and major apical foramen in first maxillary molars. Open Dent J. 2012;6:118-125.",
@@ -1320,29 +1313,29 @@
      "key": "cusp_to_pulp_roof",
      "value": 6.2,
      "spread": "SD 0.66",
-     "source": "Townsend2009",
-     "note": "Palatal cusp to roof, Indian population; secondary (Mufadhal 2019)."
+     "source": "Velmurugan2008",
+     "note": "Palatal cusp to roof, radiovisiography, 100 extracted teeth."
     },
     {
      "key": "cusp_to_pulp_floor",
      "value": 8.86,
      "spread": "SD 0.68",
-     "source": "Townsend2009",
-     "note": "Palatal cusp to floor; secondary."
+     "source": "Velmurugan2008",
+     "note": "Palatal cusp to floor, radiovisiography, 100 extracted teeth."
     },
     {
      "key": "pulp_floor_to_furcation",
      "value": 2.7,
      "spread": "SD 0.63",
-     "source": "Townsend2009",
-     "note": "Secondary."
+     "source": "Velmurugan2008",
+     "note": "Floor to furcation, radiovisiography, 100 extracted teeth."
     },
     {
      "key": "pulp_roof_to_furcation",
      "value": 5.34,
      "spread": "SD 0.90",
-     "source": "Townsend2009",
-     "note": "Secondary."
+     "source": "Velmurugan2008",
+     "note": "Roof to furcation, radiovisiography, 100 extracted teeth."
     },
     {
      "key": "chamber_md_roof",
@@ -1377,7 +1370,7 @@
      "value": 7.75,
      "spread": "SD 2.88",
      "source": "BaHattab2025_maxi",
-     "note": "CBCT, ITK-SNAP; volume falls with age, larger in males."
+     "note": "CBCT, ITK-SNAP; volume falls with age, larger in males. Too small for the widths and heights that the same study reports, which give 24 mm3 or more."
     },
     {
      "key": "pulp_volume_mm3",
@@ -1387,18 +1380,18 @@
      "note": "Whole pulp, micro-CT, 21 extracted teeth aged 20-30, Turkey."
     },
     {
-     "key": "chamber_md",
+     "key": "chamber_bl",
      "value": 4.91,
      "spread": "SD 0.42 (4.2-5.6)",
      "source": "Baltacioglu2018",
-     "note": "Maximum chamber length, micro-CT n=21."
+     "note": "Maximum chamber length, micro-CT n=21; the paper does not name the axis, and only the buccopalatal one fits."
     },
     {
-     "key": "chamber_bl",
+     "key": "chamber_md",
      "value": 3.14,
      "spread": "SD 0.47 (2.5-4.1)",
      "source": "Baltacioglu2018",
-     "note": "Maximum chamber width, n=21."
+     "note": "Maximum chamber width, n=21; the axis is not named, and only the mesiodistal one fits."
     },
     {
      "key": "mb_horn_to_enamel",

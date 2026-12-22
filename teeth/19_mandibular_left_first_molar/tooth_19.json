@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_19_display.glb",
   "detail": "tooth_19_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,44 +22,44 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 573924,
-   "dentin": 849136,
-   "pulp": 158748,
-   "surface": 836072
+   "enamel": 586060,
+   "dentin": 842176,
+   "pulp": 161604,
+   "surface": 823810
   },
   "display": {
-   "enamel": 143024,
-   "dentin": 212008,
-   "pulp": 39572,
-   "surface": 208868
+   "enamel": 146668,
+   "dentin": 210916,
+   "pulp": 40344,
+   "surface": 206128
   }
  },
  "dimensions_mm": {
-  "crown_length": 7.484,
-  "root_length": 13.947,
-  "mesial_root_length": 13.947,
-  "distal_root_length": 13.001,
-  "overall_length": 21.431,
-  "crown_md": 11.008,
-  "crown_fl": 10.457,
-  "cervix_md": 8.966,
-  "cervix_fl": 8.836,
-  "cej_curve_mesial": 0.989,
-  "cej_curve_distal": 0.3
+  "crown_length": 7.59,
+  "root_length": 13.949,
+  "mesial_root_length": 13.949,
+  "distal_root_length": 12.999,
+  "overall_length": 21.539,
+  "crown_md": 11.044,
+  "crown_fl": 10.458,
+  "cervix_md": 8.968,
+  "cervix_fl": 8.886,
+  "cej_curve_mesial": 0.758,
+  "cej_curve_distal": 0.196
  },
  "volumes_mm3": {
-  "enamel": 264.587,
-  "dentin": 719.567,
-  "pulp": 42.303,
-  "tooth": 1026.456
+  "enamel": 254.221,
+  "dentin": 736.983,
+  "pulp": 44.408,
+  "tooth": 1035.611
  },
  "areas_mm2": {
-  "enamel_surface": 306.621,
-  "enamel_dentin_junction": 189.764,
-  "root_surface": 436.589,
-  "pulp_surface": 141.756
+  "enamel_surface": 306.999,
+  "enamel_dentin_junction": 193.983,
+  "root_surface": 426.327,
+  "pulp_surface": 146.887
  },
- "form_designed": "Five cusps, two roots, the mesial one curved distally, three canals",
+ "form_designed": "Five cusps, two buccal grooves and a lingual groove, two roots, the mesial one curved distally, three canals",
  "form_chosen_where_teeth_vary": null,
  "development_ages": {
   "first_calcification": "At birth",

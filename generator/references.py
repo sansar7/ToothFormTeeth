@@ -1,6 +1,6 @@
 """Recorded dimensions the designed teeth are compared with. Each entry: measurement key, recorded value,
 its spread or range as published, source key (see SOURCES) and a note on what was measured.
-Values were collected on 2026-11-17 and 2026-11-18. For publication the sources are cited as published, with a
+Values were collected on 2026-11-17 and 2026-11-18, and on 2026-12-21 for the third generation. For publication the sources are cited as published, with a
 DOI or PubMed link where there is one; HOW says how each source was read and KIND what it is. Values whose only
 source was unpublished course or lecture notes were dropped, and a value from a textbook is kept only where it
 is set against a design. Sources marked 'not read' are quoted from another publication."""
@@ -18,7 +18,6 @@ SOURCES = {    # key: (citation as published, link or '')
     'Kohok2025': ('Kohok MA, Mandwe A, Bhardwaj A, Wahjuningrum DA, Arora S, Diah D, et al. CBCT based three dimensional odontometric mapping of maxillary anterior teeth in an Indian cohort to guide precision endodontic access cavity preparation. Sci Rep. 2025;15(1):38678.', 'https://doi.org/10.1038/s41598-025-21978-4'),
     'Wu2000': ("Wu MK, R'oris A, Barkis D, Wesselink PR. Prevalence and extent of long oval canals in the apical third. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2000;89(6):739-743.", 'https://doi.org/10.1067/moe.2000.106344'),
     'BOR2022': ('Mazzi-Chaves JF, Leoni GB, Oliveira JS, Silva-Sousa YTC, Silva RG, Pauwels R, et al. Influence of anatomical features in the endodontic treatment planning of maxillary anterior teeth. Braz Oral Res. 2022;36:e005.', 'https://doi.org/10.1590/1807-3107bor-2022.vol36.0005'),
-    'Cureus2024': ('Arılı-Öztürk E, Büyükgöze-Dindar M. Evaluation of radicular dentin thickness in maxillary and mandibular central incisor, canine, and premolar teeth. Cureus. 2024;16(3):e56974.', 'https://doi.org/10.7759/cureus.56974'),
     'Sojcic2023': ('Bučević Sojčić P, Leder Horina J, Jurčević Lulić T, Bočkaj N, Jurić H. Measurement of the dentin wall thickness of the maxillary central incisor in relation to the stage of root development: a pilot study. Acta Stomatol Croat. 2023;57(3):206-215.', 'https://doi.org/10.15644/asc57/3/1'),
     'Suteerapongpun2017': ('Suteerapongpun P, Sirabanchongkran S, Wattanachai T, Sriwilas P, Jotikasthira D. Root surface areas of maxillary permanent teeth in anterior normal overbite and anterior open bite assessed using cone-beam computed tomography. Imaging Sci Dent. 2017;47(4):241-246.', 'https://doi.org/10.5624/isd.2017.47.4.241'),
     'Jepsen1963': ('Jepsen A. Root surface measurement and a method for X-ray determination of root surface area. Acta Odontol Scand. 1963;21(1):35-46. (not read; quoted)', 'https://doi.org/10.3109/00016356309019777'),
@@ -56,7 +55,6 @@ HOW = {    # key: how the source was read
     'Kohok2025': 'read (details not recorded)',
     'Wu2000': "values read as tabulated in a textbook (Cohen's Pathways of the Pulp)",
     'BOR2022': 'read (details not recorded)',
-    'Cureus2024': 'read (details not recorded)',
     'Sojcic2023': 'read (details not recorded)',
     'Suteerapongpun2017': 'read (details not recorded)',
     'Jepsen1963': 'widely quoted values, not read',
@@ -93,7 +91,6 @@ KIND = {k: v for k, v in (
     ('Kohok2025', 'journal article'),
     ('Wu2000', 'journal article'),
     ('BOR2022', 'journal article'),
-    ('Cureus2024', 'journal article'),
     ('Sojcic2023', 'journal article'),
     ('Suteerapongpun2017', 'journal article'),
     ('Jepsen1963', 'journal article'),
@@ -150,12 +147,12 @@ R['incisor'] = [
     ('canal_md_2mm', 0.36, '', 'Wu2000', ''), ('canal_md_2mm', 0.46, '', 'BOR2022', 'minor'), ('canal_fl_3mm', 0.68, '', 'BOR2022', 'major'),
     ('canal_md_3mm', 0.52, '', 'BOR2022', 'minor'), ('canal_fl_5mm', 0.76, '', 'Wu2000', ''), ('canal_fl_5mm', 0.87, '', 'BOR2022', 'major'),
     ('canal_md_5mm', 0.54, '', 'Wu2000', ''), ('canal_md_5mm', 0.67, '', 'BOR2022', 'minor'),
-    ('canal_end_to_apex', 0.86, '', 'Cohen', 'apex to the apical constriction'), ('wall_mesial_cej', 2.58, 'SD 0.4', 'Cureus2024', 'sectioned teeth'),
-    ('wall_mesial_cej', 2.08, '', 'Sojcic2023', 'young teeth'), ('wall_distal_cej', 2.48, 'SD 0.4', 'Cureus2024', ''),
-    ('wall_distal_cej', 2.2, '', 'Sojcic2023', 'young teeth'), ('wall_facial_cej', 2.75, 'SD 0.3', 'Cureus2024', ''),
-    ('wall_lingual_cej', 3.0, 'SD 0.3', 'Cureus2024', ''), ('wall_mesial_mid_root', 2.16, 'SD 0.2-0.3', 'Cureus2024', ''),
-    ('wall_distal_mid_root', 2.06, 'SD 0.2-0.3', 'Cureus2024', ''), ('wall_facial_mid_root', 2.45, 'SD 0.2-0.3', 'Cureus2024', ''),
-    ('wall_lingual_mid_root', 2.58, 'SD 0.2-0.3', 'Cureus2024', ''), ('root_md_4mm_from_apex', 3.65, '', 'Sojcic2023', 'radiographs'),
+    ('canal_end_to_apex', 0.86, '', 'Cohen', 'apex to the apical constriction'), ('wall_mesial_cej', 2.58, 'SD 0.4', 'AriliOzturk2024', 'sectioned teeth'),
+    ('wall_mesial_cej', 2.08, '', 'Sojcic2023', 'young teeth'), ('wall_distal_cej', 2.48, 'SD 0.4', 'AriliOzturk2024', ''),
+    ('wall_distal_cej', 2.2, '', 'Sojcic2023', 'young teeth'), ('wall_facial_cej', 2.75, 'SD 0.3', 'AriliOzturk2024', ''),
+    ('wall_lingual_cej', 3.0, 'SD 0.3', 'AriliOzturk2024', ''), ('wall_mesial_midway_to_4mm', 2.16, 'SD 0.3', 'AriliOzturk2024', 'halfway between the cervical line and 4 mm from the apex'),
+    ('wall_distal_midway_to_4mm', 2.06, 'SD 0.3', 'AriliOzturk2024', 'halfway between the cervical line and 4 mm from the apex'), ('wall_facial_midway_to_4mm', 2.45, 'SD 0.2', 'AriliOzturk2024', 'halfway between the cervical line and 4 mm from the apex'),
+    ('wall_lingual_midway_to_4mm', 2.58, 'SD 0.2', 'AriliOzturk2024', 'halfway between the cervical line and 4 mm from the apex'), ('root_md_4mm_from_apex', 3.65, '', 'Sojcic2023', 'radiographs'),
     ('root_md_1mm_from_apex', 1.83, '', 'Sojcic2023', 'radiographs'), ('root_surface_area_mm2', 202.08, 'SD 33.31', 'Suteerapongpun2017', 'CBCT'),
     ('root_surface_area_mm2', 204.0, '', 'Jepsen1963', 'not read'),
 ]
@@ -194,10 +191,10 @@ R['canine'] = [
     ('canal_end_to_apex', 1.01, '', 'Cohen', 'apex to the apical constriction'),
     ('root_fl_5mm', 6.56, 'SD 0.75', 'Amardeep2014', '5 mm below the cervical line, CBCT'), ('root_md_5mm', 3.9, 'SD 0.58', 'Amardeep2014', ''),
     ('root_fl_10mm', 5.28, 'SD 0.73', 'Amardeep2014', '10 mm below the cervical line'), ('root_md_10mm', 3.2, 'SD 0.58', 'Amardeep2014', ''),
-    ('wall_mesial_cej', 2.49, 'SD 0.3-0.5', 'Cureus2024', 'sectioned teeth'), ('wall_distal_cej', 2.38, 'SD 0.3-0.5', 'Cureus2024', ''),
-    ('wall_facial_cej', 3.12, 'SD 0.3-0.5', 'Cureus2024', ''), ('wall_lingual_cej', 3.39, 'SD 0.3-0.5', 'Cureus2024', ''),
-    ('wall_mesial_mid_root', 1.97, 'SD 0.3-0.5', 'Cureus2024', ''), ('wall_distal_mid_root', 1.86, 'SD 0.3-0.5', 'Cureus2024', ''),
-    ('wall_facial_mid_root', 2.81, 'SD 0.3-0.5', 'Cureus2024', ''), ('wall_lingual_mid_root', 3.17, 'SD 0.3-0.5', 'Cureus2024', ''),
+    ('wall_mesial_cej', 2.49, 'SD 0.3', 'AriliOzturk2024', 'sectioned teeth'), ('wall_distal_cej', 2.38, 'SD 0.4', 'AriliOzturk2024', ''),
+    ('wall_facial_cej', 3.12, 'SD 0.4', 'AriliOzturk2024', ''), ('wall_lingual_cej', 3.39, 'SD 0.4', 'AriliOzturk2024', ''),
+    ('wall_mesial_midway_to_4mm', 1.97, 'SD 0.3', 'AriliOzturk2024', 'halfway between the cervical line and 4 mm from the apex'), ('wall_distal_midway_to_4mm', 1.86, 'SD 0.4', 'AriliOzturk2024', 'halfway between the cervical line and 4 mm from the apex'),
+    ('wall_facial_midway_to_4mm', 2.81, 'SD 0.3', 'AriliOzturk2024', 'halfway between the cervical line and 4 mm from the apex'), ('wall_lingual_midway_to_4mm', 3.17, 'SD 0.5', 'AriliOzturk2024', 'halfway between the cervical line and 4 mm from the apex'),
     ('root_surface_area_mm2', 259.59, 'SD 58.86', 'Suteerapongpun2017', 'CBCT'), ('root_surface_area_mm2', 273.0, '', 'Jepsen1963', 'not read'),
 ]
 R['molar'] = [
@@ -234,7 +231,7 @@ R['molar'] = [
     ('cusp_to_furcation', 10.9, 'SD 1.21', 'Deutsch2004', ''), ('chamber_md_roof', 4.92, 'SD 0.70', 'BaHattab2025', 'CBCT'),
     ('chamber_md_floor', 4.09, 'SD 0.57', 'BaHattab2025', 'CBCT'), ('floor_to_mesial_horn', 3.81, 'SD 0.79', 'BaHattab2025', 'CBCT'),
     ('floor_to_distal_horn', 2.91, 'SD 0.69', 'BaHattab2025', 'CBCT'),
-    ('pulp_chamber_volume_mm3', 7.77, 'SD 2.76', 'BaHattab2025', 'CBCT, ages 18-40'),
+    ('pulp_chamber_volume_mm3', 7.77, 'SD 2.76', 'BaHattab2025', 'CBCT, ages 18-40; too small for the widths and heights that the same study reports, which give 24 mm3 or more'),
     ('orifice_mb_ml', 2.35, '', 'OrificeReview2023', 'at the pulp floor (Gu)'),
     ('orifice_mb_ml', 2.6, 'SD 0.41', 'OrificeReview2023', '1.5 mm above the furcation (Moe)'),
     ('orifice_mb_ml', 3.62, 'SD 0.51', 'WangD2025', 'CBCT'),
@@ -275,14 +272,16 @@ R['molar'] = [
 import json as _json, os as _os, re as _re
 
 R['max_central'] = R.pop('incisor'); R['max_canine'] = R.pop('canine'); R['man_m1'] = R.pop('molar')
-RESEARCH = ('anterior', 'premolars', 'maxillary_molars', 'mandibular_molars_and_all', 'woelfel_tables', 'wheeler_tables')
+RESEARCH = ('anterior', 'premolars', 'maxillary_molars', 'mandibular_molars_and_all', 'woelfel_tables', 'wheeler_tables',
+            'molar_pulp_root', 'anterior_premolar_pulp_root', 'crown_form', 'edj_enamel')     # the second line was gathered in December 2026
 # Measurement keys of the research records renamed to the keys measure.py uses. Every entry must be used by some
 # recorded value (checked when the records are loaded), so that a key that disappears is noticed.
 KEYMAP = {'furcation_below_cej': 'furcation_below_facial_cej', 'edj_surface_area_mm2': 'dej_area_mm2'}
 MIDPOINT_SOURCES = {   # studies that measured from another landmark than the one their key names
     'Joshi2019': {'cusp_to_pulp_roof': 'cuspmid_to_pulp_roof', 'cusp_to_pulp_floor': 'cuspmid_to_pulp_floor', 'cusp_to_furcation': 'cuspmid_to_furcation'},   # midpoint between the cusp tips
     'Azim2014': {'cusp_to_pulp_roof': 'fossa_to_pulp_roof', 'cusp_to_pulp_floor': 'fossa_to_pulp_floor', 'cusp_to_furcation': 'fossa_to_furcation'},          # central fossa
-    'AriliOzturk2024': {'wall_%s_apical_third' % w_: 'wall_%s_4mm_from_apex' % w_ for w_ in ('mesial', 'distal', 'facial', 'lingual')}}                     # 4 mm from the apex
+    'AriliOzturk2024': {'wall_%s_%s' % (w_, a_): 'wall_%s_%s' % (w_, b_) for w_ in ('mesial', 'distal', 'facial', 'lingual')                               # 4 mm from the apex,
+                        for a_, b_ in (('apical_third', '4mm_from_apex'), ('mid_root', 'midway_to_4mm'))}}                                              # and midway from the cervical line to there
 # Source keys are global: a key may appear in more than one research file only if it is listed here and every file
 # gives it the same citation, link, reading and kind. Any other repeated key stops the loading.
 SHARED_SOURCES = {'Park2017': ('premolars', 'mandibular_molars_and_all')}

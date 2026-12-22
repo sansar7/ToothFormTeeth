@@ -4,6 +4,7 @@ The mesh carries relief down to about 0.2 mm. Finer structure (true perikymata s
 micro-roughness, junction scallops, tubules) is recorded here for a renderer to apply as shading.
 Values were collected on 2026-11-17. 'measured' values were read in the cited source or its abstract;
 'assumed' values have no measurement behind them and say so."""
+import teeth as TEETH
 
 MATERIALS = {
     'enamel': {
@@ -58,25 +59,10 @@ MATERIALS = {
     },
 }
 
-# What the 0.05 mm mesh itself carries, per tooth (millimetres): the depth of the perikymata grooves
-# (twice the designed amplitude) and the relief of the junction's scalloping.
-MODELLED = {
-    'max_central': {'perikymata_groove_depth': 0.0018, 'junction_scallop_relief': 0.012},
-    'max_lateral': {'perikymata_groove_depth': 0.0020, 'junction_scallop_relief': 0.012},
-    'max_canine': {'perikymata_groove_depth': 0.0042, 'junction_scallop_relief': 0.010},
-    'man_central': {'perikymata_groove_depth': 0.0020, 'junction_scallop_relief': 0.010},
-    'man_lateral': {'perikymata_groove_depth': 0.0020, 'junction_scallop_relief': 0.010},
-    'man_canine': {'perikymata_groove_depth': 0.0036, 'junction_scallop_relief': 0.010},
-    'max_pm1': {'perikymata_groove_depth': 0.0030, 'junction_scallop_relief': 0.012},
-    'max_pm2': {'perikymata_groove_depth': 0.0030, 'junction_scallop_relief': 0.012},
-    'man_pm1': {'perikymata_groove_depth': 0.0030, 'junction_scallop_relief': 0.012},
-    'man_pm2': {'perikymata_groove_depth': 0.0030, 'junction_scallop_relief': 0.012},
-    'max_m1': {'perikymata_groove_depth': 0.0024, 'junction_scallop_relief': 0.014},
-    'max_m2': {'perikymata_groove_depth': 0.0024, 'junction_scallop_relief': 0.014},
-    'max_m3': {'perikymata_groove_depth': 0.0024, 'junction_scallop_relief': 0.014},
-    'man_m1': {'perikymata_groove_depth': 0.0024, 'junction_scallop_relief': 0.014},
-    'man_m2': {'perikymata_groove_depth': 0.0024, 'junction_scallop_relief': 0.014},
-    'man_m3': {'perikymata_groove_depth': 0.0024, 'junction_scallop_relief': 0.014},
-    'all': {'perikymata_spacing': 0.20, 'junction_scallop_size': 0.36, 'root_roughness_relief': '0.006-0.018 over 0.3-1.3 mm',
-            'note': 'Depths follow the measurements; spacings are 2-10 times coarser than the real structures so that the mesh can hold them.'},
-}
+# What the 0.05 mm mesh itself carries, per tooth type (millimetres).
+MODELLED = dict({key: {'perikymata_groove_depth': depth} for key, depth in TEETH.LINES.items()}, all={
+    'perikymata_spacing': '0.18 beside the cervical line, widening by 0.018 for each mm above it',
+    'perikymata_extent': 'the cervical part of the walls: from an eighth of the crown\'s height upwards they die away, and are gone just below the middle',
+    'surface_unevenness': '0.005-0.007 rms over 1-7 mm, crown and root',
+    'note': 'Groove depths follow the measured medians; the grooves are two to six times further apart than real ones so that the mesh can hold them. '
+            'The junction and the pulp wall are smooth: real junction scallops are finer than the mesh.'})

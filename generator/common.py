@@ -114,10 +114,8 @@ def build_dates_text(records):
 
 # ---- provenance: which generator built a design record ----------------------------------------------------------------
 # The source files that determine the geometry and the measurements. A change to any of them is a new design.
-GEOMETRY_SOURCES = ('teeth.py', 'toothgen.py', 'kit.py', 'multimesh.py', 'measure.py', 'specs_molars.py',
-                    'design_canine.py', 'design_incisor.py', 'design_incisors.py', 'design_man_canine.py',
-                    'design_molar.py', 'design_molars.py', 'design_premolar.py')
-PACKAGES = ('numpy', 'scipy', 'scikit-image', 'pillow')
+GEOMETRY_SOURCES = ('teeth.py', 'geom.py', 'occlusal.py', 'anatomy.py', 'surface.py', 'multimesh.py', 'measure.py') + tuple('design_%s.py' % k for k in TYPES)
+PACKAGES = ('numpy', 'scipy', 'pillow')
 NO_PROVENANCE = 'built before provenance was recorded'
 
 
@@ -265,9 +263,3 @@ def find_font(path=None):
                 raise SystemExit('cannot load the font %r with Pillow; give a TrueType (.ttf, .ttc or .otf) file' % path)
     raise SystemExit('no label font found (looked for %s). Give a TrueType font with --font; the pictures will then '
                      'differ from the ones in this repository in their lettering.' % ', '.join(FONT_CANDIDATES))
-
-
-def use_font(render_module, path):
-    """Makes render.py draw its labels with the font file `path` (render.py itself is kept as the app has it)."""
-    from PIL import ImageFont
-    render_module._font = lambda size: ImageFont.truetype(path, size)

@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_14_display.glb",
   "detail": "tooth_14_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,45 +22,45 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 577636,
-   "dentin": 845040,
-   "pulp": 146640,
-   "surface": 835116
+   "enamel": 581476,
+   "dentin": 850786,
+   "pulp": 144344,
+   "surface": 848424
   },
   "display": {
-   "enamel": 143896,
-   "dentin": 210916,
-   "pulp": 36560,
-   "surface": 208612
+   "enamel": 145660,
+   "dentin": 212948,
+   "pulp": 35920,
+   "surface": 212364
   }
  },
  "dimensions_mm": {
-  "crown_length": 7.479,
-  "root_length": 13.403,
-  "mb_root_length": 12.433,
+  "crown_length": 7.474,
+  "root_length": 13.398,
+  "mb_root_length": 12.43,
   "db_root_length": 12.138,
-  "palatal_root_length": 13.403,
-  "overall_length": 20.881,
-  "crown_md": 10.197,
-  "crown_fl": 11.25,
-  "cervix_md": 7.916,
-  "cervix_fl": 10.362,
-  "cej_curve_mesial": 0.804,
-  "cej_curve_distal": 0.149
+  "palatal_root_length": 13.398,
+  "overall_length": 20.872,
+  "crown_md": 10.269,
+  "crown_fl": 11.24,
+  "cervix_md": 8.031,
+  "cervix_fl": 10.392,
+  "cej_curve_mesial": 0.78,
+  "cej_curve_distal": 0.138
  },
  "volumes_mm3": {
-  "enamel": 253.145,
-  "dentin": 776.12,
-  "pulp": 42.364,
-  "tooth": 1071.629
+  "enamel": 258.805,
+  "dentin": 780.174,
+  "pulp": 39.363,
+  "tooth": 1078.342
  },
  "areas_mm2": {
-  "enamel_surface": 306.936,
-  "enamel_dentin_junction": 197.133,
-  "root_surface": 431.479,
-  "pulp_surface": 129.32
+  "enamel_surface": 309.421,
+  "enamel_dentin_junction": 192.894,
+  "root_surface": 440.995,
+  "pulp_surface": 129.166
  },
- "form_designed": "Rhomboid crown, four cusps and a cusp of Carabelli, oblique ridge, three roots, four canals (the second mesiobuccal canal joins the first)",
+ "form_designed": "Rhomboid crown, four cusps and a cusp of Carabelli, oblique ridge, three spread roots, four canals (the second mesiobuccal canal joins the first)",
  "form_chosen_where_teeth_vary": {
   "form": "Cusp of Carabelli present; four canals, the second mesiobuccal canal joining the first",
   "why": "Carabelli trait in 47–71%; second mesiobuccal canal in about 70–76%"

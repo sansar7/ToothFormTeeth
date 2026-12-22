@@ -1,33 +1,33 @@
 universal,fdi,palmer,name,type_key,side,mirror_of,crown_length_mm,root_length_mm,crown_md_mm,crown_fl_mm,cervix_md_mm,cervix_fl_mm,enamel_mm3,dentin_mm3,pulp_mm3,surface_triangles_detail,detail_glb_MB,display_glb_MB
-1,18,UR8,Maxillary right third molar,max_m3,right,,6.936,11.109,8.786,10.644,6.896,9.75,215.6,544.0,29.3,560832,21.5,5.4
-2,17,UR7,Maxillary right second molar,max_m2,right,,7.311,12.792,9.498,11.16,7.274,10.278,250.2,661.4,35.9,748928,27.7,6.9
-3,16,UR6,Maxillary right first molar,max_m1,right,,7.479,13.403,10.197,11.25,7.916,10.362,253.1,776.1,42.4,835116,31.3,7.8
-4,15,UR5,Maxillary right second premolar,max_pm2,right,,8.203,14.016,6.867,8.992,4.902,8.122,153.5,382.6,14.7,482460,18.0,4.5
-5,14,UR4,Maxillary right first premolar,max_pm1,right,,8.621,13.554,7.049,9.101,4.937,8.184,160.4,390.4,18.5,526880,19.5,4.9
-6,13,UR3,Maxillary right canine,max_canine,right,,10.357,16.659,7.539,8.041,5.497,7.187,118.6,422.4,18.1,498740,18.6,4.7
-7,12,UR2,Maxillary right lateral incisor,max_lateral,right,,9.442,13.187,6.691,6.228,4.931,5.462,68.9,252.2,10.4,356252,13.3,3.3
-8,11,UR1,Maxillary right central incisor,max_central,right,,10.871,12.921,8.534,7.056,6.614,6.102,114.9,413.9,12.4,475836,18.0,4.5
-9,21,UL1,Maxillary left central incisor,max_central,left,8,10.871,12.921,8.534,7.056,6.614,6.102,114.9,413.9,12.4,475836,18.0,4.5
-10,22,UL2,Maxillary left lateral incisor,max_lateral,left,7,9.442,13.187,6.691,6.228,4.931,5.462,68.9,252.2,10.4,356252,13.3,3.3
-11,23,UL3,Maxillary left canine,max_canine,left,6,10.357,16.659,7.539,8.041,5.497,7.187,118.6,422.4,18.1,498740,18.6,4.7
-12,24,UL4,Maxillary left first premolar,max_pm1,left,5,8.621,13.554,7.049,9.101,4.937,8.184,160.4,390.4,18.5,526880,19.5,4.9
-13,25,UL5,Maxillary left second premolar,max_pm2,left,4,8.203,14.016,6.867,8.992,4.902,8.122,153.5,382.6,14.7,482460,18.0,4.5
-14,26,UL6,Maxillary left first molar,max_m1,left,3,7.479,13.403,10.197,11.25,7.916,10.362,253.1,776.1,42.4,835116,31.3,7.8
-15,27,UL7,Maxillary left second molar,max_m2,left,2,7.311,12.792,9.498,11.16,7.274,10.278,250.2,661.4,35.9,748928,27.7,6.9
-16,28,UL8,Maxillary left third molar,max_m3,left,1,6.936,11.109,8.786,10.644,6.896,9.75,215.6,544.0,29.3,560832,21.5,5.4
-17,38,LL8,Mandibular left third molar,man_m3,left,32,7.24,11.441,10.699,9.834,8.519,8.892,231.8,688.4,34.7,643784,25.0,6.3
-18,37,LL7,Mandibular left second molar,man_m2,left,31,7.29,13.356,10.67,9.918,8.556,8.851,247.0,722.0,37.5,782464,29.5,7.4
-19,36,LL6,Mandibular left first molar,man_m1,left,30,7.484,13.947,11.008,10.457,8.966,8.836,264.6,719.6,42.3,836072,31.5,7.9
-20,35,LL5,Mandibular left second premolar,man_pm2,left,29,8.191,14.613,7.027,8.008,5.063,7.228,141.0,359.0,18.9,460428,17.1,4.3
-21,34,LL4,Mandibular left first premolar,man_pm1,left,28,8.757,14.222,7.006,7.503,4.856,6.781,122.6,306.8,16.6,422852,15.7,3.9
-22,33,LL3,Mandibular left canine,man_canine,left,27,11.115,15.962,6.936,7.714,5.391,7.343,110.0,399.2,17.4,482600,18.2,4.6
-23,32,LL2,Mandibular left lateral incisor,man_lateral,left,26,9.507,13.827,5.578,6.423,3.892,5.85,61.6,229.0,9.0,340012,12.9,3.2
-24,31,LL1,Mandibular left central incisor,man_central,left,25,9.034,12.595,5.095,5.917,3.575,5.402,49.9,179.7,6.3,289956,10.9,2.7
-25,41,LR1,Mandibular right central incisor,man_central,right,,9.034,12.595,5.095,5.917,3.575,5.402,49.9,179.7,6.3,289956,10.9,2.7
-26,42,LR2,Mandibular right lateral incisor,man_lateral,right,,9.507,13.827,5.578,6.423,3.892,5.85,61.6,229.0,9.0,340012,12.9,3.2
-27,43,LR3,Mandibular right canine,man_canine,right,,11.115,15.962,6.936,7.714,5.391,7.343,110.0,399.2,17.4,482600,18.2,4.6
-28,44,LR4,Mandibular right first premolar,man_pm1,right,,8.757,14.222,7.006,7.503,4.856,6.781,122.6,306.8,16.6,422852,15.7,3.9
-29,45,LR5,Mandibular right second premolar,man_pm2,right,,8.191,14.613,7.027,8.008,5.063,7.228,141.0,359.0,18.9,460428,17.1,4.3
-30,46,LR6,Mandibular right first molar,man_m1,right,,7.484,13.947,11.008,10.457,8.966,8.836,264.6,719.6,42.3,836072,31.5,7.9
-31,47,LR7,Mandibular right second molar,man_m2,right,,7.29,13.356,10.67,9.918,8.556,8.851,247.0,722.0,37.5,782464,29.5,7.4
-32,48,LR8,Mandibular right third molar,man_m3,right,,7.24,11.441,10.699,9.834,8.519,8.892,231.8,688.4,34.7,643784,25.0,6.3
+1,18,UR8,Maxillary right third molar,max_m3,right,,6.929,11.1,8.832,10.62,7.112,9.885,172.2,547.7,23.0,555738,21.2,5.3
+2,17,UR7,Maxillary right second molar,max_m2,right,,7.27,12.779,9.475,11.221,7.516,10.297,219.3,673.7,35.4,750606,27.8,7.0
+3,16,UR6,Maxillary right first molar,max_m1,right,,7.474,13.398,10.269,11.24,8.031,10.392,258.8,780.2,39.4,848424,31.6,7.9
+4,15,UR5,Maxillary right second premolar,max_pm2,right,,8.207,13.997,7.033,9.085,4.81,8.119,138.6,360.5,24.2,473442,18.3,4.6
+5,14,UR4,Maxillary right first premolar,max_pm1,right,,8.559,13.56,7.189,9.167,4.79,8.132,138.5,371.0,21.0,513542,19.8,5.0
+6,13,UR3,Maxillary right canine,max_canine,right,,10.405,16.698,7.529,7.921,5.582,7.271,105.1,438.3,19.6,504458,18.9,4.8
+7,12,UR2,Maxillary right lateral incisor,max_lateral,right,,9.403,13.199,6.734,6.174,4.936,5.524,68.3,264.6,12.3,361048,13.9,3.5
+8,11,UR1,Maxillary right central incisor,max_central,right,,10.858,12.918,8.617,7.06,6.63,6.148,111.4,430.0,16.1,483232,18.6,4.7
+9,21,UL1,Maxillary left central incisor,max_central,left,8,10.858,12.918,8.617,7.06,6.63,6.148,111.4,430.0,16.1,483232,18.6,4.7
+10,22,UL2,Maxillary left lateral incisor,max_lateral,left,7,9.403,13.199,6.734,6.174,4.936,5.524,68.3,264.6,12.3,361048,13.9,3.5
+11,23,UL3,Maxillary left canine,max_canine,left,6,10.405,16.698,7.529,7.921,5.582,7.271,105.1,438.3,19.6,504458,18.9,4.8
+12,24,UL4,Maxillary left first premolar,max_pm1,left,5,8.559,13.56,7.189,9.167,4.79,8.132,138.5,371.0,21.0,513542,19.8,5.0
+13,25,UL5,Maxillary left second premolar,max_pm2,left,4,8.207,13.997,7.033,9.085,4.81,8.119,138.6,360.5,24.2,473442,18.3,4.6
+14,26,UL6,Maxillary left first molar,max_m1,left,3,7.474,13.398,10.269,11.24,8.031,10.392,258.8,780.2,39.4,848424,31.6,7.9
+15,27,UL7,Maxillary left second molar,max_m2,left,2,7.27,12.779,9.475,11.221,7.516,10.297,219.3,673.7,35.4,750606,27.8,7.0
+16,28,UL8,Maxillary left third molar,max_m3,left,1,6.929,11.1,8.832,10.62,7.112,9.885,172.2,547.7,23.0,555738,21.2,5.3
+17,38,LL8,Mandibular left third molar,man_m3,left,32,7.205,11.402,10.708,9.863,8.798,8.723,195.6,725.3,35.0,632644,24.9,6.2
+18,37,LL7,Mandibular left second molar,man_m2,left,31,7.329,13.419,10.706,9.967,8.819,8.826,219.6,739.9,33.9,767054,29.0,7.3
+19,36,LL6,Mandibular left first molar,man_m1,left,30,7.59,13.949,11.044,10.458,8.968,8.886,254.2,737.0,44.4,823810,31.4,7.9
+20,35,LL5,Mandibular left second premolar,man_pm2,left,29,8.199,14.548,7.043,8.134,5.001,7.067,122.2,345.1,20.5,448000,16.9,4.2
+21,34,LL4,Mandibular left first premolar,man_pm1,left,28,8.826,14.177,6.968,7.612,4.946,6.66,104.1,291.3,19.3,411014,15.7,3.9
+22,33,LL3,Mandibular left canine,man_canine,left,27,11.117,15.965,7.103,7.699,5.424,7.33,96.8,428.7,17.8,491106,18.6,4.7
+23,32,LL2,Mandibular left lateral incisor,man_lateral,left,26,9.52,13.798,5.626,6.189,3.851,5.888,50.4,237.2,8.6,339906,12.7,3.2
+24,31,LL1,Mandibular left central incisor,man_central,left,25,9.055,12.599,5.151,5.829,3.507,5.464,42.4,191.6,7.3,292920,11.0,2.8
+25,41,LR1,Mandibular right central incisor,man_central,right,,9.055,12.599,5.151,5.829,3.507,5.464,42.4,191.6,7.3,292920,11.0,2.8
+26,42,LR2,Mandibular right lateral incisor,man_lateral,right,,9.52,13.798,5.626,6.189,3.851,5.888,50.4,237.2,8.6,339906,12.7,3.2
+27,43,LR3,Mandibular right canine,man_canine,right,,11.117,15.965,7.103,7.699,5.424,7.33,96.8,428.7,17.8,491106,18.6,4.7
+28,44,LR4,Mandibular right first premolar,man_pm1,right,,8.826,14.177,6.968,7.612,4.946,6.66,104.1,291.3,19.3,411014,15.7,3.9
+29,45,LR5,Mandibular right second premolar,man_pm2,right,,8.199,14.548,7.043,8.134,5.001,7.067,122.2,345.1,20.5,448000,16.9,4.2
+30,46,LR6,Mandibular right first molar,man_m1,right,,7.59,13.949,11.044,10.458,8.968,8.886,254.2,737.0,44.4,823810,31.4,7.9
+31,47,LR7,Mandibular right second molar,man_m2,right,,7.329,13.419,10.706,9.967,8.819,8.826,219.6,739.9,33.9,767054,29.0,7.3
+32,48,LR8,Mandibular right third molar,man_m3,right,,7.205,11.402,10.708,9.863,8.798,8.723,195.6,725.3,35.0,632644,24.9,6.2

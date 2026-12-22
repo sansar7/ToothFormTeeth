@@ -49,38 +49,92 @@ LABELS = {
     'mesial_root_md_greatest_2mm_below_furcation': 'Mesial root mesiodistal, 2 mm below the furcation', 'mesial_root_bl_2mm_below_furcation': 'Mesial root buccolingual, 2 mm below the furcation',
     'mesial_root_md_3mm_above_apex': 'Mesial root mesiodistal, 3 mm above its apex', 'mesial_root_bl_3mm_above_apex': 'Mesial root buccolingual, 3 mm above its apex',
     'distal_root_md_3mm_above_apex': 'Distal root mesiodistal, 3 mm above its apex', 'distal_root_bl_3mm_above_apex': 'Distal root buccolingual, 3 mm above its apex',
+    'crown_axis_leans_lingually_deg': 'Crown axis, lean to the lingual (degrees)',
+    'height_of_contour_above_cej_facial': 'Facial height of contour, above the cervical line', 'height_of_contour_above_cej_lingual': 'Lingual height of contour, above the cervical line',
+    'contact_level_above_cej_mesial': 'Mesial contact, above the cervical line', 'contact_level_above_cej_distal': 'Distal contact, above the cervical line',
+    'crown_bulge_beyond_cej_facial': 'Crown beyond the cervical line, facial', 'crown_bulge_beyond_cej_lingual': 'Crown beyond the cervical line, lingual',
+    'crown_bulge_beyond_cej_mesial': 'Crown beyond the cervical line, mesial', 'crown_bulge_beyond_cej_distal': 'Crown beyond the cervical line, distal',
+    'central_fossa_below_mb_ml_dl_cusp_plane': 'Central fossa below the plane of three cusp tips', 'central_pit_below_three_cusp_plane': 'Central pit below the plane of three cusp tips (1 mm ball)',
+    'groove_midpoint_below_cusp_tip_line': 'Central groove below the line through the cusp tips',
+    'pulp_fl_cej': 'Pulp width at the cervical line, faciolingual', 'central_pit_opening_angle_deg': 'Central pit, opening angle (degrees)', 'lingual_cusp_height_above_cej': 'Lingual cusp height above its own cervical line',
+    'cej_facial_level': 'Facial cervical line, level', 'cej_lingual_level': 'Lingual cervical line, level above the facial', 'interapical_distance': 'Root apices, mesial to distal',
+    'kvaal_pulp_to_tooth_length': 'Kvaal ratio, pulp to tooth length', 'kvaal_pulp_to_root_length': 'Kvaal ratio, pulp to root length', 'mesial_root_concavity': 'Hollow on the mesial side of the root',
     'mesial_root_distal_concavity': 'Hollow on the furcation side of the mesial root', 'danger_zone_min_mb': 'Thinnest furcal dentin beside the mesiobuccal canal',
 }
 
 
+NAMES = dict(WORDS, b='buccal', l='lingual', p='palatal', mb2='second mesiobuccal')
+LEVELS = {'cej': 'at the cervical line', 'mid_root': 'at mid-root', 'apical_third': 'in the apical third', '4mm_from_apex': '4 mm from the apex',
+          'midway_to_4mm': 'halfway from the cervical line to 4 mm from the apex'}
+_N = r'(mb2|mb|ml|db|dl|b|l|p|d|mesial|distal|buccal|lingual|palatal|facial)'
+_LEVEL = r'(cej|mid_root|apical_third|midway_to_4mm|4mm_from_apex|\d+mm)'
+
+
+def _level(key):
+    return LEVELS.get(key) or '%s mm below the cervical line' % key[:-2]
+
+
+PATTERNS = (                                    # (pattern, words built from its groups; n() spells out the name of a cusp, root, canal or side)
+    (r'canal_(md|fl|bl)_(\d)mm', lambda n, w, d: 'Canal %s, %s mm from the apex' % (n(w), d)),
+    (r'canal_%s_(md|fl|bl)_(\d)mm' % _N, lambda n, a, w, d: '%s canal %s, %s mm from the apex' % (n(a), n(w), d)),
+    (r'canal_length_%s' % _N, lambda n, a: '%s canal length' % n(a)),
+    (r'canal_end_to_apex_%s' % _N, lambda n, a: '%s canal end short of its apex' % n(a)),
+    (r'(root|pulp)_(md|fl)_(\d+)mm_from_apex', lambda n, t, w, d: '%s %s, %s mm from the apex' % (t, n(w), d)),
+    (r'(root|pulp)_(md|fl)_%s' % _LEVEL, lambda n, t, w, z: '%s %s, %s' % (t, n(w), _level(z))),
+    (r'wall_%s_%s' % (_N, _LEVEL), lambda n, a, z: 'Dentin wall, %s, %s' % (n(a), _level(z))),
+    (r'dentin_%s_(furcal|outer)_wall_(\d)mm_below_furcation' % _N,
+     lambda n, a, side, d: 'Dentin %s, %s canal, %s mm below the furcation' % ('towards the furcation' if side == 'furcal' else 'on the outer side', n(a), d)),
+    (r'dentin_min_wall_%s_(\d)mm_below_furcation' % _N, lambda n, a, d: 'Thinnest dentin around the %s canal, %s mm below the furcation' % (n(a), d)),
+    (r'dentin_over_pulp_horn_%s' % _N, lambda n, a: 'Dentin over the %s pulp horn' % n(a)),
+    (r'%s_root_length' % _N, lambda n, a: '%s root length' % n(a)),
+    (r'%s_root_(md|bl)_(\d)mm_(above_apex|below_furcation)' % _N,
+     lambda n, a, w, d, z: '%s root %s, %s mm %s' % (n(a), n(w), d, 'above its apex' if z == 'above_apex' else 'below the furcation')),
+    (r'%s_root_md_greatest_(\d)mm_below_furcation' % _N, lambda n, a, d: '%s root mesiodistal, greatest, %s mm below the furcation' % (n(a), d)),
+    (r'root_divergence_%s_%s_deg' % (_N, _N), lambda n, a, b: 'Angle between the %s and %s roots (degrees)' % (n(a), n(b))),
+    (r'root_trunk_%s' % _N, lambda n, a: 'Root trunk, %s' % n(a)),
+    (r'(intercusp|orifice|interapical)_%s_%s' % (_N, _N),
+     lambda n, t, a, b: '%s, %s to %s' % ({'intercusp': 'Cusp tips', 'orifice': 'Canal orifices', 'interapical': 'Root apices'}[t], n(a), n(b))),
+    (r'%s_orifice_(md|bl)' % _N, lambda n, a, w: '%s canal orifice, %s' % (n(a), n(w))),
+    (r'enamel_cusp_tip_%s' % _N, lambda n, a: 'Enamel at the %s cusp tip' % n(a)),
+    (r'enamel_lingual_(\d)mm', lambda n, d: 'Lingual enamel %s mm above the cervical line' % d),
+    (r'enamel_lateral_(buccal|lingual)_distal_cusps', lambda n, a: 'Lateral enamel, %s, distal cusps' % a),
+    (r'cusp_height_%s_above_central_fossa' % _N, lambda n, a: '%s cusp above the central fossa' % n(a)),
+    (r'cusp_height_%s' % _N, lambda n, a: '%s cusp height above the facial cervical line' % n(a)),
+    (r'cusp_tip_(x|y)_%s' % _N, lambda n, q, a: '%s cusp tip, %s of the axis' % (n(a), 'mesial (+) or distal (−)' if q == 'x' else 'facial (+) or lingual (−)')),
+    (r'(mb|db)_groove_notch_above_central_fossa', lambda n, a: 'Notch of the %s groove above the central fossa' % n(a)),
+    (r'lingual_notch_above_central_fossa', lambda n: 'Notch of the lingual groove above the central fossa'),
+    (r'(mesial|distal)_marginal_ridge_above_central_fossa', lambda n, a: '%s marginal ridge above the central fossa' % a),
+    (r'(buccal|lingual)_cusp_inner_slope_deg', lambda n, a: '%s cusp, slope of its inner side (degrees)' % a),
+    (r'pulp_horn_height_%s' % _N, lambda n, a: '%s pulp horn above the facial cervical line' % n(a)),
+    (r'pulp_horn_to_cusp_tip_%s' % _N, lambda n, a: '%s pulp horn to the cusp tip' % n(a)),
+    (r'pulp_horn_to_occlusal_surface_%s' % _N, lambda n, a: '%s pulp horn to the occlusal surface' % n(a)),
+    (r'floor_to_%s_horn' % _N, lambda n, a: 'Chamber floor to the %s pulp horn' % n(a)),
+    (r'chamber_(md|bl)', lambda n, w: 'Pulp chamber width, %s' % n(w)),
+    (r'chamber_bl_(mesial|distal)', lambda n, a: 'Pulp chamber width, buccolingual, %s part' % a),
+    (r'(fossa|cuspmid)_to_(pulp_roof|pulp_floor|furcation)',
+     lambda n, a, b: '%s to %s' % ('Central fossa' if a == 'fossa' else 'Midpoint between the cusp tips', b.replace('_', ' '))),
+    (r'emergence_angle_%s_deg' % _N, lambda n, a: 'Angle at which the crown leaves the cervical line, %s (degrees)' % n(a)),
+    (r'bulge_to_root_angle_%s_deg' % _N, lambda n, a: 'Angle between the crown’s bulge and the root, %s (degrees)' % n(a)),
+    (r'wall_angle_above_crest_%s_deg' % _N, lambda n, a: 'Lean of the crown’s wall above its crest, %s (degrees)' % n(a)),
+    (r'crown_(md|fl)_(cervical|middle|incisal)_third', lambda n, w, z: 'Crown, %s, %s third' % (n(w), z)),
+    (r'kvaal_width_ratio_(a|b|c)', lambda n, a: 'Kvaal ratio, pulp to root width, level %s' % a.upper()),
+)
+
+
 def label(key):
+    """A measurement's name in words."""
     if key in LABELS:
         return LABELS[key]
-    m = re.match(r'canal_(mb|ml|distal)?_?(md|fl|bl)_(\d)mm', key)
-    if m:
-        who = {'mb': 'Mesiobuccal canal', 'ml': 'Mesiolingual canal', 'distal': 'Distal canal', None: 'Canal'}[m.group(1)]
-        return '%s %s, %s mm from the apex' % (who, WORDS[m.group(2)], m.group(3))
-    m = re.match(r'wall_(mesial|distal|facial|lingual)_(cej|mid_root)', key)
-    if m:
-        return 'Dentin wall, %s, %s' % (m.group(1), 'at the cervical line' if m.group(2) == 'cej' else 'at mid-root')
-    m = re.match(r'root_(md|fl)_(\d+)mm_from_apex', key)
-    if m:
-        return 'Root %s, %s mm from the apex' % (WORDS[m.group(1)], m.group(2))
-    m = re.match(r'root_(md|fl)_(\d+)mm$', key)
-    if m:
-        return 'Root %s, %s mm below the cervical line' % (WORDS[m.group(1)], m.group(2))
-    m = re.match(r'(intercusp|orifice|interapical)_([a-z0-9]+)_([a-z0-9]+)$', key)
-    if m:
-        names = dict(WORDS, b='buccal', l='lingual', p='palatal', mb2='second mesiobuccal', buccal='buccal', palatal='palatal', mesial='mesial', distal='distal')
-        what = {'intercusp': 'Cusp tips', 'orifice': 'Canal orifices', 'interapical': 'Root apices'}[m.group(1)]
-        return '%s, %s to %s' % (what, names.get(m.group(2), m.group(2)), names.get(m.group(3), m.group(3)))
-    m = re.match(r'dentin_(mb|ml|distal)_(furcal|outer)_wall_(\d)mm_below_furcation', key)
-    if m:
-        return 'Dentin %s, %s canal, %s mm below the furcation' % ('towards the furcation' if m.group(2) == 'furcal' else 'on the outer side', WORDS.get(m.group(1), m.group(1)), m.group(3))
-    for a, b in (('cuspmid', 'midpoint between the cusp tips'), ('_mm3', ' (mm³)'), ('_mm2', ' (mm²)'), ('_deg', ' (degrees)'), ('_pct', ' (%)')):
+    if key.startswith('edj_'):
+        return label(key[4:]) + ', at the enamel–dentin junction'
+    for pattern, words in PATTERNS:
+        m = re.fullmatch(pattern, key)
+        if m:
+            text = words(lambda k: NAMES.get(k, k), *m.groups())
+            return text[0].upper() + text[1:]
+    for a, b in (('_mm3', ' (mm³)'), ('_mm2', ' (mm²)'), ('_deg', ' (degrees)'), ('_pct', ' (%)')):
         key = key.replace(a, b)
     return key.replace('_', ' ').capitalize()
-
 
 
 # The verdicts, by the kind of published spread: (verdict, counted as, what was tested). "Inside" a spread counts

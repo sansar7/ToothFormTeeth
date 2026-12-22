@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_06_display.glb",
   "detail": "tooth_06_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,42 +22,42 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 360984,
-   "dentin": 494032,
-   "pulp": 71308,
-   "surface": 498740
+   "enamel": 367304,
+   "dentin": 507606,
+   "pulp": 75112,
+   "surface": 504458
   },
   "display": {
-   "enamel": 90024,
-   "dentin": 123428,
-   "pulp": 17784,
-   "surface": 124612
+   "enamel": 92220,
+   "dentin": 127346,
+   "pulp": 18744,
+   "surface": 126424
   }
  },
  "dimensions_mm": {
-  "crown_length": 10.357,
-  "root_length": 16.659,
-  "overall_length": 27.016,
-  "crown_md": 7.539,
-  "crown_fl": 8.041,
-  "cervix_md": 5.497,
-  "cervix_fl": 7.187,
-  "cej_curve_mesial": 2.187,
-  "cej_curve_distal": 1.377
+  "crown_length": 10.405,
+  "root_length": 16.698,
+  "overall_length": 27.103,
+  "crown_md": 7.529,
+  "crown_fl": 7.921,
+  "cervix_md": 5.582,
+  "cervix_fl": 7.271,
+  "cej_curve_mesial": 2.201,
+  "cej_curve_distal": 1.321
  },
  "volumes_mm3": {
-  "enamel": 118.627,
-  "dentin": 422.361,
-  "pulp": 18.136,
-  "tooth": 559.124
+  "enamel": 105.11,
+  "dentin": 438.329,
+  "pulp": 19.631,
+  "tooth": 563.071
  },
  "areas_mm2": {
-  "enamel_surface": 183.288,
-  "enamel_dentin_junction": 121.416,
-  "root_surface": 256.685,
-  "pulp_surface": 66.02
+  "enamel_surface": 184.859,
+  "enamel_dentin_junction": 127.337,
+  "root_surface": 261.019,
+  "pulp_surface": 71.78
  },
- "form_designed": "One cusp, lingual ridge between two fossae, the longest root",
+ "form_designed": "One cusp with a labial ridge, a lingual ridge between two fossae, the longest root; a pulp widest just below the cervical line, one canal",
  "form_chosen_where_teeth_vary": null,
  "development_ages": {
   "first_calcification": "4–5 months",

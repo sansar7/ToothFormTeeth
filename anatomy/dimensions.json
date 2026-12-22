@@ -51,7 +51,7 @@
     {
      "id": "cervix_md",
      "label": "Cervical width, mesiodistal",
-     "model": 6.9,
+     "model": 7.1,
      "wheeler": 6.5,
      "woelfel": 7.2,
      "woelfel_range": "5.3–9.4"
@@ -59,7 +59,7 @@
     {
      "id": "cervix_fl",
      "label": "Cervical width, faciolingual",
-     "model": 9.8,
+     "model": 9.9,
      "wheeler": 9.5,
      "woelfel": 10.4,
      "woelfel_range": "7.5–12.5"
@@ -122,7 +122,7 @@
     {
      "id": "overall_length",
      "label": "Overall length",
-     "model": 20.1,
+     "model": 20.0,
      "woelfel": 20.0,
      "woelfel_range": "16.0–26.2"
     },
@@ -145,7 +145,7 @@
     {
      "id": "cervix_md",
      "label": "Cervical width, mesiodistal",
-     "model": 7.3,
+     "model": 7.5,
      "wheeler": 7.0,
      "woelfel": 7.6,
      "woelfel_range": "6.2–8.4"
@@ -161,7 +161,7 @@
     {
      "id": "cej_curve_mesial",
      "label": "Cervical line curvature, mesial",
-     "model": 0.8,
+     "model": 0.7,
      "wheeler": 1.0,
      "woelfel": 0.6,
      "woelfel_range": "0.0–2.2"
@@ -169,7 +169,7 @@
     {
      "id": "cej_curve_distal",
      "label": "Cervical line curvature, distal",
-     "model": 0.2,
+     "model": 0.1,
      "wheeler": 0.0,
      "woelfel": 0.2,
      "woelfel_range": "0.0–1.0"
@@ -223,7 +223,7 @@
     {
      "id": "crown_md",
      "label": "Crown width, mesiodistal",
-     "model": 10.2,
+     "model": 10.3,
      "wheeler": 10.0,
      "woelfel": 10.4,
      "woelfel_range": "8.8–13.3"
@@ -239,7 +239,7 @@
     {
      "id": "cervix_md",
      "label": "Cervical width, mesiodistal",
-     "model": 7.9,
+     "model": 8.0,
      "wheeler": 8.0,
      "woelfel": 7.9,
      "woelfel_range": "6.4–10.9"
@@ -301,7 +301,7 @@
     {
      "id": "crown_md",
      "label": "Crown width, mesiodistal",
-     "model": 6.9,
+     "model": 7.0,
      "wheeler": 7.0,
      "woelfel": 6.6,
      "woelfel_range": "5.5–8.9"
@@ -309,7 +309,7 @@
     {
      "id": "crown_fl",
      "label": "Crown width, faciolingual",
-     "model": 9.0,
+     "model": 9.1,
      "wheeler": 9.0,
      "woelfel": 9.0,
      "woelfel_range": "6.9–11.6"
@@ -317,7 +317,7 @@
     {
      "id": "cervix_md",
      "label": "Cervical width, mesiodistal",
-     "model": 4.9,
+     "model": 4.8,
      "wheeler": 5.0,
      "woelfel": 4.7,
      "woelfel_range": "4.0–5.8"
@@ -369,19 +369,19 @@
     {
      "id": "palatal_root_length",
      "label": "Palatal root length",
-     "model": 12.7
+     "model": 12.8
     },
     {
      "id": "overall_length",
      "label": "Overall length",
-     "model": 22.2,
+     "model": 22.1,
      "woelfel": 21.5,
      "woelfel_range": "15.5–28.9"
     },
     {
      "id": "crown_md",
      "label": "Crown width, mesiodistal",
-     "model": 7.0,
+     "model": 7.2,
      "wheeler": 7.0,
      "woelfel": 7.1,
      "woelfel_range": "5.5–9.4"
@@ -389,7 +389,7 @@
     {
      "id": "crown_fl",
      "label": "Crown width, faciolingual",
-     "model": 9.1,
+     "model": 9.2,
      "wheeler": 9.0,
      "woelfel": 9.2,
      "woelfel_range": "6.6–11.2"
@@ -397,7 +397,7 @@
     {
      "id": "cervix_md",
      "label": "Cervical width, mesiodistal",
-     "model": 4.9,
+     "model": 4.8,
      "wheeler": 5.0,
      "woelfel": 4.8,
      "woelfel_range": "3.6–8.5"
@@ -405,7 +405,7 @@
     {
      "id": "cervix_fl",
      "label": "Cervical width, faciolingual",
-     "model": 8.2,
+     "model": 8.1,
      "wheeler": 8.0,
      "woelfel": 8.2,
      "woelfel_range": "5.0–9.4"
@@ -452,7 +452,7 @@
     {
      "id": "overall_length",
      "label": "Overall length",
-     "model": 27.0,
+     "model": 27.1,
      "wheeler": 27.0,
      "woelfel": 26.4,
      "woelfel_range": "20.0–38.4"
@@ -468,7 +468,7 @@
     {
      "id": "crown_fl",
      "label": "Crown width, faciolingual",
-     "model": 8.0,
+     "model": 7.9,
      "wheeler": 8.0,
      "woelfel": 8.1,
      "woelfel_range": "6.7–10.7"
@@ -476,7 +476,7 @@
     {
      "id": "cervix_md",
      "label": "Cervical width, mesiodistal",
-     "model": 5.5,
+     "model": 5.6,
      "wheeler": 5.5,
      "woelfel": 5.6,
      "woelfel_range": "3.6–7.3"
@@ -484,7 +484,7 @@
     {
      "id": "cervix_fl",
      "label": "Cervical width, faciolingual",
-     "model": 7.2,
+     "model": 7.3,
      "wheeler": 7.0,
      "woelfel": 7.6,
      "woelfel_range": "6.1–10.4"
@@ -500,7 +500,7 @@
     {
      "id": "cej_curve_distal",
      "label": "Cervical line curvature, distal",
-     "model": 1.4,
+     "model": 1.3,
      "wheeler": 1.5,
      "woelfel": 1.4,
      "woelfel_range": "0.2–3.5"
@@ -570,7 +570,7 @@
     {
      "id": "cej_curve_mesial",
      "label": "Cervical line curvature, mesial",
-     "model": 2.8,
+     "model": 2.7,
      "wheeler": 3.0,
      "woelfel": 2.5,
      "woelfel_range": "1.3–4.0"
@@ -578,7 +578,7 @@
     {
      "id": "cej_curve_distal",
      "label": "Cervical line curvature, distal",
-     "model": 1.8,
+     "model": 1.9,
      "wheeler": 2.0,
      "woelfel": 1.9,
      "woelfel_range": "0.8–3.7"
@@ -617,7 +617,7 @@
     {
      "id": "crown_md",
      "label": "Crown width, mesiodistal",
-     "model": 8.5,
+     "model": 8.6,
      "wheeler": 8.5,
      "woelfel": 8.6,
      "woelfel_range": "7.1–10.5"
@@ -672,7 +672,7 @@
     {
      "id": "crown_length",
      "label": "Crown length",
-     "model": 9.0,
+     "model": 9.1,
      "wheeler": 9.5,
      "woelfel": 8.8,
      "woelfel_range": "6.3–11.6"
@@ -688,14 +688,14 @@
     {
      "id": "overall_length",
      "label": "Overall length",
-     "model": 21.6,
+     "model": 21.7,
      "woelfel": 20.8,
      "woelfel_range": "16.9–26.7"
     },
     {
      "id": "crown_md",
      "label": "Crown width, mesiodistal",
-     "model": 5.1,
+     "model": 5.2,
      "wheeler": 5.0,
      "woelfel": 5.3,
      "woelfel_range": "4.4–6.7"
@@ -703,7 +703,7 @@
     {
      "id": "crown_fl",
      "label": "Crown width, faciolingual",
-     "model": 5.9,
+     "model": 5.8,
      "wheeler": 6.0,
      "woelfel": 5.7,
      "woelfel_range": "4.8–6.8"
@@ -711,7 +711,7 @@
     {
      "id": "cervix_md",
      "label": "Cervical width, mesiodistal",
-     "model": 3.6,
+     "model": 3.5,
      "wheeler": 3.5,
      "woelfel": 3.5,
      "woelfel_range": "2.7–4.6"
@@ -719,7 +719,7 @@
     {
      "id": "cervix_fl",
      "label": "Cervical width, faciolingual",
-     "model": 5.4,
+     "model": 5.5,
      "wheeler": 5.3,
      "woelfel": 5.4,
      "woelfel_range": "4.3–6.5"
@@ -727,7 +727,7 @@
     {
      "id": "cej_curve_mesial",
      "label": "Cervical line curvature, mesial",
-     "model": 2.5,
+     "model": 2.4,
      "wheeler": 3.0,
      "woelfel": 2.0,
      "woelfel_range": "1.0–3.3"
@@ -781,7 +781,7 @@
     {
      "id": "crown_fl",
      "label": "Crown width, faciolingual",
-     "model": 6.4,
+     "model": 6.2,
      "wheeler": 6.5,
      "woelfel": 6.1,
      "woelfel_range": "5.2–7.4"
@@ -797,7 +797,7 @@
     {
      "id": "cervix_fl",
      "label": "Cervical width, faciolingual",
-     "model": 5.8,
+     "model": 5.9,
      "wheeler": 5.8,
      "woelfel": 5.8,
      "woelfel_range": "4.3–6.8"
@@ -805,7 +805,7 @@
     {
      "id": "cej_curve_mesial",
      "label": "Cervical line curvature, mesial",
-     "model": 2.5,
+     "model": 2.4,
      "wheeler": 3.0,
      "woelfel": 2.1,
      "woelfel_range": "1.0–3.6"
@@ -851,7 +851,7 @@
     {
      "id": "crown_md",
      "label": "Crown width, mesiodistal",
-     "model": 6.9,
+     "model": 7.1,
      "wheeler": 7.0,
      "woelfel": 6.8,
      "woelfel_range": "5.7–8.6"
@@ -891,7 +891,7 @@
     {
      "id": "cej_curve_distal",
      "label": "Cervical line curvature, distal",
-     "model": 1.3,
+     "model": 1.4,
      "wheeler": 1.0,
      "woelfel": 1.6,
      "woelfel_range": "0.2–3.5"
@@ -937,7 +937,7 @@
     {
      "id": "crown_fl",
      "label": "Crown width, faciolingual",
-     "model": 7.5,
+     "model": 7.6,
      "wheeler": 7.5,
      "woelfel": 7.7,
      "woelfel_range": "6.2–10.5"
@@ -953,7 +953,7 @@
     {
      "id": "cervix_fl",
      "label": "Cervical width, faciolingual",
-     "model": 6.8,
+     "model": 6.7,
      "wheeler": 6.5,
      "woelfel": 7.0,
      "woelfel_range": "5.5–8.5"
@@ -961,7 +961,7 @@
     {
      "id": "cej_curve_mesial",
      "label": "Cervical line curvature, mesial",
-     "model": 0.9,
+     "model": 1.0,
      "wheeler": 1.0,
      "woelfel": 0.9,
      "woelfel_range": "0.0–2.0"
@@ -992,7 +992,7 @@
     {
      "id": "root_length",
      "label": "Root length",
-     "model": 14.6,
+     "model": 14.5,
      "wheeler": 14.5,
      "woelfel": 14.7,
      "woelfel_range": "9.2–21.2"
@@ -1000,7 +1000,7 @@
     {
      "id": "overall_length",
      "label": "Overall length",
-     "model": 22.8,
+     "model": 22.7,
      "woelfel": 22.1,
      "woelfel_range": "16.8–28.1"
     },
@@ -1015,7 +1015,7 @@
     {
      "id": "crown_fl",
      "label": "Crown width, faciolingual",
-     "model": 8.0,
+     "model": 8.1,
      "wheeler": 8.0,
      "woelfel": 8.2,
      "woelfel_range": "7.0–10.5"
@@ -1023,7 +1023,7 @@
     {
      "id": "cervix_md",
      "label": "Cervical width, mesiodistal",
-     "model": 5.1,
+     "model": 5.0,
      "wheeler": 5.0,
      "woelfel": 5.0,
      "woelfel_range": "4.0–6.8"
@@ -1031,7 +1031,7 @@
     {
      "id": "cervix_fl",
      "label": "Cervical width, faciolingual",
-     "model": 7.2,
+     "model": 7.1,
      "wheeler": 7.0,
      "woelfel": 7.3,
      "woelfel_range": "6.1–8.4"
@@ -1062,7 +1062,7 @@
     {
      "id": "crown_length",
      "label": "Crown length",
-     "model": 7.5,
+     "model": 7.6,
      "wheeler": 7.5,
      "woelfel": 7.7,
      "woelfel_range": "6.1–9.6"
@@ -1086,7 +1086,7 @@
     {
      "id": "overall_length",
      "label": "Overall length",
-     "model": 21.4,
+     "model": 21.5,
      "wheeler": 21.5,
      "woelfel": 20.9,
      "woelfel_range": "17.0–27.7"
@@ -1118,7 +1118,7 @@
     {
      "id": "cervix_fl",
      "label": "Cervical width, faciolingual",
-     "model": 8.8,
+     "model": 8.9,
      "wheeler": 9.0,
      "woelfel": 9.0,
      "woelfel_range": "7.3–11.6"
@@ -1126,7 +1126,7 @@
     {
      "id": "cej_curve_mesial",
      "label": "Cervical line curvature, mesial",
-     "model": 1.0,
+     "model": 0.8,
      "wheeler": 1.0,
      "woelfel": 0.5,
      "woelfel_range": "0.0–1.6"
@@ -1134,7 +1134,7 @@
     {
      "id": "cej_curve_distal",
      "label": "Cervical line curvature, distal",
-     "model": 0.3,
+     "model": 0.2,
      "wheeler": 0.0,
      "woelfel": 0.2,
      "woelfel_range": "0.0–1.2"
@@ -1171,7 +1171,7 @@
     {
      "id": "overall_length",
      "label": "Overall length",
-     "model": 20.6,
+     "model": 20.7,
      "woelfel": 20.6,
      "woelfel_range": "15.0–25.5"
     },
@@ -1186,7 +1186,7 @@
     {
      "id": "crown_fl",
      "label": "Crown width, faciolingual",
-     "model": 9.9,
+     "model": 10.0,
      "wheeler": 10.0,
      "woelfel": 9.9,
      "woelfel_range": "7.6–11.8"
@@ -1194,7 +1194,7 @@
     {
      "id": "cervix_md",
      "label": "Cervical width, mesiodistal",
-     "model": 8.6,
+     "model": 8.8,
      "wheeler": 8.0,
      "woelfel": 9.1,
      "woelfel_range": "7.4–10.6"
@@ -1202,7 +1202,7 @@
     {
      "id": "cervix_fl",
      "label": "Cervical width, faciolingual",
-     "model": 8.9,
+     "model": 8.8,
      "wheeler": 9.0,
      "woelfel": 8.8,
      "woelfel_range": "7.1–10.9"
@@ -1218,7 +1218,7 @@
     {
      "id": "cej_curve_distal",
      "label": "Cervical line curvature, distal",
-     "model": 0.3,
+     "model": 0.2,
      "wheeler": 0.0,
      "woelfel": 0.2,
      "woelfel_range": "0.0–1.2"
@@ -1247,7 +1247,7 @@
     {
      "id": "overall_length",
      "label": "Overall length",
-     "model": 18.7,
+     "model": 18.6,
      "woelfel": 18.2,
      "woelfel_range": "14.8–22.0"
     },
@@ -1262,7 +1262,7 @@
     {
      "id": "crown_fl",
      "label": "Crown width, faciolingual",
-     "model": 9.8,
+     "model": 9.9,
      "wheeler": 9.5,
      "woelfel": 10.1,
      "woelfel_range": "8.2–13.2"
@@ -1270,7 +1270,7 @@
     {
      "id": "cervix_md",
      "label": "Cervical width, mesiodistal",
-     "model": 8.5,
+     "model": 8.8,
      "wheeler": 7.5,
      "woelfel": 9.2,
      "woelfel_range": "6.4–10.7"
@@ -1278,7 +1278,7 @@
     {
      "id": "cervix_fl",
      "label": "Cervical width, faciolingual",
-     "model": 8.9,
+     "model": 8.7,
      "wheeler": 9.0,
      "woelfel": 8.9,
      "woelfel_range": "7.0–11.5"
@@ -1286,7 +1286,7 @@
     {
      "id": "cej_curve_mesial",
      "label": "Cervical line curvature, mesial",
-     "model": 0.6,
+     "model": 0.7,
      "wheeler": 1.0,
      "woelfel": 0.4,
      "woelfel_range": "0.0–1.4"

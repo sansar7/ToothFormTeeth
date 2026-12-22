@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_08_display.glb",
   "detail": "tooth_08_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,42 +22,42 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 386752,
-   "dentin": 459772,
-   "pulp": 56188,
-   "surface": 475836
+   "enamel": 402690,
+   "dentin": 475184,
+   "pulp": 65552,
+   "surface": 483232
   },
   "display": {
-   "enamel": 96356,
-   "dentin": 114852,
-   "pulp": 14028,
-   "surface": 118964
+   "enamel": 101116,
+   "dentin": 119328,
+   "pulp": 16376,
+   "surface": 121244
   }
  },
  "dimensions_mm": {
-  "crown_length": 10.871,
-  "root_length": 12.921,
-  "overall_length": 23.792,
-  "crown_md": 8.534,
-  "crown_fl": 7.056,
-  "cervix_md": 6.614,
-  "cervix_fl": 6.102,
-  "cej_curve_mesial": 3.217,
-  "cej_curve_distal": 2.393
+  "crown_length": 10.858,
+  "root_length": 12.918,
+  "overall_length": 23.777,
+  "crown_md": 8.617,
+  "crown_fl": 7.06,
+  "cervix_md": 6.63,
+  "cervix_fl": 6.148,
+  "cej_curve_mesial": 3.206,
+  "cej_curve_distal": 2.378
  },
  "volumes_mm3": {
-  "enamel": 114.863,
-  "dentin": 413.946,
-  "pulp": 12.392,
-  "tooth": 541.201
+  "enamel": 111.389,
+  "dentin": 429.952,
+  "pulp": 16.057,
+  "tooth": 557.398
  },
  "areas_mm2": {
-  "enamel_surface": 207.213,
-  "enamel_dentin_junction": 141.379,
-  "root_surface": 220.715,
-  "pulp_surface": 52.602
+  "enamel_surface": 212.746,
+  "enamel_dentin_junction": 150.594,
+  "root_surface": 218.423,
+  "pulp_surface": 62.741
  },
- "form_designed": "Fan-shaped pulp with three horns, one canal",
+ "form_designed": "Broad crown with faint labial lobe grooves, a smooth lingual fossa above the cingulum; a pulp wide from side to side with three horns, one canal",
  "form_chosen_where_teeth_vary": null,
  "development_ages": {
   "first_calcification": "3–4 months",

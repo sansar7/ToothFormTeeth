@@ -15,15 +15,17 @@ open-edge count is the builder's closure report):
                table and Woelfel's measured averages (0.2 mm tolerance; 0.35 mm for the curvature)
   form         the contact areas and the facial and lingual crests of curvature sit in the thirds of the
                crown where the textbooks place them
-  meshes       every tissue is closed (no open edges) and each interface is one connected piece, at both
-               levels of detail; the pulp wall being one piece means every canal reaches its chamber
-  enamel       no thin spot in the occlusal or incisal half of the crown
-  dentin       the pulp is nowhere closer than 0.25 mm to the root surface or 0.8 mm to the enamel-dentin
-               junction
-  canals       each canal ends 0.3-1.5 mm short of its root apex and its diameters, measured 1 to 5 mm from
-               the apex, do not narrow towards the crown by more than 0.10 mm (the seeded unevenness of the
-               pulp wall moves a diameter by about 0.05 mm). Where a canal's root has no separate apex (the
-               fused roots of the third molars) the distance is taken to the one apex of the root body
+  meshes       every tissue is closed (each edge shared by exactly two triangles) and each interface is one
+               connected piece, at both levels of detail; the pulp wall being one piece means every canal
+               reaches its chamber
+  enamel       no thin spot in the occlusal or incisal half of the crown, and nowhere without thickness beside the
+               cervical line, where it tapers to a thin edge
+  dentin       the pulp is nowhere closer than 0.8 mm to the enamel-dentin junction or 0.25 mm to the root
+               surface, except within 1 mm of an apical foramen, where the canal runs out to it
+  canals       each canal ends 0.3-1.5 mm short of its root apex, at its foramen, and its diameters, measured
+               1 to 5 mm from the apex, do not narrow towards the crown by more than 0.10 mm. Where a canal's
+               root has no separate apex (the fused roots of the third molars) the distance is taken to the
+               one apex of the root body
   mirror       the left tooth is the right tooth mirrored exactly, with the mesial axis recorded
   materials    the material block is attached to the model file
   occlusal     premolars and molars: the fine relief of the occlusal table (grooves, pits, wrinkling) is
@@ -151,6 +153,17 @@ def occlusal_relief(es, cell=0.15):
                 deepest=round(float(-hp.min()), 3), table_mm2=round(float(table.sum() * cell * cell), 1))
 
 
+def edge_taper(es):
+    """The least thickness of the enamel for each millimetre from its cervical edge, 0.02 to 0.3 mm from that edge (mm per
+    mm). Near nothing, the enamel surface and the junction would lie on one another there."""
+    from scipy.spatial import cKDTree
+    f = es['f'].astype(np.int64)
+    e, n = np.unique(np.sort(np.concatenate([f[:, [0, 1]], f[:, [1, 2]], f[:, [2, 0]]]), axis=1), axis=0, return_counts=True)
+    d = cKDTree(es['v'][np.unique(e[n == 1])]).query(es['v'])[0]
+    near = (d > 0.02) & (d < 0.3)
+    return float((es['depth'][near] / d[near]).min())
+
+
 class Build:
     """A build folder as build_designed.py writes it."""
     def __init__(self, src):
@@ -236,8 +249,8 @@ def check_type(key, layout, sums=None):
     glb = {}
     for lod in ('detail', 'display'):
         for t, c in rep[lod]['tissues'].items():
-            if c['open_edges']:
-                ok_mesh = False; note('%s %s mesh has %d open edges' % (lod, t, c['open_edges']))
+            if c['open_edges'] or c['overshared_edges']:
+                ok_mesh = False; note('%s %s mesh has %d open edges and %d shared by more than two triangles' % (lod, t, c['open_edges'], c['overshared_edges']))
         doc, meshes = load_glb(layout.glb(key, info['universal'], lod))
         glb[lod] = (doc, meshes)
         for name in INTERFACES:
@@ -257,11 +270,17 @@ def check_type(key, layout, sums=None):
     res['enamel_max'] = round(float(es['depth'].max()), 3)
     if info['family'] in ('premolar', 'molar'):
         res['occlusal_relief_mm'] = occlusal_relief(glb['display'][1]['enamel_surface'])
-    res['enamel'] = res['enamel_min_occlusal_half'] >= 0.30
-    if not res['enamel']:
+    res['enamel_edge_taper'] = round(edge_taper(es), 3)
+    res['enamel'] = res['enamel_min_occlusal_half'] >= 0.30 and res['enamel_edge_taper'] >= 0.1
+    if res['enamel_edge_taper'] < 0.1:
+        note('the enamel has no thin edge at the cervical line: %.3f mm per mm' % res['enamel_edge_taper'])
+    if res['enamel_min_occlusal_half'] < 0.30:
         note('thin enamel %.2f mm at %s' % (res['enamel_min_occlusal_half'], res['enamel_min_at']))
     # ---- dentin around the pulp
-    res['dentin_min_pulp_to_root_surface'] = round(float(M['pulp_wall']['depth'].min()), 3)
+    pw = M['pulp_wall']; away = np.ones(len(pw['v']), bool)
+    for f in rep.get('foramina', []):
+        away &= np.linalg.norm(pw['v'] - np.array(f, 'f4'), axis=1) > 1.0
+    res['dentin_min_pulp_to_root_surface'] = round(float(pw['depth'][away].min()), 3)
     res['dentin_min_junction_to_pulp'] = round(float(M['dej']['depth'].min()), 3)
     res['dentin'] = res['dentin_min_pulp_to_root_surface'] >= 0.25 and res['dentin_min_junction_to_pulp'] >= 0.8
     if not res['dentin']:
@@ -285,7 +304,7 @@ def check_type(key, layout, sums=None):
         pts.sort()
         for (d0, v0), (d1, v1) in zip(pts, pts[1:]):
             reversal = max(reversal, v0 - v1)
-            if v1 < v0 - 0.10:        # the seeded unevenness of the pulp wall moves a diameter by about 0.05 mm
+            if v1 < v0 - 0.10:
                 widening.append('%s canal %s narrows towards the crown: %.2f mm at %d mm from the apex, %.2f at %d' % (canal, way, v0, d0, v1, d1))
     res['canal_series_checked'] = len(series); res['canal_largest_reversal'] = round(reversal, 3)
     for w_ in widening:
@@ -317,40 +336,26 @@ def check_type(key, layout, sums=None):
 
 
 def relief(key, h=0.1):
-    """Size of the seeded irregularity on each layer: the built tooth against the same tooth with every
-    noise term set to zero, measured where each surface lies (mm)."""
-    import toothgen
-    orig = {}
-    zero = {'noise': lambda grid, wavelength, seed: np.zeros(grid.shape, 'f4'),
-            'noise2d': lambda grid, wavelength, seed: np.zeros(grid.shape[:2]),
-            'noise1d': lambda t, wavelength, seed: np.zeros(np.shape(t), 'f4')}
-    a = TEETH.build(key, h); Fa = a['fields']; g = a['grid']
-    mods = [mod for name, mod in list(sys.modules.items()) if mod is not None and (name == 'toothgen' or name == 'kit' or name.startswith('design_'))]
-    for mod in mods:
-        for fn in zero:
-            if hasattr(mod, fn):
-                orig[(mod, fn)] = getattr(mod, fn); setattr(mod, fn, zero[fn])
+    """Size of the seeded irregularity on each layer: the built tooth against the same tooth with every ripple set to
+    zero, measured where each surface lies (mm). The pulp has none. Not counted: the growth lines, which a 0.1 mm grid
+    leaves out, and the cervical line's own unevenness."""
+    import geom as G
+    tooth = TEETH.design(key); g = G.Grid(tooth.lo, tooth.hi, h)
+    Fa = tooth.fields(g)
+    saved = G.Ripple.__call__, G.Ripple2D.__call__
+    G.Ripple.__call__ = G.Ripple2D.__call__ = lambda self, a, b: np.zeros(np.broadcast(a, b).shape)
     try:
-        Fb = TEETH.build(key, h)['fields']
+        Fb = TEETH.design(key).fields(g)
     finally:
-        for (mod, fn), f in orig.items():
-            setattr(mod, fn, f)
+        G.Ripple.__call__, G.Ripple2D.__call__ = saved
     out = {}
     z = np.broadcast_to(g.z, g.shape)
     top = float(z[Fa['outer'] < 0].max())
     for name, field, where in (('root_surface', 'outer', z < -1.0), ('crown_walls', 'outer', (z > 1.0) & (z < 3.5)), ('occlusal', 'outer', z > top - 2.2),
-                               ('junction', 'dej', (Fa['outer'] < -0.3) & (z > 1.0)), ('pulp_wall', 'pulp', Fa['outer'] < -0.2)):
+                               ('junction', 'body', (Fa['outer'] < -0.3) & (z > 1.0))):
         band = (np.abs(Fa[field]) < 0.6 * h) & where
-        skipped = 0
-        if field == 'pulp':
-            # on the axis of a canal about one voxel wide the comparison field is not a distance (its gradient
-            # vanishes there), so those few voxels are left out and counted
-            fine = np.abs(Fb[field]) < 0.3
-            skipped = int((band & ~fine).sum()); band = band & fine
         diff = (Fa[field] - Fb[field])[band]
         out[name] = dict(rms=round(float(np.sqrt((diff ** 2).mean())), 4), largest=round(float(np.abs(diff).max()), 3))
-        if skipped:
-            out[name]['voxels_left_out'] = skipped; out[name]['voxels_measured'] = int(band.sum())
     return out
 
 
@@ -364,7 +369,7 @@ def main():
     where.add_argument('--src', help='build folder written by build_designed.py')
     where.add_argument('--dataset', help='the dataset (the repository folder)')
     ap.add_argument('--detail', help='with --dataset: folder the detail release archive was unpacked into, if not the dataset (the full check needs the detail models)')
-    ap.add_argument('--relief', action='store_true', help='also measure the seeded irregularity of each layer (builds every type twice at 0.1 mm; minutes)')
+    ap.add_argument('--relief', action='store_true', help='also measure the seeded irregularity of each layer (builds every type twice at 0.1 mm)')
     ap.add_argument('--json', help='write the result here (default: BUILD_DIR/comparison/verification.json with --src; not written with --dataset)')
     a = ap.parse_args()
     if a.detail and not a.dataset:
@@ -412,8 +417,8 @@ def main():
         else:
             r['occlusal'] = True
     if a.relief:
-        layers = ('root_surface', 'crown_walls', 'occlusal', 'junction', 'pulp_wall')
-        print('\nseeded irregularity, mm (rms / largest): root surface, crown walls, occlusal or incisal 2.2 mm, junction, pulp wall')
+        layers = ('root_surface', 'crown_walls', 'occlusal', 'junction')
+        print('\nseeded irregularity, mm (rms / largest): root surface, crown walls, occlusal or incisal 2.2 mm, junction')
         for r in results:
             r['relief_mm'] = relief(r['type_key'])
             print('%-12s ' % r['type_key'] + '   '.join('%.3f / %.2f' % (r['relief_mm'][k]['rms'], r['relief_mm'][k]['largest']) for k in layers), flush=True)

@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_26_display.glb",
   "detail": "tooth_26_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,40 +22,40 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 255668,
-   "dentin": 346284,
-   "pulp": 49788,
-   "surface": 340012
+   "enamel": 240400,
+   "dentin": 345912,
+   "pulp": 49624,
+   "surface": 339906
   },
   "display": {
-   "enamel": 63652,
-   "dentin": 86212,
-   "pulp": 12284,
-   "surface": 84920
+   "enamel": 60562,
+   "dentin": 86846,
+   "pulp": 12320,
+   "surface": 85368
   }
  },
  "dimensions_mm": {
-  "crown_length": 9.507,
-  "root_length": 13.827,
-  "overall_length": 23.334,
-  "crown_md": 5.578,
-  "crown_fl": 6.423,
-  "cervix_md": 3.892,
-  "cervix_fl": 5.85,
-  "cej_curve_mesial": 2.475,
-  "cej_curve_distal": 1.746
+  "crown_length": 9.52,
+  "root_length": 13.798,
+  "overall_length": 23.318,
+  "crown_md": 5.626,
+  "crown_fl": 6.189,
+  "cervix_md": 3.851,
+  "cervix_fl": 5.888,
+  "cej_curve_mesial": 2.436,
+  "cej_curve_distal": 1.703
  },
  "volumes_mm3": {
-  "enamel": 61.564,
-  "dentin": 229.002,
-  "pulp": 9.026,
-  "tooth": 299.592
+  "enamel": 50.363,
+  "dentin": 237.226,
+  "pulp": 8.619,
+  "tooth": 296.208
  },
  "areas_mm2": {
-  "enamel_surface": 134.5,
-  "enamel_dentin_junction": 95.108,
-  "root_surface": 176.716,
-  "pulp_surface": 47.377
+  "enamel_surface": 126.501,
+  "enamel_dentin_junction": 87.411,
+  "root_surface": 189.486,
+  "pulp_surface": 50.211
  },
  "form_designed": "Slightly larger, distoincisal angle rounder, crown turned a little on its root",
  "form_chosen_where_teeth_vary": null,

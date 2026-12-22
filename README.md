@@ -6,15 +6,15 @@ Thirty-two permanent teeth for dental students, teachers and researchers: 3D mod
 
 > **Disclaimer.** These are educational models. They were **designed**, not scanned or measured from real teeth. They have **not been reviewed by a dental anatomist** and are **not validated**. They are **not a medical device** and must not be used for diagnosis, treatment planning, or making restorations, guides or appliances for patients. They come with **no warranty** of any kind. Check anything that matters against authoritative references.
 
-> **Status: version 2.0.0, released 2026-11-29.** The models, measurements, comparison tables and counts here describe the build of 2026-11-29, the second generation of the designs; the version number follows the generation. The first generation (the build of 2026-11-18) was not released; [`docs/history/2026-11-18-build.md`](docs/history/2026-11-18-build.md) describes it. A later version may revise the designs, and its models and numbers will then differ from these.
+> **Status: version 3.0.0, built 2026-12-22.** The models, measurements, comparison tables and counts here describe the build of 2026-12-22, the third generation of the designs; the version number follows the generation. [`docs/history/`](docs/history/) keeps the records of all three: the first (2026-11-18, not released), the second (2026-11-29, version 2.0.0) and [this one](docs/history/2026-12-22-third-generation.md). A later version may revise the designs, and its models and numbers will then differ from these.
 
 ## What these teeth are
 
 - **Designed, not scanned.** Each of the sixteen tooth types of the permanent dentition was designed once, by a computer program (the generator in `generator/`), as a right tooth with enamel, dentin and pulp. The design follows textbook descriptions of the tooth's form and published average dimensions. No real tooth was scanned, measured or copied.
 - **Left teeth are mirror images.** Each left tooth is the exact mirror image of the right tooth of the same type, giving 32 teeth. A real mouth is not perfectly symmetrical.
 - **Idealised.** Each model is one typical tooth, not an average of many real ones. Where real teeth vary (for example, one or two roots on a maxillary first premolar, or a cusp of Carabelli), one common form was chosen; [`docs/METHODS.md`](docs/METHODS.md) says which, and why.
-- **Compared with the literature, not validated.** Every published value that has a counterpart on the finished models was set beside the model's own measurement: <!-- generated:comparison-counts -->1,152 comparisons, 736 of the 767 with a published spread inside it<!-- /generated:comparison-counts --> (some values were recorded more than once; counting each once, <!-- generated:comparison-counts-once -->1,094 comparisons, 685 of the 716 with a published spread inside it<!-- /generated:comparison-counts-once -->). The tables are in [`literature/comparison/`](literature/comparison/). This is engineering evidence; no dental anatomist has reviewed the teeth.
-- **How they were made.** An AI assistant wrote the generator and read the sources under the owner's direction, in November 2026. Three scans from an earlier version of the ToothForm app were looked at on screen as a visual yardstick for the first three tooth types; no geometry was taken from them.
+- **Compared with the literature, not validated.** Every published value that has a counterpart on the finished models was set beside the model's own measurement: <!-- generated:comparison-counts -->1,742 comparisons, 1,246 of the 1,307 with a published spread inside it<!-- /generated:comparison-counts --> (some values were recorded more than once; counting each once, <!-- generated:comparison-counts-once -->1,678 comparisons, 1,189 of the 1,250 with a published spread inside it<!-- /generated:comparison-counts-once -->). The tables are in [`literature/comparison/`](literature/comparison/). This is engineering evidence; no dental anatomist has reviewed the teeth.
+- **How they were made.** An AI assistant, with AI helpers, wrote the generator and the designs and read the sources under the owner's direction, in November and December 2026. Published photographs and micro-CT pictures, online viewers of teeth and, for the first generation, three scans from an earlier version of the ToothForm app were looked at on screen as a visual yardstick; no geometry was taken from them.
 
 ## What each folder holds
 
@@ -34,11 +34,11 @@ Thirty-two permanent teeth for dental students, teachers and researchers: 3D mod
 
 ## Getting the files
 
-This repository holds the display models (0.10 mm grid, <!-- generated:display-size -->165 MB<!-- /generated:display-size --> for all 32; sizes here are in megabytes of 10⁶ bytes) and all the data. The detail models and the STL files are not in it. They are attached to each release on the repository's [Releases page](https://github.com/sansar7/ToothFormTeeth/releases) as two archives, built by `tools/make_release.py`:
+This repository holds the display models (0.10 mm grid, <!-- generated:display-size -->166 MB<!-- /generated:display-size --> for all 32; sizes here are in megabytes of 10⁶ bytes) and all the data. The detail models and the STL files are not in it. They are attached to each release on the repository's [Releases page](https://github.com/sansar7/ToothFormTeeth/releases) as two archives, built by `tools/make_release.py`:
 
 | Archive | Contents |
 |---|---|
-| `ToothFormTeeth-<version>-detail-glb.zip` | The 32 detail models (0.05 mm grid), `tooth_NN_detail.glb`, <!-- generated:detail-size -->657 MB<!-- /generated:detail-size --> unpacked |
+| `ToothFormTeeth-<version>-detail-glb.zip` | The 32 detail models (0.05 mm grid), `tooth_NN_detail.glb`, <!-- generated:detail-size -->661 MB<!-- /generated:detail-size --> unpacked |
 | `ToothFormTeeth-<version>-stl.zip` | 32 closed whole-tooth STL files at the display level, `tooth_NN_display.stl` |
 
 Each archive holds a `teeth/` folder in the same layout as this repository, plus `RELEASE-README.txt` and copies of `LICENSE-DATA` and `SHA256SUMS`. Either keep it as a separate folder and point the tools at it (`--detail-root` for `tools/export_stl.py`, `--detail` for `generator/verify_designed.py`), or unpack it into this folder without replacing anything:
@@ -83,7 +83,7 @@ The models are life-size, in millimetres. Each tooth stands crown up in its own 
 - **Blender.** *File › Import › glTF 2.0* should import a `.glb` file as four meshes under one parent: the enamel surface, the root surface, the enamel–dentin junction and the pulp wall. glTF works in metres, so a tooth is about 0.02 units tall; frame it with *View › Frame Selected*. Hide the enamel surface to see the enamel–dentin junction beneath it; hide the junction and the root surface as well to see the pulp. Blender's STL importer reads millimetres as metres, so set its scale to 0.001 or scale the object afterwards.
 - **MeshLab.** *File › Import Mesh* opens STL files. Open the enamel, dentin and pulp solids (`--tissues`) together to look at the layers.
 - **3D Slicer.** Drag the STL files onto the window (or *File › Add Data*). Units are millimetres, as Slicer expects. The tooth's own frame is not a patient frame, so the anatomical view names do not apply to it. The tissue solids load as separate models whose colour and opacity can be set in the *Models* module.
-- **Printing.** Open the whole-tooth STL in a slicer such as PrusaSlicer, Cura or Bambu Studio. At 100% a tooth prints at life size (its length is `overall_length` in its `tooth_NN.json`); teaching models are usually printed larger (for example 300–500%). Fine occlusal anatomy prints best on a resin printer. Every whole-tooth STL is closed; on some teeth a few edges are shared by four triangles where two parts of the surface touch (the design records count them as `overshared_edges`), which a slicer may report and can repair. A printed tooth is a teaching aid, not a dental appliance.
+- **Printing.** Open the whole-tooth STL in a slicer such as PrusaSlicer, Cura or Bambu Studio. At 100% a tooth prints at life size (its length is `overall_length` in its `tooth_NN.json`); teaching models are usually printed larger (for example 300–500%). Fine occlusal anatomy prints best on a resin printer. Every whole-tooth STL is a closed, manifold surface: each edge is shared by exactly two triangles. A printed tooth is a teaching aid, not a dental appliance.
 - **Programs.** Any glTF 2.0 reader works (for example trimesh in Python or three.js in a browser). Each mesh carries a `_DEPTH` attribute: enamel or dentin thickness in millimetres at each vertex.
 
 ## Rebuilding with the generator
@@ -108,7 +108,7 @@ py -3.12 -m venv %TEMP%\toothform-venv
 
 (use `-3.9`, `-3.10` or `-3.11` instead of `-3.12` for the version you have). Off macOS, the plates need a TrueType font named with `--font`; their lettering then differs from the plates here. Keep build folders outside the repository and outside cloud-synced folders.
 
-This rebuilds the mandibular central incisor (#25 and #24) in about a minute. All sixteen types take about an hour and a half, and a molar needs about 6 GB of memory. The seeds of the natural irregularity are fixed and the packages pinned, so that the same generator sources on the same platform give the same files; other platforms may differ in the last bits of floating-point results, which has not been tested. For this build that was checked on one type: a second build of the mandibular central incisor with `--date 2026-11-29` gave the same four model files, design record and plate, byte for byte. The build date is written into the design record, not the models, so without `--date 2026-11-29` only the design record differs, in that date. [`generator/README.md`](generator/README.md) has every command, including the comparison tables, the verification pass and the full refresh.
+This rebuilds the mandibular central incisor (#25 and #24) in about 12 seconds. All sixteen types take about four minutes with `--jobs 3`, and a molar needs about 3 GB of memory. The seeds of the natural irregularity are fixed and the packages pinned, so that the same generator sources on the same platform give the same files; other platforms may differ in the last bits of floating-point results, which has not been tested. For this build that was checked on one type: a second build of the mandibular central incisor with `--date 2026-12-22` gave the same four model files, design record and plate, byte for byte. The build date is written into the design record, not the models, so without `--date 2026-12-22` only the design record differs, in that date. [`generator/README.md`](generator/README.md) has every command, including the comparison tables, the verification pass and the full refresh.
 
 To check the dataset itself (needs only NumPy: `python3 -m pip install numpy==1.26.4`):
 
@@ -141,7 +141,7 @@ Commercial use of any part of this repository is not licensed. To ask about a co
 
 [`CITATION.cff`](CITATION.cff) holds the citation (GitHub shows such a file as "Cite this repository"). In text:
 
-> Gupta S. ToothForm Designed Teeth [data set]. Version 2.0.0. 2026. Designed 3D models of the 32 permanent teeth with measurements and sources. Licensed under CC BY-NC 4.0 (models and data) and PolyForm Noncommercial 1.0.0 (code).
+> Gupta S. ToothForm Designed Teeth [data set]. Version 3.0.0. 2026. Designed 3D models of the 32 permanent teeth with measurements and sources. Licensed under CC BY-NC 4.0 (models and data) and PolyForm Noncommercial 1.0.0 (code).
 
 Please also cite the published sources for any value you use from the literature records.
 

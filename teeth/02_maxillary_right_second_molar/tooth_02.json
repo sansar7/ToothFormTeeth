@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_02_display.glb",
   "detail": "tooth_02_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,45 +22,45 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 507552,
-   "dentin": 742736,
-   "pulp": 128252,
-   "surface": 748928
+   "enamel": 513254,
+   "dentin": 748182,
+   "pulp": 125540,
+   "surface": 750606
   },
   "display": {
-   "enamel": 126460,
-   "dentin": 185168,
-   "pulp": 31868,
-   "surface": 187112
+   "enamel": 128506,
+   "dentin": 187444,
+   "pulp": 31340,
+   "surface": 187828
   }
  },
  "dimensions_mm": {
-  "crown_length": 7.311,
-  "root_length": 12.792,
-  "mb_root_length": 11.97,
-  "db_root_length": 11.517,
-  "palatal_root_length": 12.792,
-  "overall_length": 20.103,
-  "crown_md": 9.498,
-  "crown_fl": 11.16,
-  "cervix_md": 7.274,
-  "cervix_fl": 10.278,
-  "cej_curve_mesial": 0.791,
-  "cej_curve_distal": 0.168
+  "crown_length": 7.27,
+  "root_length": 12.779,
+  "mb_root_length": 11.979,
+  "db_root_length": 11.518,
+  "palatal_root_length": 12.779,
+  "overall_length": 20.049,
+  "crown_md": 9.475,
+  "crown_fl": 11.221,
+  "cervix_md": 7.516,
+  "cervix_fl": 10.297,
+  "cej_curve_mesial": 0.749,
+  "cej_curve_distal": 0.117
  },
  "volumes_mm3": {
-  "enamel": 250.234,
-  "dentin": 661.375,
-  "pulp": 35.916,
-  "tooth": 947.525
+  "enamel": 219.316,
+  "dentin": 673.69,
+  "pulp": 35.43,
+  "tooth": 928.436
  },
  "areas_mm2": {
-  "enamel_surface": 277.842,
-  "enamel_dentin_junction": 165.471,
-  "root_surface": 390.564,
-  "pulp_surface": 113.029
+  "enamel_surface": 271.706,
+  "enamel_dentin_junction": 166.569,
+  "root_surface": 392.674,
+  "pulp_surface": 112.285
  },
- "form_designed": "Smaller distolingual cusp, no Carabelli cusp, roots closer together and inclined distally, three canals",
+ "form_designed": "Smaller distolingual cusp, no Carabelli cusp, a weaker oblique ridge, roots closer together and inclined distally, three canals",
  "form_chosen_where_teeth_vary": {
   "form": "Four cusps, three separate roots, three canals",
   "why": "Second mesiobuccal canal in the minority (23–39% in most samples)"

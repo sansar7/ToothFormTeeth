@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_05_display.glb",
   "detail": "tooth_05_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,44 +22,44 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 385344,
-   "dentin": 503860,
-   "pulp": 82956,
-   "surface": 526880
+   "enamel": 415752,
+   "dentin": 504658,
+   "pulp": 85832,
+   "surface": 513542
   },
   "display": {
-   "enamel": 96128,
-   "dentin": 125912,
-   "pulp": 20664,
-   "surface": 131692
+   "enamel": 104148,
+   "dentin": 126372,
+   "pulp": 21408,
+   "surface": 128514
   }
  },
  "dimensions_mm": {
-  "crown_length": 8.621,
-  "root_length": 13.554,
-  "buccal_root_length": 13.554,
-  "palatal_root_length": 12.738,
-  "overall_length": 22.175,
-  "crown_md": 7.049,
-  "crown_fl": 9.101,
-  "cervix_md": 4.937,
-  "cervix_fl": 8.184,
-  "cej_curve_mesial": 1.091,
-  "cej_curve_distal": 0.336
+  "crown_length": 8.559,
+  "root_length": 13.56,
+  "buccal_root_length": 13.56,
+  "palatal_root_length": 12.757,
+  "overall_length": 22.119,
+  "crown_md": 7.189,
+  "crown_fl": 9.167,
+  "cervix_md": 4.79,
+  "cervix_fl": 8.132,
+  "cej_curve_mesial": 1.064,
+  "cej_curve_distal": 0.346
  },
  "volumes_mm3": {
-  "enamel": 160.396,
-  "dentin": 390.386,
-  "pulp": 18.499,
-  "tooth": 569.28
+  "enamel": 138.545,
+  "dentin": 370.99,
+  "pulp": 20.969,
+  "tooth": 530.505
  },
  "areas_mm2": {
-  "enamel_surface": 213.145,
-  "enamel_dentin_junction": 125.701,
-  "root_surface": 261.781,
-  "pulp_surface": 75.229
+  "enamel_surface": 218.265,
+  "enamel_dentin_junction": 143.368,
+  "root_surface": 239.639,
+  "pulp_surface": 81.76
  },
- "form_designed": "Two cusps, mesial developmental depression, two roots dividing in the middle third, two canals",
+ "form_designed": "Two cusps, a central groove that runs over the mesial marginal ridge, a mesial hollow from the crown onto the root, two roots dividing in the middle third, two canals",
  "form_chosen_where_teeth_vary": {
   "form": "Two roots (buccal and palatal) dividing in the middle third, two canals",
   "why": "The commonest form in most samples (53–66% two-rooted outside East Asian samples) and the textbook form"

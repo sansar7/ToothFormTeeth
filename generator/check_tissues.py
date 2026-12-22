@@ -23,12 +23,15 @@ def main():
     unknown = [k for k in a.teeth if k not in TEETH.TYPES]
     if unknown:
         ap.error('unknown tooth key(s): %s' % ', '.join(unknown))
+    import geom as G
     bad = 0
     for key in a.teeth or TEETH.ORDER:
-        F = TEETH.build(key, a.voxel)['fields']
-        n = {t: ndi.label(F[t] < 0, structure=np.ones((3, 3, 3)))[1] for t in ('enamel', 'dentin', 'pulp')}
+        tooth = TEETH.design(key)
+        F = tooth.fields(G.Grid(tooth.lo, tooth.hi, a.voxel))
+        solid = dict(tooth=F['outer'] < 0, dentin=(F['body'] < 0) & (F['pulp'] >= 0), pulp=F['pulp'] < 0)
+        n = {t: ndi.label(s, structure=np.ones((3, 3, 3)))[1] for t, s in solid.items()}
         bad += any(v != 1 for v in n.values())
-        print('%-12s enamel %d, dentin %d, pulp %d piece(s)' % (key, n['enamel'], n['dentin'], n['pulp']), flush=True)
+        print('%-12s %s' % (key, ', '.join('%s %d' % (t, v) for t, v in n.items())) + ' piece(s)', flush=True)
     print('all tissues connected' if not bad else '%d teeth have a tissue in more than one piece' % bad)
     sys.exit(1 if bad else 0)
 

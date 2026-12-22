@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_13_display.glb",
   "detail": "tooth_13_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,42 +22,42 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 379596,
-   "dentin": 450460,
-   "pulp": 67896,
-   "surface": 482460
+   "enamel": 395376,
+   "dentin": 456460,
+   "pulp": 78320,
+   "surface": 473442
   },
   "display": {
-   "enamel": 94568,
-   "dentin": 112140,
-   "pulp": 16748,
-   "surface": 120556
+   "enamel": 98974,
+   "dentin": 114384,
+   "pulp": 19508,
+   "surface": 118564
   }
  },
  "dimensions_mm": {
-  "crown_length": 8.203,
-  "root_length": 14.016,
-  "overall_length": 22.219,
-  "crown_md": 6.867,
-  "crown_fl": 8.992,
-  "cervix_md": 4.902,
-  "cervix_fl": 8.122,
-  "cej_curve_mesial": 0.977,
-  "cej_curve_distal": 0.291
+  "crown_length": 8.207,
+  "root_length": 13.997,
+  "overall_length": 22.205,
+  "crown_md": 7.033,
+  "crown_fl": 9.085,
+  "cervix_md": 4.81,
+  "cervix_fl": 8.119,
+  "cej_curve_mesial": 1.01,
+  "cej_curve_distal": 0.332
  },
  "volumes_mm3": {
-  "enamel": 153.496,
-  "dentin": 382.564,
-  "pulp": 14.732,
-  "tooth": 550.792
+  "enamel": 138.575,
+  "dentin": 360.526,
+  "pulp": 24.166,
+  "tooth": 523.266
  },
  "areas_mm2": {
-  "enamel_surface": 209.873,
-  "enamel_dentin_junction": 126.067,
-  "root_surface": 221.8,
-  "pulp_surface": 66.03
+  "enamel_surface": 211.027,
+  "enamel_dentin_junction": 134.734,
+  "root_surface": 213.331,
+  "pulp_surface": 77.15
  },
- "form_designed": "Two nearly equal cusps, short central groove, one root with one oval canal",
+ "form_designed": "Two nearly equal cusps, a short central groove with fine grooves running into it, one root with one oval canal",
  "form_chosen_where_teeth_vary": {
   "form": "One root, one oval canal",
   "why": "One canal in 55–60%"

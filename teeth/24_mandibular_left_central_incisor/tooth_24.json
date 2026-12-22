@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_24_display.glb",
   "detail": "tooth_24_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,42 +22,42 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 216548,
-   "dentin": 291964,
-   "pulp": 40272,
-   "surface": 289956
+   "enamel": 211426,
+   "dentin": 298900,
+   "pulp": 43292,
+   "surface": 292920
   },
   "display": {
-   "enamel": 53960,
-   "dentin": 73000,
-   "pulp": 10056,
-   "surface": 72464
+   "enamel": 53214,
+   "dentin": 74966,
+   "pulp": 10816,
+   "surface": 73470
   }
  },
  "dimensions_mm": {
-  "crown_length": 9.034,
-  "root_length": 12.595,
-  "overall_length": 21.63,
-  "crown_md": 5.095,
-  "crown_fl": 5.917,
-  "cervix_md": 3.575,
-  "cervix_fl": 5.402,
-  "cej_curve_mesial": 2.503,
-  "cej_curve_distal": 1.804
+  "crown_length": 9.055,
+  "root_length": 12.599,
+  "overall_length": 21.654,
+  "crown_md": 5.151,
+  "crown_fl": 5.829,
+  "cervix_md": 3.507,
+  "cervix_fl": 5.464,
+  "cej_curve_mesial": 2.441,
+  "cej_curve_distal": 1.761
  },
  "volumes_mm3": {
-  "enamel": 49.885,
-  "dentin": 179.67,
-  "pulp": 6.35,
-  "tooth": 235.905
+  "enamel": 42.417,
+  "dentin": 191.603,
+  "pulp": 7.282,
+  "tooth": 241.302
  },
  "areas_mm2": {
-  "enamel_surface": 116.112,
-  "enamel_dentin_junction": 80.549,
-  "root_surface": 151.428,
-  "pulp_surface": 38.261
+  "enamel_surface": 113.783,
+  "enamel_dentin_junction": 78.773,
+  "root_surface": 161.974,
+  "pulp_surface": 44.006
  },
- "form_designed": "Narrow symmetrical crown, root flattened mesiodistally, ribbon-shaped canal",
+ "form_designed": "Narrow symmetrical crown with a nearly smooth lingual surface, root flattened mesiodistally, a ribbon-shaped pulp and canal",
  "form_chosen_where_teeth_vary": null,
  "development_ages": {
   "first_calcification": "3–4 months",

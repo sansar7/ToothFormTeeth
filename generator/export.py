@@ -40,7 +40,7 @@ def write_glb(path, patches, extras):
         accessors.append(acc)
         return len(accessors) - 1
 
-    for name in MM.PATCHES.values():
+    for name in MM.NAMES:
         p = patches[name]
         pos = add(p['v'].astype('<f4'), 34962, 5126, 'VEC3', True)
         nrm = add(p['n'].astype('<f4'), 34962, 5126, 'VEC3')
@@ -51,7 +51,7 @@ def write_glb(path, patches, extras):
             baseColorFactor=[c[0], c[1], c[2], 1.0], metallicFactor=0.0, roughnessFactor=gm['roughness']),
             extensions=dict(KHR_materials_ior=dict(ior=gm['ior']))))
         meshes.append(dict(name=name, primitives=[dict(attributes=dict(POSITION=pos, NORMAL=nrm, _DEPTH=dep), indices=idx, material=len(materials) - 1)],
-                           extras=dict(outer_tissue=name and {'enamel_surface': 'air', 'root_surface': 'air', 'dej': 'enamel', 'pulp_wall': 'dentin'}[name],
+                           extras=dict(outer_tissue={'enamel_surface': 'air', 'root_surface': 'air', 'dej': 'enamel', 'pulp_wall': 'dentin'}[name],
                                        inner_tissue={'enamel_surface': 'enamel', 'root_surface': 'dentin', 'dej': 'dentin', 'pulp_wall': 'pulp'}[name])))
         nodes.append(dict(name=name, mesh=len(meshes) - 1))
     root = dict(name=extras.get('name', 'tooth'), children=list(range(len(nodes))),

@@ -114,8 +114,8 @@ def b_tooth_types(d):
     out = ['| Type (right / left Universal number; FDI) | Built in | Form designed |', '|---|---|---|']
     for key in TEETH.ORDER:
         i = TEETH.info(key)
-        out.append('| %s (#%d / #%d; %d / %d) | `%s.py` | %s |' % (i['type_name'], i['universal'], i['universal_left'], i['fdi'], i['fdi_left'],
-                                                                 TEETH.TYPES[key][0], FORMS.DESIGNED[key]))
+        out.append('| %s (#%d / #%d; %d / %d) | `design_%s.py` | %s |' % (i['type_name'], i['universal'], i['universal_left'], i['fdi'], i['fdi_left'],
+                                                                        key, FORMS.DESIGNED[key]))
     return '\n'.join(out)
 
 
@@ -218,9 +218,9 @@ def b_verification_relief(d):
 
     def layer(group, name, unit='', largest=''):
         return '%s%s (%s%s' % (span([t['relief_mm'][name]['rms'] for t in group], '%.3f'), unit, largest, span([t['relief_mm'][name]['largest'] for t in group], '%.2f'))
-    return ('Root surface %s); crown walls %s); occlusal tables %s; #%d %.3f and %.2f); incisal parts of the anterior teeth %s); junction %s); pulp wall %s)'
+    return ('Root surface %s); crown walls %s); occlusal tables %s; #%d %.3f and %.2f); incisal parts of the anterior teeth %s); junction %s)'
             % (layer(T, 'root_surface', ' mm', 'largest '), layer(T, 'crown_walls'), layer(cusped, 'occlusal'), num, ref['rms'], ref['largest'],
-               layer(front, 'occlusal'), layer(T, 'junction'), layer(T, 'pulp_wall')))
+               layer(front, 'occlusal'), layer(T, 'junction')))
 
 
 def b_gltf_roughness(d):

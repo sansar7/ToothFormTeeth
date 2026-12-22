@@ -14,7 +14,7 @@
  "files": {
   "display": "tooth_10_display.glb",
   "detail": "tooth_10_detail.glb",
-  "detail_location": "release archive"
+  "detail_location": "tooth folder"
  },
  "voxel_mm": {
   "detail": 0.05,
@@ -22,42 +22,42 @@
  },
  "triangles": {
   "detail": {
-   "enamel": 262840,
-   "dentin": 347828,
-   "pulp": 50420,
-   "surface": 356252
+   "enamel": 280920,
+   "dentin": 366972,
+   "pulp": 56548,
+   "surface": 361048
   },
   "display": {
-   "enamel": 65408,
-   "dentin": 86840,
-   "pulp": 12580,
-   "surface": 88984
+   "enamel": 70596,
+   "dentin": 92040,
+   "pulp": 14048,
+   "surface": 90514
   }
  },
  "dimensions_mm": {
-  "crown_length": 9.442,
-  "root_length": 13.187,
-  "overall_length": 22.629,
-  "crown_md": 6.691,
-  "crown_fl": 6.228,
-  "cervix_md": 4.931,
-  "cervix_fl": 5.462,
-  "cej_curve_mesial": 2.783,
-  "cej_curve_distal": 1.829
+  "crown_length": 9.403,
+  "root_length": 13.199,
+  "overall_length": 22.602,
+  "crown_md": 6.734,
+  "crown_fl": 6.174,
+  "cervix_md": 4.936,
+  "cervix_fl": 5.524,
+  "cej_curve_mesial": 2.724,
+  "cej_curve_distal": 1.92
  },
  "volumes_mm3": {
-  "enamel": 68.856,
-  "dentin": 252.248,
-  "pulp": 10.415,
-  "tooth": 331.52
+  "enamel": 68.253,
+  "dentin": 264.58,
+  "pulp": 12.324,
+  "tooth": 345.157
  },
  "areas_mm2": {
-  "enamel_surface": 140.269,
-  "enamel_dentin_junction": 89.335,
-  "root_surface": 178.298,
-  "pulp_surface": 47.077
+  "enamel_surface": 145.85,
+  "enamel_dentin_junction": 102.794,
+  "root_surface": 179.559,
+  "pulp_surface": 54.194
  },
- "form_designed": "Rounder incisal angles, deeper lingual fossa with a small pit, slender root whose apex curves distally",
+ "form_designed": "Rounder incisal angles, deeper lingual fossa with a small pit, slender root whose apex curves distally; two pulp horns, one canal",
  "form_chosen_where_teeth_vary": null,
  "development_ages": {
   "first_calcification": "10–12 months",
