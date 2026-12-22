@@ -29,12 +29,12 @@ Thirty-two permanent teeth for dental students, teachers and researchers: 3D mod
 | `generator/` | The Python source that designs, builds, measures and checks the teeth ([its README](generator/README.md)) |
 | `tools/` | `export_stl.py` (STL files from the models) and `make_release.py` (the release archives) |
 | `tests/` | Checks of the dataset |
-| `docs/` | [`METHODS.md`](docs/METHODS.md) (how the teeth were made and checked, the forms chosen, known differences and limits) and [`DATA.md`](docs/DATA.md) (units, frame, the tissue surfaces, every file and field); `history/` keeps dated records of earlier builds |
+| `docs/` | [`METHODS.md`](docs/METHODS.md) (how the teeth were made and checked, the forms chosen, known differences and limits) and [`DATA.md`](docs/DATA.md) (units, frame, the tissue surfaces, every file and field); `history/` keeps a dated record of each generation |
 | `SHA256SUMS` | Checksums of every model file of the build described here, including the detail and STL files that are not in the repository |
 
 ## Getting the files
 
-This repository holds the display models (0.10 mm grid, <!-- generated:display-size -->166 MB<!-- /generated:display-size --> for all 32; sizes here are in megabytes of 10⁶ bytes) and all the data. The detail models and the STL files are not in it. They are attached to each release on the repository's [Releases page](https://github.com/sansar7/ToothFormTeeth/releases) as two archives, built by `tools/make_release.py`:
+This repository holds the display models (0.10 mm grid, <!-- generated:display-size -->166 MB<!-- /generated:display-size --> for all 32; sizes here are in megabytes of 10⁶ bytes) and all the data. The detail models and the STL files are not in it. They are published on the repository's [Releases page](https://github.com/sansar7/ToothFormTeeth/releases) as two archives per version, built by `tools/make_release.py`. **The archives of version 3.0.0 are not published yet:** the ones there now are those of version 2.0.0, which hold the second generation of the teeth and match neither the models nor the `SHA256SUMS` here. Until then, the STL files can be written from the display models and the detail models from a build (both below).
 
 | Archive | Contents |
 |---|---|
@@ -64,7 +64,7 @@ Get-Content SHA256SUMS | ForEach-Object {
 }
 ```
 
-The Windows and Linux commands have not been tested.
+The Linux check was run on the files here on 22 December 2026; the Windows commands have not been tested.
 
 **Making the files yourself.** The STL files can be written now from the display models here, and they match `SHA256SUMS`. This needs Python 3 and NumPy (`python3 -m pip install numpy==1.26.4`; on Windows, `py -m pip install numpy==1.26.4` and `py` in place of `python3`):
 
@@ -74,7 +74,7 @@ python3 -B tools/export_stl.py --tissues 8 30  # enamel, dentin and pulp solids 
 python3 -B tools/export_stl.py --level detail  # from detail models in the tooth folders (or --detail-root <folder>)
 ```
 
-The detail models come only from a build: `generator/build_designed.py` (below) writes them into the build folder as `<type>/tooth_NN_detail.glb`. A build from the sources here, on the platform that built these files (CPython 3.9.6 with the pinned packages, macOS on Apple silicon), should give the model files listed in `SHA256SUMS`; this was checked for one tooth type (below). [`generator/README.md`](generator/README.md) shows how to assemble a build into this folder (`make_library.py --with-detail` copies the detail models into the tooth folders) and how `make_release.py` packs it into the two archives.
+The detail models come only from a build: `generator/build_designed.py` (below) writes them into the build folder as `<type>/tooth_NN_detail.glb`. A build from the sources here, on the platform that built these files (CPython 3.9.6 with the pinned packages, macOS on Apple silicon), should give the model files listed in `SHA256SUMS`; this was checked for one tooth type, and on Linux for all sixteen (below). [`generator/README.md`](generator/README.md) shows how to assemble a build into this folder (`make_library.py --with-detail` copies the detail models into the tooth folders) and how `make_release.py` packs it into the two archives.
 
 ## Opening the files
 
@@ -108,7 +108,7 @@ py -3.12 -m venv %TEMP%\toothform-venv
 
 (use `-3.9`, `-3.10` or `-3.11` instead of `-3.12` for the version you have). Off macOS, the plates need a TrueType font named with `--font`; their lettering then differs from the plates here. Keep build folders outside the repository and outside cloud-synced folders.
 
-This rebuilds the mandibular central incisor (#25 and #24) in about 12 seconds. All sixteen types take about four minutes with `--jobs 3`, and a molar needs about 3 GB of memory. The seeds of the natural irregularity are fixed and the packages pinned, so that the same generator sources on the same platform give the same files; other platforms may differ in the last bits of floating-point results, which has not been tested. For this build that was checked on one type: a second build of the mandibular central incisor with `--date 2026-12-22` gave the same four model files, design record and plate, byte for byte. The build date is written into the design record, not the models, so without `--date 2026-12-22` only the design record differs, in that date. [`generator/README.md`](generator/README.md) has every command, including the comparison tables, the verification pass and the full refresh.
+This rebuilds the mandibular central incisor (#25 and #24) in about 12 seconds. All sixteen types take about four minutes with `--jobs 3`, and a molar needs about 3 GB of memory. The seeds of the natural irregularity are fixed and the packages pinned, so that the same generator sources on the same platform give the same files; other platforms may differ in the last bits of floating-point results. For this build that was checked twice. On the platform that built these files, a second build of the mandibular central incisor with `--date 2026-12-22` gave the same four model files, design record and plate, byte for byte. On Linux (x86-64, CPython 3.12.3, the pinned packages), a build of all sixteen types gave all 32 display models and 20 of the 32 detail models byte for byte; the other 12 detail models (#2, #3, #5, #8, #20, #22 and their mirror images) have the same size but not the same bytes, and every number in the sixteen design records is the same. Windows has not been tested. The build date is written into the design record, not the models, so without `--date 2026-12-22` only the design record differs, in that date. [`generator/README.md`](generator/README.md) has every command, including the comparison tables, the verification pass and the full refresh.
 
 To check the dataset itself (needs only NumPy: `python3 -m pip install numpy==1.26.4`):
 

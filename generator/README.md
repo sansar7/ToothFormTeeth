@@ -19,7 +19,7 @@ Every type is designed as a right tooth with enamel, dentin and pulp; the left t
 
 ## Setting up
 
-Use Python 3.9, 3.10, 3.11 or 3.12 with the pinned packages (NumPy, SciPy and Pillow); newer versions cannot install them. The builds so far used CPython 3.9.6 on macOS (Apple silicon), the version of the `/usr/bin/python3` that macOS includes. Keep build folders and the environment outside the repository and outside cloud-synced folders; a full build writes several hundred megabytes.
+Use Python 3.9, 3.10, 3.11 or 3.12 with the pinned packages (NumPy, SciPy and Pillow); newer versions cannot install them. The files in this repository were built with CPython 3.9.6 on macOS (Apple silicon), the version of the `/usr/bin/python3` that macOS includes. Keep build folders and the environment outside the repository and outside cloud-synced folders; a full build writes several hundred megabytes.
 
 ```sh
 python3 --version
@@ -27,7 +27,7 @@ python3 -m venv /tmp/toothform-venv
 /tmp/toothform-venv/bin/python -m pip install -r requirements.txt
 ```
 
-On Windows use `py -3.12 -m venv` (or the version you have) and the environment's `Scripts\python.exe`; Windows and Linux have not been tested. Run the commands below from the repository folder with that Python. `-B` keeps `__pycache__` folders out of the repository. Every script prints its options with `--help`.
+On Windows use `py -3.12 -m venv` (or the version you have) and the environment's `Scripts\python.exe`; Windows has not been tested. A full build was tested on Linux (x86-64, CPython 3.12.3); [the README](../README.md#rebuilding-with-the-generator) says how its files compare with the ones here. Run the commands below from the repository folder with that Python. `-B` keeps `__pycache__` folders out of the repository. Every script prints its options with `--help`.
 
 **Fonts.** The plates (`build_designed.py`, `preview.py`) and the overview picture (`make_library.py`, `overview.py`) are lettered in Helvetica on macOS. Elsewhere, name a TrueType font with `--font`, for example `--font /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf` on Linux or `--font C:\Windows\Fonts\arial.ttf` on Windows. The pictures then differ from the ones here in their lettering, and the test that redraws the overview, which needs Pillow and Helvetica, is skipped.
 
