@@ -6,7 +6,7 @@ Thirty-two permanent teeth for dental students, teachers and researchers: 3D mod
 
 > **Disclaimer.** These are educational models. They were **designed**, not scanned or measured from real teeth. They have **not been reviewed by a dental anatomist** and are **not validated**. They are **not a medical device** and must not be used for diagnosis, treatment planning, or making restorations, guides or appliances for patients. They come with **no warranty** of any kind. Check anything that matters against authoritative references.
 
-> **Status: version 3.0.0, built 2026-12-22.** The models, measurements, comparison tables and counts here describe the build of 2026-12-22, the third generation of the designs; the version number follows the generation. [`docs/history/`](docs/history/) keeps the records of all three: the first (2026-11-18, not released), the second (2026-11-29, version 2.0.0) and [this one](docs/history/2026-12-22-third-generation.md). A later version may revise the designs, and its models and numbers will then differ from these.
+> **Status: version 3.0.0, released 2026-12-22.** The models, measurements, comparison tables and counts here describe the build of 2026-12-22, the third generation of the designs; the version number follows the generation. [`docs/history/`](docs/history/) keeps the records of all three: the first (2026-11-18, not released), the second (2026-11-29, version 2.0.0) and [this one](docs/history/2026-12-22-third-generation.md). A later version may revise the designs, and its models and numbers will then differ from these.
 
 ## What these teeth are
 
@@ -34,7 +34,7 @@ Thirty-two permanent teeth for dental students, teachers and researchers: 3D mod
 
 ## Getting the files
 
-This repository holds the display models (0.10 mm grid, <!-- generated:display-size -->166 MB<!-- /generated:display-size --> for all 32; sizes here are in megabytes of 10⁶ bytes) and all the data. The detail models and the STL files are not in it. They are published on the repository's [Releases page](https://github.com/sansar7/ToothFormTeeth/releases) as two archives per version, built by `tools/make_release.py`. **The archives of version 3.0.0 are not published yet:** the ones there now are those of version 2.0.0, which hold the second generation of the teeth and match neither the models nor the `SHA256SUMS` here. Until then, the STL files can be written from the display models and the detail models from a build (both below).
+This repository holds the display models (0.10 mm grid, <!-- generated:display-size -->166 MB<!-- /generated:display-size --> for all 32; sizes here are in megabytes of 10⁶ bytes) and all the data. The detail models and the STL files are not in it. They are published on the repository's [Releases page](https://github.com/sansar7/ToothFormTeeth/releases) as two archives per version, built by `tools/make_release.py`. Take the archives of the same version as the files here; those of another version hold other models and do not match the `SHA256SUMS` here.
 
 | Archive | Contents |
 |---|---|
